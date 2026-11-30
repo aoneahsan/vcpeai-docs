@@ -50,7 +50,7 @@ La vitesse et les commandes principales fonctionnent sur Netflix. Les options pr
 
 ## Video Controls Plus recueille-t-il mes données personnelles ? {#does-video-controls-plus-collect-my-personal-data}
 
-Oui, certaines données. Tant que l’option **Analyse de l’utilisation** est activée, ce qui est le réglage par défaut, des événements d’utilisation sont envoyés avec ou sans compte. Votre adresse IP est aussi transmise à ipapi.co pour déterminer votre région, au plus une fois par jour. Un compte connecté conserve en outre ses données et ses paramètres. Désactivez cette option dans l’onglet **Confidentialité et données** pour arrêter l’enregistrement de l’utilisation. Voir [Confidentialité et autorisations](/fr/docs/privacy-and-permissions).
+Oui, certaines données. Des événements d’utilisation sont envoyés avec ou sans compte. Votre adresse IP est aussi transmise à ipapi.co pour déterminer votre région, au plus une fois par jour. Sur Firefox, ces données et les rapports de plantage ne sont envoyés qu’après votre accord à l’autorisation du navigateur portant sur les données techniques et d’interaction. Un compte connecté conserve en outre ses données et ses paramètres. Voir [Confidentialité et autorisations](/fr/docs/privacy-and-permissions).
 
 ## Comment supprimer mes données ? {#how-can-i-delete-my-data}
 

@@ -4,9 +4,7 @@ sidebar_label: Confidentialité et autorisations
 description: Données conservées par Video Controls Plus, avec ou sans compte, services utilisés et rôle de chaque autorisation du navigateur.
 ---
 
-Video Controls Plus conserve vos réglages dans votre navigateur. Tant que l’option **Analyse de l’utilisation** est activée, ce qui est le réglage par défaut, des événements d’utilisation sont envoyés au service de l’équipe, avec ou sans compte. Votre adresse IP est également envoyée à ipapi.co pour déterminer votre région, au plus une fois par jour. Un compte connecté conserve aussi vos données de compte et, si la synchronisation est activée, vos réglages.
-
-Lorsque vous désactivez l’option, aucun de ces enregistrements d’utilisation n’a lieu.
+Video Controls Plus conserve vos réglages dans votre navigateur. Des événements d’utilisation sont envoyés au service de l’équipe, avec ou sans compte. Votre adresse IP est également envoyée à ipapi.co pour déterminer votre région, au plus une fois par jour. Sur Firefox, les données techniques et d’interaction ne sont envoyées qu’après votre accord à l’autorisation du navigateur. Un compte connecté conserve aussi vos données de compte et, si la synchronisation est activée, vos réglages.
 
 L’extension n’enregistre pas les vidéos que vous regardez, leurs titres ni leurs adresses, sauf si vous activez **Historique de visionnage**, désactivé par défaut. Les éléments que vous choisissez d’enregistrer constituent l’autre exception. Un compte connecté conserve le titre et l’adresse d’une vidéo uniquement avec un élément que vous y enregistrez ou lancez depuis celle-ci : note, signet, entrée de journal, vidéo à regarder plus tard, capture d’écran envoyée dans le cloud, informations vidéo extraites, transcription, carte mémoire créée depuis une vidéo, vidéo d’un parcours d’apprentissage, élément d’une collection ou séance de visionnage partagé.
 
@@ -24,32 +22,24 @@ Les limites de visionnage comptent les minutes sur cet appareil uniquement ; leu
 
 | Données | Quand | Contenu |
 |---|---|---|
-| Événements d’utilisation | Tant que l’analyse de l’utilisation est activée, avec ou sans compte | Nom de l’événement, nom d’hôte du site, navigateur, système d’exploitation, version de l’extension et identifiant de session ; le compte est aussi indiqué si l’extension y est connectée. |
-| Recherche de région | Tant que l’analyse de l’utilisation est activée, au plus une fois par jour | Votre adresse IP est envoyée à ipapi.co. Le pays, la ville et le fuseau horaire renvoyés sont enregistrés dans votre profil si un compte est connecté ; la région reste dans le navigateur. L’adresse IP n’est pas conservée. |
-| Sites, fonctions et vitesses | Tant que l’analyse de l’utilisation est activée, avec un compte connecté | Sites consultés avec l’extension, fonctions et vitesses utilisées. |
+| Événements d’utilisation | Avec ou sans compte ; sur Firefox, après autorisation des données techniques et d’interaction | Nom de l’événement, nom d’hôte du site, navigateur, système d’exploitation, version de l’extension et identifiant de session ; le compte est aussi indiqué si l’extension y est connectée. |
+| Recherche de région | Au plus une fois par jour ; sur Firefox, après autorisation des données techniques et d’interaction | Votre adresse IP est envoyée à ipapi.co. Le pays, la ville et le fuseau horaire renvoyés sont enregistrés dans votre profil si un compte est connecté ; la région reste dans le navigateur. L’adresse IP n’est pas conservée. |
+| Sites, fonctions et vitesses | Avec un compte connecté ; sur Firefox, après autorisation des données techniques et d’interaction | Sites consultés avec l’extension, fonctions et vitesses utilisées. |
 | Compte | Avec un compte connecté | Adresse e-mail, nom affiché, photo de profil et identifiant de votre compte Google. |
 | Ce navigateur | Avec un compte connecté | Nom de l’appareil, navigateur, système d’exploitation, version de l’extension et date de dernière activité. |
 | Réglages | Avec un compte connecté et la synchronisation activée | Vos réglages synchronisés avec votre compte. |
 | Éléments enregistrés dans votre compte | Avec un compte connecté, uniquement lorsque vous enregistrez chaque élément | Notes, signets, vidéos à regarder plus tard, captures d’écran envoyées dans le cloud, informations vidéo extraites par le menu contextuel et transcriptions enregistrées, chacune avec le titre et l’adresse de la vidéo. Un signet conserve aussi son horodatage. Une entrée de journal est un signet auquel s’ajoutent une humeur et votre texte. Il en va de même pour les cartes mémoire créées depuis une vidéo, y compris un passage de quiz ou un mot avec la ligne de sous-titres affichée comme exemple, ainsi que pour les vidéos des parcours d’apprentissage et les éléments des collections. |
 | Historique de visionnage | Seulement après l’activation d’**Historique de visionnage** dans **Paramètres → Confidentialité et données**, pendant la lecture d’une vidéo avec un compte connecté. Cette option est désactivée par défaut pour chaque compte connecté dans chaque navigateur. | Pour chaque séance de 15 secondes ou plus : titre et adresse de la vidéo, temps de visionnage, dernière position, passages lus, date, vitesse de lecture et fonctions utilisées. Désactiver l’option empêche l’enregistrement de nouvelles séances. Les séances déjà enregistrées restent dans votre compte jusqu’à leur suppression sur le site ou la suppression du compte. |
 | Visionnage partagé | Lorsque vous créez ou rejoignez une séance | Adresse et titre de la vidéo, code de la séance, identité des participants et heure de leur arrivée. Pendant la séance, lecture, pause, déplacement dans la vidéo et vitesse sont transmis aux participants par Supabase Realtime sans être conservés. |
-| Rapports d’erreur | Tant que le **Suivi des erreurs par un service tiers** est activé | Rapports de plantage envoyés à Sentry. |
+| Rapports d’erreur | Par défaut sur Chrome et Edge ; sur Firefox, après autorisation des données techniques et d’interaction | Rapports de plantage envoyés à Sentry. |
 | Texte traité par l’IA | Uniquement lorsque vous lancez une fonction d’IA | Sous-titres de la vidéo ou texte que vous rédigez. Un relevé de chaque utilisation du quota partagé est conservé pendant 13 mois, sans le texte. Voir [Fonctions d’IA](/fr/docs/ai-features). |
 | Enregistrements Speak | Uniquement lorsque vous enregistrez avec Speak | Votre voix, pendant deux minutes au maximum, ainsi que ses transcriptions et la note proposée. Ces trois éléments sont supprimés dans les 24 heures, ou immédiatement lorsque vous choisissez **Abandonner** ([politique de confidentialité](https://vcpeai.aoneahsan.com/privacy), section 1.8). |
 
 Dans les événements d’utilisation, un site est désigné par son nom d’hôte, par exemple `youtube.com`. L’adresse complète, le chemin de la page et son titre ne font pas partie de l’événement.
 
-## L’option Analyse de l’utilisation {#the-usage-analytics-switch}
+## Analyse de l’utilisation et autorisation Firefox {#usage-analytics-and-firefox-permission}
 
-Dans les paramètres, ouvrez **Confidentialité et données**, puis **Analyse de l’utilisation**. Cette option fonctionne avec ou sans compte.
-
-Une fois désactivée, elle arrête trois traitements :
-
-1. Les événements d’utilisation ne sont plus envoyés au service de l’équipe.
-2. Le compte connecté ne consigne plus les sites, les fonctions ni les vitesses utilisés.
-3. Votre adresse IP n’est plus envoyée à ipapi.co.
-
-Si l’option est désactivée dans ce navigateur ou dans votre compte au moment où vous les connectez, elle sera désactivée aux deux endroits.
+Dans les paramètres, ouvrez **Confidentialité et données** pour consulter les explications sur les statistiques d’utilisation. Leur collecte est activée par défaut, avec ou sans compte. Sur Firefox, le bouton **Autoriser dans Firefox** apparaît si l’autorisation du navigateur manque. Tant que vous ne l’avez pas accordée, l’extension n’envoie ni événements d’utilisation, ni requêtes de localisation, ni rapports de plantage à Sentry.
 
 ## Les autres options {#your-other-switches}
 
@@ -57,11 +47,10 @@ Elles se trouvent dans le même onglet.
 
 | Option | Réglage par défaut | Effet |
 |---|---|---|
-| Suivi des erreurs par un service tiers | Activé | Envoi des rapports de plantage à Sentry. |
 | Communications marketing | Désactivé | Notification occasionnelle du navigateur concernant une nouvelle fonction ou un autre produit de l’équipe. Les e-mails sont distincts : les actualités du produit sont envoyées aux titulaires d’un compte, avec un lien de désabonnement en un clic dans chaque message. |
 | Synchronisation des réglages | Activée | Conservation de vos réglages dans votre compte. |
 
-Le suivi des erreurs est indépendant de l’analyse de l’utilisation : désactiver l’un ne désactive pas l’autre. Dans **Vos données**, sur le même onglet, vous pouvez exporter ou supprimer vos données. Le guide [Compte et synchronisation](/fr/docs/account-and-sync) décrit la procédure.
+Dans **Vos données**, sur le même onglet, vous pouvez exporter ou supprimer vos données. Le guide [Compte et synchronisation](/fr/docs/account-and-sync) décrit la procédure.
 
 ## Où se trouvent vos données {#where-your-data-lives}
 
@@ -69,8 +58,8 @@ Le suivi des erreurs est indépendant de l’analyse de l’utilisation : désac
 |---|---|
 | Supabase | Base de données, connexion à votre compte et synchronisation en direct d’une séance de visionnage partagé. |
 | FilesHub | Captures d’écran enregistrées, enregistrements Speak pendant 24 heures au maximum et e-mails envoyés par l’équipe. |
-| Sentry | Rapports de plantage, lorsque le suivi des erreurs par un service tiers est activé. |
-| ipapi.co | Votre adresse IP pour déterminer votre région, lorsque l’analyse de l’utilisation est activée. |
+| Sentry | Rapports de plantage ; sur Firefox, uniquement après autorisation des données techniques et d’interaction. |
+| ipapi.co | Votre adresse IP pour la recherche de région quotidienne ; sur Firefox, uniquement après autorisation des données techniques et d’interaction. |
 | Anthropic, OpenAI et Groq | Texte d’une utilisation de l’IA que vous lancez, ainsi que l’audio ou les transcriptions d’un enregistrement Speak. La page [Fonctions d’IA](/fr/docs/ai-features) précise ce que reçoit chaque service. |
 
 Cinq fonctions contactent chacune leur propre service, uniquement lorsque vous les utilisez : SponsorBlock (`sponsor.ajay.app`), la traduction ou les sous-titres bilingues de Netflix (`api.mymemory.translated.net`), les notes de films Netflix avec votre propre clé (`www.omdbapi.com`), un résumé par IA qui doit récupérer les sous-titres de la vidéo (`video.google.com/timedtext`) et **Rechercher** dans l’outil **Enregistrer un mot** du panneau (`en.wiktionary.org`), qui ne reçoit que le mot saisi. La section 5.9 de la politique mentionne un service supplémentaire pour une fonction qui n’est pas encore couverte par cette documentation.
@@ -117,7 +106,7 @@ Firefox demande trois autorisations facultatives pour les données. Chacune limi
 
 | Autorisation Firefox | Ce qu’elle contrôle |
 |---|---|
-| Données techniques et d’interaction | Les événements d’utilisation ne sont envoyés qu’après autorisation. L’option Analyse de l’utilisation la demande. |
+| Données techniques et d’interaction | Les événements d’utilisation, les requêtes de localisation et les rapports de plantage ne sont envoyés qu’après autorisation. L’onglet **Confidentialité et données** permet de l’accorder dans Firefox. |
 | Contenu des sites Web | Le contenu de la page, comme une capture d’écran envoyée, une transcription enregistrée dans le compte, des sous-titres utilisés par l’IA ou un mot enregistré avec sa ligne de sous-titres, n’est transmis qu’après autorisation. L’extension la demande lors de la première utilisation d’une de ces fonctions. |
 | Communications personnelles | Un enregistrement Speak et ses transcriptions ne sont transmis qu’après autorisation. L’extension la demande lors de la première utilisation de Speak. |
 

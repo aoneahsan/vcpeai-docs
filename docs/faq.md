@@ -50,7 +50,7 @@ Speed and the core controls work on Netflix; the Netflix extras are off until yo
 
 ## Does Video Controls Plus collect my personal data?
 
-Yes, some. While the **Usage analytics** switch is on (the default), usage events are sent with or without an account, and your IP address goes to ipapi.co for a location lookup at most once a day. A connected account also stores your account data and settings. Turn the switch off on the Privacy & Data tab and the usage recording stops. See [Privacy and permissions](/docs/privacy-and-permissions).
+Yes, some. Usage events are sent with or without an account, and your IP address goes to ipapi.co for a location lookup at most once a day. On Firefox, those records and crash reports are sent only after you allow its technical and interaction data permission. A connected account also stores your account data and settings. See [Privacy and permissions](/docs/privacy-and-permissions).
 
 ## How can I delete my data?
 

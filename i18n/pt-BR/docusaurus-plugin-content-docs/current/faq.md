@@ -50,7 +50,7 @@ Velocidade e controles principais funcionam. Os recursos do Netflix começam des
 
 ## O Video Controls Plus coleta meus dados pessoais?
 
-Sim, alguns dados. Enquanto **Análise de uso** estiver ativada (o padrão), eventos são enviados com ou sem conta, e seu IP vai ao ipapi.co para consulta de localização no máximo uma vez por dia. A conta conectada também guarda dados e configurações. Desligue a opção em Privacidade e dados para interromper o registro de uso. Veja [Privacidade e permissões](/docs/privacy-and-permissions).
+Sim, alguns dados. Eventos de uso são enviados com ou sem conta, e seu IP vai ao ipapi.co para uma consulta de localização no máximo uma vez por dia. No Firefox, esses dados e os relatórios de falha só são enviados depois que você concede a permissão para dados técnicos e de interação. Uma conta conectada também guarda seus dados e configurações. Veja [Privacidade e permissões](/docs/privacy-and-permissions).
 
 ## Como excluir meus dados?
 

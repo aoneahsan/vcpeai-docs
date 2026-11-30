@@ -4,9 +4,7 @@ sidebar_label: Privacidad y permisos
 description: Qué guarda y registra Video Controls Plus con o sin cuenta, dónde residen los datos y para qué sirve cada permiso del navegador.
 ---
 
-Video Controls Plus guarda tus ajustes en el navegador. Mientras **Estadísticas de uso** esté activado (la opción predeterminada), se envían eventos de uso al servidor del equipo, tengas o no cuenta. Tu dirección IP se envía a ipapi.co para consultar tu ubicación como máximo una vez al día. Una cuenta conectada también guarda tus datos y, si activas la sincronización, tus ajustes.
-
-Al desactivar el interruptor se detiene todo ese registro de uso.
+Video Controls Plus guarda tus ajustes en el navegador. Se envían eventos de uso al servidor del equipo, tengas o no cuenta, y tu dirección IP se envía a ipapi.co para consultar tu ubicación como máximo una vez al día. En Firefox, los datos técnicos y de interacción solo se envían después de que concedas el permiso del navegador. Una cuenta conectada también guarda tus datos y, si activas la sincronización, tus ajustes.
 
 La extensión no registra los vídeos que ves, sus títulos ni sus direcciones salvo que actives el Historial de reproducción, que empieza desactivado. La otra excepción son los elementos que decides guardar. Una cuenta conectada conserva el título y la dirección del vídeo solo junto con algo que guardas o inicias desde él: nota, marcador o entrada de diario, elemento de Ver más tarde, captura subida, detalles extraídos, transcripción, tarjeta creada a partir del vídeo, vídeo de ruta de aprendizaje, elemento de colección o sesión compartida.
 
@@ -24,32 +22,24 @@ Los límites de visualización cuentan minutos solo en este dispositivo. Su PIN 
 
 | Datos | Cuándo | Contenido |
 |---|---|---|
-| Eventos de uso | Mientras Estadísticas de uso está activado, con o sin cuenta | Nombre del evento, dominio del sitio, navegador, sistema operativo, versión de la extensión e ID de sesión; también tu cuenta si la extensión está conectada |
-| Consulta de ubicación | Mientras Estadísticas de uso está activado, como máximo una vez al día | Se envía tu IP a ipapi.co. Si tienes cuenta conectada, el país, la ciudad y la zona horaria devueltos se guardan en tu perfil; la región permanece en el navegador. No se guarda la IP. |
-| Sitios, funciones y velocidades | Mientras Estadísticas de uso está activado, con cuenta conectada | Qué sitios, funciones y velocidades utilizaste |
+| Eventos de uso | Con o sin cuenta; en Firefox, después de conceder el permiso para datos técnicos y de interacción | Nombre del evento, dominio del sitio, navegador, sistema operativo, versión de la extensión e ID de sesión; también tu cuenta si la extensión está conectada |
+| Consulta de ubicación | Como máximo una vez al día; en Firefox, después de conceder el permiso para datos técnicos y de interacción | Se envía tu IP a ipapi.co. Si tienes cuenta conectada, el país, la ciudad y la zona horaria devueltos se guardan en tu perfil; la región permanece en el navegador. No se guarda la IP. |
+| Sitios, funciones y velocidades | Con cuenta conectada; en Firefox, después de conceder el permiso para datos técnicos y de interacción | Qué sitios, funciones y velocidades utilizaste |
 | Cuenta | Con cuenta conectada | Correo, nombre visible, foto de perfil e ID de tu cuenta de Google |
 | Este navegador | Con cuenta conectada | Nombre del dispositivo, navegador, sistema operativo, versión de extensión y última actividad |
 | Ajustes | Con cuenta conectada y sincronización activada | Tus ajustes sincronizados con la cuenta |
 | Elementos guardados | Con cuenta conectada, solo cuando guardas cada elemento | Notas, marcadores, Ver más tarde, capturas subidas, detalles extraídos mediante el menú contextual y transcripciones guardadas, con título y dirección del vídeo. Los marcadores incluyen la marca de tiempo; una entrada de diario añade ánimo y tus palabras. Las tarjetas creadas desde un vídeo, los vídeos de rutas y los elementos de colecciones se guardan del mismo modo. |
 | Historial de reproducción | Solo después de activar **Historial de reproducción** en Configuración → **Privacidad y datos** y reproducir un vídeo con la cuenta conectada. Empieza desactivado por cuenta y navegador. | Por cada sesión de al menos 15 segundos: título y dirección del vídeo, tiempo visto, última posición, fragmentos reproducidos, fecha, velocidad y funciones usadas. Al apagarlo no se registran sesiones nuevas. Las anteriores siguen en tu cuenta hasta que las elimines en el sitio web o borres la cuenta. |
 | Sesiones compartidas | Al iniciar una sesión o unirte | Dirección y título del vídeo, código de sesión, participantes y hora de entrada. Durante la sesión, reproducción, pausa, saltos y velocidad se envían a los miembros mediante Supabase Realtime y no se almacenan. |
-| Informes de errores | Mientras Seguimiento de errores de terceros está activado | Informes de fallos enviados a Sentry |
+| Informes de errores | En Chrome y Edge de forma predeterminada; en Firefox, después de conceder el permiso para datos técnicos y de interacción | Informes de fallos enviados a Sentry |
 | Texto de IA | Solo al iniciar una función de IA | Subtítulos del vídeo o texto que redactas. Por cada ejecución del cupo compartido se guarda durante 13 meses un registro de uso sin el texto. Consulta [Funciones de IA](/docs/ai-features). |
 | Grabaciones de Speak | Solo al grabar con Speak | Tu voz, hasta dos minutos, sus transcripciones y la nota propuesta. Los tres se eliminan en un máximo de 24 horas o al pulsar **Descartar** ([Política de privacidad](https://vcpeai.aoneahsan.com/privacy), 1.8). |
 
 En los eventos de uso, el sitio es su dominio, por ejemplo youtube.com. No se incluyen direcciones completas, rutas ni títulos de página.
 
-## Interruptor Estadísticas de uso
+## Estadísticas de uso y permiso de Firefox {#interruptor-estadisticas-de-uso}
 
-Abre Configuración → **Privacidad y datos** y busca **Estadísticas de uso**. Funciona con y sin cuenta.
-
-Al desactivarlo se detienen tres cosas:
-
-1. No se envían eventos de uso al servidor del equipo.
-2. Una cuenta conectada deja de registrar qué sitios, funciones y velocidades utilizaste.
-3. Tu IP deja de enviarse a ipapi.co.
-
-Si el interruptor está apagado en este navegador o en tu cuenta al conectarlos, termina apagado en ambos.
+Abre Configuración → **Privacidad y datos** para ver cómo se contabiliza el uso. El recuento está activado de forma predeterminada, con o sin cuenta. Si falta el permiso de Firefox, aparece **Permitir en Firefox**. Hasta que lo concedas, la extensión de Firefox no envía eventos de uso, no consulta tu ubicación y no envía informes de fallos a Sentry.
 
 ## Otros interruptores
 
@@ -57,11 +47,10 @@ Están en la misma pestaña.
 
 | Interruptor | Estado inicial | Qué controla |
 |---|---|---|
-| Seguimiento de errores de terceros | Activado | Informes de fallos a Sentry |
 | Comunicaciones de marketing | Desactivado | Una notificación ocasional del navegador sobre funciones nuevas u otro producto del equipo. El correo es independiente: los titulares de cuenta reciben novedades y cada mensaje incluye un enlace para darse de baja con un clic. |
 | Sincronización de ajustes | Activada | Guardar tus ajustes en la cuenta |
 
-El seguimiento de errores es independiente de las estadísticas de uso; desactivar uno no apaga el otro. En **Tus datos** puedes exportar o eliminar la información. [Cuenta y sincronización](/docs/account-and-sync) explica los pasos.
+En **Tus datos**, dentro de la misma pestaña, puedes exportar o eliminar la información. [Cuenta y sincronización](/docs/account-and-sync) explica los pasos.
 
 ## Dónde residen tus datos
 
@@ -69,8 +58,8 @@ El seguimiento de errores es independiente de las estadísticas de uso; desactiv
 |---|---|
 | Supabase | Base de datos e inicio de sesión de tu cuenta, y sincronización en vivo de sesiones compartidas |
 | FilesHub | Capturas almacenadas, grabaciones de Speak hasta 24 horas y correos del equipo |
-| Sentry | Informes de fallos mientras Seguimiento de errores de terceros está activado |
-| ipapi.co | Recibe tu IP para consultar la ubicación mientras Estadísticas de uso está activado |
+| Sentry | Informes de fallos; en Firefox, solo después de conceder el permiso para datos técnicos y de interacción |
+| ipapi.co | Recibe tu IP para la consulta diaria de ubicación; en Firefox, solo después de conceder el permiso para datos técnicos y de interacción |
 | Anthropic, OpenAI y Groq | Texto de una ejecución de IA que inicies, y audio o transcripciones de Speak. [Funciones de IA](/docs/ai-features) detalla qué recibe cada uno. |
 
 Cinco funciones contactan con servicios propios solo al usarlas: SponsorBlock (`sponsor.ajay.app`), traducción o subtítulos dobles de Netflix (`api.mymemory.translated.net`), valoraciones de Netflix con tu clave (`www.omdbapi.com`), resúmenes de IA que necesitan obtener subtítulos (`video.google.com/timedtext`) y **Buscar** en **Guardar una palabra** del widget (`en.wiktionary.org`), que recibe únicamente la palabra escrita. La sección 5.9 de la política menciona otro servicio para una función aún no cubierta aquí.
@@ -117,7 +106,7 @@ Firefox pide tres permisos opcionales de datos; cada uno controla qué se puede 
 
 | Permiso de Firefox | Qué permite |
 |---|---|
-| Datos técnicos y de interacción | Solo se envían eventos de uso si lo permites. El interruptor Estadísticas de uso lo solicita. |
+| Datos técnicos y de interacción | Solo se envían eventos de uso, consultas de ubicación e informes de fallos si lo permites. Puedes conceder el permiso de Firefox en la pestaña **Privacidad y datos**. |
 | Contenido de sitios web | Solo se envía contenido de página después de permitirlo: una captura subida, una transcripción guardada, subtítulos para IA o una palabra con su línea de subtítulos. La extensión lo pide al usar una de esas funciones por primera vez. |
 | Comunicaciones personales | Solo se envían grabaciones de Speak y sus transcripciones después de permitirlo. Se pide al usar Speak por primera vez. |
 

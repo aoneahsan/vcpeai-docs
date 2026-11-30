@@ -4,9 +4,7 @@ sidebar_label: Privacy and permissions
 description: What Video Controls Plus stores and records, with and without an account, where the data lives, and what each browser permission is used for.
 ---
 
-Video Controls Plus keeps your settings in your browser. While the **Usage analytics** switch is on, and it is on by default, usage events are sent to the team's backend with or without an account, and your IP address goes to ipapi.co for a location lookup at most once a day. A connected account also stores your account data and, with sync on, your settings.
-
-Turn the switch off and none of the usage recording happens.
+Video Controls Plus keeps your settings in your browser. Usage events go to the team's backend with or without an account, and your IP address goes to ipapi.co for a location lookup at most once a day. On Firefox, technical and interaction data is sent only after you allow Firefox's browser permission. A connected account also stores your account data and, with sync on, your settings.
 
 It does not record the videos you watch, their titles or their addresses, unless you turn on Watch History, which is off by default. Saved items are the other exception. A connected account keeps a video's title and address only with something you save to it or start from it: a note, a bookmark or diary entry, a watch-later item, an uploaded screenshot, extracted video details, a transcript, a flashcard saved from a video, a learning-path video, a collection item or a watch party.
 
@@ -24,32 +22,24 @@ Watch limits count minutes on this device only, and their PIN is hashed and neve
 
 | Data | When | What it is |
 |---|---|---|
-| Usage events | While Usage analytics is on, with or without an account | The event name, the site's hostname, your browser, your operating system, the extension version and a session id, plus your account when the extension is connected |
-| Location lookup | While Usage analytics is on, at most once a day | Your IP address is sent to ipapi.co. The country, city and timezone it returns are saved to your profile when an account is connected; the region stays in your browser. The IP address is not stored. |
-| Sites, features and speeds | While Usage analytics is on, with a connected account | Which sites, features and speeds you used |
+| Usage events | With or without an account; on Firefox, after its technical and interaction data permission | The event name, the site's hostname, your browser, your operating system, the extension version and a session id, plus your account when the extension is connected |
+| Location lookup | At most once a day; on Firefox, after its technical and interaction data permission | Your IP address is sent to ipapi.co. The country, city and timezone it returns are saved to your profile when an account is connected; the region stays in your browser. The IP address is not stored. |
+| Sites, features and speeds | With a connected account; on Firefox, after its technical and interaction data permission | Which sites, features and speeds you used |
 | Account | With a connected account | Email address, display name, profile photo and your Google account id |
 | This browser | With a connected account | A device name, the browser, the operating system, the extension version and when it was last seen |
 | Settings | With a connected account and sync on | Your settings, synced to your account |
 | What you save to your account | With a connected account, each only when you save it | Notes, bookmarks, watch-later items, uploaded screenshots, extracted video details (the right-click extract action) and transcripts you save to the account, each with the video's title and address. A bookmark also saves its timestamp, and a diary entry is a bookmark that also holds a mood and your words. Flashcards saved from a video (a quiz moment, or a word with the caption line on screen as its example), learning-path videos and collection items are kept the same way. |
 | Watch History | Only after you turn on **Watch History** in Settings, on the **Privacy & Data** tab, and play a video while connected. It is off by default for each connected account on each browser. | For each viewing session of 15 seconds or more: the video's title and address, the watch time, the last position, the parts of the video you played, the date, the playback speed and the features you used. Turning the switch off stops new sessions from being recorded. What is already there stays in your account until you delete it on the website or delete your account. |
 | Watch parties | When you start or join a watch party | The video's address and title, the party code, and who joined and when. While the party runs, play, pause, a jump to a new time and the speed are passed to its members through Supabase Realtime and are not stored. |
-| Error reports | While Third-Party Error Tracking is on | Crash reports sent to Sentry |
+| Error reports | On Chrome and Edge by default; on Firefox, after its technical and interaction data permission | Crash reports sent to Sentry |
 | AI text | Only when you start an AI feature | The captions of the video, or the text you are drafting. A usage record for each Shared allowance run is kept for 13 months, without the text. See [AI features](/docs/ai-features). |
 | Speak recordings | Only when you record with Speak | Your voice, up to 2 minutes, with its transcripts and the proposed note. All three are deleted within 24 hours, or at once when you press **Discard** ([privacy policy](https://vcpeai.aoneahsan.com/privacy), 1.8). |
 
 In usage events a site is its hostname, such as youtube.com. Full addresses, page paths and page titles are not part of an event.
 
-## The Usage analytics switch
+## Usage analytics and Firefox permission
 
-Open Settings, go to the **Privacy & Data** tab, and find **Usage analytics**. It works with and without an account.
-
-Off, it stops three things:
-
-1. Usage events are not sent to the team's backend.
-2. A connected account does not record which sites, features and speeds you used.
-3. Your IP address does not go to ipapi.co.
-
-If the switch is off in this browser or in your account at the moment you connect, it ends up off in both.
+Open Settings, then **Privacy & Data**, for an explanation of the usage counters. They are on by default with or without an account. Firefox shows **Allow in Firefox** if its browser permission is missing. Until you grant that permission, the add-on does not send usage events, location lookups or Sentry crash reports.
 
 ## Your other switches
 
@@ -57,11 +47,10 @@ They are on the same tab.
 
 | Switch | Default | What it controls |
 |---|---|---|
-| Third-Party Error Tracking | On | Crash reports to Sentry |
 | Marketing Communications | Off | One thing: an occasional browser notification about new features or another product from the team. Email is separate: product news reaches account holders, each email with a one-click unsubscribe link. |
 | Settings Sync | On | Storing your settings with your account |
 
-Third-Party Error Tracking is separate from Usage analytics, so turning one off does not turn off the other. Under **Your Data** on the same tab you can export or delete your data, and [Account and sync](/docs/account-and-sync) has the steps.
+Under **Your Data** on the same tab you can export or delete your data, and [Account and sync](/docs/account-and-sync) has the steps.
 
 ## Where your data lives
 
@@ -69,8 +58,8 @@ Third-Party Error Tracking is separate from Usage analytics, so turning one off 
 |---|---|
 | Supabase | The database and the sign-in for your account, and the live sync of a watch party |
 | FilesHub | Stored screenshots, Speak recordings for up to 24 hours, and the email the team sends |
-| Sentry | Crash reports, while Third-Party Error Tracking is on |
-| ipapi.co | Receives your IP address for the location lookup, while Usage analytics is on |
+| Sentry | Crash reports; on Firefox, only after its technical and interaction data permission |
+| ipapi.co | Receives your IP address for the daily location lookup; on Firefox, only after its technical and interaction data permission |
 | Anthropic, OpenAI and Groq | The text of an AI run you start, and the audio or transcripts of a Speak recording. [AI features](/docs/ai-features) says which one gets what. |
 
 Five features contact a service of their own, each only while you use the feature: SponsorBlock (`sponsor.ajay.app`), Netflix subtitle translation or dual subtitles (`api.mymemory.translated.net`), Netflix ratings with your own key (`www.omdbapi.com`), an AI summary that has to fetch a video's captions (`video.google.com/timedtext`), and **Look up** in the widget's **Save a word** (`en.wiktionary.org`), which receives only the one word you typed. The policy's section 5.9 lists one more service, for a feature these docs do not cover yet.
@@ -117,7 +106,7 @@ Firefox asks for three optional data permissions, and each one gates what is sen
 
 | Firefox permission | What it gates |
 |---|---|
-| Technical and interaction data | Usage events are sent only if it is allowed. The Usage analytics switch asks for it. |
+| Technical and interaction data | Usage events, location lookups and crash reports are sent only if it is allowed. The Privacy & Data tab offers the Firefox permission. |
 | Website content | Page content (a screenshot you upload, a transcript you save to the account, captions for an AI run, a word you save with its caption line) is sent only after you allow it. The add-on asks the first time you use one of those. |
 | Personal communications | A Speak recording and its transcripts are sent only after you allow it. The add-on asks the first time you use Speak. |
 
