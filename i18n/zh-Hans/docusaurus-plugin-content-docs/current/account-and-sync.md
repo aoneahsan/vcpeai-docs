@@ -40,7 +40,7 @@ description: 了解如何将 Video Controls Plus 连接到网站账户、连接�
 
 ## 已连接账户会记录什么
 
-连接后，扩展会保存账户资料和设置。只要“使用情况分析”开关开启，还会记录你使用过的网站、功能和速度。完整列表见[隐私与权限](/docs/privacy-and-permissions)。
+连接后，扩展会保存账户资料和设置，并记录你使用过的网站、功能和速度。在 Firefox 上，只有允许发送技术和交互数据后才会发送使用事件。完整列表见[隐私与权限](/docs/privacy-and-permissions)。
 
 ## 同步
 

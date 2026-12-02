@@ -40,7 +40,7 @@ The YouTube and LinkedIn extras that are on by default run without an account, a
 
 ## What a connected account records
 
-Connected, the extension stores your account data and your settings, and while the Usage analytics switch is on it records which sites, features and speeds you used. The full list is in [Privacy and permissions](/docs/privacy-and-permissions).
+Connected, the extension stores your account data and settings, and records which sites, features and speeds you used. On Firefox, usage events wait for its technical and interaction data permission. The full list is in [Privacy and permissions](/docs/privacy-and-permissions).
 
 ## Sync
 

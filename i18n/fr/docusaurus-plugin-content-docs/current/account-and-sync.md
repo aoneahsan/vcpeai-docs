@@ -40,7 +40,7 @@ Les fonctions YouTube et LinkedIn activées par défaut fonctionnent également 
 
 ## Données enregistrées avec un compte {#what-a-connected-account-records}
 
-Une fois associé, l’extension enregistre les données de votre compte et vos réglages. Tant que l’option d’analyse de l’utilisation est activée, elle enregistre aussi les sites, fonctions et vitesses utilisés. La liste complète figure dans [Confidentialité et autorisations](/fr/docs/privacy-and-permissions).
+Une fois associé, l’extension enregistre les données de votre compte, vos réglages et les sites, fonctions et vitesses utilisés. Sur Firefox, les événements d’utilisation ne sont envoyés qu’après votre accord à l’autorisation des données techniques et d’interaction. La liste complète figure dans [Confidentialité et autorisations](/fr/docs/privacy-and-permissions).
 
 ## Synchronisation {#sync}
 

@@ -40,7 +40,7 @@ Las funciones adicionales de YouTube y LinkedIn activadas al instalar funcionan 
 
 ## Qué registra una cuenta conectada
 
-La extensión guarda tus datos de cuenta y ajustes. Mientras el interruptor Estadísticas de uso está activado, registra qué sitios, funciones y velocidades utilizaste. La lista completa está en [Privacidad y permisos](/docs/privacy-and-permissions).
+La extensión guarda tus datos de cuenta y ajustes, y registra qué sitios, funciones y velocidades utilizaste. En Firefox, los eventos de uso solo se envían después de que concedas el permiso para datos técnicos y de interacción. La lista completa está en [Privacidad y permisos](/docs/privacy-and-permissions).
 
 ## Sincronización
 

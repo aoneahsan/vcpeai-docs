@@ -40,7 +40,7 @@ Os recursos específicos do YouTube e LinkedIn ativados por padrão funcionam se
 
 ## O que uma conta conectada registra
 
-Com a conexão, a extensão guarda os dados e as configurações da sua conta. Enquanto a opção **Análise de uso** estiver ativa, também registra os sites, recursos e velocidades usados. A lista completa está em [Privacidade e permissões](/docs/privacy-and-permissions).
+Com a conexão, a extensão guarda os dados e as configurações da sua conta e registra os sites, recursos e velocidades usados. No Firefox, os eventos de uso só são enviados depois que você permite os dados técnicos e de interação. A lista completa está em [Privacidade e permissões](/docs/privacy-and-permissions).
 
 ## Sincronização
 
