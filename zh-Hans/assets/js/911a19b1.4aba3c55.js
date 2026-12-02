@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkvcpeai_docs=self.webpackChunkvcpeai_docs||[]).push([["2807"],{7123(e){e.exports=JSON.parse('{"metadata":{"permalink":"/zh-Hans/changelog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":9,"blogDescription":"Video Controls Plus \u7684\u7248\u672C\u8BF4\u660E\u3002","blogTitle":"Video Controls Plus \u66F4\u65B0\u8BB0\u5F55"}}')}}]);

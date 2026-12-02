@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/</id>
+    <title>Video Controls Plus changelog</title>
+    <updated>2026-11-21T12:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/"/>
+    <subtitle>Release notes for Video Controls Plus.</subtitle>
+    <icon>https://vcpeai-docs.aoneahsan.com/zh-Hans/img/logo.svg</icon>
+    <rights>© 2026 Video Controls Plus team</rights>
+    <entry>
+        <title type="html"><![CDATA[网站：其他应用与两步登录]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/other-apps-and-two-step/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/other-apps-and-two-step/"/>
+        <updated>2026-11-21T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通过脚本、Claude、ChatGPT 或自己的服务器访问资料库，并在网站的 Google 登录后添加手机验证码。]]></summary>
+        <content type="html"><![CDATA[<p>网站账户增加了两个页面：<strong>其他应用</strong>，用于连接访问个人资料库的工具；<strong>安全</strong>，用于在 Google 登录后增加第二步验证。</p>
+<ul>
+<li class="">**新增：访问密钥。**在“其他应用”中为脚本或电子表格同步创建密钥，勾选可访问的内容，再通过 API 使用。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/access-keys/">访问密钥</a>。</li>
+<li class="">**新增：AI 助手。**连接 Claude、ChatGPT、Claude Code 或 Cursor，询问你的笔记、书签和闪卡。助手请求删除的内容会留在网站上，等待你确认。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/assistants/">AI 助手</a>。</li>
+<li class="">**新增：Webhook。**保存笔记或书签时，你的服务器会立即收到一条简短的签名消息。除非勾选“包含写入内容”，消息不会包含你写下的文字。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/webhooks/">Webhook</a>。</li>
+<li class="">**新增：两步登录。**在 Google 登录后输入手机上的 6 位验证码，还会获得 10 个恢复码。你可以勾选“记住此浏览器 7 天”。启用后，扩展每次保持连接 7 天，随后要求重新连接。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in/">两步登录</a>。</li>
+</ul>
+<p>访问密钥、AI 助手和 Webhook 适用于包括 Free 在内的所有计划。开发者相关内容都在<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/">Video Controls Plus 开发者文档</a>。</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[网站：页面导览与使用方式]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/website-tours/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/website-tours/"/>
+        <updated>2026-10-26T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[网站的 7 个页面新增页眉导览按钮，“使用方式”页用 6 个步骤介绍 Video Controls Plus。]]></summary>
+        <content type="html"><![CDATA[<p>网站的 7 个页面现在都有可从页眉启动的简短导览。新的“使用方式”页通过 6 个步骤介绍 Video Controls Plus。扩展本身没有变化。</p>
+<ul>
+<li class="">**新增：页面导览。**首页、功能、计划、安装、仪表板、笔记和设置页的页眉都有导览按钮。你可以随时跳过、关闭或跳至任意步骤。在手机上，每一步会以底部面板显示。</li>
+<li class="">**新增：使用方式。**从第一个视频到连接账户，<a href="https://vcpeai.aoneahsan.com/how-it-works" target="_blank" rel="noopener noreferrer" class="">vcpeai.aoneahsan.com/how-it-works</a> 用真实界面走完 6 个步骤。</li>
+<li class="">**变更：邮件中的产品动态。**隐私政策 7.8.0 允许团队向账户持有人发送新功能与更新邮件。每封此类邮件都有一键退订链接。</li>
+</ul>
+<p>详见<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/getting-started/website-tours/">网站导览</a>。</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 16.3.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/16-3-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/16-3-0/"/>
+        <updated>2026-10-24T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[浮动控件新增视觉舒适、学习、资料库、画面效果、音频、录制、自动播放和同步观看功能。]]></summary>
+        <content type="html"><![CDATA[<p>浮动控件现在能做更多事：改善画面和字幕的观看舒适度、辅助学习、整理资料库、调整效果与缩放、处理声音、制作 GIF 和片段、自动控制播放，还能一起看视频。此版本也包含 16.1.0 和 16.2.0 的变更。</p>
+<ul>
+<li class=""><strong>新增：画面与字幕舒适设置。</strong>“视图”标签页的“舒适”功能可调暖画面、增强色彩、调整网站自带字幕的样式，并显示阅读辅助线。无需账户，也不会发送数据。</li>
+<li class="">**新增：视频旁的学习工具。**学习计时器会安排专注与休息轮次。有字幕的视频可用“显示文字稿”在旁边查看字幕，或用“使用 AI 生成章节”花费 1 次 AI 运行将其整理成章节。</li>
+<li class="">**新增：视频中的资料库工具。**连接账户后，“工具”标签页会增加“此处出题”“保存单词”“日记”“学习路径”“合集”和“搜索资料库”。Wiktionary 可查询保存的单词，只会收到该单词。</li>
+<li class=""><strong>新增：色调、效果和缩放。</strong>“滤镜”→“色调与叠层”增加 20 种调色、4 种艺术风格、“锐化”和“区域模糊”。“视图”中的“缩放与适配”无需账户。部分网站会阻止对受保护视频应用滤镜。</li>
+<li class=""><strong>新增：保持播放速度的声音与空间效果。</strong>“音频”标签页增加声道平衡、5 种声音、4 种空间效果、“响度均衡”和限制器。受保护视频会跳过这些处理。</li>
+<li class=""><strong>新增：在设备上制作 GIF 和片段。</strong>“工具”→“捕获与导出”可制作 GIF、视频片段、延时视频、连续截图和缩略图合集；“标注”可在截图上做标记。受保护视频会跳过这些功能。</li>
+<li class=""><strong>新增：自动播放控制。</strong>“播放”→“自动化”可阻止自动播放、保存各网站的播放速度、逐渐调速并设置提醒。“设置”中还增加“观看限制”和“一次只播放一个视频”。</li>
+<li class=""><strong>新增：分享与同步观看。</strong>“分享此刻”会生成链接和二维码。“一起观看”可让最多 20 人的播放、暂停、跳转和速度保持同步。每个人都需要连接账户。</li>
+<li class="">**修复：自动跳过会按网站按钮。**此前“设置”中的自动跳过开关无效；现在会在你设置的 0–2 秒延迟后，按下 Netflix 和 Prime Video 自带的“跳过片头”“跳过回顾”和下一集按钮。需要连接账户。</li>
+<li class="">**修复：Netflix 使用自己的控制。**此前 Netflix 页面运行了用于 X 的控制。</li>
+<li class=""><strong>改进：文档入口。</strong>“设置”和弹出面板现在都可打开文档网站。</li>
+<li class="">**修复：语言立即生效。**西班牙语、法语和德语界面从打开时就以对应语言显示。</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 16.1.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/16-1-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/16-1-0/"/>
+        <updated>2026-10-20T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[现在可以口述笔记；每次 AI 运行都有 Spark、Pulse 或 Surge 级别，新计划页列出各计划权益。]]></summary>
+        <content type="html"><![CDATA[<p>现在可以口述笔记，无需打字。扩展中的视频笔记可用 Speak；网站和 Android 应用中的 Speak 还可填写闪卡、报告或功能请求。每次 AI 运行都有 Spark、Pulse 或 Surge 级别，新“计划”页列出各计划的权益。</p>
+<ul>
+<li class="">**新增：在视频上口述笔记。**打开浮动控件的“工具”标签页，按“口述笔记”，录制最多 2 分钟，再检查并保存。笔记会固定在开始录制时的视频位置。首次使用时会打开一个标签页，让你授权一次麦克风。在“设置”→“AI 功能”中可关闭 Speak。</li>
+<li class="">**新增：网站和 Android 应用中的 Speak。**在“笔记”“闪卡”“联系”或“功能请求”中按 Speak，就能口述内容。页面会显示识别结果及生成的内容，由你决定保留什么。Android 应用只会在首次按下录音时请求麦克风权限。</li>
+<li class="">**新增：Spark、Pulse、Surge AI 级别。**每次 AI 运行都有一个级别，决定这次运行投入多少推理能力；你的计划决定可用级别。“计划”页列出各计划级别，弹出面板的“AI 视频摘要”卡片和网站“设置”会显示你的级别及今天的运行次数。</li>
+<li class="">**新增：“计划”页。**新页面列出 Free、Pro 和 Team 计划，可按月或按年付费。所有计划都提供全部功能；Pro 和 Team 提高每日 AI 运行次数和级别。选择计划会打开“联系”页，由 Video Controls Plus 团队为你设置。</li>
+<li class="">**改进：AI 暂停时显示恢复时间。**Free 计划的 AI 暂停一段时间时，卡片会显示“AI 将休息至……”及时间。你的运行次数不会减少，其他功能照常工作。Pro 和 Team 的 AI 则可全天使用。</li>
+<li class="">**改进：录音在 24 小时内删除。**Speak 录音、转写文本和建议内容会在 24 小时内删除；按“丢弃”则立即删除。成功生成建议的录音消耗 1 次 AI 运行，静音录音和上传失败不消耗次数。详情见<a href="https://vcpeai.aoneahsan.com/privacy" target="_blank" rel="noopener noreferrer" class="">隐私政策</a>。</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 16.0.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/16-0-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/16-0-0/"/>
+        <updated>2026-10-03T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[账户现由网站管理，Chrome、Edge 和 Firefox 扩展都可以连接账户；更新后需重新连接一次。]]></summary>
+        <content type="html"><![CDATA[<p>账户现由网站管理，Chrome、Edge 和 Firefox 扩展都可以连接它。更新后，每个人都需重新连接一次。16.0.0 之前创建的账户，在旧云端数据迁移完成前会暂时显示为空；迁移将在此版本发布后继续。浏览器中保存的数据不受影响。</p>
+<p>**2026 年 10 月 4 日更新：**旧云端数据迁移已完成。请使用原来的 Google 账户连接，访问迁移后的数据。只保存在浏览器中的内容仍留在那里。</p>
+<ul>
+<li class="">**新增：将扩展连接到账户。**扩展内不再提供登录。按“连接你的账户”会打开 vcpeai.aoneahsan.com。在网站上使用 Google 登录，确认网页与扩展显示相同的短代码，再按“连接此浏览器”。代码有效期为 10 分钟。每个浏览器只需操作一次；在扩展内按“退出”只会断开当前浏览器。</li>
+<li class="">**新增：Firefox 账户支持。**Firefox 现在也能使用相同步骤，此前在 Firefox 上无法正常登录。</li>
+<li class="">**新增：使用情况分析开关。**在“设置”→“隐私与数据”中可以找到“使用情况分析”开关。它默认开启，不论有无账户都能使用。关闭后，扩展会停止发送使用事件，停止统计你使用的网站、功能和播放速度，也会停止位置查询。旁边的“第三方错误追踪”开关单独控制向 Sentry 发送崩溃报告。</li>
+<li class="">**改进：“删除所有数据”也会删除账户。**在 15.3.0 中，这个按钮会删除已存文件、个人资料、同步设置和使用数据，但会留下笔记、稍后观看项目和账户本身。现在它会删除账户、账户下的文件，以及该账户保存的全部数据。</li>
+<li class="">**改进：共享 AI 额度由服务器计数。**已连接账户每天可用我们的密钥运行 3 次。使用自己的 OpenAI 或 Anthropic 密钥，或使用本地模型，则不受我们的次数限制，也无需账户。扩展也不再向浏览器申请 <code>identity</code> 权限。</li>
+<li class="">**修复：删除已同步的稍后观看项目。**在 15.3.0 中，稍后观看视频同步到账户后，删除操作不会移除账户里的记录。现在删除、上移和下移都适用于已同步项目。</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 15.3.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-3-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-3-0/"/>
+        <updated>2026-10-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Netflix 和 LinkedIn 菜单操作现在会立即执行，设置页只显示真正起作用的开关与快捷键。]]></summary>
+        <content type="html"><![CDATA[<p>Netflix 和 LinkedIn 菜单操作现在会立即执行，“设置”只显示真正起作用的开关与快捷键。网站和商店说明也已修正，只列出扩展目前能做的事。</p>
+<ul>
+<li class="">**改进：Netflix 和 LinkedIn 操作立即执行。**从浮动控件或右键菜单打开面板、启动计时器、导出或下载时，操作现在会立即开始。此前其中多数操作只是开启功能，并要求重新加载页面。开关状态仍需重新加载后生效。</li>
+<li class=""><strong>修复：四项无效的 LinkedIn 工具。</strong>“个人资料备份”“消息导出”“职位追踪”和“职位提醒”此前有开关与菜单项，却不会执行。现在可从菜单启动。没有可用功能的“回复追踪”和“消息定时发送”已移除。</li>
+<li class=""><strong>改进：设置页只显示有效选项。</strong>“新功能”页曾列出 127 个开关，其中只有 5 个有实际作用。现在只显示这 5 项：手势控制、VR / 360 模式、SponsorBlock、广告加速器和滚轮音量，以及滚轮的相关选项。Netflix 开关仍在原有的 Netflix 分区。</li>
+<li class="">**改进：每个快捷键都有作用。**设置中已移除 64 项无效的快捷键，因此这些按键可以重新分配。无效的迷你模式快捷键和“播放器叠层”显示选项也已移除；“v10 功能”快捷键组更名为“书签”。<code>Ctrl + Alt + F</code> 现在会打开或关闭滤镜标签页，<code>Ctrl + Alt + O</code> 会在当前位置添加书签。</li>
+<li class="">**新增：另两个 LinkedIn 面板的信息按钮。**帖子表现叠层和快速预览卡片现在也有信息按钮，说明各面板的用途和用法。</li>
+<li class="">**改进：说明与扩展一致。**网站、授权目录和商店页面曾列出扩展尚未提供的工具；现已只列出当前可用功能，并注明真实快捷键和需要登录的功能。</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 15.2.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-2-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-2-0/"/>
+        <updated>2026-09-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[扩展清除 Netflix 家庭设备提示后，可用键盘接管被 Netflix 隐藏的播放器控制。]]></summary>
+        <content type="html"><![CDATA[<p>扩展清除 Netflix 的“此设备不属于 Netflix 家庭”提示后，Netflix 会隐藏自己的播放器控制。此时键盘控制会接管。所有快捷键都能修改，同一按键只能分配给一项操作；登录后，你的快捷键会随账户同步。</p>
+<ul>
+<li class="">**新增：Netflix 恢复控制。**扩展清除家庭设备提示后，Netflix 仍会隐藏播放器控制。只有在这种情况下，以下键盘控制才会启用：<code>Space</code> 播放或暂停，<code>←</code> / <code>→</code> 跳转 10 秒，<code>Shift + ←</code> / <code>Shift + →</code> 跳转 1 分钟，<code>Ctrl + ←</code> / <code>Ctrl + →</code> 跳转 5 分钟，<code>Ctrl + 0</code> 到 <code>Ctrl + 9</code> 跳至开头或 10% 至 90% 的位置，<code>Ctrl + -</code> 跳至结束前 1 分钟，<code>V</code> 切换字幕，<code>B</code> 切换音轨，以及音量、静音和全屏控制。播放器上会出现简短提示，并链接到完整列表。</li>
+<li class="">**新增：修改任意快捷键，一个按键对应一项操作。**在“设置”的“键盘快捷键”标签页中，所有快捷键（包括新的 Netflix 快捷键）都可以改键。如果所选按键已被占用，页面会指出冲突的快捷键，并提供直达链接。</li>
+<li class="">**新增：登录后同步快捷键。**按键设置保存在当前浏览器中；登录期间也会保存到你的账户。另一台设备下次打开“设置”时就能获取这些设置。</li>
+<li class="">**修复：未显示的公告。**团队可发布公告的四个位置——设置横幅、弹出面板卡片、一次性卡片和自愿开启的通知——此前没有显示内容，现在都已恢复。每处最多读取 20 条。</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 15.1.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-1-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-1-0/"/>
+        <updated>2026-08-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[团队的其他应用在设置中有了固定入口，各设置页顶部的推广面板也已移走。]]></summary>
+        <content type="html"><![CDATA[<p>团队的其他应用在“设置”中有了固定入口，各设置页顶部的推广面板也已移走。这样，设置上方最多只会出现一条横幅。</p>
+<ul>
+<li class=""><strong>新增：“开发团队的其他应用”标签页。</strong>“设置”现在集中列出团队的其他应用，每项都有标志、简短说明和链接。之前这份列表只在欢迎流程的一个步骤中出现；跳过设置就看不到了。列表随扩展一起提供，显示时不请求数据。打开某个产品不会被追踪。</li>
+<li class="">**新增：弹出面板中的“更多应用”。**弹出面板底部的链接可直接打开这个标签页。</li>
+<li class="">**改进：更清爽的设置页。**原先位于每个设置页顶部的推广面板已移入新标签页，打开“设置”就能直接看到设置项。出现横幅时，如果“完成设置”提醒正在显示，横幅会暂时隐藏，不会叠在一起。</li>
+<li class="">**改进：商店说明更清楚。**Chrome、Edge 和 Firefox 的商店页面现已说明扩展哪些部分会链接到团队的其他应用。Chrome 的“包含广告”问题也已如实回答：只有自家产品推广，不涉及广告网络、广告 SDK 或追踪。</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[版本 15.0.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-0-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/zh-Hans/changelog/15-0-0/"/>
+        <updated>2026-07-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[新增视频摘要和 LinkedIn 写作辅助等 AI 功能，播放控制也能用于嵌入其他网站的视频。]]></summary>
+        <content type="html"><![CDATA[<p>新增视频摘要和 LinkedIn 写作辅助等 AI 功能，播放控制也能用于嵌入其他网站的视频。Netflix 的每项附加功能现在都由你自行开启。</p>
+<ul>
+<li class=""><strong>新增：AI 功能。</strong>“AI 功能”标签页可生成视频摘要，并帮助你撰写 LinkedIn 内容。登录后可使用少量每日额度，也可以使用自己的 OpenAI 或 Anthropic 密钥，或者运行本地模型。AI 不可用时，各项功能会改用内置生成器。</li>
+<li class="">**新增：嵌入式视频控制。**浮动控件、键盘快捷键和右键操作现在适用于嵌入其他网站的视频，例如文章和课程中的 YouTube 或 Vimeo 播放器。只有嵌入框架内含视频时，扩展才会在其中加载。</li>
+<li class="">**改进：Netflix 功能由你选择。**Netflix 附加功能默认关闭。你可以在“设置”的“Netflix 功能”标签页开启所需功能。已有设置曾统一重置一次，让所有人从相同状态开始。</li>
+<li class="">**改进：Netflix 观看时长与限制更准确。**只有可见标签页中的视频正在播放时，才会计入观看时长和限制。后台标签页不会消耗每日限额。</li>
+<li class="">**修复：按网站暂停只保留在当前设备。**暂停使用扩展的网站列表不再跨设备同步。</li>
+</ul>]]></content>
+    </entry>
+</feed>

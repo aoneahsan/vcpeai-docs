@@ -82,6 +82,7 @@
         <updated>2026-10-03T18:00:00.000Z</updated>
         <summary type="html"><![CDATA[Your account now lives on our website, and the extension connects to it on Chrome, Edge and Firefox. Everyone connects once after this update.]]></summary>
         <content type="html"><![CDATA[<p>Your account now lives on our website, and the extension connects to it on Chrome, Edge and Firefox. Everyone connects once after this update. An account that existed before 16.0.0 opens empty until we finish moving the old cloud data, which follows this release. Nothing saved in your browser is affected.</p>
+<p><strong>Update, 4 October 2026:</strong> The old cloud data migration completed. Connect with the same Google account to reach your migrated data. Anything saved only in your browser stays there.</p>
 <ul>
 <li class=""><strong>New: connect the extension to your account.</strong> There is no sign-in inside the extension any more. Press <strong>Connect to your account</strong>, and a tab opens on vcpeai.aoneahsan.com. Sign in there with Google, check that the page and the extension show the same short code, and press <strong>Connect this browser</strong>. The code lasts 10 minutes. You do this once in each browser, and <strong>Sign out</strong> in the extension disconnects that browser only.</li>
 <li class=""><strong>New: accounts on Firefox.</strong> The same steps work on Firefox, where there was no working sign-in before.</li>

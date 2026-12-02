@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Video Controls Plus changelog</title>
+        <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/</link>
+        <description>Release notes for Video Controls Plus.</description>
+        <lastBuildDate>Sat, 21 Nov 2026 12:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <copyright>© 2026 Video Controls Plus team</copyright>
+        <item>
+            <title><![CDATA[ウェブサイト：ほかのアプリと二段階ログイン]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/other-apps-and-two-step/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/other-apps-and-two-step/</guid>
+            <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[スクリプトや AI アシスタントから自分のライブラリーに接続し、ウェブサイトでは Google ログイン後にスマートフォンのコードを追加できます。]]></description>
+            <content:encoded><![CDATA[<p>ウェブサイトのアカウントに、新しいページが二つ加わりました。<strong>ほかのアプリ</strong>では、自分のライブラリーと連携するツールを設定できます。<strong>セキュリティ</strong>では、Google ログイン後の確認を追加できます。</p>
+<ul>
+<li class=""><strong>追加：アクセスキー。</strong> <strong>ほかのアプリ</strong>でスクリプトやスプレッドシート同期用のキーを作り、アクセスできる範囲を選んで API で使えます。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/access-keys/">アクセスキー</a></li>
+<li class=""><strong>追加：アシスタント。</strong> Claude、ChatGPT、Claude Code、Cursor を接続し、メモ、ブックマーク、フラッシュカードについて質問できます。削除の要求があった場合は、ウェブサイトで承認するまで実行されません。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/assistants/">アシスタント</a></li>
+<li class=""><strong>追加：Webhook。</strong> メモやブックマークを保存すると、短い署名付きメッセージがすぐに自分のサーバーへ届きます。<strong>記入した内容を含める</strong>を選ばない限り、本文は送られません。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/webhooks/">Webhook</a></li>
+<li class=""><strong>追加：二段階ログイン。</strong> Google ログイン後にスマートフォンの 6 桁のコードを使えます。復旧コードは 10 件です。選択した場合だけ、<strong>このブラウザーを 7 日間記憶</strong>を使えます。有効にすると、拡張機能は 7 日ごとに再接続を求めます。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in/">二段階ログイン</a></li>
+</ul>
+<p>アクセスキー、アシスタント、Webhook は Free を含むすべてのプランで利用できます。開発者向けの案内は<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/">Video Controls Plus 開発者向けガイド</a>にまとめています。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[ウェブサイト：ページ案内と使い方]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/website-tours/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/website-tours/</guid>
+            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[ウェブサイトの七つのページで、ヘッダーから短い案内を始められます。新しい「使い方」ページでは、六つの手順で Video Controls Plus を紹介します。]]></description>
+            <content:encoded><![CDATA[<p>ウェブサイトの七つのページで、ヘッダーから短い案内を始められます。新しい「使い方」ページでは、Video Controls Plus を六つの手順で紹介します。拡張機能自体に変更はありません。</p>
+<ul>
+<li class=""><strong>追加：ページ案内。</strong> ホーム、機能、プラン、インストール、ダッシュボード、メモ、設定のヘッダーに案内ボタンを追加しました。いつでもスキップ、閉じる、任意の手順へ移動できます。スマートフォンでは各手順が画面下から開きます。</li>
+<li class=""><strong>追加：使い方。</strong> 最初の動画からアカウント接続まで、実際の画面を使った六つの手順を <a href="https://vcpeai.aoneahsan.com/how-it-works" target="_blank" rel="noopener noreferrer" class="">vcpeai.aoneahsan.com/how-it-works</a> で確認できます。</li>
+<li class=""><strong>変更：製品のお知らせメール。</strong> プライバシーポリシー（7.8.0）に、アカウントを持つ方へ新機能と更新情報をメールで知らせることを記載しました。各メールには、ワンクリックで配信を停止できるリンクがあります。</li>
+</ul>
+<p>詳しくは<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/getting-started/website-tours/">ウェブサイトのページ案内</a>をご覧ください。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 16.3.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/16-3-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/16-3-0/</guid>
+            <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[ウィジェットに、目と字幕の調整、学習ツール、ライブラリー、映像効果、音声、キャプチャー、再生自動化、共同視聴が加わりました。]]></description>
+            <content:encoded><![CDATA[<p>ウィジェットでできることが増えました。目と字幕の調整、学習ツール、ライブラリー、映像効果とズーム、音声効果、GIF とクリップ、再生自動化、共同視聴に対応します。16.1.0 と 16.2.0 の変更も含まれます。</p>
+<ul>
+<li class=""><strong>追加：目と字幕を見やすく。</strong> 「表示」タブの「快適表示」は、映像を暖かい色調にし、色を見やすく調整します。サイトの字幕の見た目や読み進めるためのガイドも設定できます。アカウントは不要で、データも送信しません。</li>
+<li class=""><strong>追加：動画の横に学習ツール。</strong> 学習タイマーで集中時間と休憩を管理できます。字幕のある動画では、「文字起こしを表示」で横に一覧を出し、「AI でチャプターを作成」で 1 回の AI 実行を使ってチャプターに変換できます。</li>
+<li class=""><strong>追加：動画からライブラリーへ。</strong> アカウント接続中は、「ツール」タブで「この時点からクイズ」「単語を保存」「日記を書く」「学習経路」「コレクション」「ライブラリーを検索」を利用できます。保存した単語の調査には Wiktionary を使い、送るのはその単語だけです。</li>
+<li class=""><strong>追加：映像の見た目とズーム。</strong> 「フィルター」→「外観とオーバーレイ」で 20 種のカラーグレード、四つのアート調、シャープ化、範囲ぼかしを使えます。「表示」タブの「ズームとフィット」にアカウントは不要です。保護された動画では、サイトがフィルターを制限する場合があります。</li>
+<li class=""><strong>追加：速度を維持したまま音声効果。</strong> 「音声」タブにバランス、五つの音声、四つの空間効果、音量の均一化、リミッターを追加しました。保護された動画では適用されません。</li>
+<li class=""><strong>追加：端末内で GIF とクリップを作成。</strong> 「ツール」→「キャプチャーと書き出し」で GIF、クリップ、タイムラプス、連続スクリーンショット、コンタクトシートを作れます。「注釈」でスクリーンショットに印も付けられます。保護された動画は対象外です。</li>
+<li class=""><strong>追加：再生を自動化。</strong> 「再生」→「自動化」で自動再生の抑止、サイトごとの速度、段階的な速度変更、リマインダーを設定できます。「設定」に「視聴制限」と「一度に一つの動画」も追加しました。</li>
+<li class=""><strong>追加：共有と共同視聴。</strong> 「この場面を共有」でリンクと QR コードを作れます。「一緒に見る」では最大 20 人の再生、一時停止、シーク、速度を同期します。参加者全員がアカウントを接続する必要があります。</li>
+<li class=""><strong>修正：自動スキップが実際のボタンを押すように。</strong> 動作していなかったスイッチを修正しました。Netflix と Prime Video にある「イントロをスキップ」「前回までのあらすじをスキップ」「次のエピソード」のボタンを、設定した 0～2 秒後に押します。アカウント接続が必要です。</li>
+<li class=""><strong>修正：Netflix に適切な操作を適用。</strong> 以前の Netflix ページでは、X 用の操作が動作していました。</li>
+<li class=""><strong>改善：ドキュメントへのリンク。</strong> 「設定」とポップアップから、このドキュメントサイトを開けます。</li>
+<li class=""><strong>修正：言語を最初から反映。</strong> スペイン語、フランス語、ドイツ語の画面が、開始時から選択した言語で表示されます。</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 16.1.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/16-1-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/16-1-0/</guid>
+            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[音声でメモを入力できるようになりました。AI の実行レベルと、各プランの内容を示すページも追加しました。]]></description>
+            <content:encoded><![CDATA[<p>メモを入力する代わりに、話して記録できるようになりました。拡張機能では動画のメモに、ウェブサイトと Android アプリではフラッシュカード、レポート、機能リクエストにも使えます。AI の各実行には Spark、Pulse、Surge のレベルがあり、新しいプランページで内容を確認できます。</p>
+<ul>
+<li class=""><strong>追加：動画を見ながら音声でメモ。</strong> ウィジェットの「ツール」タブで「音声でメモ」を押し、最大 2 分間録音します。内容を確認して保存すると、録音を始めた動画の位置に固定されます。初回はマイクの許可用タブが開きます。「設定」→「AI 機能」で音声入力をオフにできます。</li>
+<li class=""><strong>追加：ウェブサイトと Android アプリの音声入力。</strong> メモ、フラッシュカード、お問い合わせ、機能リクエストで「音声入力」を押し、入力したい内容を話してください。認識された言葉と、それをもとに作られた提案を確認し、残す内容を自分で選べます。Android アプリは、最初に録音を押したときだけマイクの許可を求めます。</li>
+<li class=""><strong>追加：AI レベルの Spark、Pulse、Surge。</strong> 実行ごとに推論の深さを示すレベルがあり、利用できるレベルはプランで決まります。プランページに各プランのレベルを表示します。ポップアップの「AI 動画要約」カードとウェブサイトの「設定」では、自分のレベルと今日の実行回数を確認できます。</li>
+<li class=""><strong>追加：プランページ。</strong> 月払い・年払いの Free、Pro、Team を掲載しました。すべての機能が各プランで使え、Pro と Team では一日の AI 実行回数とレベルが上がります。プランを選ぶとお問い合わせページが開き、Video Controls Plus チームが設定します。</li>
+<li class=""><strong>改善：AI の一時停止が終わる時刻を表示。</strong> Free で AI が一時的に休止すると、カードに「AI は…まで休止中」と時刻を表示します。実行回数は減りません。ほかの機能は通常どおり使えます。Pro と Team では AI を一日中利用できます。</li>
+<li class=""><strong>改善：録音を 24 時間以内に削除。</strong> 音声、文字起こし、提案は 24 時間以内に削除されます。「破棄」を押した場合はすぐ削除します。録音から提案が作られた場合は AI 実行回数を 1 回使います。無音の録音やアップロード失敗では使いません。詳しくは<a href="https://vcpeai.aoneahsan.com/privacy" target="_blank" rel="noopener noreferrer" class="">プライバシーポリシー</a>をご覧ください。</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 16.0.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/16-0-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/16-0-0/</guid>
+            <pubDate>Sat, 03 Oct 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[アカウントをウェブサイトで管理し、Chrome、Edge、Firefox の拡張機能から接続できるようになりました。]]></description>
+            <content:encoded><![CDATA[<p>アカウントをウェブサイトで管理し、Chrome、Edge、Firefox の拡張機能から接続できるようになりました。この更新後、すべての方が一度接続する必要があります。公開時点では、16.0.0 より前のアカウントは、旧クラウドデータの移行が終わるまで空の状態で開きました。ブラウザー内に保存されたデータには影響しません。</p>
+<p><strong>2026 年 10 月 4 日追記：</strong> 旧クラウドデータの移行は完了しました。以前と同じ Google アカウントで接続すると、移行されたデータを利用できます。ブラウザー内だけに保存されたデータは、そのまま残ります。</p>
+<ul>
+<li class=""><strong>追加：拡張機能をアカウントに接続。</strong> 拡張機能の中でログインする方式は終了しました。<strong>アカウントに接続</strong>を押すと、vcpeai.aoneahsan.com が新しいタブで開きます。Google でログインし、ページと拡張機能に同じ短いコードが表示されていることを確認して、<strong>このブラウザーを接続</strong>を押してください。コードの有効期間は 10 分です。ブラウザーごとに一度接続します。拡張機能の<strong>ログアウト</strong>は、そのブラウザーだけを切断します。</li>
+<li class=""><strong>追加：Firefox のアカウント接続。</strong> 以前はログインが動作しなかった Firefox でも、同じ手順で接続できます。</li>
+<li class=""><strong>追加：利用状況の分析スイッチ。</strong> 「設定」→「プライバシーとデータ」の<strong>利用状況の分析</strong>は初期状態でオンです。アカウントの有無にかかわらず設定できます。オフにすると、拡張機能は利用イベントを送らず、使ったサイト・機能・速度の集計と位置情報の照会も止めます。Sentry へのクラッシュレポートは、隣にある<strong>外部のエラー追跡</strong>で個別に設定します。</li>
+<li class=""><strong>改善：すべてのデータを削除するとアカウントも削除。</strong> 15.3.0 では、保存ファイル、プロフィール、同期設定、利用データを削除しても、メモ、あとで見る項目、アカウント自体は残っていました。現在はアカウント、その下に保存されたファイルとすべてのデータを削除します。</li>
+<li class=""><strong>改善：共有 AI 利用枠をサーバーで計算。</strong> 接続済みアカウントでは、私たちのキーで一日 3 回実行できます。自分の OpenAI または Anthropic のキーやローカルモデルには、私たちによる回数制限はなく、アカウントも不要です。ブラウザーの <code>identity</code> 権限も要求しなくなりました。</li>
+<li class=""><strong>修正：同期済みの「あとで見る」項目を削除可能に。</strong> 15.3.0 では、同期後の動画を「あとで見る」から消しても、アカウント側には残っていました。削除と並べ替えが、同期済み項目でも動作します。</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 15.3.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-3-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-3-0/</guid>
+            <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Netflix と LinkedIn のメニュー操作をすぐ実行できるようにし、実際に動作する設定とショートカットだけを表示します。]]></description>
+            <content:encoded><![CDATA[<p>Netflix と LinkedIn のメニュー操作をすぐ実行できるようにしました。「設定」には、実際に動作するスイッチとショートカットだけを表示します。ウェブサイトとストアの説明も、現在使える機能に合わせて修正しました。</p>
+<ul>
+<li class=""><strong>改善：Netflix と LinkedIn の操作を即時実行。</strong> ウィジェットや右クリックメニューからパネルを開く、タイマーを始める、エクスポートやダウンロードを行う操作が、すぐ実行されます。以前は多くの操作で機能を有効にするだけで、ページの再読み込みが必要でした。オン・オフの切り替えは引き続き再読み込み後に反映されます。</li>
+<li class=""><strong>修正：動作しなかった四つの LinkedIn ツール。</strong> Profile Backup、Message Export、Job Tracker、Job Alerts にはスイッチとメニュー項目がありましたが、実行できませんでした。メニューから各操作を実行できるようにしました。動作する部分がなかった Response Tracker と Message Scheduler は削除しました。</li>
+<li class=""><strong>改善：使える設定だけを表示。</strong> 「新機能」ページにあった 127 個のスイッチのうち、効果があったのは五つだけでした。ジェスチャー操作、VR / 360 モード、SponsorBlock、広告アクセラレーター、スクロールホイールによる音量調整と、その関連オプションだけを表示します。Netflix の設定は従来どおり Netflix セクションにあります。</li>
+<li class=""><strong>改善：使えるショートカットだけを表示。</strong> 効果のなかった 64 件を「設定」から削除し、割り当てられていたキーを解放しました。機能しなかったミニモードのキーと Player Overlay の表示オプションも削除しました。「v10 Features」というグループ名は「ブックマーク」に変更しました。<code>Ctrl + Alt + F</code> でフィルタータブの開閉、<code>Ctrl + Alt + O</code> で現在位置のブックマーク追加ができます。</li>
+<li class=""><strong>追加：LinkedIn の二つのパネルに説明ボタン。</strong> 投稿パフォーマンスのオーバーレイとクイックプレビューカードに、ほかのパネルと同じ説明ボタンを付けました。パネルの目的と使い方を確認できます。</li>
+<li class=""><strong>改善：実際の機能に合う説明。</strong> ウェブサイト、ライセンスの一覧、ストア掲載文から、まだ拡張機能にないツールの記述を除きました。今使える機能、正しいショートカット、ログインが必要な機能を記載しています。</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 15.2.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-2-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-2-0/</guid>
+            <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Netflix の世帯確認画面を閉じた後のキーボード操作を追加。すべてのショートカットを変更でき、ログイン中は端末間で同期できます。]]></description>
+            <content:encoded><![CDATA[<p>拡張機能が Netflix の「このデバイスは Netflix ご利用世帯に含まれていません」画面を閉じると、Netflix 側のプレーヤー操作が非表示になります。その場合に使えるキーボード操作を追加しました。すべてのショートカットを変更でき、一つのキーの組み合わせを複数の操作に割り当てることはできません。ログイン中は設定を同期できます。</p>
+<ul>
+<li class=""><strong>追加：Netflix の復旧用操作。</strong> 世帯確認画面を閉じた後、Netflix の操作が非表示になった場合に限り、キーボード操作が有効になります。<code>Space</code> で再生・一時停止、<code>←</code> / <code>→</code> で 10 秒移動、<code>Shift + ←</code> / <code>Shift + →</code> で 1 分移動、<code>Ctrl + ←</code> / <code>Ctrl + →</code> で 5 分移動、<code>Ctrl + 0</code>～<code>Ctrl + 9</code> で冒頭または 10～90% の位置へ移動、<code>Ctrl + -</code> で終了 1 分前へ移動、<code>V</code> で字幕、<code>B</code> で音声トラックを操作できます。音量、ミュート、全画面表示にも対応します。プレーヤー上の小さな案内から全操作一覧を開けます。</li>
+<li class=""><strong>追加：すべてのショートカットを変更可能に。</strong> Netflix の新しい操作を含め、「設定」の「キーボードショートカット」タブで割り当てを変更できます。選んだキーが別の操作に使われている場合は、その操作名と移動用リンクを表示します。</li>
+<li class=""><strong>追加：ログイン中のショートカット同期。</strong> キーの割り当てはこのブラウザーに保存されます。ログイン中はアカウントにも保存され、別の端末で次に「設定」を開いたときに反映されます。</li>
+<li class=""><strong>修正：表示されなかったお知らせ。</strong> チームからのお知らせを表示する「設定」のバナー、ポップアップのカード、一度だけ表示するカード、任意で有効にする通知が動作していませんでした。修正後は、それぞれ最大 20 件を読み込みます。</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 15.1.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-1-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-1-0/</guid>
+            <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[チームのほかのアプリを「設定」の専用タブにまとめ、各設定ページの上部から紹介パネルを移しました。]]></description>
+            <content:encoded><![CDATA[<p>チームのほかのアプリを「設定」の専用タブにまとめました。各設定ページの上部から紹介パネルを移したため、設定の上に並ぶバナーは一つだけになります。</p>
+<ul>
+<li class=""><strong>追加：「開発者のほかのアプリ」タブ。</strong> チームのアプリを、ロゴ、短い説明、リンクとともに一か所で見られます。これまでは初回案内の途中でしか表示されず、案内を飛ばすと見つけられませんでした。一覧は拡張機能に同梱され、表示のための取得処理はありません。製品リンクを開いたかどうかも追跡しません。</li>
+<li class=""><strong>追加：ポップアップに「ほかのアプリ」。</strong> ポップアップ下部のリンクから、このタブを直接開けます。</li>
+<li class=""><strong>改善：落ち着いた設定画面。</strong> 各設定ページの上にあった紹介パネルを新しいタブに移しました。初期設定を終えるよう促す案内が出ている間は、別のバナーを重ねません。</li>
+<li class=""><strong>改善：ストアの説明を明確に。</strong> Chrome、Edge、Firefox の掲載文で、チームのほかのアプリへのリンクがどこにあるかを説明しました。Chrome の「広告を含む」という項目にも回答しています。紹介するのは自社製品だけで、広告ネットワーク、広告 SDK、追跡は使いません。</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[バージョン 15.0.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-0-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-0-0/</guid>
+            <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[動画の要約と LinkedIn 投稿の作成支援を追加。ほかのサイトに埋め込まれた動画にも再生コントロールが対応しました。]]></description>
+            <content:encoded><![CDATA[<p>動画の要約と LinkedIn 投稿の作成支援が加わりました。記事や講座に埋め込まれた動画も操作できます。Netflix の追加機能は、使いたいものだけ有効にする方式に変わりました。</p>
+<ul>
+<li class=""><strong>追加：AI 機能。</strong> 新しい「AI 機能」タブで、動画の要約と LinkedIn 投稿の作成支援を利用できます。ログイン後の少量の日次利用枠、自分の OpenAI または Anthropic のキー、ローカルモデルから選べます。AI を利用できない場合は、各機能で内蔵の生成機能を使えます。</li>
+<li class=""><strong>追加：埋め込み動画の操作。</strong> 記事や講座内の YouTube、Vimeo などの動画でも、フローティングコントロール、キーボードショートカット、右クリック操作が使えるようになりました。拡張機能が埋め込みフレームで動作するのは、動画がある場合だけです。</li>
+<li class=""><strong>改善：Netflix の機能は選択制に。</strong> Netflix の追加機能は初期状態ではオフです。「設定」の「Netflix の機能」タブで必要なものを有効にしてください。既存の設定は一度リセットされ、全員が同じ状態から選び直せるようになりました。</li>
+<li class=""><strong>改善：Netflix の視聴時間と制限。</strong> 動画が表示中のタブで再生されている間だけ、視聴時間と制限を計算します。バックグラウンドのタブで一日の利用枠が減ることはありません。</li>
+<li class=""><strong>修正：サイトごとの一時停止はこの端末だけに。</strong> 拡張機能を一時停止したサイトの一覧は、端末間で同期されなくなりました。</li>
+</ul>]]></content:encoded>
+        </item>
+    </channel>
+</rss>

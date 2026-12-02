@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/</id>
+    <title>Video Controls Plus changelog</title>
+    <updated>2026-11-21T12:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://vcpeai-docs.aoneahsan.com/hi/changelog/"/>
+    <subtitle>Release notes for Video Controls Plus.</subtitle>
+    <icon>https://vcpeai-docs.aoneahsan.com/hi/img/logo.svg</icon>
+    <rights>© 2026 Video Controls Plus team</rights>
+    <entry>
+        <title type="html"><![CDATA[वेबसाइट: दूसरे ऐप और दो-चरणीय साइन इन]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/other-apps-and-two-step/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/other-apps-and-two-step/"/>
+        <updated>2026-11-21T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[स्क्रिप्ट या असिस्टेंट से अपनी लाइब्रेरी इस्तेमाल करें और वेबसाइट पर Google के बाद फ़ोन से एक कोड जोड़ें।]]></summary>
+        <content type="html"><![CDATA[<p>वेबसाइट पर आपके अकाउंट में दो नए पेज हैं: <strong>Other apps</strong>, जिससे अपने टूल लाइब्रेरी से जोड़ सकते हैं, और <strong>Security</strong>, जहाँ Google के बाद दूसरा चरण चालू होता है।</p>
+<ul>
+<li class=""><strong>नया: एक्सेस कुंजियाँ।</strong> <strong>Other apps</strong> में स्क्रिप्ट या स्प्रेडशीट सिंक के लिए कुंजी बनाएँ, उसकी पहुँच चुनें और API में इस्तेमाल करें। <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/developers/access-keys/">एक्सेस कुंजियाँ</a>।</li>
+<li class=""><strong>नया: असिस्टेंट।</strong> Claude, ChatGPT, Claude Code या Cursor को जोड़कर अपने नोट्स, बुकमार्क और फ्लैशकार्ड के बारे में पूछें। असिस्टेंट कुछ मिटाने को कहे तो वेबसाइट पर आपकी मंज़ूरी का इंतज़ार होता है। <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/developers/assistants/">असिस्टेंट</a>।</li>
+<li class=""><strong>नया: वेबहुक।</strong> नोट या बुकमार्क सहेजते ही आपके सर्वर को छोटा हस्ताक्षरित संदेश मिलता है। आपने जो लिखा वह उसमें नहीं जाता, जब तक <strong>Include what was written</strong> न चुनें। <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/developers/webhooks/">वेबहुक</a>।</li>
+<li class=""><strong>नया: दो-चरणीय साइन इन।</strong> Google के बाद फ़ोन से छह अंकों का कोड, दस रिकवरी कोड और चाहें तो <strong>Remember this browser for 7 days</strong>। यह चालू हो तो एक्सटेंशन एक बार में 7 दिन तक जुड़ा रहता है; फिर दोबारा जोड़ना होता है। <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/developers/two-step-sign-in/">दो-चरणीय साइन इन</a>।</li>
+</ul>
+<p>कुंजियाँ, असिस्टेंट और वेबहुक Free सहित हर योजना में हैं। सभी डेवलपर सुविधाएँ <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/developers/">डेवलपर गाइड</a> में हैं।</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[वेबसाइट: पेज टूर और How it works]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/website-tours/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/website-tours/"/>
+        <updated>2026-10-26T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[वेबसाइट के सात पेजों पर हेडर से छोटा टूर शुरू करें; नया How it works पेज छह चरणों में Video Controls Plus दिखाता है।]]></summary>
+        <content type="html"><![CDATA[<p>वेबसाइट के सात पेजों पर हेडर से छोटा टूर शुरू किया जा सकता है। नया How it works पेज छह चरणों में Video Controls Plus समझाता है। एक्सटेंशन में कोई बदलाव नहीं हुआ।</p>
+<ul>
+<li class=""><strong>नया: पेज टूर।</strong> Home, Features, Plans, Install, Dashboard, Notes और Settings के हेडर में टूर बटन है। किसी भी समय छोड़ें, बंद करें या सीधे दूसरे चरण पर जाएँ। फ़ोन पर हर चरण नीचे से खुलने वाली शीट में दिखता है।</li>
+<li class=""><strong>नया: How it works।</strong> <a href="https://vcpeai.aoneahsan.com/how-it-works" target="_blank" rel="noopener noreferrer" class="">vcpeai.aoneahsan.com/how-it-works</a> पर असली स्क्रीन के साथ छह चरण हैं, पहले वीडियो से अकाउंट जोड़ने तक।</li>
+<li class=""><strong>बदला: ईमेल से उत्पाद समाचार।</strong> गोपनीयता नीति (7.8.0) अब टीम को अकाउंट रखने वालों को नई सुविधाओं और अपडेट के बारे में ईमेल भेजने देती है। हर ऐसे ईमेल में एक क्लिक से सदस्यता छोड़ने का लिंक है।</li>
+</ul>
+<p>विस्तार से <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/getting-started/website-tours/">वेबसाइट टूर</a> में पढ़ें।</p>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 16.3.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/16-3-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/16-3-0/"/>
+        <updated>2026-10-24T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[विजेट में आँखों और कैप्शन के आराम, पढ़ाई, लाइब्रेरी, रूप और ज़ूम, ऑडियो, कैप्चर, ऑटोमेशन और साथ देखने के टूल जुड़े।]]></summary>
+        <content type="html"><![CDATA[<p>विजेट में अब आँखों और कैप्शन के आराम, पढ़ाई, लाइब्रेरी, रूप और ज़ूम, आवाज़, GIF और क्लिप, अपने आप चलने वाला प्लेबैक और साथ देखने के विकल्प हैं। इस रिलीज़ में 16.1.0 और 16.2.0 के बदलाव भी शामिल हैं।</p>
+<ul>
+<li class=""><strong>नया: आँखों और कैप्शन के लिए आराम।</strong> View टैब में Comfort तस्वीर को गर्म रंग देता है, रंग साफ़ करता है, साइट के अपने कैप्शन का रूप बदलता है और पढ़ने की गाइड जोड़ता है। इसे अकाउंट नहीं चाहिए और यह कुछ नहीं भेजता।</li>
+<li class=""><strong>नया: वीडियो के पास पढ़ाई के टूल।</strong> Study टाइमर ध्यान लगाने के दौर और विराम चलाता है। कैप्शन वाले वीडियो पर “Show transcript” उन्हें पास में दिखाता है। “Make chapters with AI” उन्हें 1 AI रन में अध्यायों में बदलता है।</li>
+<li class=""><strong>नया: वीडियो से अपनी लाइब्रेरी।</strong> अकाउंट जुड़ा हो तो Tools टैब में “Quiz at this moment”, “Save a word”, “Diary entry”, “Learning path”, “Collection” और “Search your library” मिलते हैं। सहेजे शब्द को Wiktionary में ढूँढ़ सकते हैं; वहाँ केवल शब्द जाता है।</li>
+<li class=""><strong>नया: रूप, प्रभाव और ज़ूम।</strong> Filters → “Looks &amp; overlays” में 20 रंग रूप, चार कला रूप, “Sharpen” और “Blur a region” हैं। View टैब का “Zoom &amp; fit” बिना अकाउंट चलता है। कुछ साइटें संरक्षित वीडियो पर फ़िल्टर रोकती हैं।</li>
+<li class=""><strong>नया: स्पीड बनाए रखने वाली आवाज़ें और कमरे।</strong> Audio टैब में संतुलन, पाँच आवाज़ें, चार कमरे, “Even loudness” और लिमिटर जुड़े। ये संरक्षित वीडियो छोड़ देते हैं।</li>
+<li class=""><strong>नया: आपके डिवाइस पर GIF और क्लिप।</strong> Tools → “Capture &amp; export” से GIF, क्लिप, टाइम-लैप्स, लगातार स्क्रीनशॉट और कॉन्टैक्ट शीट बनती है। “Annotate” से स्क्रीनशॉट पर निशान लगते हैं। संरक्षित वीडियो पर ये काम नहीं करते।</li>
+<li class=""><strong>नया: अपने आप चलने वाला प्लेबैक।</strong> Playback → “Automation” ऑटोप्ले रोकता है, हर साइट की स्पीड याद रखता है, स्पीड धीरे-धीरे बदलता है और याद दिलाता है। सेटिंग्स में “Watch limits” और “One video at a time” भी जुड़े।</li>
+<li class=""><strong>नया: साझा करें और साथ देखें।</strong> “Share this moment” लिंक और QR कोड देता है। साथ देखने पर अधिकतम 20 लोगों का चलाना, रोकना, आगे-पीछे जाना और स्पीड एक साथ रहती है। सभी को जुड़ा अकाउंट चाहिए।</li>
+<li class=""><strong>ठीक किया: ऑटो-स्किप बटन दबाता है।</strong> सेटिंग्स के ऑटो-स्किप स्विच पहले कुछ नहीं करते थे। अब आपकी 0–2 सेकंड की देरी के बाद Netflix और Prime Video के अपने Skip Intro, Skip Recap और अगले एपिसोड के बटन दबाते हैं। जुड़ा अकाउंट चाहिए।</li>
+<li class=""><strong>ठीक किया: Netflix पर उसके अपने नियंत्रण चलते हैं।</strong> पहले Netflix पेज पर X के लिए बने नियंत्रण चल जाते थे।</li>
+<li class=""><strong>बेहतर: डॉक्स का लिंक।</strong> सेटिंग्स और पॉपअप से डॉक्स साइट खुलती है।</li>
+<li class=""><strong>ठीक किया: भाषा शुरू से दिखती है।</strong> स्पेनिश, फ़्रेंच और जर्मन स्क्रीन शुरुआत से सही भाषा में खुलती हैं।</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 16.1.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/16-1-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/16-1-0/"/>
+        <updated>2026-10-20T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[अब नोट बोलकर लिखें; हर AI रन को Spark, Pulse या Surge स्तर मिला और नए Plans पेज पर योजनाएँ दिखने लगीं।]]></summary>
+        <content type="html"><![CDATA[<p>अब नोट टाइप करने के बजाय बोल सकते हैं: एक्सटेंशन में वीडियो देखते हुए, वेबसाइट पर और Android ऐप में। Speak से फ्लैशकार्ड, रिपोर्ट या सुविधा अनुरोध भी भरे जा सकते हैं। हर AI रन का स्तर Spark, Pulse या Surge है। नया Plans पेज बताता है कि हर योजना में क्या मिलता है।</p>
+<ul>
+<li class=""><strong>नया: वीडियो पर नोट बोलें।</strong> विजेट के Tools टैब में “Speak a note” दबाएँ, 2 मिनट तक रिकॉर्ड करें, फिर नोट जाँचकर सहेजें। नोट उस समय से जुड़ता है जहाँ वीडियो रिकॉर्डिंग शुरू करते समय था। पहली बार एक टैब खुलता है ताकि माइक्रोफ़ोन की अनुमति दे सकें। सेटिंग्स → AI Features में Speak बंद कर सकते हैं।</li>
+<li class=""><strong>नया: वेबसाइट और Android ऐप पर Speak।</strong> Notes, Flashcards, Contact या Feature requests में Speak दबाकर टाइप करने के बजाय बोलें। आप देख सकते हैं कि क्या सुना गया और उससे क्या बना; क्या रखना है, यह आप तय करते हैं। Android ऐप रिकॉर्ड दबाने पर ही माइक्रोफ़ोन माँगता है।</li>
+<li class=""><strong>नया: AI स्तर Spark, Pulse और Surge।</strong> हर AI रन का स्तर तय करता है कि उसमें कितना तर्क लगाया जाएगा; आपकी योजना मिलने वाला स्तर तय करती है। Plans पेज पर हर योजना का स्तर है। पॉपअप का AI Video Summary कार्ड और वेबसाइट की सेटिंग्स आपका स्तर और आज के रन दिखाते हैं।</li>
+<li class=""><strong>नया: Plans पेज।</strong> इसमें Free, Pro और Team योजनाएँ हैं, मासिक या वार्षिक भुगतान के साथ। हर योजना में सभी सुविधाएँ हैं; Pro और Team में दैनिक AI रन और AI स्तर बढ़ते हैं। योजना चुनने पर Contact पेज खुलता था और Video Controls Plus टीम उसे सेट करती थी।</li>
+<li class=""><strong>बेहतर: AI विराम का समय दिखता है।</strong> Free पर AI कुछ समय के लिए रुके तो कार्ड “AI is resting until …” और समय दिखाता है। आपके रन बचे रहते हैं; बाकी सब सामान्य चलता है। Pro और Team पर AI दिन भर चलता है।</li>
+<li class=""><strong>बेहतर: रिकॉर्डिंग 24 घंटे के भीतर मिटती है।</strong> Speak रिकॉर्डिंग, उसकी ट्रांसक्रिप्ट और प्रस्ताव 24 घंटे के भीतर मिटते हैं; Discard दबाने पर तुरंत। प्रस्ताव बनने वाली रिकॉर्डिंग 1 AI रन लेती है; चुप रिकॉर्डिंग या असफल अपलोड कोई रन नहीं लेता। विवरण <a href="https://vcpeai.aoneahsan.com/privacy" target="_blank" rel="noopener noreferrer" class="">गोपनीयता नीति</a> में है।</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 16.0.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/16-0-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/16-0-0/"/>
+        <updated>2026-10-03T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[अकाउंट वेबसाइट पर चला गया और एक्सटेंशन Chrome, Edge तथा Firefox पर उससे जुड़ने लगा; अपडेट के बाद एक बार फिर जोड़ना पड़ता है।]]></summary>
+        <content type="html"><![CDATA[<p>इस संस्करण से आपका अकाउंट वेबसाइट पर है और Chrome, Edge तथा Firefox पर एक्सटेंशन उससे जुड़ता है। अपडेट के बाद हर किसी को एक बार फिर जोड़ना पड़ता है। 16.0.0 से पहले का अकाउंट पुराने क्लाउड डेटा के स्थानांतरण तक खाली दिखेगा; वह काम इस रिलीज़ के बाद होगा। ब्राउज़र में सहेजी गई चीज़ों पर असर नहीं पड़ता।</p>
+<p><strong>अपडेट, 4 अक्टूबर 2026:</strong> पुराने क्लाउड डेटा का स्थानांतरण पूरा हो गया है। स्थानांतरित डेटा पाने के लिए उसी Google अकाउंट से जुड़ें। जो चीज़ें केवल आपके ब्राउज़र में सहेजी गई थीं, वे वहीं रहती हैं।</p>
+<ul>
+<li class=""><strong>नया: एक्सटेंशन को अकाउंट से जोड़ें।</strong> एक्सटेंशन के भीतर साइन इन नहीं होता। <strong>Connect to your account</strong> दबाने पर vcpeai.aoneahsan.com का टैब खुलता है। वहाँ Google से साइन इन करें, पेज और एक्सटेंशन पर दिख रहे छोटे कोड मिलाएँ और <strong>Connect this browser</strong> दबाएँ। कोड 10 मिनट तक मान्य रहता है। हर ब्राउज़र में यह एक बार करना है; एक्सटेंशन में <strong>Sign out</strong> केवल उसी ब्राउज़र का कनेक्शन हटाता है।</li>
+<li class=""><strong>नया: Firefox पर अकाउंट।</strong> यही चरण Firefox पर भी काम करते हैं, जहाँ पहले साइन इन काम नहीं करता था।</li>
+<li class=""><strong>नया: उपयोग विश्लेषण का एक स्विच।</strong> सेटिंग्स → Privacy &amp; Data में <strong>Usage analytics</strong> स्विच है। यह शुरू में चालू रहता है और अकाउंट के साथ या बिना, दोनों स्थितियों में काम करता है। इसे बंद करने पर एक्सटेंशन उपयोग इवेंट भेजना, इस्तेमाल की गई साइटों, सुविधाओं और स्पीड की गिनती तथा स्थान का पता लगाना बंद करता है। Sentry को भेजी जाने वाली क्रैश रिपोर्ट का अलग <strong>Third-Party Error Tracking</strong> स्विच उसके पास है।</li>
+<li class=""><strong>बेहतर: Delete All Data अब अकाउंट भी मिटाता है।</strong> 15.3.0 में यह बटन आपकी फ़ाइलें, प्रोफ़ाइल, सिंक की गई सेटिंग्स और उपयोग डेटा मिटाता था, पर नोट्स, बाद में देखने के लिए रखे वीडियो और अकाउंट छोड़ देता था। अब अकाउंट, उसकी फ़ाइलें और उसके अंतर्गत सहेजी हर चीज़ मिटती है।</li>
+<li class=""><strong>बेहतर: साझा AI सीमा सर्वर पर गिनी जाती है।</strong> जुड़े अकाउंट को हमारी कुंजी पर दिन में 3 रन मिलते हैं। अपनी OpenAI या Anthropic कुंजी या स्थानीय मॉडल इस्तेमाल करने पर हमारी ओर से कोई सीमा नहीं है और अकाउंट भी नहीं चाहिए। एक्सटेंशन अब ब्राउज़र से <code>identity</code> अनुमति नहीं माँगता।</li>
+<li class=""><strong>ठीक किया: सिंक की हुई बाद में देखने की प्रविष्टि हटाना।</strong> 15.3.0 में वीडियो सिंक होने के बाद उसे सूची से हटाने पर अकाउंट से नहीं हटता था। अब सिंक की हुई प्रविष्टियाँ हटाई और सूची में ऊपर-नीचे की जा सकती हैं।</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 15.3.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/15-3-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/15-3-0/"/>
+        <updated>2026-10-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Netflix और LinkedIn के मेनू काम तुरंत चलने लगे; सेटिंग्स में केवल असर करने वाले स्विच और शॉर्टकट दिखने लगे।]]></summary>
+        <content type="html"><![CDATA[<p>Netflix और LinkedIn की मेनू क्रियाएँ तुरंत चलने लगीं। सेटिंग्स में केवल वे स्विच और शॉर्टकट रह गए जो सच में कुछ करते हैं। वेबसाइट और स्टोर विवरण भी सुधारे गए, ताकि केवल उस समय उपलब्ध सुविधाएँ दिखें।</p>
+<ul>
+<li class=""><strong>बेहतर: Netflix और LinkedIn की क्रियाएँ तुरंत चलती हैं।</strong> विजेट या दाएँ क्लिक के मेनू से पैनल खोलना, टाइमर शुरू करना, एक्सपोर्ट या डाउनलोड करना अब तुरंत होता है। पहले इनमें से अधिकतर केवल सुविधा चालू करते थे और पेज फिर लोड करने को कहते थे। चालू-बंद स्विच अब भी पेज फिर लोड होने के बाद लागू होते हैं।</li>
+<li class=""><strong>ठीक किया: LinkedIn के चार निष्क्रिय टूल।</strong> Profile Backup, Message Export, Job Tracker और Job Alerts का स्विच और मेनू आइटम था, पर वे चलते नहीं थे। अब हर टूल मेनू से अपना काम करता है। Response Tracker और Message Scheduler का काम करने वाला कोई हिस्सा नहीं था, इसलिए उन्हें हटाया गया।</li>
+<li class=""><strong>बेहतर: सेटिंग्स में केवल काम करने वाले विकल्प।</strong> New Features पेज पर 127 स्विच थे, जिनमें केवल पाँच कुछ बदलते थे। अब वही पाँच दिखते हैं—जेस्चर नियंत्रण, VR / 360 मोड, SponsorBlock, विज्ञापन तेज़ करने वाला विकल्प और स्क्रॉल-व्हील से आवाज़ बदलना—साथ में स्क्रॉल-व्हील की सेटिंग्स। Netflix के स्विच पहले की तरह Netflix विभाग में हैं।</li>
+<li class=""><strong>बेहतर: असर करने वाले कीबोर्ड शॉर्टकट।</strong> सेटिंग्स से 64 बेअसर शॉर्टकट हटाए गए; उनकी कुंजियाँ फिर उपलब्ध हैं। मिनी-मोड कुंजी और Player Overlay विकल्प भी कुछ नहीं करते थे, इसलिए हटे। “v10 Features” समूह का नाम Bookmarks हुआ। <code>Ctrl + Alt + F</code> फ़िल्टर टैब खोलता-बंद करता है और <code>Ctrl + Alt + O</code> मौजूदा समय पर बुकमार्क जोड़ता है।</li>
+<li class=""><strong>नया: LinkedIn के दो और पैनल पर जानकारी बटन।</strong> पोस्ट प्रदर्शन पैनल और क्विक प्रीव्यू कार्ड पर अब बाकी पैनलों जैसा जानकारी बटन है। वह बताता है कि पैनल क्या है और कैसे इस्तेमाल होता है।</li>
+<li class=""><strong>बेहतर: एक्सटेंशन से मेल खाते विवरण।</strong> वेबसाइट, लाइसेंस कैटलॉग और स्टोर सूची में ऐसे टूल लिखे थे जो तब एक्सटेंशन में नहीं थे। अब केवल उपलब्ध सुविधाएँ, उनकी असली शॉर्टकट कुंजियाँ और अकाउंट माँगने वाले नियंत्रण लिखे हैं।</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 15.2.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/15-2-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/15-2-0/"/>
+        <updated>2026-09-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Netflix Household स्क्रीन हटने के बाद छिपे प्लेयर नियंत्रणों के लिए कीबोर्ड नियंत्रण, बदले जा सकने वाले शॉर्टकट और कुंजी टकराव की सूचना।]]></summary>
+        <content type="html"><![CDATA[<p>जब एक्सटेंशन Netflix की “device isn't part of the Netflix Household” स्क्रीन हटाता है, Netflix अपने प्लेयर नियंत्रण छिपा देता है। इस स्थिति में कीबोर्ड नियंत्रण काम संभालते हैं। अब हर शॉर्टकट बदला जा सकता है। एक कुंजी केवल एक शॉर्टकट की हो सकती है, और अकाउंट से जुड़े होने पर शॉर्टकट दूसरे डिवाइस पर भी मिलते हैं।</p>
+<ul>
+<li class=""><strong>नया: Netflix के छिपे नियंत्रणों के लिए कीबोर्ड।</strong> Household स्क्रीन हटने के बाद ही ये कुंजियाँ सक्रिय होती हैं: चलाने या रोकने के लिए <code>Space</code>, 10 सेकंड पीछे या आगे के लिए <code>←</code> / <code>→</code>, 1 मिनट के लिए <code>Shift + ←</code> / <code>Shift + →</code>, 5 मिनट के लिए <code>Ctrl + ←</code> / <code>Ctrl + →</code>, शुरुआत या 10% से 90% तक जाने के लिए <code>Ctrl + 0</code> से <code>Ctrl + 9</code>, अंत से 1 मिनट पहले जाने के लिए <code>Ctrl + -</code>, सबटाइटल के लिए <code>V</code> और ऑडियो ट्रैक के लिए <code>B</code>। आवाज़, म्यूट और फ़ुलस्क्रीन के नियंत्रण भी हैं। प्लेयर पर छोटा संदेश बताता है कि ये चालू हैं और पूरी सूची का लिंक देता है।</li>
+<li class=""><strong>नया: हर शॉर्टकट बदलें, एक कुंजी एक काम।</strong> नए Netflix शॉर्टकट समेत हर शॉर्टकट को सेटिंग्स के Keyboard Shortcuts टैब में दूसरी कुंजी दे सकते हैं। चुनी हुई कुंजी पहले से किसी और शॉर्टकट की हो तो उसका नाम और उस तक जाने वाला लिंक दिखता है।</li>
+<li class=""><strong>नया: अकाउंट से जुड़े होने पर शॉर्टकट साथ चलते हैं।</strong> कुंजी संयोजन इस ब्राउज़र में सहेजे जाते हैं और अकाउंट से जुड़े होने पर आपके अकाउंट में भी। दूसरे डिवाइस पर सेटिंग्स खोलने पर वे वहाँ पहुँचते हैं।</li>
+<li class=""><strong>ठीक किया: न दिखने वाली घोषणाएँ।</strong> Video Controls Plus टीम की घोषणाएँ दिखाने की चार जगहें—सेटिंग्स बैनर, पॉपअप कार्ड, एक बार दिखने वाला कार्ड और वैकल्पिक सूचना—खाली थीं। अब वे काम करती हैं। हर जगह अधिकतम 20 प्रविष्टियाँ पढ़ी जाती हैं।</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 15.1.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/15-1-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/15-1-0/"/>
+        <updated>2026-08-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[टीम के दूसरे उत्पादों को सेटिंग्स में अपना टैब मिला और प्रचार पैनल हर सेटिंग्स पेज के ऊपर से हट गया।]]></summary>
+        <content type="html"><![CDATA[<p>टीम के दूसरे उत्पादों को सेटिंग्स में स्थायी जगह मिली। हर सेटिंग्स पेज के ऊपर दिखने वाला प्रचार पैनल हट गया, ताकि आपकी सेटिंग्स के ऊपर एक समय में केवल एक बैनर हो।</p>
+<ul>
+<li class=""><strong>नया: “More from the developer” टैब।</strong> सेटिंग्स में टीम के दूसरे उत्पाद एक जगह दिखते हैं। हर उत्पाद के साथ लोगो, छोटा विवरण और लिंक है। पहले यह सूची स्वागत पेज के एक चरण में ही थी; उसे छोड़ने पर सूची फिर नहीं मिलती थी। सूची एक्सटेंशन के साथ आती है, इसे दिखाने के लिए कुछ डाउनलोड नहीं होता। किसी उत्पाद को खोलना ट्रैक नहीं किया जाता।</li>
+<li class=""><strong>नया: पॉपअप में “More apps”।</strong> पॉपअप के नीचे का लिंक सीधे उसी टैब को खोलता है।</li>
+<li class=""><strong>बेहतर: शांत सेटिंग्स पेज।</strong> हर सेटिंग्स पेज के ऊपर का प्रचार पैनल नए टैब में चला गया। अब सेटिंग्स खोलने पर पहले आपकी सेटिंग्स दिखती हैं। “finish your setup” याद दिलाने वाला संदेश दिखे तो दूसरा बैनर नहीं दिखता; दोनों एक साथ नहीं लगते।</li>
+<li class=""><strong>बेहतर: साफ़ स्टोर विवरण।</strong> Chrome, Edge और Firefox के स्टोर विवरण बताते हैं कि एक्सटेंशन के कौन-से हिस्से टीम के दूसरे उत्पादों से लिंक करते हैं। Chrome के “contains ads” सवाल का जवाब भी दर्ज है: केवल अपने उत्पादों का परिचय, बिना विज्ञापन नेटवर्क, विज्ञापन SDK या ट्रैकिंग के।</li>
+</ul>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[संस्करण 15.0.0]]></title>
+        <id>https://vcpeai-docs.aoneahsan.com/hi/changelog/15-0-0/</id>
+        <link href="https://vcpeai-docs.aoneahsan.com/hi/changelog/15-0-0/"/>
+        <updated>2026-07-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI सुविधाएँ जुड़ीं, दूसरी साइटों में एम्बेड किए गए वीडियो पर नियंत्रण पहुँचा और Netflix की अतिरिक्त सुविधाएँ वैकल्पिक हुईं।]]></summary>
+        <content type="html"><![CDATA[<p>इस रिलीज़ में वीडियो सारांश और LinkedIn पर लिखने में मदद जैसी AI सुविधाएँ जुड़ीं। दूसरी साइटों में एम्बेड किए गए वीडियो भी नियंत्रित होने लगे। Netflix की हर अतिरिक्त सुविधा अब आपकी पसंद से चालू होती है।</p>
+<ul>
+<li class=""><strong>नया: AI सुविधाएँ।</strong> AI Features टैब से वीडियो का सारांश पाएँ और LinkedIn के लिए लिखने में मदद लें। साइन इन करने के बाद छोटी दैनिक सीमा इस्तेमाल करें, अपनी OpenAI या Anthropic कुंजी जोड़ें, या स्थानीय मॉडल चलाएँ। AI उपलब्ध न हो तो हर सुविधा के साथ मौजूद सामान्य जनरेटर काम करते हैं।</li>
+<li class=""><strong>नया: एम्बेड किए गए वीडियो पर नियंत्रण।</strong> लेखों और कोर्सों में लगे YouTube या Vimeo प्लेयर जैसे वीडियो पर अब तैरते नियंत्रण, कीबोर्ड शॉर्टकट और दाएँ क्लिक की क्रियाएँ काम करती हैं। एक्सटेंशन एम्बेड किए गए फ़्रेम में तभी लोड होता है जब उसमें वीडियो हो।</li>
+<li class=""><strong>बेहतर: Netflix की सुविधाएँ आपकी पसंद से।</strong> Netflix की अतिरिक्त सुविधाएँ शुरू में बंद रहती हैं। सेटिंग्स के Netflix Features टैब से ज़रूरत वाली सुविधाएँ चालू करें। पुराने सेटअप एक बार रीसेट किए गए, ताकि सब एक ही शुरुआती स्थिति से शुरू करें।</li>
+<li class=""><strong>बेहतर: Netflix देखने का समय और सीमाएँ।</strong> समय और देखने की सीमा तभी गिनी जाती है जब वीडियो दिखाई देने वाले टैब में चल रहा हो। पीछे खुले टैब से आपकी दैनिक सीमा खर्च नहीं होती।</li>
+<li class=""><strong>ठीक किया: एक साइट पर रोक उसी डिवाइस पर रहती है।</strong> जिन साइटों पर आपने एक्सटेंशन रोका है, उनकी सूची अब डिवाइसों के बीच सिंक नहीं होती।</li>
+</ul>]]></content>
+    </entry>
+</feed>

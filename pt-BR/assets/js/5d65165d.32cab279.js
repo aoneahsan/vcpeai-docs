@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkvcpeai_docs=self.webpackChunkvcpeai_docs||[]).push([["6914"],{5600(e){e.exports=JSON.parse('{"metadata":{"permalink":"/pt-BR/changelog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":9,"blogDescription":"Notas de vers\xe3o do Video Controls Plus.","blogTitle":"Hist\xf3rico de vers\xf5es do Video Controls Plus"}}')}}]);

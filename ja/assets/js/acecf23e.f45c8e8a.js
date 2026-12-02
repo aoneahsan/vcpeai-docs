@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkvcpeai_docs=self.webpackChunkvcpeai_docs||[]).push([["3220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/ja/changelog","blogTitle":"Video Controls Plus \u306E\u66F4\u65B0\u5C65\u6B74","authorsListPath":"/ja/changelog/authors"}')}}]);

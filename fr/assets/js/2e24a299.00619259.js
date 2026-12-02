@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkvcpeai_docs=self.webpackChunkvcpeai_docs||[]).push([["8630"],{4367(e){e.exports=JSON.parse('{"metadata":{"permalink":"/fr/changelog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":9,"blogDescription":"Notes de version de Video Controls Plus.","blogTitle":"Nouveaut\xe9s de Video Controls Plus"}}')}}]);

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <atom:link href="https://vcpeai-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <title>Video Controls Plus changelog</title>
+        <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/</link>
+        <description>Release notes for Video Controls Plus.</description>
+        <lastBuildDate>Sat, 21 Nov 2026 12:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>pt-BR</language>
+        <copyright>© 2026 Video Controls Plus team</copyright>
+        <item>
+            <title><![CDATA[Site: outros aplicativos e verificação em duas etapas]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/other-apps-and-two-step/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/other-apps-and-two-step/</guid>
+            <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Acesse sua biblioteca por script, Claude, ChatGPT ou servidor próprio e adicione um código do celular depois do Google.]]></description>
+            <content:encoded><![CDATA[<p>Sua conta no site tem duas novas páginas: <strong>Outros aplicativos</strong>, para ferramentas que você conecta à sua biblioteca, e <strong>Segurança</strong>, para acrescentar uma segunda etapa depois do Google.</p>
+<ul>
+<li class=""><strong>Novo: chaves de acesso.</strong> Crie uma chave em <strong>Outros aplicativos</strong> para um script ou sincronização com planilha, marque o que ela pode acessar e use-a com a API. <a class="" href="https://vcpeai-docs.aoneahsan.com/pt-BR/docs/developers/access-keys/">Chaves de acesso</a>.</li>
+<li class=""><strong>Novo: assistentes.</strong> Conecte Claude, ChatGPT, Claude Code ou Cursor e pergunte sobre notas, favoritos e cartões de estudo. Qualquer exclusão solicitada pelo assistente aguarda sua confirmação no site. <a class="" href="https://vcpeai-docs.aoneahsan.com/pt-BR/docs/developers/assistants/">Assistentes</a>.</li>
+<li class=""><strong>Novo: webhooks.</strong> Seu servidor recebe uma mensagem curta e assinada assim que você salva uma nota ou favorito. O texto que você escreveu fica de fora, a menos que marque <strong>Incluir o que foi escrito</strong>. <a class="" href="https://vcpeai-docs.aoneahsan.com/pt-BR/docs/developers/webhooks/">Webhooks</a>.</li>
+<li class=""><strong>Novo: verificação em duas etapas.</strong> Um código de seis dígitos do celular depois do Google, dez códigos de recuperação e a opção <strong>Lembrar este navegador por 7 dias</strong>. Se ativada, a extensão permanece conectada por 7 dias de cada vez e depois pede nova conexão. <a class="" href="https://vcpeai-docs.aoneahsan.com/pt-BR/docs/developers/two-step-sign-in/">Verificação em duas etapas</a>.</li>
+</ul>
+<p>Chaves, assistentes e webhooks estão disponíveis em todos os planos, inclusive Free. O conjunto está em <a class="" href="https://vcpeai-docs.aoneahsan.com/pt-BR/docs/developers/">Video Controls Plus para desenvolvedores</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Site: tours pelas páginas e Como funciona]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/website-tours/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/website-tours/</guid>
+            <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Sete páginas do site ganham tours curtos iniciados no cabeçalho; a nova página Como funciona apresenta o Video Controls Plus em seis etapas.]]></description>
+            <content:encoded><![CDATA[<p>Sete páginas do site agora têm um tour curto iniciado pelo cabeçalho. A nova página Como funciona apresenta o Video Controls Plus em seis etapas. A extensão não mudou.</p>
+<ul>
+<li class=""><strong>Novo: tours pelas páginas.</strong> Início, Recursos, Planos, Instalar, Painel, Notas e Configurações têm um botão de tour no cabeçalho. Pule, feche ou vá a qualquer etapa quando quiser. No celular, cada etapa aparece em um painel na parte inferior.</li>
+<li class=""><strong>Novo: Como funciona.</strong> Seis etapas com telas reais, do primeiro vídeo à conexão com a conta, em <a href="https://vcpeai.aoneahsan.com/how-it-works" target="_blank" rel="noopener noreferrer" class="">vcpeai.aoneahsan.com/how-it-works</a>.</li>
+<li class=""><strong>Alterado: notícias do produto por email.</strong> A Política de privacidade (7.8.0) agora permite à equipe enviar emails a titulares de conta sobre novos recursos e atualizações. Cada email tem um link de cancelamento de inscrição em um clique.</li>
+</ul>
+<p>Mais detalhes em <a class="" href="https://vcpeai-docs.aoneahsan.com/pt-BR/docs/getting-started/website-tours/">Tours pelo site</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 16.3.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/16-3-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/16-3-0/</guid>
+            <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[O widget agora oferece conforto visual, estudo, biblioteca, efeitos e zoom, áudio, GIFs e clipes, automação e sessões para assistir em grupo.]]></description>
+            <content:encoded><![CDATA[<p>O widget agora faz muito mais: conforto para os olhos e legendas, ferramentas de estudo, sua biblioteca, efeitos e zoom, áudio, GIFs e clipes, reprodução automática e sessões para assistir em grupo. Esta versão também inclui as mudanças de 16.1.0 e 16.2.0.</p>
+<ul>
+<li class=""><strong>Novo: conforto para os olhos e legendas.</strong> Conforto (aba Visualização) aquece a imagem, realça as cores, muda a aparência das legendas do site e acrescenta um guia de leitura. Não exige conta nem envia dados.</li>
+<li class=""><strong>Novo: ferramentas de estudo ao lado do vídeo.</strong> Um cronômetro alterna períodos de foco e pausas. Em vídeos com legendas, <strong>Mostrar transcrição</strong> as lista ao lado, e <strong>Criar capítulos com IA</strong> transforma as legendas em capítulos por 1 uso de IA.</li>
+<li class=""><strong>Novo: sua biblioteca a partir do vídeo.</strong> Com a conta conectada, a aba Ferramentas acrescenta <strong>Questionário neste momento</strong>, <strong>Salvar uma palavra</strong>, <strong>Registro no diário</strong>, <strong>Caminho de aprendizado</strong>, <strong>Coleção</strong> e <strong>Pesquisar na biblioteca</strong>. O Wiktionary consulta uma palavra salva e recebe apenas essa palavra.</li>
+<li class=""><strong>Novo: efeitos e zoom.</strong> Filtros → <strong>Efeitos e sobreposições</strong> oferece 20 gradações de cor, quatro estilos artísticos, <strong>Nitidez</strong> e <strong>Desfocar uma região</strong>. <strong>Zoom e ajuste</strong> (aba Visualização) não exige conta. Alguns sites bloqueiam filtros em vídeos protegidos.</li>
+<li class=""><strong>Novo: vozes e ambientes que acompanham a velocidade.</strong> A aba Áudio acrescenta equilíbrio, cinco vozes, quatro ambientes, <strong>Uniformizar volume</strong> e um limitador. Esses recursos ignoram vídeos protegidos.</li>
+<li class=""><strong>Novo: GIFs e clipes criados no dispositivo.</strong> Ferramentas → <strong>Captura e exportação</strong> cria GIFs, clipes, vídeos acelerados, sequências de capturas e folhas de contato. <strong>Anotar</strong> permite marcar capturas de tela. Não funciona em vídeos protegidos.</li>
+<li class=""><strong>Novo: reprodução automatizada.</strong> Reprodução → <strong>Automação</strong> bloqueia reprodução automática, mantém uma velocidade por site, aumenta a velocidade gradualmente e define lembretes. As Configurações acrescentam <strong>Limites de tempo assistido</strong> e <strong>Um vídeo por vez</strong>.</li>
+<li class=""><strong>Novo: compartilhar e assistir em grupo.</strong> <strong>Compartilhar este momento</strong> gera um link e um código QR. <strong>Assistir em grupo</strong> sincroniza reprodução, pausa, busca e velocidade para até 20 pessoas. Todos precisam de uma conta conectada.</li>
+<li class=""><strong>Corrigido: avanço automático pressiona os botões de pular.</strong> As opções nas Configurações antes não faziam nada. Agora pressionam os botões do próprio Netflix e Prime Video para pular abertura, recapitulação e próximo episódio após o atraso de 0–2 s definido por você. Exigem uma conta conectada.</li>
+<li class=""><strong>Corrigido: Netflix usa seus próprios controles.</strong> Antes, páginas do Netflix executavam os controles destinados ao X.</li>
+<li class=""><strong>Melhorado: link para a documentação.</strong> As Configurações e o popup agora levam ao site da documentação.</li>
+<li class=""><strong>Corrigido: idioma desde o início.</strong> As telas em espanhol, francês e alemão aparecem no idioma correto desde a abertura.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 16.1.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/16-1-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/16-1-0/</guid>
+            <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
+            <description><![CDATA[Agora você pode ditar notas; cada uso de IA tem um nível, e uma nova página Planos mostra o que cada plano oferece.]]></description>
+            <content:encoded><![CDATA[<p>Agora você pode falar uma nota em vez de digitá-la: no vídeo pela extensão e no site ou aplicativo Android, onde Speak também preenche cartões de estudo, um relato ou uma sugestão de recurso. Cada uso de IA tem um nível, Spark, Pulse ou Surge, e a nova página Planos mostra o que cada plano oferece.</p>
+<ul>
+<li class=""><strong>Novo: fale uma nota sobre o vídeo.</strong> Na aba Ferramentas do widget, pressione “Speak a note”, grave por até 2 minutos, confira a nota e salve-a. Ela fica marcada no ponto em que o vídeo estava quando você começou. Na primeira vez, uma aba abre para você permitir o microfone. Você pode desativar Speak em Configurações → Recursos de IA.</li>
+<li class=""><strong>Novo: Speak no site e no aplicativo Android.</strong> Pressione Speak em Notas, Cartões de estudo, Contato ou Sugestões de recursos e fale em vez de digitar. Você vê o que foi entendido e o resultado gerado; decide o que guardar. O aplicativo Android pede permissão para o microfone apenas quando você inicia a primeira gravação.</li>
+<li class=""><strong>Novo: níveis de IA Spark, Pulse e Surge.</strong> Cada uso de IA recebe um nível que determina quanto raciocínio entra no processamento. Seu plano determina o nível disponível. A página Planos lista os níveis; o cartão Resumo de vídeo com IA no popup e as Configurações do site mostram seu nível e os usos de hoje.</li>
+<li class=""><strong>Novo: página Planos.</strong> A nova página lista Free, Pro e Team, com pagamento mensal ou anual. Todos os recursos estão em todos os planos; Pro e Team aumentam os usos diários de IA e o nível disponível. Escolher um plano abre a página de contato, e a equipe do Video Controls Plus cuida da configuração.</li>
+<li class=""><strong>Melhorado: a pausa da IA informa até quando.</strong> No Free, quando a IA descansa por um período, o cartão mostra “A IA descansa até …” com o horário. Seus usos não são consumidos e os demais recursos continuam funcionando. No Pro e Team, a IA permanece disponível ao longo do dia.</li>
+<li class=""><strong>Melhorado: gravações excluídas em até 24 horas.</strong> Uma gravação Speak, suas transcrições e a nota proposta são excluídas em até 24 horas, ou imediatamente quando você pressiona <strong>Descartar</strong>. Uma gravação que gera uma proposta consome 1 uso de IA; uma gravação silenciosa ou envio com falha não consome nenhum. A <a href="https://vcpeai.aoneahsan.com/privacy" target="_blank" rel="noopener noreferrer" class="">Política de privacidade</a> traz os detalhes.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 16.0.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/16-0-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/16-0-0/</guid>
+            <pubDate>Sat, 03 Oct 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Sua conta agora fica no site, e a extensão se conecta a ela no Chrome, Edge e Firefox. É preciso conectar uma vez após esta atualização.]]></description>
+            <content:encoded><![CDATA[<p>Sua conta agora fica no nosso site, e a extensão se conecta a ela no Chrome, Edge e Firefox. Todos precisam conectar uma vez após esta atualização. Uma conta criada antes da versão 16.0.0 aparece vazia até terminarmos a migração dos dados antigos na nuvem, que ocorrerá depois deste lançamento. Nada do que você salvou no navegador é afetado.</p>
+<p><strong>Atualização de 4 de outubro de 2026:</strong> a migração dos dados antigos na nuvem foi concluída. Conecte-se com a mesma conta Google para acessar os dados migrados. O que foi salvo apenas no navegador continua nele.</p>
+<ul>
+<li class=""><strong>Novo: conecte a extensão à sua conta.</strong> Não há mais entrada na conta dentro da extensão. Pressione <strong>Conectar à sua conta</strong> para abrir uma aba em vcpeai.aoneahsan.com. Entre com o Google, confira se a página e a extensão mostram o mesmo código curto e pressione <strong>Conectar este navegador</strong>. O código vale 10 minutos. Você faz isso uma vez em cada navegador; <strong>Sair</strong> na extensão desconecta apenas aquele navegador.</li>
+<li class=""><strong>Novo: contas no Firefox.</strong> As mesmas etapas funcionam no Firefox, onde antes não havia uma entrada na conta funcional.</li>
+<li class=""><strong>Novo: uma opção para análise de uso.</strong> Configurações → Privacidade e dados tem a opção <strong>Análise de uso</strong>. Ela vem ativada e funciona com ou sem conta. Desative-a para parar o envio de eventos de uso, o registro dos sites, recursos e velocidades que você usa e a consulta de localização. Relatórios de falha enviados ao Sentry têm uma opção própria ao lado, <strong>Rastreamento de erros de terceiros</strong>.</li>
+<li class=""><strong>Melhorado: Excluir todos os dados exclui a conta.</strong> Na versão 15.3.0, o botão removia arquivos armazenados, perfil, configurações sincronizadas e dados de uso, mas deixava notas, itens para assistir mais tarde e a própria conta. Agora remove a conta, os arquivos nela armazenados e tudo o que foi salvo nela.</li>
+<li class=""><strong>Melhorado: franquia compartilhada de IA contada no servidor.</strong> Uma conta conectada recebe 3 usos por dia com nossa chave. Com sua própria chave OpenAI ou Anthropic, ou um modelo local, não há limite nosso nem necessidade de conta. A extensão também deixa de pedir a permissão <code>identity</code> ao navegador.</li>
+<li class=""><strong>Corrigido: remoção de itens sincronizados de Assistir mais tarde.</strong> Na versão 15.3.0, remover um vídeo da lista não o removia da conta depois de sincronizado. Agora é possível remover ou mudar a posição de itens sincronizados.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 15.3.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-3-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-3-0/</guid>
+            <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Ações do Netflix e LinkedIn são executadas imediatamente, e as Configurações mostram apenas opções e atalhos que funcionam.]]></description>
+            <content:encoded><![CDATA[<p>As ações dos menus do Netflix e LinkedIn são executadas imediatamente, e as Configurações mostram apenas opções e atalhos que fazem algo. O site e as descrições nas lojas também foram corrigidos para apresentar o que a extensão oferece hoje.</p>
+<ul>
+<li class=""><strong>Melhorado: ações imediatas no Netflix e LinkedIn.</strong> Abrir um painel, iniciar um cronômetro, exportar ou baixar pelo widget ou pelo menu de contexto agora acontece na hora. Antes, a maioria dessas ações apenas ativava o recurso e pedia para recarregar a página. As opções de ligar e desligar ainda são aplicadas após recarregar.</li>
+<li class=""><strong>Corrigido: quatro ferramentas do LinkedIn que não funcionavam.</strong> Cópia do perfil, exportação de mensagens, acompanhamento de vagas e alertas de vagas tinham opção e item de menu, mas não executavam nada. Agora cada uma funciona pelo menu. Acompanhamento de respostas e agendamento de mensagens não tinham implementação funcional e foram removidos.</li>
+<li class=""><strong>Melhorado: Configurações com opções funcionais.</strong> A página Novos recursos listava 127 opções, mas apenas cinco tinham efeito. Agora mostra essas cinco (gestos, modo VR / 360, SponsorBlock, acelerador de anúncios e volume pela roda do mouse) com as opções da roda. As opções do Netflix continuam na seção Netflix.</li>
+<li class=""><strong>Melhorado: atalhos que funcionam.</strong> Foram removidos das Configurações 64 atalhos sem efeito, liberando suas teclas. A tecla do minimodo e a opção de exibição Player Overlay também não funcionavam e foram retiradas. O grupo antes chamado “v10 Features” agora se chama Favoritos. <code>Ctrl + Alt + F</code> abre e fecha a aba de filtros; <code>Ctrl + Alt + O</code> adiciona um favorito no ponto atual.</li>
+<li class=""><strong>Novo: botão de informação em mais dois painéis do LinkedIn.</strong> O painel de desempenho de publicações e o cartão de prévia rápida agora têm o mesmo botão informativo dos demais painéis, explicando o que são e como usá-los.</li>
+<li class=""><strong>Melhorado: descrições fiéis à extensão.</strong> O site, o catálogo de licenças e as páginas das lojas mencionavam ferramentas ainda indisponíveis. Agora listam apenas o que você pode usar hoje, com os atalhos reais e os recursos que exigem conexão.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 15.2.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-2-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-2-0/</guid>
+            <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Quando a extensão limpa a tela de residência Netflix, os atalhos assumem os controles que o player oculta.]]></description>
+            <content:encoded><![CDATA[<p>Quando a extensão limpa a tela “este dispositivo não faz parte da residência Netflix”, o Netflix oculta seus próprios controles do player. Nessa situação, os atalhos passam a controlá-lo. Todos os atalhos podem ser alterados, uma combinação pertence a uma única ação e, quando você entra na conta, os atalhos acompanham você.</p>
+<ul>
+<li class=""><strong>Novo: controles de recuperação no Netflix.</strong> Depois que a extensão limpa a tela de residência, o Netflix mantém seus controles ocultos. Só então estes atalhos entram em ação: <code>Space</code> para reproduzir ou pausar; <code>←</code> / <code>→</code> para saltar 10 segundos; <code>Shift + ←</code> / <code>Shift + →</code> para 1 minuto; <code>Ctrl + ←</code> / <code>Ctrl + →</code> para 5 minutos; <code>Ctrl + 0</code> a <code>Ctrl + 9</code> para ir ao início ou a 10%–90%; <code>Ctrl + -</code> para ir a 1 minuto do fim; <code>V</code> para legendas; <code>B</code> para a faixa de áudio; além de volume, mudo e tela cheia. Um aviso no player informa quando eles estão ativos e aponta para a lista completa.</li>
+<li class=""><strong>Novo: altere qualquer atalho, uma combinação por ação.</strong> Todos os atalhos, inclusive os novos do Netflix, podem receber outra combinação na aba Atalhos de teclado das Configurações. Se uma combinação já pertencer a outro atalho, a mensagem informa qual é e traz um link para ele.</li>
+<li class=""><strong>Novo: atalhos acompanham sua conta.</strong> As combinações ficam salvas no navegador e, quando você entra na conta, também na sua conta. Outro dispositivo as recebe na próxima vez que você abre as Configurações nele.</li>
+<li class=""><strong>Corrigido: anúncios que nunca apareciam.</strong> Quatro espaços em que a equipe do Video Controls Plus pode publicar avisos (banner das Configurações, cartão do popup, cartão exibido uma vez e notificação opcional) não mostravam nada. Agora funcionam. Cada um lê no máximo 20 entradas.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 15.1.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-1-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-1-0/</guid>
+            <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Os outros aplicativos da equipe ganham uma aba permanente nas Configurações, e o painel promocional sai do topo de cada página.]]></description>
+            <content:encoded><![CDATA[<p>Os outros aplicativos da equipe ganham um lugar permanente nas Configurações. O painel promocional sai do topo de cada página, para que haja no máximo um aviso acima das configurações.</p>
+<ul>
+<li class=""><strong>Novo: aba “Mais do desenvolvedor”.</strong> Uma aba reúne os outros aplicativos da equipe, cada um com logotipo, breve descrição e link. Antes, a lista aparecia apenas em uma etapa da página de boas-vindas; quem pulava a configuração perdia acesso a ela. A lista vem com a extensão e não precisa ser baixada. Abrir um produto não é rastreado.</li>
+<li class=""><strong>Novo: “Mais aplicativos” no popup.</strong> Um link na parte inferior do popup abre essa aba diretamente.</li>
+<li class=""><strong>Melhorado: Configurações mais tranquilas.</strong> O painel promocional que aparecia acima de todas as páginas foi movido para a nova aba. Assim, as Configurações abrem diretamente no que você veio ajustar. Se um lembrete para concluir a configuração estiver visível, outro aviso não aparece acima dele.</li>
+<li class=""><strong>Melhorado: descrições nas lojas.</strong> As páginas nas lojas Chrome, Edge e Firefox agora dizem quais partes da extensão exibem links para outros aplicativos da equipe. A pergunta “contém anúncios” do Chrome também foi respondida: apenas promoção dos próprios produtos, sem rede de anúncios, SDK de anúncios ou rastreamento associado.</li>
+</ul>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[Versão 15.0.0]]></title>
+            <link>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-0-0/</link>
+            <guid>https://vcpeai-docs.aoneahsan.com/pt-BR/changelog/15-0-0/</guid>
+            <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Chegam os resumos de vídeo e a ajuda para escrever no LinkedIn; os controles passam a funcionar em vídeos incorporados a outros sites.]]></description>
+            <content:encoded><![CDATA[<p>Chegam os recursos de IA (resumos de vídeos e ajuda para escrever no LinkedIn), os controles passam a alcançar vídeos incorporados a outros sites e todos os recursos adicionais do Netflix se tornam opcionais.</p>
+<ul>
+<li class=""><strong>Novo: recursos de IA.</strong> A aba Recursos de IA permite resumir vídeos e receber ajuda para escrever no LinkedIn. Use uma pequena franquia diária depois de entrar na conta, informe sua própria chave OpenAI ou Anthropic, ou execute um modelo local. Se a IA não estiver disponível, cada recurso recorre aos geradores integrados.</li>
+<li class=""><strong>Novo: controles em vídeos incorporados.</strong> O widget, os atalhos e as ações do menu de contexto agora funcionam em vídeos incorporados em outros sites, como players do YouTube ou Vimeo dentro de artigos e cursos. A extensão carrega em um quadro incorporado apenas se houver vídeo nele.</li>
+<li class=""><strong>Melhorado: recursos do Netflix opcionais.</strong> Os recursos extras começam desativados; você ativa os que deseja na aba Recursos do Netflix das Configurações. Configurações anteriores foram redefinidas uma vez para que todos começassem do mesmo ponto.</li>
+<li class=""><strong>Melhorado: tempo assistido e limites no Netflix.</strong> O tempo e os limites de visualização agora contam apenas enquanto um vídeo é reproduzido em uma aba visível. Uma aba em segundo plano não consome seu limite diário.</li>
+<li class=""><strong>Corrigido: pausa por site fica no dispositivo.</strong> A lista dos sites em que você pausou a extensão não é mais sincronizada entre dispositivos.</li>
+</ul>]]></content:encoded>
+        </item>
+    </channel>
+</rss>
