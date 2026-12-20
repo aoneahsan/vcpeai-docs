@@ -114,15 +114,15 @@
 :focus-visible { outline: 3px solid var(--vcp-link); outline-offset: 3px; }
 @media (max-width: 420px) { .navbar__title { font-size: 1.1rem; } }
 @media (max-width: 799px) { .footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); } .footer__col:first-child { grid-column: 1 / -1; } }
-@media (max-width: 996px) { .navbar > .navbar__inner .vcp-nav-install { display: none; } }
-/* The desktop bar fits every item only from 1600 px, with the Get button and the language menu in it; between the phone menu and that, the website links that the
-   footer also carries step out so the bar never overlaps itself (2026-11-20). */
-@media (min-width: 997px) and (max-width: 1599px) { .navbar > .navbar__inner .vcp-nav-wide { display: none; } }
-@media (min-width: 997px) and (max-width: 1279px) { .navbar > .navbar__inner .vcp-nav-xwide { display: none; } }
-@media (min-width: 997px) and (max-width: 1099px) { .navbar > .navbar__inner .vcp-nav-xxwide { display: none; } }
-/* The Blog link (only present once the posts blog has a post) joins the desktop bar from
-   1600 px; below that the footer and the phone menu carry it (2026-11-22). */
-@media (min-width: 997px) and (max-width: 1599px) { .navbar > .navbar__inner .vcp-nav-blog { display: none; } }
+/* Between the phone menu and a wide screen, links the footer also carries step out so the bar never overlaps itself.
+   Measured in all ten languages on 2026-12-20; Spanish, French, Portuguese and Russian labels are longer. */
+@media (max-width: 1099px) { .navbar > .navbar__inner .vcp-nav-install, .navbar > .navbar__inner .vcp-nav-xxwide { display: none; } }
+@media (max-width: 1439px) { .navbar > .navbar__inner .vcp-nav-xwide { display: none; } }
+@media (max-width: 1699px) { .navbar > .navbar__inner :is(.vcp-nav-wide, .vcp-nav-blog) { display: none; } }
+@media (max-width: 1199px) { :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ru)) .navbar > .navbar__inner .vcp-nav-install { display: none; } }
+@media (max-width: 1299px) { :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ru)) .navbar > .navbar__inner .vcp-nav-xxwide { display: none; } }
+@media (max-width: 1679px) { :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ru)) .navbar > .navbar__inner .vcp-nav-xwide { display: none; } }
+@media (max-width: 1919px) { :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ru)) .navbar > .navbar__inner :is(.vcp-nav-wide, .vcp-nav-blog) { display: none; } }
 .vcp-showcase { background: var(--vcp-stage); color: var(--vcp-stage-ink); padding: clamp(3rem, 6vw, 6rem) 1rem; }
 .vcp-showcase-inner { width: min(100%, 84rem); margin: auto; }
 .vcp-showcase-heading, .vcp-showcase-controls { display: flex; align-items: end; justify-content: space-between; gap: 1rem; }
