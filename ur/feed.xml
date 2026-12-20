@@ -59,7 +59,8 @@
 <li class=""><strong>درست: Netflix پر اسی کے کنٹرول چلتے ہیں۔</strong> پہلے Netflix کے صفحے پر X کے لیے بنائے گئے کنٹرولز چلتے تھے۔</li>
 <li class=""><strong>بہتر: ہدایات کا لنک۔</strong> ترتیبات اور ٹول بار پینل اب اس سائٹ سے جڑتے ہیں۔</li>
 <li class=""><strong>درست: زبان فوراً دکھتی ہے۔</strong> ہسپانوی، فرانسیسی اور جرمن اسکرینیں شروع ہی سے اپنی زبان میں کھلتی ہیں۔</li>
-</ul>]]></content:encoded>
+</ul>
+<p>ان تبدیلیوں کی رہنمائی: <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/user-guide/comfort-and-accessibility/">آرام دہ دیکھنے کے لیے ویڈیو کی تصویر بدلیں</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/user-guide/study-tools/">ٹائمر، ویڈیو کے متن اور ابواب کے ساتھ مطالعہ کریں</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/user-guide/capture-and-export/">GIF، کلپ، ٹائم لیپس اور تصویری شیٹ بنائیں</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/user-guide/playback-automation/">خودکار پلے بیک کے کنٹرولز</a>۔</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[ورژن 16.1.0]]></title>
@@ -92,7 +93,8 @@
 <li class=""><strong>بہتر: تمام ڈیٹا حذف کرنے سے اکاؤنٹ بھی حذف ہوتا ہے۔</strong> 15.3.0 میں یہ بٹن فائلیں، پروفائل، ہم آہنگ ترتیبات اور استعمال کا ڈیٹا ہٹاتا تھا، مگر نوٹس، بعد میں دیکھنے کی فہرست اور اکاؤنٹ باقی رہتے تھے۔ اب اکاؤنٹ اور اس کے تحت محفوظ تمام فائلیں اور ڈیٹا بھی حذف ہوتے ہیں۔</li>
 <li class=""><strong>بہتر: مشترکہ AI حد کا حساب سرور پر۔</strong> جوڑے ہوئے اکاؤنٹ کو ہماری کلید پر روزانہ 3 استعمال ملتے ہیں۔ اپنی OpenAI یا Anthropic کلید، یا مقامی ماڈل کے ساتھ ہماری طرف سے حد نہیں اور اکاؤنٹ بھی ضروری نہیں۔ ایکسٹینشن اب براؤزر کی <code>identity</code> اجازت بھی نہیں مانگتی۔</li>
 <li class=""><strong>درست: ہم آہنگ بعد میں دیکھنے والی فہرست سے حذف کرنا۔</strong> 15.3.0 میں ہم آہنگی کے بعد فہرست سے ویڈیو ہٹانے پر وہ اکاؤنٹ سے نہیں ہٹتی تھی۔ اب ہم آہنگ اندراجات کو حذف کرنا اور اوپر نیچے کرنا درست چلتا ہے۔</li>
-</ul>]]></content:encoded>
+</ul>
+<p>ان تبدیلیوں کی رہنمائی: <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/account-and-sync/">اکاؤنٹ، سنک، برآمد اور حذف</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/privacy-and-permissions/">رازداری اور اجازتیں</a>۔</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[ورژن 15.3.0]]></title>
@@ -108,7 +110,8 @@
 <li class=""><strong>بہتر: ہر کی بورڈ شارٹ کٹ کام کرتا ہے۔</strong> بے اثر 64 شارٹ کٹس ترتیبات سے ہٹا دیے گئے، جس سے ان کی کنجیاں آزاد ہو گئیں۔ منی وضع کی کنجی اور Player Overlay کی ظاہری ترتیب بھی بے اثر تھیں، اس لیے ہٹا دی گئیں۔ ”v10 Features“ نام والا گروپ اب Bookmarks ہے۔ <code>Ctrl + Alt + F</code> اب فلٹرز ٹیب کھولتا اور بند کرتا ہے، جبکہ <code>Ctrl + Alt + O</code> موجودہ وقت پر نشان لگاتا ہے۔</li>
 <li class=""><strong>نیا: LinkedIn کے مزید دو پینلز پر معلومات کا بٹن۔</strong> پوسٹ کی کارکردگی کا پینل اور فوری پیش منظر کارڈ اب دوسرے پینلز کی طرح معلومات کا بٹن رکھتے ہیں، جو پینل کا مقصد اور استعمال بتاتا ہے۔</li>
 <li class=""><strong>بہتر: ایکسٹینشن سے ملتی تفصیل۔</strong> ویب سائٹ، لائسنس کی فہرست اور اسٹور فہرستوں میں غیر موجود ٹولز درج تھے۔ اب صرف دستیاب خصوصیات، درست کنجیاں اور سائن اِن کی ضرورت والی سہولتیں درج ہیں۔</li>
-</ul>]]></content:encoded>
+</ul>
+<p>ان تبدیلیوں کی رہنمائی: <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/platforms/linkedin/">LinkedIn پر Video Controls Plus</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/keyboard-shortcuts/defaults/">پہلے سے مقرر کی بورڈ شارٹ کٹس</a>۔</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[ورژن 15.2.0]]></title>
@@ -122,7 +125,8 @@
 <li class=""><strong>نیا: ہر شارٹ کٹ بدلیں؛ ایک کنجی، ایک عمل۔</strong> Netflix کے نئے شارٹ کٹس سمیت ہر شارٹ کٹ کی کنجی ترتیبات کے کی بورڈ شارٹ کٹس ٹیب میں بدلیں۔ اگر منتخب کنجی کسی اور شارٹ کٹ کی ہے تو اس کا نام اور اس تک جانے کا لنک دکھتا ہے۔</li>
 <li class=""><strong>نیا: سائن اِن پر شارٹ کٹس ساتھ رہتے ہیں۔</strong> کنجیاں اس براؤزر میں محفوظ ہوتی ہیں؛ سائن اِن ہونے پر اکاؤنٹ میں بھی، تاکہ دوسرے آلے پر ترتیبات کھولنے پر وہ مل جائیں۔</li>
 <li class=""><strong>درست: نظر نہ آنے والے اعلانات۔</strong> ٹیم کے اعلانات کی چار جگہوں — ترتیبات کا بینر، ٹول بار پینل کا کارڈ، ایک بار دکھنے والا کارڈ اور اختیاری اطلاع — پر کچھ نظر نہیں آ رہا تھا۔ اب یہ کام کرتے ہیں۔ ہر جگہ زیادہ سے زیادہ 20 اندراجات پڑھتی ہے۔</li>
-</ul>]]></content:encoded>
+</ul>
+<p>ان تبدیلیوں کی رہنمائی: <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/platforms/netflix/">Netflix پر Video Controls Plus</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ur/docs/keyboard-shortcuts/rebinding/">کی بورڈ شارٹ کٹ بدلیں</a>۔</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[ورژن 15.1.0]]></title>

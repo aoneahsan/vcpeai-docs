@@ -57,7 +57,8 @@
 <li class=""><strong>إصلاح: Netflix يشغّل أدواته المناسبة.</strong> كانت صفحات Netflix تشغّل قبل ذلك أدوات موقع X.</li>
 <li class=""><strong>تحسين: رابط الوثائق.</strong> صارت الإعدادات ونافذة الإضافة ترتبطان بموقع الوثائق.</li>
 <li class=""><strong>إصلاح: عرض اللغة فورًا.</strong> تظهر الشاشات الإسبانية والفرنسية والألمانية بلغاتها منذ البداية.</li>
-</ul>]]></content>
+</ul>
+<p>أدلة هذه التغييرات: <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/user-guide/comfort-and-accessibility/">مشاهدة أريح للعين مع أدوات الراحة</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/user-guide/study-tools/">الدراسة بمؤقت ونص الفيديو وفصوله</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/user-guide/capture-and-export/">إنشاء صور GIF ومقاطع ولقطات متتابعة ولوحات صور</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/user-guide/playback-automation/">أتمتة تشغيل الفيديو</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[الإصدار 16.1.0]]></title>
@@ -90,7 +91,8 @@
 <li class=""><strong>تحسين: «حذف جميع البيانات» يحذف الحساب.</strong> في 15.3.0 كان الزر يحذف الملفات والملف الشخصي والإعدادات المتزامنة وبيانات الاستخدام، لكنه يترك الملاحظات والمشاهدة لاحقًا والحساب نفسه. الآن يحذف الحساب وكل ملف وبيان محفوظ تحته.</li>
 <li class=""><strong>تحسين: يُحتسب حد استخدام الذكاء الاصطناعي المشترك على خادمنا.</strong> يحصل الحساب المتصل على ثلاثة طلبات يوميًا باستخدام مفتاحنا. إذا استخدمت مفتاح OpenAI أو Anthropic الخاص بك أو نموذجًا محليًا، فلا نفرض حدًا ولا تحتاج إلى حساب. ولم تعد الإضافة تطلب إذن <code>identity</code> من المتصفح.</li>
 <li class=""><strong>إصلاح: إزالة عنصر متزامن من المشاهدة لاحقًا.</strong> في 15.3.0 لم تكن إزالة فيديو بعد مزامنته تزيله من الحساب. تعمل الآن الإزالة وتحريك العنصر إلى أعلى القائمة أو أسفلها.</li>
-</ul>]]></content>
+</ul>
+<p>أدلة هذه التغييرات: <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/account-and-sync/">الحساب والمزامنة والتصدير والحذف</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/privacy-and-permissions/">الخصوصية والأذونات</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[الإصدار 15.3.0]]></title>
@@ -106,7 +108,8 @@
 <li class=""><strong>تحسين: لكل اختصار أثر.</strong> أُزيل 64 اختصارًا بلا أثر من الإعدادات، فتحررت مفاتيحها. أُزيل أيضًا مفتاح الوضع المصغّر وخيار عرض «طبقة المشغّل» لأنهما لم يعملا. وأُعيدت تسمية مجموعة «ميزات v10» إلى «الإشارات المرجعية». يفتح <code>Ctrl + Alt + F</code> تبويب الفلاتر ويغلقه، ويضيف <code>Ctrl + Alt + O</code> إشارة عند اللحظة الحالية.</li>
 <li class=""><strong>جديد: زر معلومات على لوحتين إضافيتين في LinkedIn.</strong> تعرض لوحة أداء المنشور وبطاقة المعاينة السريعة زرًا يشرح وظيفة كل منهما وطريقة استخدامها، مثل بقية اللوحات.</li>
 <li class=""><strong>تحسين: أوصاف تطابق الإضافة.</strong> كان الموقع وكتالوج الترخيص وصفحات المتاجر تذكر أدوات غير موجودة بعد. صارت تذكر ما يمكنك استخدامه اليوم، بمفاتيحه الحقيقية والميزات التي تحتاج إلى تسجيل دخول.</li>
-</ul>]]></content>
+</ul>
+<p>أدلة هذه التغييرات: <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/platforms/linkedin/">Video Controls Plus على LinkedIn</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/keyboard-shortcuts/defaults/">اختصارات لوحة المفاتيح الافتراضية</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[الإصدار 15.2.0]]></title>
@@ -120,7 +123,8 @@
 <li class=""><strong>جديد: تغيير أي اختصار، مفتاح واحد لكل إجراء.</strong> يمكنك تعيين مفتاح آخر لكل اختصار، بما فيه اختصارات Netflix الجديدة، من تبويب اختصارات لوحة المفاتيح في الإعدادات. إذا كان المفتاح مستخدمًا، تظهر رسالة تسمي اختصاره ورابطًا إليه.</li>
 <li class=""><strong>جديد: تنتقل الاختصارات مع حسابك.</strong> تُحفظ مفاتيحك في هذا المتصفح، وفي حسابك حين تسجّل الدخول؛ ويحصل عليها جهاز آخر عند فتح الإعدادات عليه في المرة التالية.</li>
 <li class=""><strong>إصلاح: إعلانات لم تكن تظهر.</strong> أربعة مواضع ينشر فيها فريق Video Controls Plus الإعلانات، وهي شريط الإعدادات وبطاقة نافذة الإضافة والبطاقة التي تظهر مرة واحدة والإشعار الاختياري، كانت فارغة. تعمل الآن، ولا يقرأ أي موضع أكثر من 20 إدخالًا.</li>
-</ul>]]></content>
+</ul>
+<p>أدلة هذه التغييرات: <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/platforms/netflix/">Video Controls Plus على Netflix</a>، <a class="" href="https://vcpeai-docs.aoneahsan.com/ar/docs/keyboard-shortcuts/rebinding/">تغيير اختصار لوحة المفاتيح</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[الإصدار 15.1.0]]></title>

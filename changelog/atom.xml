@@ -57,7 +57,8 @@
 <li class=""><strong>Fixed: Netflix runs its own controls.</strong> Before, Netflix pages ran the ones for X.</li>
 <li class=""><strong>Improved: a Docs link.</strong> Settings and the popup link the docs site.</li>
 <li class=""><strong>Fixed: your language at once.</strong> Spanish, French and German screens show their language from the start.</li>
-</ul>]]></content>
+</ul>
+<p>The guides for these changes: <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/user-guide/comfort-and-accessibility/">Make videos easier on your eyes with Comfort</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/user-guide/study-tools/">Study with a timer, a transcript and chapters</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/user-guide/capture-and-export/">Make GIFs, clips, time-lapses and contact sheets</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/user-guide/playback-automation/">Let playback run on its own with Automation</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Version 16.1.0]]></title>
@@ -90,7 +91,8 @@
 <li class=""><strong>Improved: Delete All Data deletes the account.</strong> In 15.3.0 the button removed your stored files, your profile, your synced settings and your usage data, and it left your notes, your watch-later items and the account itself. It now deletes the account, the files stored under it and everything saved under it.</li>
 <li class=""><strong>Improved: the shared AI allowance is counted on our server.</strong> A connected account gets 3 runs a day on our key. With your own OpenAI or Anthropic key, or a local model, there is no limit from us and you do not need an account. The extension also no longer asks your browser for the <code>identity</code> permission.</li>
 <li class=""><strong>Fixed: removing a synced watch-later item.</strong> In 15.3.0, removing a video from watch later did not remove it from your account once it had synced. Removing a video, or moving it up or down the list, now works on synced items.</li>
-</ul>]]></content>
+</ul>
+<p>The guides for these changes: <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/account-and-sync/">Account, sync, export and delete</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/privacy-and-permissions/">Privacy and permissions</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Version 15.3.0]]></title>
@@ -106,7 +108,8 @@
 <li class=""><strong>Improved: keyboard shortcuts that all do something.</strong> 64 shortcut entries that had no effect were removed from Settings. That frees their keys. The mini-mode key and the Player Overlay display option also did nothing and are gone, and the shortcut group that was titled "v10 Features" is now called Bookmarks. <code>Ctrl + Alt + F</code> now opens and closes the filters tab, and <code>Ctrl + Alt + O</code> adds a bookmark at the current moment.</li>
 <li class=""><strong>New: info button on two more LinkedIn panels.</strong> The post performance overlay and the quick preview card now carry the same info button as the other panels, and it explains what the panel is and how to use it.</li>
 <li class=""><strong>Improved: descriptions that match the extension.</strong> The website, its license catalog and the store listings named tools that are not in the extension yet. They now list only what you can use today, with the real shortcut keys and the features that need a sign-in.</li>
-</ul>]]></content>
+</ul>
+<p>The guides for these changes: <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/platforms/linkedin/">Video Controls Plus on LinkedIn</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/keyboard-shortcuts/defaults/">Default keyboard shortcuts</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Version 15.2.0]]></title>
@@ -120,7 +123,8 @@
 <li class=""><strong>New: change any shortcut, one key per action.</strong> Every shortcut, including the new Netflix ones, can be given another key in Settings, on the Keyboard Shortcuts tab. If the key you pick already belongs to another shortcut, you are told which one, with a link that takes you to it.</li>
 <li class=""><strong>New: shortcuts follow you when signed in.</strong> Your key bindings are saved in this browser and, while you are signed in, to your account, so another device picks them up the next time you open Settings on it.</li>
 <li class=""><strong>Fixed: announcements that never appeared.</strong> Four places where the Video Controls Plus team can post announcements (the Settings banner, the popup card, the one-time card and the opt-in notification) were showing nothing. They work now. Each one reads at most 20 entries.</li>
-</ul>]]></content>
+</ul>
+<p>The guides for these changes: <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/platforms/netflix/">Video Controls Plus on Netflix</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/keyboard-shortcuts/rebinding/">Change a keyboard shortcut</a>.</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Version 15.1.0]]></title>

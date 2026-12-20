@@ -57,7 +57,8 @@
 <li class=""><strong>ठीक किया: Netflix पर उसके अपने नियंत्रण चलते हैं।</strong> पहले Netflix पेज पर X के लिए बने नियंत्रण चल जाते थे।</li>
 <li class=""><strong>बेहतर: डॉक्स का लिंक।</strong> सेटिंग्स और पॉपअप से डॉक्स साइट खुलती है।</li>
 <li class=""><strong>ठीक किया: भाषा शुरू से दिखती है।</strong> स्पेनिश, फ़्रेंच और जर्मन स्क्रीन शुरुआत से सही भाषा में खुलती हैं।</li>
-</ul>]]></content>
+</ul>
+<p>इन बदलावों की गाइड: <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/user-guide/comfort-and-accessibility/">Comfort से वीडियो आँखों के लिए सहज बनाएँ</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/user-guide/study-tools/">टाइमर, ट्रांसक्रिप्ट और अध्यायों से पढ़ाई करें</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/user-guide/capture-and-export/">GIF, क्लिप, टाइम-लैप्स और कॉन्टैक्ट शीट बनाएँ</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/user-guide/playback-automation/">Automation से प्लेबैक अपने आप चलाएँ</a>।</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[संस्करण 16.1.0]]></title>
@@ -90,7 +91,8 @@
 <li class=""><strong>बेहतर: Delete All Data अब अकाउंट भी मिटाता है।</strong> 15.3.0 में यह बटन आपकी फ़ाइलें, प्रोफ़ाइल, सिंक की गई सेटिंग्स और उपयोग डेटा मिटाता था, पर नोट्स, बाद में देखने के लिए रखे वीडियो और अकाउंट छोड़ देता था। अब अकाउंट, उसकी फ़ाइलें और उसके अंतर्गत सहेजी हर चीज़ मिटती है।</li>
 <li class=""><strong>बेहतर: साझा AI सीमा सर्वर पर गिनी जाती है।</strong> जुड़े अकाउंट को हमारी कुंजी पर दिन में 3 रन मिलते हैं। अपनी OpenAI या Anthropic कुंजी या स्थानीय मॉडल इस्तेमाल करने पर हमारी ओर से कोई सीमा नहीं है और अकाउंट भी नहीं चाहिए। एक्सटेंशन अब ब्राउज़र से <code>identity</code> अनुमति नहीं माँगता।</li>
 <li class=""><strong>ठीक किया: सिंक की हुई बाद में देखने की प्रविष्टि हटाना।</strong> 15.3.0 में वीडियो सिंक होने के बाद उसे सूची से हटाने पर अकाउंट से नहीं हटता था। अब सिंक की हुई प्रविष्टियाँ हटाई और सूची में ऊपर-नीचे की जा सकती हैं।</li>
-</ul>]]></content>
+</ul>
+<p>इन बदलावों की गाइड: <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/account-and-sync/">अकाउंट, सिंक, एक्सपोर्ट और मिटाना</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/privacy-and-permissions/">गोपनीयता और अनुमतियाँ</a>।</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[संस्करण 15.3.0]]></title>
@@ -106,7 +108,8 @@
 <li class=""><strong>बेहतर: असर करने वाले कीबोर्ड शॉर्टकट।</strong> सेटिंग्स से 64 बेअसर शॉर्टकट हटाए गए; उनकी कुंजियाँ फिर उपलब्ध हैं। मिनी-मोड कुंजी और Player Overlay विकल्प भी कुछ नहीं करते थे, इसलिए हटे। “v10 Features” समूह का नाम Bookmarks हुआ। <code>Ctrl + Alt + F</code> फ़िल्टर टैब खोलता-बंद करता है और <code>Ctrl + Alt + O</code> मौजूदा समय पर बुकमार्क जोड़ता है।</li>
 <li class=""><strong>नया: LinkedIn के दो और पैनल पर जानकारी बटन।</strong> पोस्ट प्रदर्शन पैनल और क्विक प्रीव्यू कार्ड पर अब बाकी पैनलों जैसा जानकारी बटन है। वह बताता है कि पैनल क्या है और कैसे इस्तेमाल होता है।</li>
 <li class=""><strong>बेहतर: एक्सटेंशन से मेल खाते विवरण।</strong> वेबसाइट, लाइसेंस कैटलॉग और स्टोर सूची में ऐसे टूल लिखे थे जो तब एक्सटेंशन में नहीं थे। अब केवल उपलब्ध सुविधाएँ, उनकी असली शॉर्टकट कुंजियाँ और अकाउंट माँगने वाले नियंत्रण लिखे हैं।</li>
-</ul>]]></content>
+</ul>
+<p>इन बदलावों की गाइड: <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/platforms/linkedin/">LinkedIn पर Video Controls Plus</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/keyboard-shortcuts/defaults/">डिफ़ॉल्ट कीबोर्ड शॉर्टकट</a>।</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[संस्करण 15.2.0]]></title>
@@ -120,7 +123,8 @@
 <li class=""><strong>नया: हर शॉर्टकट बदलें, एक कुंजी एक काम।</strong> नए Netflix शॉर्टकट समेत हर शॉर्टकट को सेटिंग्स के Keyboard Shortcuts टैब में दूसरी कुंजी दे सकते हैं। चुनी हुई कुंजी पहले से किसी और शॉर्टकट की हो तो उसका नाम और उस तक जाने वाला लिंक दिखता है।</li>
 <li class=""><strong>नया: अकाउंट से जुड़े होने पर शॉर्टकट साथ चलते हैं।</strong> कुंजी संयोजन इस ब्राउज़र में सहेजे जाते हैं और अकाउंट से जुड़े होने पर आपके अकाउंट में भी। दूसरे डिवाइस पर सेटिंग्स खोलने पर वे वहाँ पहुँचते हैं।</li>
 <li class=""><strong>ठीक किया: न दिखने वाली घोषणाएँ।</strong> Video Controls Plus टीम की घोषणाएँ दिखाने की चार जगहें—सेटिंग्स बैनर, पॉपअप कार्ड, एक बार दिखने वाला कार्ड और वैकल्पिक सूचना—खाली थीं। अब वे काम करती हैं। हर जगह अधिकतम 20 प्रविष्टियाँ पढ़ी जाती हैं।</li>
-</ul>]]></content>
+</ul>
+<p>इन बदलावों की गाइड: <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/platforms/netflix/">Netflix पर Video Controls Plus</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/hi/docs/keyboard-shortcuts/rebinding/">कीबोर्ड शॉर्टकट बदलें</a>।</p>]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[संस्करण 15.1.0]]></title>

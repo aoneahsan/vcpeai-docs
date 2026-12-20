@@ -58,7 +58,8 @@
 <li class="">**修复：Netflix 使用自己的控制。**此前 Netflix 页面运行了用于 X 的控制。</li>
 <li class=""><strong>改进：文档入口。</strong>“设置”和弹出面板现在都可打开文档网站。</li>
 <li class="">**修复：语言立即生效。**西班牙语、法语和德语界面从打开时就以对应语言显示。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>相关指南：<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/user-guide/comfort-and-accessibility/">用舒适设置减轻观看负担</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/user-guide/study-tools/">用计时器、文字稿和章节学习</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/user-guide/capture-and-export/">制作 GIF、片段、延时视频和缩略图合集</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/user-guide/playback-automation/">用自动化管理播放</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[版本 16.1.0]]></title>
@@ -91,7 +92,8 @@
 <li class="">**改进：“删除所有数据”也会删除账户。**在 15.3.0 中，这个按钮会删除已存文件、个人资料、同步设置和使用数据，但会留下笔记、稍后观看项目和账户本身。现在它会删除账户、账户下的文件，以及该账户保存的全部数据。</li>
 <li class="">**改进：共享 AI 额度由服务器计数。**已连接账户每天可用我们的密钥运行 3 次。使用自己的 OpenAI 或 Anthropic 密钥，或使用本地模型，则不受我们的次数限制，也无需账户。扩展也不再向浏览器申请 <code>identity</code> 权限。</li>
 <li class="">**修复：删除已同步的稍后观看项目。**在 15.3.0 中，稍后观看视频同步到账户后，删除操作不会移除账户里的记录。现在删除、上移和下移都适用于已同步项目。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>相关指南：<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/account-and-sync/">账户、同步、导出与删除</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/privacy-and-permissions/">隐私与权限</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[版本 15.3.0]]></title>
@@ -107,7 +109,8 @@
 <li class="">**改进：每个快捷键都有作用。**设置中已移除 64 项无效的快捷键，因此这些按键可以重新分配。无效的迷你模式快捷键和“播放器叠层”显示选项也已移除；“v10 功能”快捷键组更名为“书签”。<code>Ctrl + Alt + F</code> 现在会打开或关闭滤镜标签页，<code>Ctrl + Alt + O</code> 会在当前位置添加书签。</li>
 <li class="">**新增：另两个 LinkedIn 面板的信息按钮。**帖子表现叠层和快速预览卡片现在也有信息按钮，说明各面板的用途和用法。</li>
 <li class="">**改进：说明与扩展一致。**网站、授权目录和商店页面曾列出扩展尚未提供的工具；现已只列出当前可用功能，并注明真实快捷键和需要登录的功能。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>相关指南：<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/platforms/linkedin/">Video Controls Plus 在 LinkedIn 上的功能</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/keyboard-shortcuts/defaults/">默认键盘快捷键</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[版本 15.2.0]]></title>
@@ -121,7 +124,8 @@
 <li class="">**新增：修改任意快捷键，一个按键对应一项操作。**在“设置”的“键盘快捷键”标签页中，所有快捷键（包括新的 Netflix 快捷键）都可以改键。如果所选按键已被占用，页面会指出冲突的快捷键，并提供直达链接。</li>
 <li class="">**新增：登录后同步快捷键。**按键设置保存在当前浏览器中；登录期间也会保存到你的账户。另一台设备下次打开“设置”时就能获取这些设置。</li>
 <li class="">**修复：未显示的公告。**团队可发布公告的四个位置——设置横幅、弹出面板卡片、一次性卡片和自愿开启的通知——此前没有显示内容，现在都已恢复。每处最多读取 20 条。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>相关指南：<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/platforms/netflix/">Video Controls Plus 在 Netflix 上的功能</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/keyboard-shortcuts/rebinding/">修改键盘快捷键</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[版本 15.1.0]]></title>

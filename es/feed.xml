@@ -59,7 +59,8 @@
 <li class=""><strong>Corrección: Netflix ejecuta sus propios controles.</strong> Antes, sus páginas ejecutaban los controles destinados a X.</li>
 <li class=""><strong>Mejora: enlace a la documentación.</strong> Configuración y el popup enlazan a este sitio.</li>
 <li class=""><strong>Corrección: tu idioma desde el inicio.</strong> Las pantallas en español, francés y alemán muestran su idioma desde el primer momento.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Las guías de estos cambios: <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/user-guide/comfort-and-accessibility/">Hacer los vídeos más cómodos para la vista</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/user-guide/study-tools/">Estudiar con temporizador, transcripción y capítulos</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/user-guide/capture-and-export/">Crear GIF, clips, vídeos acelerados y hojas de contactos</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/user-guide/playback-automation/">Automatizar la reproducción</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Versión 16.1.0]]></title>
@@ -92,7 +93,8 @@
 <li class=""><strong>Mejora: Eliminar todos los datos también elimina la cuenta.</strong> En 15.3.0 el botón borraba archivos, perfil, ajustes sincronizados y datos de uso, pero dejaba notas, Ver más tarde y la cuenta. Ahora elimina la cuenta, sus archivos y todo lo guardado en ella.</li>
 <li class=""><strong>Mejora: el cupo compartido de IA se cuenta en nuestro servidor.</strong> Una cuenta conectada dispone de 3 ejecuciones diarias con nuestra clave. Si usas tu propia clave de OpenAI o Anthropic, o un modelo local, no aplicamos un límite ni exigimos cuenta. La extensión deja de solicitar el permiso <code>identity</code> del navegador.</li>
 <li class=""><strong>Corrección: eliminar elementos sincronizados de Ver más tarde.</strong> En 15.3.0, quitar un vídeo de la lista no lo eliminaba de la cuenta tras sincronizarse. Ahora puedes eliminarlo o cambiar su posición correctamente.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Las guías de estos cambios: <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/account-and-sync/">Cuenta, sincronización, exportación y eliminación</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/privacy-and-permissions/">Privacidad y permisos</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Versión 15.3.0]]></title>
@@ -108,7 +110,8 @@
 <li class=""><strong>Mejora: todos los atajos hacen algo.</strong> Se retiraron 64 entradas sin efecto, liberando sus teclas. También desaparecieron la tecla de minimodo y la opción Player Overlay, que no funcionaban. El grupo «v10 Features» pasó a llamarse Marcadores. <code>Ctrl + Alt + F</code> abre y cierra Filtros; <code>Ctrl + Alt + O</code> guarda un marcador en el momento actual.</li>
 <li class=""><strong>Novedad: botón de información en otros dos paneles de LinkedIn.</strong> El panel de rendimiento de publicaciones y la vista rápida tienen ahora un botón que explica para qué sirven.</li>
 <li class=""><strong>Mejora: descripciones fieles a la extensión.</strong> El sitio, su catálogo de licencias y las fichas de tienda mencionaban herramientas aún inexistentes. Ahora enumeran solo las funciones que puedes usar, con sus atajos reales y los requisitos de cuenta.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Las guías de estos cambios: <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/platforms/linkedin/">Video Controls Plus en LinkedIn</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/keyboard-shortcuts/defaults/">Atajos de teclado predeterminados</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Versión 15.2.0]]></title>
@@ -122,7 +125,8 @@
 <li class=""><strong>Novedad: cambia cualquier atajo sin duplicar teclas.</strong> Incluidos los nuevos de Netflix, todos se pueden reasignar en Configuración → Atajos de teclado. Si la combinación ya pertenece a otra acción, se te indica cuál y se ofrece un enlace para abrirla.</li>
 <li class=""><strong>Novedad: atajos sincronizados al iniciar sesión.</strong> Se guardan en este navegador y en tu cuenta cuando has iniciado sesión. Otro dispositivo los recibe la próxima vez que abras Configuración allí.</li>
 <li class=""><strong>Corrección: anuncios que no aparecían.</strong> Cuatro lugares donde el equipo puede publicar avisos (banner de Configuración, tarjeta del popup, tarjeta única y notificación opcional) no mostraban nada. Ahora funcionan y cada uno lee como máximo 20 entradas.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Las guías de estos cambios: <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/platforms/netflix/">Video Controls Plus en Netflix</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/es/docs/keyboard-shortcuts/rebinding/">Cambiar un atajo de teclado</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Versión 15.1.0]]></title>

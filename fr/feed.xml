@@ -59,7 +59,8 @@
 <li class=""><strong>Correction : Netflix utilise ses propres commandes.</strong> Auparavant, les pages Netflix utilisaient celles de X.</li>
 <li class=""><strong>Amélioration : lien vers la documentation.</strong> Les paramètres et le panneau renvoient au site de documentation.</li>
 <li class=""><strong>Correction : langue affichée immédiatement.</strong> Les écrans en espagnol, français et allemand s’affichent dans leur langue dès l’ouverture.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Les guides de ces changements : <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/user-guide/comfort-and-accessibility/">Rendre les vidéos plus confortables à regarder</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/user-guide/study-tools/">Étudier avec un minuteur, une transcription et des chapitres</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/user-guide/capture-and-export/">Créer des GIF, des extraits, des accélérés et des planches-contact</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/user-guide/playback-automation/">Automatiser la lecture des vidéos</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Version 16.1.0]]></title>
@@ -92,7 +93,8 @@
 <li class=""><strong>Amélioration : Delete All Data supprime le compte.</strong> En 15.3.0, ce bouton supprimait les fichiers stockés, le profil, les réglages synchronisés et les données d’utilisation, mais conservait les notes, la liste « À regarder plus tard » et le compte. Il supprime désormais le compte lui-même, ses fichiers et toutes les données associées.</li>
 <li class=""><strong>Amélioration : allocation d’IA comptée sur notre serveur.</strong> Un compte associé dispose de 3 utilisations quotidiennes avec notre clé. Avec votre propre clé OpenAI ou Anthropic, ou un modèle local, aucune limite ne vient de nous et aucun compte n’est nécessaire. L’extension ne demande plus l’autorisation <code>identity</code> au navigateur.</li>
 <li class=""><strong>Correction : suppression d’un élément synchronisé de la liste « À regarder plus tard ».</strong> En 15.3.0, retirer une vidéo de la liste ne la retirait pas du compte après synchronisation. La suppression et le déplacement dans la liste fonctionnent désormais aussi pour les éléments synchronisés.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Les guides de ces changements : <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/account-and-sync/">Compte, synchronisation, exportation et suppression</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/privacy-and-permissions/">Confidentialité et autorisations</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Version 15.3.0]]></title>
@@ -108,7 +110,8 @@
 <li class=""><strong>Amélioration : des raccourcis qui agissent tous.</strong> Les 64 entrées sans effet ont été retirées, libérant leurs touches. Le raccourci mini-mode et l’option d’affichage Player Overlay, également inopérants, ont disparu. Le groupe « v10 Features » s’appelle désormais Favoris. <code>Ctrl + Alt + F</code> ouvre et ferme l’onglet des filtres ; <code>Ctrl + Alt + O</code> ajoute un favori à l’instant actuel.</li>
 <li class=""><strong>Nouveau : bouton d’information sur deux panneaux LinkedIn supplémentaires.</strong> Le panneau de performance des publications et la carte d’aperçu rapide disposent du même bouton d’information que les autres panneaux, qui explique leur rôle et leur utilisation.</li>
 <li class=""><strong>Amélioration : descriptions conformes à l’extension.</strong> Le site, son catalogue de licences et les fiches en boutique citaient des outils encore absents. Ils ne décrivent désormais que les fonctions utilisables, avec leurs vrais raccourcis et les conditions de connexion.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Les guides de ces changements : <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/platforms/linkedin/">Video Controls Plus sur LinkedIn</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/keyboard-shortcuts/defaults/">Raccourcis clavier par défaut</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Version 15.2.0]]></title>
@@ -122,7 +125,8 @@
 <li class=""><strong>Nouveau : chaque raccourci est modifiable, une combinaison par action.</strong> Même les nouvelles touches Netflix peuvent être changées dans l’onglet Keyboard Shortcuts des paramètres. Si une combinaison appartient déjà à un autre raccourci, un message le nomme et propose un lien pour le retrouver.</li>
 <li class=""><strong>Nouveau : vos raccourcis vous suivent.</strong> Ils sont enregistrés dans ce navigateur et, lorsque vous êtes connecté, dans votre compte. Un autre appareil les récupère à la prochaine ouverture de ses paramètres.</li>
 <li class=""><strong>Correction : annonces invisibles.</strong> Quatre emplacements où l’équipe Video Controls Plus peut publier une annonce — bannière des paramètres, carte du panneau, carte ponctuelle et notification facultative — n’affichaient rien. Ils fonctionnent maintenant et lisent au plus 20 entrées chacun.</li>
-</ul>]]></content:encoded>
+</ul>
+<p>Les guides de ces changements : <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/platforms/netflix/">Video Controls Plus sur Netflix</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/keyboard-shortcuts/rebinding/">Modifier un raccourci clavier</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Version 15.1.0]]></title>

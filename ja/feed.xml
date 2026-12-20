@@ -59,7 +59,8 @@
 <li class=""><strong>修正：Netflix に適切な操作を適用。</strong> 以前の Netflix ページでは、X 用の操作が動作していました。</li>
 <li class=""><strong>改善：ドキュメントへのリンク。</strong> 「設定」とポップアップから、このドキュメントサイトを開けます。</li>
 <li class=""><strong>修正：言語を最初から反映。</strong> スペイン語、フランス語、ドイツ語の画面が、開始時から選択した言語で表示されます。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>関連ガイド：<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/user-guide/comfort-and-accessibility/">Comfort で動画を見やすくする</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/user-guide/study-tools/">タイマー、文字起こし、章分けで学ぶ</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/user-guide/capture-and-export/">GIF、クリップ、タイムラプス、一覧画像を作る</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/user-guide/playback-automation/">再生の自動化を設定する</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[バージョン 16.1.0]]></title>
@@ -92,7 +93,8 @@
 <li class=""><strong>改善：すべてのデータを削除するとアカウントも削除。</strong> 15.3.0 では、保存ファイル、プロフィール、同期設定、利用データを削除しても、メモ、あとで見る項目、アカウント自体は残っていました。現在はアカウント、その下に保存されたファイルとすべてのデータを削除します。</li>
 <li class=""><strong>改善：共有 AI 利用枠をサーバーで計算。</strong> 接続済みアカウントでは、私たちのキーで一日 3 回実行できます。自分の OpenAI または Anthropic のキーやローカルモデルには、私たちによる回数制限はなく、アカウントも不要です。ブラウザーの <code>identity</code> 権限も要求しなくなりました。</li>
 <li class=""><strong>修正：同期済みの「あとで見る」項目を削除可能に。</strong> 15.3.0 では、同期後の動画を「あとで見る」から消しても、アカウント側には残っていました。削除と並べ替えが、同期済み項目でも動作します。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>関連ガイド：<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/account-and-sync/">アカウント、同期、書き出し、削除</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/privacy-and-permissions/">プライバシーと権限</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[バージョン 15.3.0]]></title>
@@ -108,7 +110,8 @@
 <li class=""><strong>改善：使えるショートカットだけを表示。</strong> 効果のなかった 64 件を「設定」から削除し、割り当てられていたキーを解放しました。機能しなかったミニモードのキーと Player Overlay の表示オプションも削除しました。「v10 Features」というグループ名は「ブックマーク」に変更しました。<code>Ctrl + Alt + F</code> でフィルタータブの開閉、<code>Ctrl + Alt + O</code> で現在位置のブックマーク追加ができます。</li>
 <li class=""><strong>追加：LinkedIn の二つのパネルに説明ボタン。</strong> 投稿パフォーマンスのオーバーレイとクイックプレビューカードに、ほかのパネルと同じ説明ボタンを付けました。パネルの目的と使い方を確認できます。</li>
 <li class=""><strong>改善：実際の機能に合う説明。</strong> ウェブサイト、ライセンスの一覧、ストア掲載文から、まだ拡張機能にないツールの記述を除きました。今使える機能、正しいショートカット、ログインが必要な機能を記載しています。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>関連ガイド：<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/platforms/linkedin/">LinkedIn で使う Video Controls Plus</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/keyboard-shortcuts/defaults/">初期設定のキーボードショートカット</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[バージョン 15.2.0]]></title>
@@ -122,7 +125,8 @@
 <li class=""><strong>追加：すべてのショートカットを変更可能に。</strong> Netflix の新しい操作を含め、「設定」の「キーボードショートカット」タブで割り当てを変更できます。選んだキーが別の操作に使われている場合は、その操作名と移動用リンクを表示します。</li>
 <li class=""><strong>追加：ログイン中のショートカット同期。</strong> キーの割り当てはこのブラウザーに保存されます。ログイン中はアカウントにも保存され、別の端末で次に「設定」を開いたときに反映されます。</li>
 <li class=""><strong>修正：表示されなかったお知らせ。</strong> チームからのお知らせを表示する「設定」のバナー、ポップアップのカード、一度だけ表示するカード、任意で有効にする通知が動作していませんでした。修正後は、それぞれ最大 20 件を読み込みます。</li>
-</ul>]]></content:encoded>
+</ul>
+<p>関連ガイド：<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/platforms/netflix/">Netflix で使う Video Controls Plus</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/keyboard-shortcuts/rebinding/">キーボードショートカットを変更する</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[バージョン 15.1.0]]></title>
