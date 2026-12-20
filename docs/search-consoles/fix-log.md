@@ -7,7 +7,8 @@ Newest entry first, one section per filed issue. This folder is excluded from th
 
 ## vcpeai-docs#1 — three open boxes: compare pages, 19 other pages, docs home · 2026-12-20
 
-Status: **built in source, pending deploy**. Live proof for every row: pending deploy. No page was set to `noindex` or removed. The pages were read as built HTML, not in a browser.
+Status: live since 2026-12-20, commit `8c23bca`, gh-pages `52c7a148`. Seen at 1440 and 390, light and dark; live pages match the build; IndexNow 200.
+Live proof for every row: live 2026-12-20. No page was set to `noindex` or removed. The pages were read as built HTML, not in a browser.
 
 | Box | What was wrong | Fix (file:line) | Check |
 |---|---|---|---|
