@@ -1,11 +1,11 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { translate } from '@docusaurus/Translate';
-import { localizedEcosystemProducts } from '../../data/ecosystem';
+import { isMainProduct, localizedEcosystemProducts } from '../../data/ecosystem';
 
-/** A timed, user-pausable reel shown immediately before the docs footer. */
+/** A timed, user-pausable reel of the main products, shown immediately before the docs footer. */
 export default function Showcase(): React.JSX.Element {
-  const ecosystemProducts = localizedEcosystemProducts();
+  const ecosystemProducts = localizedEcosystemProducts().filter(isMainProduct);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [active, setActive] = useState(false);
@@ -50,7 +50,7 @@ export default function Showcase(): React.JSX.Element {
             <img src={product.logo} alt="" loading={position ? 'lazy' : 'eager'} width="56" height="56" />
             <div><p className="vcp-showcase-number">{String(position + 1).padStart(2, '0')} / ZAIONS</p>
               <h3><Link to={`/ecosystem/${product.id}`}>{product.name}</Link></h3><p>{product.card}</p>
-              <div className="vcp-ecosystem-actions"><a href={product.liveUrl}>{translate({ id: 'ecosystem.visitNamedProduct', message: 'Visit {name}' }, { name: product.name })} ↗</a><Link to={`/ecosystem/${product.id}`}>{translate({ id: 'ecosystem.details', message: 'Details' })} →</Link></div></div>
+              <div className="vcp-ecosystem-actions"><a href={product.liveUrl}>{translate({ id: 'ecosystem.visitNamedProduct', message: 'Visit {name}' }, { name: product.visitName })} ↗</a><Link to={`/ecosystem/${product.id}`}>{translate({ id: 'ecosystem.details', message: 'Details' })} →</Link></div></div>
           </article>)}</div>
         <button type="button" aria-label={translate({ id: 'ecosystem.nextProduct', message: 'Next product' })} onClick={() => move(1)}>→</button></div>
       <div className="vcp-showcase-controls"><button type="button" aria-pressed={paused} onClick={() => setPaused((value) => !value)}>

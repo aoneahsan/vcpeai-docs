@@ -29,3 +29,5 @@ La [página Cómo funciona](https://vcpeai.aoneahsan.com/how-it-works) presenta 
 6. Conecta la extensión a tu cuenta
 
 Avanza con **Atrás** y **Siguiente**, las flechas del teclado o un gesto de deslizamiento. Cada paso tiene una dirección propia: `/how-it-works?step=3` abre el tercero. En el pie de página encontrarás el enlace **Ver cómo funciona**.
+
+Siguiente: en [Primeros pasos](/docs/getting-started/first-run) pruebas los mismos controles en un vídeo real, y [Pausar la extensión en un sitio](/docs/getting-started/pause-per-site) los quita donde no los quieres.

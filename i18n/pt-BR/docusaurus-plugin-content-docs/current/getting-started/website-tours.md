@@ -29,3 +29,5 @@ A [página Como funciona](https://vcpeai.aoneahsan.com/how-it-works) tem seis et
 6. Conecte a extensão à sua conta
 
 Avance ou volte com **Voltar** e **Avançar**, as teclas de seta ou um gesto de deslizar. Cada etapa tem seu endereço: `/how-it-works?step=3` abre a etapa 3. O rodapé traz o link **Veja como funciona**.
+
+Próximo passo: em [primeiro uso](/docs/getting-started/first-run) você testa os mesmos controles em um vídeo real, e pode [pausar a extensão em um site](/docs/getting-started/pause-per-site) onde não quer usá-los.

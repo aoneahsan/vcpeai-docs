@@ -9,6 +9,8 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { CURRENT_SURFACE, PLATFORMS } from './src/data/platforms';
 import { seoRedirects } from './plugins/seo-redirects';
+import ecosystem from './src/data/ecosystem.json';
+import { updated as homeUpdated } from './src/data/home-updated.json';
 import { siteJsonLd } from './plugins/site-json-ld';
 
 const SITE_URL = 'https://vcpeai-docs.aoneahsan.com';
@@ -141,6 +143,7 @@ const createSitemapItems: SitemapOptions['createSitemapItems'] = async ({ defaul
     items.filter((item) => item.lastmod && keep(routeOf(item.url).route)).map((item) => String(item.lastmod)).sort().at(-1);
   const newestEntry = newest((p) => p.startsWith('/changelog/'));
   const newestPost = newest((p) => p.startsWith(`${BLOG_PATH}/`));
+  const productDates = ecosystem.products.map((product) => product.updated);
   const fills = new Map<string, Record<string, string | undefined>>();
   return items.map((item) => {
     if (item.lastmod) return item;
@@ -149,7 +152,7 @@ const createSitemapItems: SitemapOptions['createSitemapItems'] = async ({ defaul
       const latest = (dates: Array<string | undefined>): string | undefined => dates.filter(Boolean).sort().at(-1);
       const changelogDate = newestEntry ?? sourceDate('docusaurus.config.ts', locale);
       fills.set(locale, {
-        '/': sourceDate('src/pages/index.tsx', locale),
+        '/': homeUpdated,
         '/changelog': changelogDate,
         '/changelog/archive': changelogDate,
         [BLOG_PATH]: newestPost,
@@ -162,11 +165,10 @@ const createSitemapItems: SitemapOptions['createSitemapItems'] = async ({ defaul
             ? gitDate(`i18n/${locale}/docusaurus-plugin-content-pages/about-developer.mdx`)
             : undefined,
         ]),
-        '/ecosystem': sourceDate('src/pages/ecosystem/index.tsx', locale),
+        '/ecosystem': productDates.slice().sort().at(-1),
       });
     }
     const fill = fills.get(locale)!;
-    const productFile = `src/pages${route}.tsx`;
     const changelogFile = route.startsWith('/changelog/') ? changelogFiles.get(route.slice('/changelog/'.length)) : undefined;
     const translatedChangelog = changelogFile && locale !== 'en'
       ? `i18n/${locale}/docusaurus-plugin-content-blog/${changelogFile}`
@@ -180,7 +182,7 @@ const createSitemapItems: SitemapOptions['createSitemapItems'] = async ({ defaul
       ?? (docId && existsSync(`docs/${docId}.md`) ? gitDate(`docs/${docId}.md`) : undefined)
       ?? (translatedChangelog && existsSync(translatedChangelog) ? gitDate(translatedChangelog) : undefined)
       ?? (changelogFile ? gitDate(`blog/${changelogFile}`) : undefined)
-      ?? (route.startsWith('/ecosystem/') && existsSync(productFile) ? sourceDate(productFile, locale) : undefined);
+      ?? ecosystem.products.find((product) => route === `/ecosystem/${product.id}`)?.updated;
     if (!lastmod) throw new Error(`sitemap lastmod: ${item.url} has no date`);
     return { ...item, lastmod };
   });
@@ -523,6 +525,7 @@ const config: Config = {
             { label: 'Website guides', href: `${PRODUCT_URL}/docs` },
             { label: 'Full documentation', to: '/docs/intro' },
             { label: 'Developers', to: '/docs/developers' },
+            { label: 'The Video Controls Plus project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.videocontrolsplus' },
             { label: 'Page index', to: '/sitemap' },
           ],
         },

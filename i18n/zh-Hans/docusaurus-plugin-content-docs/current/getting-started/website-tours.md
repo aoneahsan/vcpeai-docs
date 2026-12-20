@@ -29,3 +29,5 @@ Video Controls Plus 网站可带你认识各个页面，“使用方式”则用
 6. 将扩展连接到账户
 
 使用“上一步”“下一步”、方向键或滑动来切换。每一步都有独立地址，例如 `/how-it-works?step=3` 会打开第 3 步。页脚的“了解使用方式”也会链接到这里。
+
+下一步：[首次使用](/docs/getting-started/first-run)带你在真实视频上试用这些控件；在不需要的网站上，可以[暂停扩展](/docs/getting-started/pause-per-site)。

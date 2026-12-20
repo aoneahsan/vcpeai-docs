@@ -23,3 +23,14 @@ export function localizedEcosystemProducts(): EcosystemProduct[] {
 if (ecosystemProducts.some((product) => product.id === roster.currentProductId)) {
   throw new Error('The ecosystem roster contains Video Controls Plus');
 }
+
+/** The products the band above the footer shows, in the roster's own order. */
+export const isMainProduct = (product: EcosystemProduct): boolean => product.mainOrder !== null;
+
+/** What an entry is to a search engine: a product is an application; the developer's own site is a website about him. */
+export function ecosystemSchema({ kind, name, liveUrl, visitName }: EcosystemProduct): Record<string, unknown> {
+  const person = { '@id': 'https://aoneahsan.com/#person' };
+  return kind === 'developer'
+    ? { '@type': 'WebSite', name: visitName, url: liveUrl, about: { '@type': 'Person', ...person, name, url: liveUrl } }
+    : { '@type': 'SoftwareApplication', name, url: liveUrl, creator: person, publisher: { '@id': 'https://zaions.com/#organization' } };
+}

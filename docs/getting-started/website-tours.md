@@ -29,3 +29,5 @@ The [How it works page](https://vcpeai.aoneahsan.com/how-it-works) has six steps
 6. Connect the extension to your account
 
 Move between steps with **Back** and **Next**, the arrow keys or a swipe. Each step has its own address, so `/how-it-works?step=3` opens step 3. The footer links it as **See how it works**.
+
+Next: [First run](/docs/getting-started/first-run) shows the same controls on a real video, and [Pause the extension on one site](/docs/getting-started/pause-per-site) turns them off where you don't want them.

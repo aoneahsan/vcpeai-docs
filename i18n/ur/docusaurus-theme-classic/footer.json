@@ -146,5 +146,9 @@
   "link.item.label.Policy pages": {
     "message": "پالیسی کے صفحات",
     "description": "The label of footer link with label=Policy pages linking to https://vcpeai.aoneahsan.com/privacy"
+  },
+  "link.item.label.The Video Controls Plus project page": {
+    "message": "Video Controls Plus کا پروجیکٹ صفحہ",
+    "description": "The label of footer link to the project page on aoneahsan.com"
   }
 }

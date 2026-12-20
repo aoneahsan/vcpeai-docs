@@ -6,7 +6,8 @@
   "description": "Documentation for Video Controls Plus, a browser extension for video playback control.",
   "scripts": {
     "start": "docusaurus start --port 5912",
-    "build": "NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node plugins/seo-contract.ts --write-sitemap && yarn seo:contract",
+    "build": "yarn compare:data && NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node plugins/seo-contract.ts --write-sitemap && yarn seo:contract && yarn compare:data --built",
+    "compare:data": "node src/data/comparison-data.ts",
     "serve": "docusaurus serve --port 5912",
     "clear": "docusaurus clear",
     "write-translations": "docusaurus write-translations",

@@ -8,9 +8,6 @@
   "feed.heading": {
     "message": "订阅"
   },
-  "home.lede": {
-    "message": "按自己的方式控制在线视频播放器，并在各网站使用专属功能。"
-  },
   "home.gettingStarted.title": {
     "message": "开始使用"
   },
@@ -467,7 +464,7 @@
     "description": "The title of the tag list page"
   },
   "ecosystem.product.achat.card": {
-    "message": "通过用户名、邀请链接或二维码找到你想联系的人，无须交换电话号码。"
+    "message": "在网页或 Android 上和你选定的人聊天。匿名房间完全不需要账号。"
   },
   "ecosystem.product.achat.heading": {
     "message": "AchatAI 能做什么？"
@@ -485,7 +482,7 @@
     "message": "打开 [AchatAI](https://achat.aoneahsan.com) 查看它的聊天流程。对话从那里开始，而不是在视频播放器里。"
   },
   "ecosystem.product.callvault.card": {
-    "message": "播放、搜索、标注和导出 Android 手机上的通话录音。"
+    "message": "在手机允许的情况下录下 Android 通话，并保存在手机里，除非你开启云备份。"
   },
   "ecosystem.product.callvault.heading": {
     "message": "CallVault 能做什么？"
@@ -503,7 +500,7 @@
     "message": "Video Controls Plus 保存在线视频周围的控制设置和学习笔记；CallVault 处理 Android 设备上的通话。它们是同一团队的独立产品。打开 [CallVault](https://callvault.aoneahsan.com) 查看通话资料库和备份选项。"
   },
   "ecosystem.product.capacitor-auth-manager.card": {
-    "message": "让网页、Android 和 iOS 以同一种方式调用 Google 登录，无须依赖 Firebase。"
+    "message": "一个 npm 包，为 Capacitor 应用加入 Google 登录。第 4 版只支持 Google 这一个提供方。"
   },
   "ecosystem.product.capacitor-auth-manager.heading": {
     "message": "Capacitor Auth Manager 能做什么？"
@@ -521,7 +518,7 @@
     "message": "请阅读 [Capacitor Auth Manager 软件包](https://www.npmjs.com/package/capacitor-auth-manager)，了解安装和各平台的使用说明。"
   },
   "ecosystem.product.clearhire.card": {
-    "message": "把结构化工作经历整理成适合 ATS 读取的简历，并检查阅读效果。"
+    "message": "以前的雇主可以在这里确认你的职位和任职日期，简历工具可导出 PDF 和 DOCX。"
   },
   "ecosystem.product.clearhire.heading": {
     "message": "ClearHire 能做什么？"
@@ -539,7 +536,7 @@
     "message": "打开 [ClearHire](https://clearhire.aoneahsan.com) 创建或检查简历。"
   },
   "ecosystem.product.eatthis.card": {
-    "message": "按营养素、感受或一天中的时段查找食物，再查看一份能提供什么。"
+    "message": "问它铁从哪里来，或早餐吃什么。它会显示一份能提供多少，并给出一个便宜的选择。"
   },
   "ecosystem.product.eatthis.heading": {
     "message": "Eat This 能做什么？"
@@ -557,7 +554,7 @@
     "message": "打开 [Eat This](https://eatthis.aoneahsan.com/) 搜索食物信息。"
   },
   "ecosystem.product.empora.card": {
-    "message": "在同一个 WordPress 插件中，只开启商店需要的 WooCommerce 模块。"
+    "message": "为 WooCommerce 商店准备：一个 WordPress 插件、由你挑选的模块，以及管理许可证的网页控制台。"
   },
   "ecosystem.product.empora.heading": {
     "message": "Empora 能做什么？"
@@ -575,7 +572,7 @@
     "message": "打开 [Empora](https://empora.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.habitforge.card": {
-    "message": "每次打卡让绳索长得更结实，中断的习惯则留下磨损痕迹。"
+    "message": "停止打卡，绳子就会磨散；坚持下去，它会越来越粗。排行榜可以随时退出。"
   },
   "ecosystem.product.habitforge.heading": {
     "message": "HabitForge 能做什么？"
@@ -593,7 +590,7 @@
     "message": "打开 [HabitForge](https://habitforge.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.labflow.card": {
-    "message": "跟踪诊断样本从医嘱、验证到结果发布的过程。"
+    "message": "登记患者、录入医嘱、检测样本、发布结果：诊断实验室的一天都在一个系统里。"
   },
   "ecosystem.product.labflow.heading": {
     "message": "LabFlow 能做什么？"
@@ -611,7 +608,7 @@
     "message": "打开 [LabFlow](https://labflow.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.lifewell.card": {
-    "message": "把生命体征、饮水、用药、睡眠和营养记录在同一份健康档案中。"
+    "message": "你在乎的每个人都有一页，家谱把他们连在一起。可在网页和 Android 上使用。"
   },
   "ecosystem.product.lifewell.heading": {
     "message": "LifeWell 能做什么？"
@@ -620,16 +617,16 @@
     "message": "网页和 Android"
   },
   "ecosystem.product.lifewell.paragraph.1": {
-    "message": "LifeWell 把生命体征、饮水、用药、睡眠和营养放进同一份健康记录。你也可以随着日子推进，记录月经、备孕和婴儿成长节点。需要回看时，这些日常条目集中在一处，不必翻找分散的笔记。由你保存自己的记录。"
+    "message": "LifeWell 把你生活中的人和时刻放在一处。每个重要的人都有自己的页面，记着他们对你说过的话和他们喜欢的东西，家谱也会一代代延伸。照片和笔记跟着对应的人和日子保存。"
   },
   "ecosystem.product.lifewell.paragraph.2": {
-    "message": "产品可在网页和 Android 上使用，并跨设备同步，让你能换个屏幕继续填写。但这些记录不会变成诊断或治疗建议。Video Controls Plus 管理在线视频控制和学习笔记；LifeWell 在自己的账户中保存健康条目。这些记录供你按天回看，单次记录只是整体情况的一部分。"
+    "message": "如果需要，还有日常、健康、心理和人生阶段等内容。LifeWell 可在网页和 Android 上使用，有自己的账号：你在 Video Controls Plus 里给视频写的笔记留在那里，你在 LifeWell 里写下的回忆也只留在 LifeWell。"
   },
   "ecosystem.product.lifewell.paragraph.3": {
     "message": "打开 [LifeWell](https://lifewell.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.linux-cleanup.card": {
-    "message": "先查看 Linux 缓存路径、运行试运行，再检查清理后的记录。"
+    "message": "AppImage、.deb 或一条 npx 命令：无论用哪种，扫描和试运行都不会删除任何东西。"
   },
   "ecosystem.product.linux-cleanup.heading": {
     "message": "linux-cleanup 能做什么？"
@@ -647,7 +644,7 @@
     "message": "打开 [linux-cleanup](https://linux-cleanup.aoneahsan.com/) 了解它的产品页面。"
   },
   "ecosystem.product.macleanup.card": {
-    "message": "先通过真实的试运行检查 macOS 清理项目，再决定是否移除内容。"
+    "message": "Mac 上的冗余文件分成 28 个编号分区。先看一遍，试运行一次，再做决定。"
   },
   "ecosystem.product.macleanup.heading": {
     "message": "macleanup 能做什么？"
@@ -662,10 +659,10 @@
     "message": "这个项目用于维护 Mac，不管理浏览器视频。如果想释放空间，先读清理项目列表和试运行结果，再决定是否实际清理。Video Controls Plus 和 macleanup 出自同一开发者，但不共享设置或操作流程。试运行会给你一份具体清单；实际运行时，拒绝清理个人文件夹的保护仍然有效。"
   },
   "ecosystem.product.macleanup.paragraph.3": {
-    "message": "打开 [macleanup](https://github.com/aoneahsan/macleanup) 了解它的产品页面。"
+    "message": "打开 [macleanup](https://macleanup.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.native-update.card": {
-    "message": "在应用商店版本之间，向 Capacitor 应用发送资源包更新。"
+    "message": "如果你发布 Capacitor 应用，它能把新的代码包送到手机上，不必等待商店审核。"
   },
   "ecosystem.product.native-update.heading": {
     "message": "Native Update 能做什么？"
@@ -683,7 +680,7 @@
     "message": "打开 [Native Update](https://nativeupdate.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.netcage.card": {
-    "message": "决定哪些 Android 应用可以使用 Wi-Fi 或移动数据，以及规则何时生效。"
+    "message": "想让某个 Android 应用在工作日早上断网？在这里设好规则，手机其他部分照常联网。"
   },
   "ecosystem.product.netcage.heading": {
     "message": "NetCage 能做什么？"
@@ -701,7 +698,7 @@
     "message": "打开 [NetCage](https://netcage.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.pregnancypal.card": {
-    "message": "集中记录孕周、症状和预约，并导出可带给医生的 PDF。"
+    "message": "血压、胎动、症状和产检，在整个孕期逐周记录。"
   },
   "ecosystem.product.pregnancypal.heading": {
     "message": "PregnancyPal 能做什么？"
@@ -719,25 +716,25 @@
     "message": "打开 [PregnancyPal](https://pregnancypal.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.rentparty.card": {
-    "message": "暂停地产交易游戏，下次回来时银行和地产归属仍在原位。"
+    "message": "三种玩法：轮流用一部手机、和电脑对战，或开一个在线房间。随时可以停下，地契会等你回来。"
   },
   "ecosystem.product.rentparty.heading": {
-    "message": "RentParty 能做什么？"
+    "message": "Rent Party 能做什么？"
   },
   "ecosystem.product.rentparty.platformLabel": {
     "message": "网页和 Android"
   },
   "ecosystem.product.rentparty.paragraph.1": {
-    "message": "RentParty 是一款可以暂停、改天继续的地产交易游戏。你可以轮流传递一部手机、与电脑角色对战，或打开线上房间。游戏暂停时，会保存银行和地产归属，供下一次接着玩。回到同一局游戏。"
+    "message": "Rent Party 是一款可以暂停、改天继续的地产交易游戏。你可以轮流传递一部手机、与电脑角色对战，或打开线上房间。游戏暂停时，会保存银行和地产归属，供下一次接着玩。回到同一局游戏。"
   },
   "ecosystem.product.rentparty.paragraph.2": {
-    "message": "如果大家都得放下手机，能暂停并恢复游戏比罗列大量玩法更重要。RentParty 是 Zaions 团队的游戏；Video Controls Plus 是在线视频扩展程序，两者的对局和控制方式互相独立。打开 RentParty 选择玩家如何加入。下一位玩家可以直接开始自己的回合，不必靠记忆重建上一场，也无须重新分配所有地产。"
+    "message": "如果大家都得放下手机，能暂停并恢复游戏比罗列大量玩法更重要。Rent Party 是 Zaions 团队的游戏；Video Controls Plus 是在线视频扩展程序，两者的对局和控制方式互相独立。打开 Rent Party 选择玩家如何加入。下一位玩家可以直接开始自己的回合，不必靠记忆重建上一场，也无须重新分配所有地产。"
   },
   "ecosystem.product.rentparty.paragraph.3": {
-    "message": "打开 [RentParty](https://rentparty.aoneahsan.com) 了解它的产品页面。"
+    "message": "打开 [Rent Party](https://rentparty.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.smsapp.card": {
-    "message": "通过自己的 Android 设备发送单条、批量或定时短信。"
+    "message": "从 CSV 载入号码，写一次短信，放行任务，剩下的由你的 Android 手机发送。"
   },
   "ecosystem.product.smsapp.heading": {
     "message": "SMS App 能做什么？"
@@ -746,16 +743,16 @@
     "message": "Android"
   },
   "ecosystem.product.smsapp.paragraph.1": {
-    "message": "SMS App 通过你自己的 Android 设备发送短信，支持单条、批量和定时发送。更大规模的工作还涉及设备注册及志愿者设备池管理。手机是发送流程的一环，因此筹备活动前要先检查设备配置。使用自己的设备发送。"
+    "message": "SMS App 用你自己的 Android 手机，把一条短信发给许多普通的巴基斯坦手机号码。你可以从通讯录、CSV 文件或手动输入的号码建立任务，在你放行之前什么都不会发出。"
   },
   "ecosystem.product.smsapp.paragraph.2": {
-    "message": "这款 Android 原生产品处理短信投递和相关隐私选择。它不会从 Video Controls Plus 发送消息，扩展程序账户也不会变成短信发送方。准备批量发送前，可以访问 SMS App 查看设备和消息流程。只有正确注册的设备能在指定时间发送，定时安排才有意义。"
+    "message": "任务运行时，手机会在每条短信之间留出间隔，你可以暂停、继续或取消。它是一款带网页控制台的 Android 应用，与你的 Video Controls Plus 账号无关，后者不能发送短信。"
   },
   "ecosystem.product.smsapp.paragraph.3": {
     "message": "打开 [SMS App](https://smsapp.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.strata-storage.card": {
-    "message": "用同一个存储接口访问浏览器存储及原生 Keychain 或 Keystore。"
+    "message": "一个零依赖的 npm 包：localStorage、IndexedDB、cookies 和原生存储共用同一套 API。"
   },
   "ecosystem.product.strata-storage.heading": {
     "message": "Strata Storage 能做什么？"
@@ -770,10 +767,10 @@
     "message": "统一 API 能让网页、iOS 和 Android 的存储调用保持一致，同时保留各存储层不同的特性。这是给应用开发者使用的软件包，不是 Video Controls Plus 的新设置。请阅读软件包说明，决定自己的应用需要哪种存储层和持久化方式。原生安全存储与网页存储是不同的地方；共用接口并不会让它们具有相同的安全属性。"
   },
   "ecosystem.product.strata-storage.paragraph.3": {
-    "message": "打开 [Strata Storage](https://www.npmjs.com/package/strata-storage) 了解它的产品页面。"
+    "message": "打开 [Strata Storage](https://stratastorage.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.tilawah.card": {
-    "message": "按自己的节奏学习录制的 Tajweed 和 Tafseer 课程。"
+    "message": "跟着录制课程学习 Tajweed，或按你的时区预约一对一的实时诵读课。"
   },
   "ecosystem.product.tilawah.heading": {
     "message": "Tilawah 能做什么？"
@@ -791,7 +788,7 @@
     "message": "打开 [Tilawah](https://tilawah.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.trizlink.card": {
-    "message": "集中管理品牌短链接、个人链接页和点击分析。"
+    "message": "自己定短链后缀，同时得到二维码，以后还能让同一个链接指向别处。"
   },
   "ecosystem.product.trizlink.heading": {
     "message": "Trizlink 能做什么？"
@@ -809,7 +806,7 @@
     "message": "打开 [Trizlink](https://trizlink.com) 了解它的产品页面。"
   },
   "ecosystem.product.waylock.card": {
-    "message": "固定选定的停靠点，再调整 Android 行车路线中的其他站点。"
+    "message": "尚未公开：一款 Android 规划应用，会排好停靠点并在 Google Maps 中打开路线。"
   },
   "ecosystem.product.waylock.heading": {
     "message": "Waylock 能做什么？"
@@ -818,16 +815,16 @@
     "message": "Android"
   },
   "ecosystem.product.waylock.paragraph.1": {
-    "message": "Waylock 是面向司机和快递员的 Android 路线规划层，建立在 Google Maps 之上。你可以固定选定的停靠点，再重新安排其他站点。走错路时，原先选择的路线仍然可见，你可以决定返回原路线，或改走新路线。固定站点不会被随意移动。"
+    "message": "Waylock 是一款 Android 路线规划应用，会排好你的停靠点并在 Google Maps 中打开。它正在内部测试，目前还不能公开安装。"
   },
   "ecosystem.product.waylock.paragraph.2": {
-    "message": "当部分派送站点的顺序不能变，而其他站点需要随实际行驶情况调整时，这一区别很重要。这是路线规划，与浏览器导航互相独立。访问 Waylock 可以查看 Android 上路线如何保留及修改。一次走错路不会抹去司机原来的选择；路线视图会保留它，并展示下一步可做的决定。"
+    "message": "计划中有两项控制。一项会把你选定的停靠点固定不动，只重排其他停靠点。另一项会在走错路后把原定路线留在地图上，旁边列出返回原路线或改走新路线的选项。"
   },
   "ecosystem.product.waylock.paragraph.3": {
     "message": "打开 [Waylock](https://waylock.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.windowsweep.card": {
-    "message": "实际清理前，通过真实的试运行逐项查看 Windows 清理路径。"
+    "message": "运行 npx windowsweep，逐一查看 33 个 Windows 残留分区；试运行不会删除任何东西。"
   },
   "ecosystem.product.windowsweep.heading": {
     "message": "windowsweep 能做什么？"
@@ -836,7 +833,7 @@
     "message": "Windows 桌面和命令行"
   },
   "ecosystem.product.windowsweep.paragraph.1": {
-    "message": "windowsweep 在触碰任何内容前，会列出所有 Windows 清理路径。它的 30 个分区支持真正的试运行；个人文件需要逐行选择，不会被悄悄纳入。它不会发出网络请求。先看准备执行的变更。"
+    "message": "windowsweep 在触碰任何内容前，会列出所有 Windows 清理路径。它的 33 个分区支持真正的试运行；个人文件需要逐行选择，不会被悄悄纳入。它不会发出网络请求。先看准备执行的变更。"
   },
   "ecosystem.product.windowsweep.paragraph.2": {
     "message": "你可以通过 npx 运行它，也可以使用 Windows 桌面应用。清理应在你想检查路径的那台电脑上进行，与浏览器中的 Video Controls Plus 互相独立。先运行试运行，逐项查看，再决定是否适合对那台电脑进行实际清理。个人文件需要逐行选择，这让实际操作成为一个可以核对的决定，而不是看不见的默认行为。"
@@ -845,7 +842,7 @@
     "message": "打开 [windowsweep](https://windowsweep.aoneahsan.com) 了解它的产品页面。"
   },
   "ecosystem.product.ztools.card": {
-    "message": "在浏览器中查找格式化、转换、编码和生成工具，无须上传文件。"
+    "message": "视频扩展不做的事交给这个工具箱：整理代码格式、给字符串编码、从名单里随机抽一个名字。"
   },
   "ecosystem.product.ztools.heading": {
     "message": "ZTools 能做什么？"
@@ -854,10 +851,10 @@
     "message": "网页、Android 和 Chrome 扩展程序"
   },
   "ecosystem.product.ztools.paragraph.1": {
-    "message": "ZTools 把在浏览器中运行的格式化、转换、编码和生成工具放进可搜索的工具箱。找到眼前任务需要的工具，在浏览器中完成操作；产品目录说明不会上传内容。先找到准确的工具。"
+    "message": "ZTools 把格式化、转换、编码和生成工具集中在一处，可在网页、Google Play 和 Chrome 应用商店找到。许多工具在你的浏览器里运行，另一些会把文件或文字发送到服务器，每个工具都会写明。"
   },
   "ecosystem.product.ztools.paragraph.2": {
-    "message": "它还支持深色模式和离线使用。文件与文本工具可以在 ZTools 中找到；Video Controls Plus 专注于在线视频播放和学习。如果你需要的是转换器，而不是视频控制，请打开 ZTools，选择与输入内容匹配的工具。知道自己要处理什么文件或文字，却不知道工具名称时，可搜索的目录尤其有用。"
+    "message": "以前放在 Video Controls Plus 网站上的两个工具现在搬到了那里：缩略图下载和视频转 GIF。如果你想转换一段视频，而不是控制它的播放，请从那里开始。"
   },
   "ecosystem.product.ztools.paragraph.3": {
     "message": "打开 [ZTools](https://ztools.zaions.com) 了解它的产品页面。"
@@ -872,7 +869,7 @@
     "message": "播放器之外 / Zaions"
   },
   "ecosystem.intro": {
-    "message": "Zaions 也为在线视频之外的工作开发产品。看看这些同一团队制作的产品：从即时通讯应用、健康记录，到开发者软件包和清理工具。打开产品卡片，你可以先了解它的用途、适用平台和使用前应知道的限制，再访问产品自己的网站。这些产品各有独立的账户和流程；出现在这里，不表示它们与 Video Controls Plus 互通。"
+    "message": "Zaions 也为在线视频之外的工作开发产品。看看这些同一团队制作的产品：从即时通讯应用、房产交易游戏，到开发者软件包和清理工具。打开产品卡片，你可以先了解它的用途、适用平台和使用前应知道的限制，再访问产品自己的网站。这些产品各有独立的账户和流程；出现在这里，不表示它们与 Video Controls Plus 互通。"
   },
   "ecosystem.viewsIntro": {
     "message": "你可以用网格浏览，用列表逐项阅读，或用表格对照名称、类别和适用平台。三种视图展示同一批产品。切换视图不会让你失去当前位置。"
@@ -1087,12 +1084,6 @@
   "home.allApps": {
     "message": "所有平台"
   },
-  "home.factsLabel": {
-    "message": "01 / 阅读前"
-  },
-  "home.factsTitle": {
-    "message": "先回答四个常见问题。"
-  },
   "home.openArticle": {
     "message": "打开文章"
   },
@@ -1102,14 +1093,8 @@
   "home.blogName": {
     "message": "Video Controls Plus 博客"
   },
-  "home.sectionsLabel": {
-    "message": "02 / 文档分区"
-  },
   "home.pickNext": {
     "message": "选择下一页。"
-  },
-  "home.documentation": {
-    "message": "文档"
   },
   "home.searchSitemap": {
     "message": "搜索文档网站地图"
@@ -1152,5 +1137,314 @@
   },
   "aboutDeveloper.docsBreadcrumb": {
     "message": "Video Controls Plus 文档"
+  },
+  "ecosystem.category.developer": {
+    "message": "开发者"
+  },
+  "ecosystem.category.browser-extension": {
+    "message": "浏览器扩展"
+  },
+  "ecosystem.product.aoneahsan-portfolio.card": {
+    "message": "这些文档讲的扩展就是他做的。他的网站列出了自 2018 年 1 月以来发布的其他作品。"
+  },
+  "ecosystem.product.aoneahsan-portfolio.heading": {
+    "message": "Ahsan Mahmood 是谁？"
+  },
+  "ecosystem.product.aoneahsan-portfolio.platformLabel": {
+    "message": "网页和 Android"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.1": {
+    "message": "Ahsan Mahmood 是巴基斯坦拉合尔的全栈开发者，客户遍布世界各地。他有 29 款产品已在网页、Google Play 以及 Chrome、Firefox 和 Edge 商店上线，每一款都由他设计、开发和发布。Video Controls Plus 就是其中之一。"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.2": {
+    "message": "他提供九项工程服务。每个项目都先通话确定范围再报价，小而明确的功能 800 美元起。你会得到包含完整历史的代码仓库、另一位开发者可以直接上手的 README，以及三十天免费修复缺陷。"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.3": {
+    "message": "访问 [aoneahsan.com](https://aoneahsan.com) 查看他的作品并与他联系。"
+  },
+  "ecosystem.product.slackvault.card": {
+    "message": "对 Slack 只读不写：它把团队的消息复制出来，不能发布、编辑或删除任何一条。"
+  },
+  "ecosystem.product.slackvault.heading": {
+    "message": "SlackVault 能做什么？"
+  },
+  "ecosystem.product.slackvault.platformLabel": {
+    "message": "浏览器扩展"
+  },
+  "ecosystem.product.slackvault.paragraph.1": {
+    "message": "SlackVault 会把你的 Slack 套餐仍能返回的消息、讨论串和表情回应复制到你团队自己的 Firebase 项目。浏览器打开时每 15 分钟同步一次，错过的内容会在下次运行时补上。"
+  },
+  "ecosystem.product.slackvault.paragraph.2": {
+    "message": "它向 Slack 请求的权限全部是只读，因此不能发布、编辑或删除任何内容。你可以把单个频道或整个存档导出为 JSON、CSV、HTML 或 Markdown，也可以导入 Slack 官方导出文件。价格为 0 美元，只有一种方案。"
+  },
+  "ecosystem.product.slackvault.paragraph.3": {
+    "message": "打开 [SlackVault](https://slackvault.aoneahsan.com) 了解如何设置。"
+  },
+  "home.docsTitle": {
+    "message": "Video Controls Plus 使用文档"
+  },
+  "home.docsLede": {
+    "message": "每项功能做什么、用哪个键，以及没反应时该查什么。"
+  },
+  "home.updated": {
+    "message": "最后更新：{date}"
+  },
+  "home.introTitle": {
+    "message": "这里有什么"
+  },
+  "home.intro1": {
+    "message": "Video Controls Plus 是适用于 Chrome、Edge 和 Firefox 的浏览器扩展。只要网站播放的是标准 HTML5 视频，它就会在你正在看的视频上加上自己的控件。这里是它的使用手册：每组控件一页，写明按键、限制，以及在哪个设置里更改。"
+  },
+  "home.intro2": {
+    "message": "需要账户的功能，会在它的页面上注明。调速、预设速度、逐帧播放和保存在浏览器里的书签都不需要账户。A-B 循环、音量增强、滤镜、截图和笔记要在连接账户后才能使用。连接时只需在网站上核对一个短代码，不必在扩展里输入密码。"
+  },
+  "home.intro3": {
+    "message": "各网站页面列出了在 [YouTube](/docs/platforms/youtube)、[Netflix](/docs/platforms/netflix) 和 [LinkedIn](/docs/platforms/linkedin) 上增加的功能，以及哪些一开始就已开启。如果想从其他应用访问你的账户，[开发者](/docs/developers)部分介绍了访问密钥、API、webhook、Claude 和 ChatGPT。"
+  },
+  "home.intro4": {
+    "message": "想先了解产品、价格或获取方式，请前往 [Video Controls Plus 网站](https://vcpeai.aoneahsan.com)，查看[套餐](https://vcpeai.aoneahsan.com/plans)和[安装页面](https://vcpeai.aoneahsan.com/install)。"
+  },
+  "home.startTitle": {
+    "message": "从这里开始"
+  },
+  "home.step1Title": {
+    "message": "添加到浏览器"
+  },
+  "home.step1Text": {
+    "message": "打开 Chrome、Edge 或 Firefox 的商店页面，添加扩展，并把它固定到工具栏。"
+  },
+  "home.step2Title": {
+    "message": "在任意视频上按 ]"
+  },
+  "home.step2Text": {
+    "message": "速度会加快 0.1x。按 `[` 放慢，按 `=` 回到默认速度。"
+  },
+  "home.step3Title": {
+    "message": "找到浮动控件"
+  },
+  "home.step3Text": {
+    "message": "它是页面上的浮动面板。拖到你想放的位置，按 `Esc` 可隐藏。"
+  },
+  "home.step4Title": {
+    "message": "连接账户"
+  },
+  "home.step4Text": {
+    "message": "想用循环、音量增强、滤镜、截图或笔记时再做这一步。"
+  },
+  "home.guidesTitle": {
+    "message": "常见操作指南"
+  },
+  "home.guide1Title": {
+    "message": "重复播放视频中的一段"
+  },
+  "home.guide1Text": {
+    "message": "设好起点和终点，这一段会一直重复，直到你清除它。"
+  },
+  "home.guide2Title": {
+    "message": "把太小的声音调大"
+  },
+  "home.guide2Text": {
+    "message": "逐级提高音量增强，最高 400%。"
+  },
+  "home.guide3Title": {
+    "message": "把一帧画面存成图片"
+  },
+  "home.guide3Text": {
+    "message": "PNG 或 JPEG，可下载、复制到剪贴板，或两者都要。"
+  },
+  "home.guide4Title": {
+    "message": "记下带时间的笔记"
+  },
+  "home.guide4Text": {
+    "message": "在某一刻做笔记，再导出为 Markdown、纯文本或 JSON。"
+  },
+  "home.guide5Title": {
+    "message": "调整画面效果"
+  },
+  "home.guide5Text": {
+    "message": "亮度、对比度和饱和度，还能保存 20 个自己的预设。"
+  },
+  "home.guide6Title": {
+    "message": "不让视频自动播放"
+  },
+  "home.guide6Text": {
+    "message": "阻止自动播放，为某个网站保留速度，或设置提醒。"
+  },
+  "home.guide7Title": {
+    "message": "给快捷键换一个键"
+  },
+  "home.guide7Text": {
+    "message": "怎样更换按键，以及新按键有时为什么会被拒绝。"
+  },
+  "home.guide8Title": {
+    "message": "开启 Netflix 附加功能"
+  },
+  "home.guide8Text": {
+    "message": "它们一开始是关闭的。这一页告诉你开关在哪里。"
+  },
+  "home.guide9Title": {
+    "message": "在某个网站上暂停扩展"
+  },
+  "home.guide9Text": {
+    "message": "暂停 1 小时、4 小时、1 天、1 周，或直到你重新开启。"
+  },
+  "home.guide10Title": {
+    "message": "从其他扩展换过来"
+  },
+  "home.guide10Text": {
+    "message": "每个扩展都有步骤说明，价格和功能以它自己的页面为准。"
+  },
+  "home.questionsTitle": {
+    "message": "安装之前"
+  },
+  "home.q1": {
+    "message": "调整速度需要账户吗？"
+  },
+  "home.a1": {
+    "message": "不需要。安装扩展后，调速、预设速度和逐帧播放就能使用。"
+  },
+  "home.q2": {
+    "message": "它能在哪些网站上使用？"
+  },
+  "home.a2": {
+    "message": "任何播放标准 HTML5 视频的网站，以及嵌入在其他页面里的视频。YouTube、Netflix 和 LinkedIn 还有各自的专属工具。"
+  },
+  "home.q3": {
+    "message": "为什么按字母键没有反应？"
+  },
+  "home.a3": {
+    "message": "字母键和数字键要配合 `Ctrl + Alt` 使用，这样不会与网站自己的按键冲突。只有方括号键、标点键和 `Esc` 可以单独使用。"
+  },
+  "home.q4": {
+    "message": "它会记录我看了什么吗？"
+  },
+  "home.a4": {
+    "message": "观看历史默认关闭，由你决定是否开启。你保存的内容，例如笔记或稍后观看，会保留视频的标题和地址。无论有没有账户，都会发送使用事件；在 Firefox 上，只有你允许后才会发送。完整清单见[隐私与权限](/docs/privacy-and-permissions)。"
+  },
+  "home.q5": {
+    "message": "在哪里购买 Pro？"
+  },
+  "home.a5": {
+    "message": "在网站的[套餐页面](https://vcpeai.aoneahsan.com/plans)。扩展和 Android 应用内不出售任何东西。"
+  },
+  "home.developers.text": {
+    "message": "访问密钥、API、Claude 和 ChatGPT、webhook，以及两步登录。"
+  },
+  "home.whiteLabel.text": {
+    "message": "以你自己的品牌运营 Video Controls Plus，或直接买断源代码。"
+  },
+  "home.developers.title": {
+    "message": "开发者"
+  },
+  "home.whiteLabel.title": {
+    "message": "白标与授权"
+  },
+  "compare.checked": {
+    "message": "最后核对：{date}。"
+  },
+  "compare.notStated": {
+    "message": "核对页面未注明"
+  },
+  "compare.status.yes": {
+    "message": "有"
+  },
+  "compare.status.no": {
+    "message": "没有"
+  },
+  "compare.status.partial": {
+    "message": "部分有"
+  },
+  "compare.browser.yes": {
+    "message": "支持"
+  },
+  "compare.browser.no": {
+    "message": "不支持"
+  },
+  "compare.browser.partial": {
+    "message": "部分支持"
+  },
+  "compare.withLimit": {
+    "message": "{status}（{limit}）"
+  },
+  "compare.limit.account": {
+    "message": "需连接账户"
+  },
+  "compare.limit.history": {
+    "message": "需要你手动开启，默认关闭"
+  },
+  "compare.limit.website": {
+    "message": "在网站上使用，从扩展打开"
+  },
+  "compare.limit.facebook": {
+    "message": "在那里我们只能识别视频"
+  },
+  "compare.period.forever": {
+    "message": "永久 {amount}"
+  },
+  "compare.period.month": {
+    "message": "每月 {amount}"
+  },
+  "compare.period.year": {
+    "message": "每年 {amount}"
+  },
+  "compare.period.oneTime": {
+    "message": "一次性 {amount}"
+  },
+  "compare.storeListing": {
+    "message": "商店页面"
+  },
+  "compare.source": {
+    "message": "来源"
+  },
+  "compare.head.plan": {
+    "message": "方案"
+  },
+  "compare.head.price": {
+    "message": "价格"
+  },
+  "compare.head.notes": {
+    "message": "说明"
+  },
+  "compare.head.what": {
+    "message": "功能"
+  },
+  "compare.row.speed": {
+    "message": "速度控制"
+  },
+  "compare.row.loop": {
+    "message": "A-B 循环"
+  },
+  "compare.row.filters": {
+    "message": "视频滤镜"
+  },
+  "compare.row.notes": {
+    "message": "笔记"
+  },
+  "compare.row.transcripts": {
+    "message": "字幕文本"
+  },
+  "compare.row.flashcards": {
+    "message": "学习卡片"
+  },
+  "compare.row.history": {
+    "message": "观看记录"
+  },
+  "compare.row.watch-later": {
+    "message": "稍后观看"
+  },
+  "compare.row.sync": {
+    "message": "跨设备同步"
+  },
+  "compare.row.youtube": {
+    "message": "YouTube 专属功能"
+  },
+  "compare.row.linkedin": {
+    "message": "LinkedIn 专属功能"
+  },
+  "compare.row.facebook": {
+    "message": "Facebook 专属功能"
+  },
+  "compare.row.netflix": {
+    "message": "Netflix 专属功能"
   }
 }

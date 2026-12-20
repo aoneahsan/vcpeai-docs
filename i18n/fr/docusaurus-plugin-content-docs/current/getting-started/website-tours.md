@@ -29,3 +29,5 @@ La page [Comment ça marche](https://vcpeai.aoneahsan.com/how-it-works) présent
 6. Connecter l’extension à votre compte
 
 Passez d’une étape à l’autre avec **Précédent**, **Suivant**, les flèches du clavier ou un balayage. Chaque étape a sa propre adresse : `/how-it-works?step=3` ouvre la troisième. Le pied de page y mène avec **Voir comment ça marche**.
+
+Ensuite : [Premier lancement](/docs/getting-started/first-run) reprend ces commandes sur une vraie vidéo, et vous pouvez [mettre l’extension en pause sur un site](/docs/getting-started/pause-per-site) où vous n’en voulez pas.

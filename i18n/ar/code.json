@@ -8,9 +8,6 @@
   "feed.heading": {
     "message": "التحديثات"
   },
-  "home.lede": {
-    "message": "تحكّم في مشغّل الفيديو على الإنترنت بالطريقة التي تناسبك، واستفد من ميزات إضافية على مواقع محددة."
-  },
   "home.gettingStarted.title": {
     "message": "البدء"
   },
@@ -494,7 +491,7 @@
     "message": "أبعد من مشغّل الفيديو / Zaions"
   },
   "ecosystem.intro": {
-    "message": "يصنع Zaions منتجات لمهام تتجاوز الفيديو على الإنترنت. ألقِ نظرة. تعرض هذه الصفحة منتجات أخرى للفريق نفسه، من تطبيق مراسلة وسجل صحي إلى حزم للمطوّرين وأدوات لتنظيف الأجهزة. افتح بطاقة المنتج لتعرف ما يفعله وأين يعمل وما حدوده المهمة قبل زيارته، ثم انتقل إلى موقعه. لكل منتج حساباته وطريقة عمله؛ وظهوره هنا لا يعني اتصاله بـVideo Controls Plus."
+    "message": "يصنع Zaions منتجات لمهام تتجاوز الفيديو على الإنترنت. ألقِ نظرة. تعرض هذه الصفحة منتجات أخرى للفريق نفسه، من تطبيق مراسلة ولعبة عقارات إلى حزم للمطوّرين وأدوات لتنظيف الأجهزة. افتح بطاقة المنتج لتعرف ما يفعله وأين يعمل وما حدوده المهمة قبل زيارته، ثم انتقل إلى موقعه. لكل منتج حساباته وطريقة عمله؛ وظهوره هنا لا يعني اتصاله بـVideo Controls Plus."
   },
   "ecosystem.viewsIntro": {
     "message": "اختر شبكة لتصفح المنتجات، أو قائمة لقراءة كل منتج بالترتيب، أو جدولًا لمقارنة الأسماء والفئات والمنصات. تعرض الطرق الثلاث المنتجات نفسها. ويمكنك تغيير طريقة العرض دون أن تفقد موضعك."
@@ -581,7 +578,7 @@
     "message": "العودة إلى كل المنتجات"
   },
   "ecosystem.product.achat.card": {
-    "message": "اعثر على من تريد مراسلته باسم المستخدم أو رابط دعوة أو رمز QR، دون مشاركة رقم هاتفك."
+    "message": "تحدّث على الويب أو Android مع من تختارهم. والغرفة المجهولة لا تحتاج إلى حساب أصلًا."
   },
   "ecosystem.product.achat.heading": {
     "message": "ما الذي يفعله AchatAI؟"
@@ -599,7 +596,7 @@
     "message": "افتح [AchatAI](https://achat.aoneahsan.com) لتطّلع على طريقة المراسلة فيه. تبدأ المحادثة هناك، لا داخل مشغّل الفيديو."
   },
   "ecosystem.product.callvault.card": {
-    "message": "شغّل تسجيلات مكالماتك المحفوظة على هاتف Android، وابحث فيها وأضف ملاحظات وصدّرها."
+    "message": "يسجّل مكالمات Android حيث يسمح الهاتف بذلك، ويُبقيها على الهاتف ما لم تفعّل النسخ الاحتياطي السحابي."
   },
   "ecosystem.product.callvault.heading": {
     "message": "ما الذي يفعله CallVault؟"
@@ -617,7 +614,7 @@
     "message": "يحتفظ Video Controls Plus بأدوات التحكم والملاحظات التعليمية حول فيديو الإنترنت؛ أما CallVault فيتعامل مع المكالمات على جهاز Android. وهما منتجان منفصلان من الفريق نفسه. افتح [CallVault](https://callvault.aoneahsan.com) لتفحص مكتبة المكالمات وخيار النسخ الاحتياطي."
   },
   "ecosystem.product.capacitor-auth-manager.card": {
-    "message": "استخدم استدعاءً واحدًا لتسجيل الدخول عبر Google على الويب وAndroid وiOS، دون الاعتماد على Firebase."
+    "message": "حزمة npm واحدة لتسجيل الدخول عبر Google في تطبيق Capacitor. وGoogle هو المزوّد الوحيد في الإصدار 4."
   },
   "ecosystem.product.capacitor-auth-manager.heading": {
     "message": "ما الذي يفعله Capacitor Auth Manager؟"
@@ -635,7 +632,7 @@
     "message": "اقرأ [صفحة حزمة Capacitor Auth Manager](https://www.npmjs.com/package/capacitor-auth-manager) لتعليمات التثبيت والمنصات."
   },
   "ecosystem.product.clearhire.card": {
-    "message": "حوّل سجل خبراتك المنظّم إلى سيرة ذاتية ملائمة لأنظمة تتبّع المتقدمين، وافحص طريقة قراءتها."
+    "message": "يمكن لجهة عمل سابقة أن تؤكد هنا مسمّاك الوظيفي وتواريخك، ويُصدَّر ملف السيرة الذاتية بصيغتي PDF وDOCX."
   },
   "ecosystem.product.clearhire.heading": {
     "message": "ما الذي يفعله ClearHire؟"
@@ -653,7 +650,7 @@
     "message": "افتح [ClearHire](https://clearhire.aoneahsan.com) لبناء سيرة ذاتية أو فحصها."
   },
   "ecosystem.product.eatthis.card": {
-    "message": "ابحث عن الطعام بحسب العنصر الغذائي أو الشعور أو وقت اليوم، ثم انظر ما توفره حصة واحدة."
+    "message": "اسأله عن الحديد أو عن شيء للفطور، فيعرض ما تمنحه الحصة الواحدة وخيارًا رخيصًا."
   },
   "ecosystem.product.eatthis.heading": {
     "message": "ما الذي يفعله Eat This؟"
@@ -671,7 +668,7 @@
     "message": "افتح [Eat This](https://eatthis.aoneahsan.com/) للبحث في معلومات الطعام."
   },
   "ecosystem.product.empora.card": {
-    "message": "فعّل وحدات WooCommerce التي يحتاجها متجرك داخل إضافة WordPress واحدة."
+    "message": "لمتاجر WooCommerce: إضافة WordPress واحدة، والوحدات التي تختارها، ولوحة ويب للتراخيص."
   },
   "ecosystem.product.empora.heading": {
     "message": "ما الذي يفعله Empora؟"
@@ -689,7 +686,7 @@
     "message": "افتح [Empora](https://empora.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.habitforge.card": {
-    "message": "راقب حبل عادتك يزداد سماكة مع كل تسجيل، وتظهر فيه مواضع الانقطاع."
+    "message": "إن توقفت عن التسجيل تنسّل الحبل، وإن واصلت ازداد سماكة. ويمكنك مغادرة لوحة المتصدرين متى شئت."
   },
   "ecosystem.product.habitforge.heading": {
     "message": "ما الذي يفعله HabitForge؟"
@@ -707,7 +704,7 @@
     "message": "افتح [HabitForge](https://habitforge.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.labflow.card": {
-    "message": "تابع عيّنة التشخيص من الطلب، مرورًا بالتحقق، حتى إصدار النتيجة."
+    "message": "سجّل المريض، وأدخل الطلب، وافحص العينة، وأصدر النتيجة: يوم المختبر التشخيصي في نظام واحد."
   },
   "ecosystem.product.labflow.heading": {
     "message": "ما الذي يفعله LabFlow؟"
@@ -725,7 +722,7 @@
     "message": "افتح [LabFlow](https://labflow.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.lifewell.card": {
-    "message": "احتفظ بالعلامات الحيوية والماء والأدوية والنوم والتغذية في سجل صحي واحد."
+    "message": "لكل شخص يهمّك صفحة، وتجمعهم شجرة عائلة واحدة. على الويب وAndroid."
   },
   "ecosystem.product.lifewell.heading": {
     "message": "ما الذي يفعله LifeWell؟"
@@ -734,16 +731,16 @@
     "message": "الويب وAndroid"
   },
   "ecosystem.product.lifewell.paragraph.1": {
-    "message": "يجمع LifeWell العلامات الحيوية والماء والأدوية والنوم والتغذية في سجل صحي واحد. ويمكنك أيضًا تسجيل الدورة الشهرية والخصوبة ومراحل نمو الطفل يومًا بعد يوم. عندما تحتاج إلى مراجعة الماضي، تجد هذه المدخلات في مكان واحد بدل ملاحظات متفرقة."
+    "message": "يجمع LifeWell أشخاص حياتك ولحظاتها في مكان واحد. لكل شخص يهمّك صفحة فيها ما أخبرك به وما يحبّه، وتنمو شجرة العائلة جيلًا بعد جيل. وتبقى الصور والملاحظات مع أشخاصها وأيامها."
   },
   "ecosystem.product.lifewell.paragraph.2": {
-    "message": "يعمل المنتج على الويب وAndroid ويزامن السجل بين الأجهزة، فتستطيع متابعة الإدخال من شاشة أخرى. لكنه لا يحوّل السجل إلى تشخيص أو علاج. يعالج Video Controls Plus أدوات الفيديو وملاحظات الدراسة؛ ويحفظ LifeWell المدخلات الصحية في حسابه المستقل. المدخلة الواحدة جزء فقط من السجل الذي تراجعه عبر الأيام."
+    "message": "وفيه أيضًا أقسام للحياة اليومية والصحة والنفس ومراحل العمر إن أردتها. يعمل LifeWell على الويب وAndroid بحساب مستقل: فالملاحظة التي تكتبها على فيديو في Video Controls Plus تبقى هناك، والذكرى التي تكتبها في LifeWell تبقى في LifeWell."
   },
   "ecosystem.product.lifewell.paragraph.3": {
     "message": "افتح [LifeWell](https://lifewell.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.linux-cleanup.card": {
-    "message": "اعرض مسارات ذاكرة التخزين المؤقت في Linux، وجرّب التشغيل الجاف، ثم راجع سجل ما نُظّف."
+    "message": "ملف AppImage أو .deb أو أمر npx واحد: أيًّا كان اختيارك، لا يحذف الفحص ولا التشغيل التجريبي شيئًا."
   },
   "ecosystem.product.linux-cleanup.heading": {
     "message": "ما الذي يفعله linux-cleanup؟"
@@ -761,7 +758,7 @@
     "message": "افتح [linux-cleanup](https://linux-cleanup.aoneahsan.com/) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.macleanup.card": {
-    "message": "افحص أقسام تنظيف macOS بتشغيل جاف حقيقي قبل إزالة أي شيء."
+    "message": "28 قسمًا مرقّمًا من الملفات الزائدة على Mac. اطّلع عليها، وجرّب التشغيل التجريبي، ثم قرّر."
   },
   "ecosystem.product.macleanup.heading": {
     "message": "ما الذي يفعله macleanup؟"
@@ -776,10 +773,10 @@
     "message": "الأداة مخصصة لصيانة جهاز Mac، لا لإدارة فيديو المتصفح. إذا أردت إخلاء مساحة، اقرأ قائمة الأقسام ونتيجة التشغيل الجاف قبل أن تقرر بدء التنظيف الفعلي. يصدر macleanup وVideo Controls Plus عن المطوّر نفسه، لكنهما لا يشتركان في الإعدادات أو سير العمل. ويظل رفض المجلدات الشخصية قائمًا أثناء التشغيل الفعلي."
   },
   "ecosystem.product.macleanup.paragraph.3": {
-    "message": "افتح [macleanup](https://github.com/aoneahsan/macleanup) لاستكشاف صفحة المنتج."
+    "message": "افتح [macleanup](https://macleanup.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.native-update.card": {
-    "message": "أرسل تحديثات حزمة تطبيق Capacitor بين إصدارات المتجر."
+    "message": "إذا كنت تنشر تطبيق Capacitor، فهو يوصل الحزمة الجديدة إلى الهواتف دون انتظار مراجعة المتجر."
   },
   "ecosystem.product.native-update.heading": {
     "message": "ما الذي يفعله Native Update؟"
@@ -797,7 +794,7 @@
     "message": "افتح [Native Update](https://nativeupdate.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.netcage.card": {
-    "message": "اختر تطبيقات Android التي تستخدم Wi-Fi أو بيانات الهاتف، والوقت الذي تسري فيه القاعدة."
+    "message": "تريد أن يبقى تطبيق Android بلا إنترنت صباح أيام العمل؟ ضع القاعدة هنا، ويبقى باقي الهاتف متصلًا."
   },
   "ecosystem.product.netcage.heading": {
     "message": "ما الذي يفعله NetCage؟"
@@ -815,7 +812,7 @@
     "message": "افتح [NetCage](https://netcage.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.pregnancypal.card": {
-    "message": "اجمع أسابيع الحمل والأعراض والمواعيد في سجل، مع ملف PDF تأخذينه إلى الطبيب."
+    "message": "ضغط الدم وركلات الجنين والأعراض والزيارات، تُسجَّل أسبوعًا بعد أسبوع طوال الحمل."
   },
   "ecosystem.product.pregnancypal.heading": {
     "message": "ما الذي يفعله PregnancyPal؟"
@@ -833,25 +830,25 @@
     "message": "زوري [PregnancyPal](https://pregnancypal.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.rentparty.card": {
-    "message": "أوقف لعبة تداول العقارات مؤقتًا وعد إليها مع البنك والصكوك في مواضعها."
+    "message": "ثلاث طرق للعب: مرّروا هاتفًا واحدًا، أو العب ضد الحاسوب، أو افتح غرفة على الإنترنت. توقّف متى شئت؛ فصكوك الملكية تنتظرك."
   },
   "ecosystem.product.rentparty.heading": {
-    "message": "ما الذي يفعله RentParty؟"
+    "message": "ما الذي يفعله Rent Party؟"
   },
   "ecosystem.product.rentparty.platformLabel": {
     "message": "الويب وAndroid"
   },
   "ecosystem.product.rentparty.paragraph.1": {
-    "message": "RentParty لعبة لتداول العقارات يمكنك إيقافها والعودة إليها في يوم آخر. تستطيع تمرير هاتف واحد بين اللاعبين، أو اللعب ضد شخصيات الحاسوب، أو فتح غرفة عبر الإنترنت. وعند التوقف، تحتفظ اللعبة بحالة البنك والصكوك للجلسة التالية."
+    "message": "Rent Party لعبة لتداول العقارات يمكنك إيقافها والعودة إليها في يوم آخر. تستطيع تمرير هاتف واحد بين اللاعبين، أو اللعب ضد شخصيات الحاسوب، أو فتح غرفة عبر الإنترنت. وعند التوقف، تحتفظ اللعبة بحالة البنك والصكوك للجلسة التالية."
   },
   "ecosystem.product.rentparty.paragraph.2": {
-    "message": "تفيدك العودة إلى الجلسة نفسها عندما يحتاج الجميع إلى ترك اللعب. RentParty لعبة من فريق Zaions؛ أما Video Controls Plus فإضافة للتحكم في فيديو الإنترنت. لكل منهما جلساته وأدواته المنفصلة. افتح RentParty لتختار كيف سينضم اللاعبون، ثم تابع الأدوار لاحقًا دون إعادة بناء حالة الأملاك من الذاكرة."
+    "message": "تفيدك العودة إلى الجلسة نفسها عندما يحتاج الجميع إلى ترك اللعب. Rent Party لعبة من فريق Zaions؛ أما Video Controls Plus فإضافة للتحكم في فيديو الإنترنت. لكل منهما جلساته وأدواته المنفصلة. افتح Rent Party لتختار كيف سينضم اللاعبون، ثم تابع الأدوار لاحقًا دون إعادة بناء حالة الأملاك من الذاكرة."
   },
   "ecosystem.product.rentparty.paragraph.3": {
-    "message": "افتح [RentParty](https://rentparty.aoneahsan.com) لاستكشاف صفحة المنتج."
+    "message": "افتح [Rent Party](https://rentparty.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.smsapp.card": {
-    "message": "أرسل رسائل SMS مفردة أو دفعية أو مجدولة عبر جهاز Android الخاص بك."
+    "message": "حمّل الأرقام من ملف CSV، واكتب الرسالة مرة واحدة، ثم أطلق المهمة. ويتولى هاتف Android الخاص بك الإرسال."
   },
   "ecosystem.product.smsapp.heading": {
     "message": "ما الذي يفعله SMS App؟"
@@ -860,16 +857,16 @@
     "message": "Android"
   },
   "ecosystem.product.smsapp.paragraph.1": {
-    "message": "يرسل SMS App الرسائل النصية عبر جهاز Android الخاص بك. ويدعم الرسالة المفردة والدُفعات والإرسال المجدول، إلى جانب تسجيل الأجهزة وإدارة مجموعة الأجهزة التطوعية للمهام الأكبر. الهاتف جزء من مسار الإرسال، لذا افحص إعداده قبل التخطيط لحملة."
+    "message": "يرسل SMS App رسالة نصية واحدة إلى أرقام جوال باكستانية عادية كثيرة من هاتف Android الخاص بك. تُنشئ المهمة من جهات اتصالك أو ملف CSV أو أرقام تكتبها، ولا يُرسل شيء قبل أن تطلقها."
   },
   "ecosystem.product.smsapp.paragraph.2": {
-    "message": "يتعامل هذا المنتج الأصلي لنظام Android مع تسليم SMS وخيارات الخصوصية المرتبطة به. لا يرسل الرسائل من Video Controls Plus، ولا يصبح حساب الإضافة جهازًا لإرسال SMS. راجع في SMS App طريقة عمل الأجهزة والرسائل قبل إعداد دفعة. ولا يفيد الجدول إلا إذا توفر الجهاز المسجل المناسب وقت الإرسال."
+    "message": "أثناء تنفيذ المهمة يترك الهاتف فواصل بين الرسائل، ويمكنك إيقافها مؤقتًا أو متابعتها أو إلغاؤها. وهو تطبيق Android مع لوحة تحكم على الويب. ولا علاقة له بحسابك في Video Controls Plus الذي لا يمكنه إرسال رسائل نصية."
   },
   "ecosystem.product.smsapp.paragraph.3": {
     "message": "افتح [SMS App](https://smsapp.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.strata-storage.card": {
-    "message": "استخدم واجهة تخزين واحدة للمتصفح وKeychain أو Keystore على الأجهزة الأصلية."
+    "message": "حزمة npm واحدة بلا اعتماديات: localStorage وIndexedDB وملفات تعريف الارتباط والتخزين الأصلي خلف واجهة برمجية واحدة."
   },
   "ecosystem.product.strata-storage.heading": {
     "message": "ما الذي يفعله Strata Storage؟"
@@ -884,10 +881,10 @@
     "message": "يمكن للواجهة المشتركة توحيد استدعاءات التخزين على الويب وiOS وAndroid، مع بقاء خصائص كل طبقة مختلفة. هذه حزمة لبناة التطبيقات، وليست إعدادًا جديدًا في Video Controls Plus. اقرأ تعليماتها لتحديد الطبقة وسلوك حفظ البيانات الذي يحتاجه تطبيقك. ولا تجعل الواجهة الواحدة خصائص أمان مخازن الويب والمخازن الأصلية متطابقة."
   },
   "ecosystem.product.strata-storage.paragraph.3": {
-    "message": "افتح [Strata Storage](https://www.npmjs.com/package/strata-storage) لاستكشاف صفحة المنتج."
+    "message": "افتح [Strata Storage](https://stratastorage.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.tilawah.card": {
-    "message": "تابع دروس التجويد والتفسير المسجلة بالوتيرة التي تناسبك."
+    "message": "تعلّم التجويد من دروس مسجّلة، أو احجز جلسة مباشرة واتلُ فيها وحدك مع المعلّم بتوقيتك المحلي."
   },
   "ecosystem.product.tilawah.heading": {
     "message": "ما الذي يفعله Tilawah؟"
@@ -905,7 +902,7 @@
     "message": "افتح [Tilawah](https://tilawah.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.trizlink.card": {
-    "message": "اجمع الروابط القصيرة بعلامتك وصفحة روابط شخصية وتحليلات النقرات في مكان واحد."
+    "message": "اختر عنوانك المختصر بنفسك، واحصل معه على رمز QR، ثم وجّه الرابط نفسه إلى مكان آخر لاحقًا."
   },
   "ecosystem.product.trizlink.heading": {
     "message": "ما الذي يفعله Trizlink؟"
@@ -923,7 +920,7 @@
     "message": "افتح [Trizlink](https://trizlink.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.waylock.card": {
-    "message": "ثبّت محطات تختارها، وأعِد ترتيب بقية محطات مسار القيادة على Android."
+    "message": "غير متاح للعموم بعد: مخطِّط على Android يرتّب محطاتك ويفتح المسار في Google Maps."
   },
   "ecosystem.product.waylock.heading": {
     "message": "ما الذي يفعله Waylock؟"
@@ -932,16 +929,16 @@
     "message": "Android"
   },
   "ecosystem.product.waylock.paragraph.1": {
-    "message": "Waylock طبقة تخطيط فوق خرائط Google على Android للسائقين وموصّلي الطلبات. يمكنك تثبيت محطات معينة وإعادة ترتيب بقية المحطات حولها. وإذا انعطفت في اتجاه خاطئ، يظل المسار الذي اخترته ظاهرًا مع خيار العودة إليه أو اتخاذ مسار جديد."
+    "message": "Waylock مخطِّط مسارات على Android يرتّب محطاتك ويفتحها في Google Maps. ما زال في الاختبار الداخلي، فلا يتوفر تثبيته للعموم بعد."
   },
   "ecosystem.product.waylock.paragraph.2": {
-    "message": "يفيد هذا الفرق حين لا يمكن تغيير ترتيب بعض عمليات التسليم، بينما ينبغي أن تتكيف البقية مع الرحلة. هذا تخطيط مسارات مستقل عن التنقل في المتصفح. افتح Waylock لترى كيف تثبّت المسار وتعدّله على Android. لا يمحو الانعطاف الخاطئ اختيارك الأصلي؛ بل يعرض القرار التالي بوضوح."
+    "message": "هناك أداتان مخطَّط لهما. تُبقي الأولى المحطة التي تختارها في مكانها بينما يُعاد ترتيب الباقي حولها. وتُبقي الثانية المسار الذي اخترته على الخريطة بعد انعطاف خاطئ، إلى جانب خيار العودة إليه أو اتخاذ مسار جديد."
   },
   "ecosystem.product.waylock.paragraph.3": {
     "message": "افتح [Waylock](https://waylock.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.windowsweep.card": {
-    "message": "اقرأ كل مسار لتنظيف Windows في تشغيل جاف حقيقي قبل اختيار ما ستزيله."
+    "message": "شغّل npx windowsweep واقرأ 33 قسمًا من مخلّفات Windows؛ والتشغيل التجريبي لا يزيل شيئًا."
   },
   "ecosystem.product.windowsweep.heading": {
     "message": "ما الذي يفعله windowsweep؟"
@@ -950,7 +947,7 @@
     "message": "سطح مكتب Windows وسطر الأوامر"
   },
   "ecosystem.product.windowsweep.paragraph.1": {
-    "message": "يسمي windowsweep كل مسار تنظيف في Windows قبل لمسه. تضم أقسامه الثلاثون تشغيلًا جافًا حقيقيًا، وتُختار الملفات الشخصية صفًا صفًا بدل إضافتها صامتًا. ولا يجري أي اتصال بالشبكة. اقرأ التغييرات المقترحة أولًا."
+    "message": "يسمي windowsweep كل مسار تنظيف في Windows قبل لمسه. تضم أقسامه الـ33 تشغيلًا جافًا حقيقيًا، وتُختار الملفات الشخصية صفًا صفًا بدل إضافتها صامتًا. ولا يجري أي اتصال بالشبكة. اقرأ التغييرات المقترحة أولًا."
   },
   "ecosystem.product.windowsweep.paragraph.2": {
     "message": "يمكن تشغيله عبر npx أو استخدام تطبيق سطح المكتب لنظام Windows. جلسة التنظيف تخص الحاسوب الذي تفحص مساراته، وهي منفصلة عن Video Controls Plus في المتصفح. ابدأ بالتشغيل الجاف، وافحص كل قسم قبل أن تقرر إجراء تنظيف فعلي. اختيار الملفات الشخصية صفًا صفًا يجعل القرار ظاهرًا لك."
@@ -959,7 +956,7 @@
     "message": "افتح [windowsweep](https://windowsweep.aoneahsan.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.ztools.card": {
-    "message": "اعثر على أدوات تنسيق وتحويل وترميز وتوليد تعمل في المتصفح دون رفع الملفات."
+    "message": "صندوق أدوات لما لا تفعله إضافة الفيديو: تنسيق شفرة، أو ترميز نص، أو اختيار اسم عشوائي من قائمة."
   },
   "ecosystem.product.ztools.heading": {
     "message": "ما الذي يفعله ZTools؟"
@@ -968,10 +965,10 @@
     "message": "الويب وAndroid وإضافة Chrome"
   },
   "ecosystem.product.ztools.paragraph.1": {
-    "message": "يجمع ZTools أدوات تنسيق وتحويل وترميز وتوليد تعمل في المتصفح ضمن صندوق أدوات قابل للبحث. افتح الأداة المناسبة لما تريد إنجازه، واعمل داخل المتصفح؛ ووفق سجل المنتجات لا يُرفع شيء. ابدأ بالبحث عن الأداة المحددة."
+    "message": "يجمع ZTools أدوات التنسيق والتحويل والترميز والتوليد في مكان واحد: على الويب وGoogle Play ومتجر Chrome الإلكتروني. يعمل كثير منها داخل متصفحك. ويرسل بعضها ملفك أو نصك إلى خادم، وكل أداة توضّح ذلك."
   },
   "ecosystem.product.ztools.paragraph.2": {
-    "message": "يدعم أيضًا الوضع الداكن والعمل دون اتصال. ZTools مخصص لأدوات الملفات والنصوص، بينما يركز Video Controls Plus على تشغيل فيديو الإنترنت والتعلم. إذا كنت تبحث عن محوّل لا عن أداة للفيديو، فاتبع رابط ZTools واختر الأداة التي تناسب مدخلاتك. يساعدك فهرسه حين تعرف المهمة ولا تعرف اسم الأداة."
+    "message": "انتقلت إليه أداتان كانتا على موقع Video Controls Plus: تنزيل الصور المصغّرة وتحويل الفيديو إلى GIF. إذا أردت تحويل مقطع لا التحكم في تشغيله، فابدأ من هناك."
   },
   "ecosystem.product.ztools.paragraph.3": {
     "message": "افتح [ZTools](https://ztools.zaions.com) لاستكشاف صفحة المنتج."
@@ -1096,23 +1093,11 @@
   "home.allApps": {
     "message": "كل التطبيقات"
   },
-  "home.factsLabel": {
-    "message": "01 / قبل أن تبدأ القراءة"
-  },
-  "home.factsTitle": {
-    "message": "أربعة أسئلة يطرحها الناس أولًا."
-  },
   "home.openArticle": {
     "message": "فتح المقالة"
   },
-  "home.sectionsLabel": {
-    "message": "02 / أقسام الأدلة"
-  },
   "home.pickNext": {
     "message": "اختر الصفحة التالية."
-  },
-  "home.documentation": {
-    "message": "الأدلة"
   },
   "home.searchSitemap": {
     "message": "البحث في خريطة الأدلة"
@@ -1152,5 +1137,314 @@
   },
   "home.blogName": {
     "message": "مدونة Video Controls Plus"
+  },
+  "ecosystem.category.developer": {
+    "message": "مطوّر"
+  },
+  "ecosystem.category.browser-extension": {
+    "message": "إضافة متصفح"
+  },
+  "ecosystem.product.aoneahsan-portfolio.card": {
+    "message": "هو من يصنع الإضافة التي تشرحها هذه الصفحات. ويعرض موقعه ما أطلقه غيرها منذ يناير 2018."
+  },
+  "ecosystem.product.aoneahsan-portfolio.heading": {
+    "message": "من هو Ahsan Mahmood؟"
+  },
+  "ecosystem.product.aoneahsan-portfolio.platformLabel": {
+    "message": "الويب وAndroid"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.1": {
+    "message": "Ahsan Mahmood مطوّر متكامل من لاهور في باكستان يعمل مع عملاء من أنحاء العالم. لديه 29 منتجًا متاحًا على الويب وGoogle Play ومتاجر Chrome وFirefox وEdge، وقد صمّم كلًا منها وبناه وأطلقه بنفسه. وVideo Controls Plus واحد منها."
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.2": {
+    "message": "يقدّم تسع خدمات هندسية. يُحدَّد نطاق كل عمل في مكالمة قبل التسعير، وتبدأ الميزات الصغيرة الواضحة من 800 دولار. وتحصل على المستودع بسجلّه الكامل، وملف README يمكن لمطوّر آخر أن يبدأ منه، وثلاثين يومًا من إصلاح الأخطاء بلا مقابل."
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.3": {
+    "message": "زر [aoneahsan.com](https://aoneahsan.com) لترى أعماله وتتواصل معه."
+  },
+  "ecosystem.product.slackvault.card": {
+    "message": "في Slack يقرأ فقط: ينسخ رسائل فريقك ولا يمكنه نشر أي منها أو تعديله أو حذفه."
+  },
+  "ecosystem.product.slackvault.heading": {
+    "message": "ما الذي يفعله SlackVault؟"
+  },
+  "ecosystem.product.slackvault.platformLabel": {
+    "message": "إضافة متصفح"
+  },
+  "ecosystem.product.slackvault.paragraph.1": {
+    "message": "ينسخ SlackVault الرسائل وسلاسل المحادثات والتفاعلات التي ما زالت خطة Slack تتيحها إلى مشروع Firebase يملكه فريقك. يزامن كل 15 دقيقة ما دام المتصفح مفتوحًا، ويلتقط في المرة التالية ما فاته."
+  },
+  "ecosystem.product.slackvault.paragraph.2": {
+    "message": "كل الأذونات التي يطلبها من Slack للقراءة فقط، فلا يمكنه النشر أو التعديل أو الحذف. يمكنك تصدير قناة واحدة أو الأرشيف كله بصيغة JSON أو CSV أو HTML أو Markdown، واستيراد ملف تصدير رسمي من Slack. تكلفته 0 دولار، بخطة واحدة."
+  },
+  "ecosystem.product.slackvault.paragraph.3": {
+    "message": "افتح [SlackVault](https://slackvault.aoneahsan.com) لترى طريقة إعداده."
+  },
+  "home.docsTitle": {
+    "message": "دليل Video Controls Plus"
+  },
+  "home.docsLede": {
+    "message": "ما يفعله كل عنصر تحكم، والمفتاح الذي يشغّله، وما تتحقق منه حين لا يعمل."
+  },
+  "home.updated": {
+    "message": "آخر تحديث: {date}"
+  },
+  "home.introTitle": {
+    "message": "ماذا ستجد هنا"
+  },
+  "home.intro1": {
+    "message": "Video Controls Plus إضافة لمتصفحات Chrome وEdge وFirefox. تضيف عناصر تحكمها إلى الفيديو الذي تشاهده في أي موقع يشغّل فيديو HTML5 عاديًا. وهذه الصفحات هي دليل استخدامها: صفحة لكل مجموعة من عناصر التحكم، فيها المفاتيح والحدود والإعداد الذي يغيّرها."
+  },
+  "home.intro2": {
+    "message": "إذا احتاج عنصر تحكم إلى حساب فصفحته تذكر ذلك. السرعة والسرعات الجاهزة والتنقل إطارًا إطارًا والإشارات المحفوظة في متصفحك لا تحتاج إلى حساب. أما تكرار A-B وتعزيز الصوت والفلاتر ولقطات الشاشة والملاحظات فتُفتح بعد ربط حساب. عند الربط تقارن رمزًا قصيرًا على الموقع، فلا تكتب كلمة مرور داخل الإضافة أبدًا."
+  },
+  "home.intro3": {
+    "message": "تعرض صفحات المواقع ما يُضاف على [YouTube](/docs/platforms/youtube) و[Netflix](/docs/platforms/netflix) و[LinkedIn](/docs/platforms/linkedin)، وأي هذه الأدوات يعمل من البداية. وإن أردت الوصول إلى حسابك من تطبيق آخر، فقسم [المطوّرين](/docs/developers) يشرح مفاتيح الوصول وواجهة API وwebhooks وClaude وChatGPT."
+  },
+  "home.intro4": {
+    "message": "للتعرّف إلى المنتج أو سعره أو مكان الحصول عليه، انتقل إلى [موقع Video Controls Plus](https://vcpeai.aoneahsan.com) و[خططه](https://vcpeai.aoneahsan.com/plans) و[صفحة التثبيت](https://vcpeai.aoneahsan.com/install)."
+  },
+  "home.startTitle": {
+    "message": "ابدأ من هنا"
+  },
+  "home.step1Title": {
+    "message": "أضفها إلى متصفحك"
+  },
+  "home.step1Text": {
+    "message": "افتح صفحة المتجر الخاصة بـ Chrome أو Edge أو Firefox، وأضف الإضافة، ثم ثبّتها في شريط الأدوات."
+  },
+  "home.step2Title": {
+    "message": "اضغط ] في أي فيديو"
+  },
+  "home.step2Text": {
+    "message": "تزيد السرعة بمقدار `0.1x`. يبطئها `[` من جديد، ويعيدك `=` إلى سرعتك الافتراضية."
+  },
+  "home.step3Title": {
+    "message": "اعثر على لوحة التحكم العائمة"
+  },
+  "home.step3Text": {
+    "message": "هي اللوحة العائمة على الصفحة. اسحبها إلى حيث تريد، واضغط `Esc` لإخفائها."
+  },
+  "home.step4Title": {
+    "message": "اربط حسابك"
+  },
+  "home.step4Text": {
+    "message": "افعل ذلك حين تريد التكرار أو تعزيز الصوت أو الفلاتر أو لقطات الشاشة أو الملاحظات."
+  },
+  "home.guidesTitle": {
+    "message": "أدلة للمهام الشائعة"
+  },
+  "home.guide1Title": {
+    "message": "كرّر جزءًا من الفيديو"
+  },
+  "home.guide1Text": {
+    "message": "حدّد البداية والنهاية، فيتكرر ذلك الجزء حتى تلغيه."
+  },
+  "home.guide2Title": {
+    "message": "ارفع الصوت المنخفض"
+  },
+  "home.guide2Text": {
+    "message": "زِد التعزيز خطوة بخطوة حتى 400%."
+  },
+  "home.guide3Title": {
+    "message": "احفظ إطارًا كصورة"
+  },
+  "home.guide3Text": {
+    "message": "بصيغة PNG أو JPEG، تنزيلًا أو في الحافظة أو كليهما."
+  },
+  "home.guide4Title": {
+    "message": "دوّن ملاحظات مع توقيتها"
+  },
+  "home.guide4Text": {
+    "message": "اكتب ملاحظة عند لحظة معينة، ثم صدّر ملاحظاتك بصيغة Markdown أو نص أو JSON."
+  },
+  "home.guide5Title": {
+    "message": "غيّر مظهر الصورة"
+  },
+  "home.guide5Text": {
+    "message": "السطوع والتباين والتشبع، مع مكان لحفظ 20 إعدادًا خاصًا بك."
+  },
+  "home.guide6Title": {
+    "message": "امنع الفيديو من البدء وحده"
+  },
+  "home.guide6Text": {
+    "message": "أوقف التشغيل التلقائي، أو احتفظ بسرعة لموقع معين، أو اطلب تذكيرًا."
+  },
+  "home.guide7Title": {
+    "message": "امنح الاختصار مفتاحًا آخر"
+  },
+  "home.guide7Text": {
+    "message": "كيف تغيّر المفتاح، ولماذا يُرفض المفتاح الجديد أحيانًا."
+  },
+  "home.guide8Title": {
+    "message": "شغّل أدوات Netflix الإضافية"
+  },
+  "home.guide8Text": {
+    "message": "تكون متوقفة في البداية، وتبيّن هذه الصفحة مكان مفاتيح تشغيلها."
+  },
+  "home.guide9Title": {
+    "message": "أوقفها مؤقتًا في موقع واحد"
+  },
+  "home.guide9Text": {
+    "message": "لمدة ساعة أو 4 ساعات أو يوم أو أسبوع، أو إلى أن تعيد تشغيلها."
+  },
+  "home.guide10Title": {
+    "message": "انتقل من إضافة أخرى"
+  },
+  "home.guide10Text": {
+    "message": "خطوات لكل إضافة، مع أسعارها وميزاتها كما تذكرها صفحاتها."
+  },
+  "home.questionsTitle": {
+    "message": "قبل التثبيت"
+  },
+  "home.q1": {
+    "message": "هل أحتاج إلى حساب لتغيير السرعة؟"
+  },
+  "home.a1": {
+    "message": "لا. تعمل السرعة والسرعات الجاهزة والتنقل إطارًا إطارًا فور تثبيت الإضافة."
+  },
+  "home.q2": {
+    "message": "على أي المواقع تعمل؟"
+  },
+  "home.a2": {
+    "message": "على أي موقع يشغّل فيديو HTML5 عاديًا، وعلى الفيديوهات المضمّنة في صفحات أخرى. ولكل من YouTube وNetflix وLinkedIn أدوات خاصة به أيضًا."
+  },
+  "home.q3": {
+    "message": "لماذا لا يفعل مفتاح الحرف شيئًا؟"
+  },
+  "home.a3": {
+    "message": "تحتاج مفاتيح الحروف والأرقام إلى `Ctrl + Alt` كي لا تتعارض مع المفاتيح التي يستخدمها الموقع. ولا يعمل منفردًا إلا مفاتيح الأقواس المربعة وعلامات الترقيم و`Esc`."
+  },
+  "home.q4": {
+    "message": "هل تسجّل ما أشاهده؟"
+  },
+  "home.a4": {
+    "message": "سجل المشاهدة متوقف إلى أن تشغّله. وما تحفظه، كملاحظة أو فيديو للمشاهدة لاحقًا، يُحفظ معه عنوان الفيديو ورابطه. وتُرسل أحداث الاستخدام بحساب أو من دونه، أما على Firefox فبعد موافقتك فقط. القائمة الكاملة في [الخصوصية والأذونات](/docs/privacy-and-permissions)."
+  },
+  "home.q5": {
+    "message": "من أين أشتري Pro؟"
+  },
+  "home.a5": {
+    "message": "من [صفحة الخطط](https://vcpeai.aoneahsan.com/plans) على الموقع. لا يُباع شيء داخل الإضافة ولا داخل تطبيق Android."
+  },
+  "home.developers.text": {
+    "message": "مفاتيح الوصول وواجهة API وClaude وChatGPT وwebhooks وتسجيل الدخول بخطوتين."
+  },
+  "home.whiteLabel.text": {
+    "message": "قدّم Video Controls Plus بعلامتك التجارية، أو اشترِ الشيفرة المصدرية كاملة."
+  },
+  "home.developers.title": {
+    "message": "للمطوّرين"
+  },
+  "home.whiteLabel.title": {
+    "message": "العلامة البيضاء والترخيص"
+  },
+  "compare.checked": {
+    "message": "آخر تحقق: {date}."
+  },
+  "compare.notStated": {
+    "message": "غير مذكور في الصفحات التي فحصناها"
+  },
+  "compare.status.yes": {
+    "message": "نعم"
+  },
+  "compare.status.no": {
+    "message": "لا"
+  },
+  "compare.status.partial": {
+    "message": "جزئيًا"
+  },
+  "compare.browser.yes": {
+    "message": "نعم"
+  },
+  "compare.browser.no": {
+    "message": "لا"
+  },
+  "compare.browser.partial": {
+    "message": "جزئيًا"
+  },
+  "compare.withLimit": {
+    "message": "{status} ({limit})"
+  },
+  "compare.limit.account": {
+    "message": "بحساب متصل"
+  },
+  "compare.limit.history": {
+    "message": "تفعّله بنفسك؛ وهو معطّل افتراضيًا"
+  },
+  "compare.limit.website": {
+    "message": "على الموقع بعد فتحه من الإضافة"
+  },
+  "compare.limit.facebook": {
+    "message": "نحدد الفيديو هناك فقط"
+  },
+  "compare.period.forever": {
+    "message": "{amount} دائمًا"
+  },
+  "compare.period.month": {
+    "message": "{amount} شهريًا"
+  },
+  "compare.period.year": {
+    "message": "{amount} سنويًا"
+  },
+  "compare.period.oneTime": {
+    "message": "{amount} مرة واحدة"
+  },
+  "compare.storeListing": {
+    "message": "صفحة المتجر"
+  },
+  "compare.source": {
+    "message": "المصدر"
+  },
+  "compare.head.plan": {
+    "message": "الخطة"
+  },
+  "compare.head.price": {
+    "message": "السعر"
+  },
+  "compare.head.notes": {
+    "message": "ملاحظات"
+  },
+  "compare.head.what": {
+    "message": "ما نقارنه"
+  },
+  "compare.row.speed": {
+    "message": "التحكم بالسرعة"
+  },
+  "compare.row.loop": {
+    "message": "تكرار A-B"
+  },
+  "compare.row.filters": {
+    "message": "فلاتر الفيديو"
+  },
+  "compare.row.notes": {
+    "message": "الملاحظات"
+  },
+  "compare.row.transcripts": {
+    "message": "نصوص الفيديو"
+  },
+  "compare.row.flashcards": {
+    "message": "البطاقات التعليمية"
+  },
+  "compare.row.history": {
+    "message": "سجل المشاهدة"
+  },
+  "compare.row.watch-later": {
+    "message": "المشاهدة لاحقًا"
+  },
+  "compare.row.sync": {
+    "message": "المزامنة بين الأجهزة"
+  },
+  "compare.row.youtube": {
+    "message": "ميزات خاصة بـYouTube"
+  },
+  "compare.row.linkedin": {
+    "message": "ميزات خاصة بـLinkedIn"
+  },
+  "compare.row.facebook": {
+    "message": "ميزات خاصة بـFacebook"
+  },
+  "compare.row.netflix": {
+    "message": "ميزات خاصة بـNetflix"
   }
 }

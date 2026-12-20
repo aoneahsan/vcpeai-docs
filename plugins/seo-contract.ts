@@ -13,6 +13,11 @@
  * - `/feed.xml` names itself as its own address (issue #1 box 7), and no fix record from `docs/search-consoles/`
  *   was published.
  * - Rendered links follow our product/store/package pages and mark third-party destinations nofollow (SA-P23).
+ * - The "More from Zaions" band on every page shows the main products in the roster's order, the footer links the
+ *   product's project page, and Person and Organization keep the `@id` they have on every Zaions site.
+ * - Every FAQPage question can be read on its page; titles are 70 characters or fewer and unique within a language.
+ * - The docs home says at least 500 words in `<main>` (200 characters for each 100 words in Chinese and Japanese) and
+ *   links the product home, the plans and the install page. No private folder or repository name is published.
  *
  * Run: `node plugins/seo-contract.ts` (or `node plugins/seo-contract.ts <build dir>` to check another output).
  */
@@ -27,7 +32,7 @@ const REQUIRED_TYPES = ['WebSite', 'Organization', 'Person', 'SoftwareApplicatio
 const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'] as const;
 const exceptionFile = (file: string): string => file.replace(/^[^/]+\/(404\.html|search\/index\.html)$/, '$1');
 const ecosystem = JSON.parse(readFileSync(new URL('../src/data/ecosystem.json', import.meta.url), 'utf8')) as {
-  products: Array<{ liveUrl?: string; docsUrl?: string }>;
+  products: Array<{ id: string; mainOrder: number | null; liveUrl?: string; docsUrl?: string | null }>;
 };
 const platformSource = readFileSync(new URL('../src/data/platforms.ts', import.meta.url), 'utf8');
 const platformLinks = [...platformSource.matchAll(/\bhref: '(https:\/\/[^']+)'/g)].map((match) => match[1]);
@@ -36,6 +41,58 @@ const ownLinks = [
   ...platformLinks,
   ...ecosystem.products.flatMap((product) => [product.liveUrl, product.docsUrl]),
 ].filter((url): url is string => Boolean(url));
+
+/** The band's products, in the roster's order. */
+const BAND = ecosystem.products.filter((product) => product.mainOrder !== null)
+  .sort((a, b) => Number(a.mainOrder) - Number(b.mainOrder)).map((product) => product.id);
+const IDS = { Organization: 'https://zaions.com/#organization', Person: 'https://aoneahsan.com/#person' };
+const PROJECT_PAGE = 'https://aoneahsan.com/projects/com.aoneahsan.videocontrolsplus';
+const PRODUCT_LINKS = ['https://vcpeai.aoneahsan.com', 'https://vcpeai.aoneahsan.com/plans', 'https://vcpeai.aoneahsan.com/install'];
+const PRIVATE_NAME = /production-projects\/|projects-finalization-record|ahsan-notebook|\/home\/[a-z]+\/|\.claude\//;
+
+const visibleText = (markup: string): string => markup
+  .replace(/<(script|style)\b[\s\S]*?<\/\1>/g, ' ').replace(/<!--[\s\S]*?-->/g, '').replace(/<\/?(?:kbd|code|a|strong|em|span)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' ')
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+  .replace(/\s+/g, ' ').trim();
+const mainOf = (html: string): string => html.slice(html.indexOf('<main'), html.lastIndexOf('</main>'));
+
+interface SchemaNode { '@type'?: string; '@id'?: string; mainEntity?: { name: string }[] }
+
+/** Checks the parts every page shares (band, footer, entities, questions) and the docs home's own words. */
+function sharedProblems(html: string, file: string, nodes: SchemaNode[]): string[] {
+  const problems: string[] = [];
+  const at = html.search(/<section class="?vcp-showcase/);
+  const band = at < 0 ? '' : html.slice(at, html.indexOf('</section>', at));
+  const shown = [...new Set([...band.matchAll(/\/ecosystem\/([\w-]+)\//g)].map((match) => match[1]))];
+  if (shown.join() !== BAND.join()) problems.push(`the More from Zaions band shows [${shown.join(', ')}], not the main products in order`);
+  if (!html.includes(PROJECT_PAGE)) problems.push('the footer does not link the project page');
+  for (const [type, id] of Object.entries(IDS)) {
+    if (nodes.some((node) => node['@type'] === type && node['@id'] !== id)) problems.push(`a ${type} carries another @id than ${id}`);
+  }
+  const words = visibleText(mainOf(html));
+  for (const question of nodes.flatMap((node) => (node['@type'] === 'FAQPage' ? node.mainEntity ?? [] : []))) {
+    if (!words.includes(question.name)) problems.push(`FAQPage question is not on the page: ${question.name}`);
+  }
+  const title = visibleText(/<title[^>]*>([\s\S]*?)<\/title>/.exec(html)?.[1] ?? '');
+  if ([...title].length > 70) problems.push(`title is ${[...title].length} characters: ${title}`);
+  const home = LOCALES.find((locale) => file === (locale === 'en' ? 'index.html' : `${locale}/index.html`));
+  if (home) {
+    const size = home === 'zh-Hans' || home === 'ja' ? words.length / 2 : words.split(' ').length;
+    if (size < 500) problems.push(`the docs home says ${Math.round(size)} words, under 500`);
+    if (!nodes.some((node) => node['@type'] === 'FAQPage')) problems.push('the docs home has no FAQPage');
+    for (const link of PRODUCT_LINKS) if (!new RegExp(`href="?${link}/?["\\s>]`).test(mainOf(html))) problems.push(`the docs home does not link ${link}`);
+  }
+  return problems;
+}
+
+/** Every text file the site publishes. */
+function textFiles(dir: string, base = dir): string[] {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) return textFiles(full, base);
+    return /\.(html|js|css|json|txt|md|xml)$/.test(entry.name) ? [path.relative(base, full)] : [];
+  });
+}
 
 /** Audit the rendered anchor, including links written in Markdown or supplied by the theme. */
 function linkProblems(html: string, file: string): string[] {
@@ -144,14 +201,17 @@ export function pageProblems(html: string, file: string, siteUrl: string): strin
   if (canonicals.length === 1 && href !== own) problems.push(`canonical ${href} is not the page's own slashed address ${own}`);
   if (/<meta[^>]+name=["']?robots["']?[^>]+noindex/i.test(html)) problems.push('noindex on a public page');
   const types = new Set<string>();
+  const nodes: SchemaNode[] = [];
   for (const [, json] of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
     try {
-      const data = JSON.parse(json ?? '') as { '@type'?: string; '@graph'?: { '@type'?: string }[] };
-      for (const node of data['@graph'] ?? [data]) if (node['@type']) types.add(node['@type']);
+      const data = JSON.parse(json ?? '') as SchemaNode & { '@graph'?: SchemaNode[] };
+      nodes.push(...(data['@graph'] ?? [data]));
     } catch {
       problems.push('a JSON-LD block does not parse');
     }
   }
+  for (const node of nodes) if (node['@type']) types.add(node['@type']);
+  problems.push(...sharedProblems(html, file, nodes));
   const missing = REQUIRED_TYPES.filter((type) => !types.has(type));
   if (missing.length) problems.push(`JSON-LD is missing ${missing.join(', ')} in the initial HTML`);
   return problems.map((problem) => `${file}: ${problem}`);
@@ -175,6 +235,11 @@ export function checkBuild({ outDir, siteUrl, redirects, config }: {
   const problems: string[] = [];
   if (!/^\s*trailingSlash: true,/m.test(config)) problems.push('config: trailingSlash must be true, or GitHub Pages 404s the slashed form');
   if (!/^\s*onBrokenLinks: 'throw',/m.test(config)) problems.push("config: onBrokenLinks must be 'throw'");
+  for (const file of textFiles(outDir)) {
+    const found = PRIVATE_NAME.exec(readFileSync(path.join(outDir, file), 'utf8'));
+    if (found) problems.push(`${file}: publishes a private name (${found[0]})`);
+  }
+  const titled = new Map<string, string>();
   for (const file of htmlFiles(outDir)) {
     const html = readFileSync(path.join(outDir, file), 'utf8');
     if (!file.endsWith('index.html') && !PAGE_EXCEPTIONS.has(exceptionFile(file))) {
@@ -185,6 +250,11 @@ export function checkBuild({ outDir, siteUrl, redirects, config }: {
     }
     if (file.startsWith('docs/search-consoles/')) problems.push(`${file}: the search-console fix record was published`);
     problems.push(...pageProblems(html, file, siteUrl), ...linkProblems(html, file));
+    if (isRedirectPage(html) || PAGE_EXCEPTIONS.has(exceptionFile(file))) continue;
+    const locale = LOCALES.find((code) => code !== 'en' && file.startsWith(`${code}/`)) ?? 'en';
+    const key = `${locale} ${/<title[^>]*>([\s\S]*?)<\/title>/.exec(html)?.[1]}`;
+    if (titled.has(key)) problems.push(`${file}: same title as ${titled.get(key)}`);
+    else titled.set(key, file);
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
   if (!existsSync(sitemap)) problems.push('sitemap.xml is missing');

@@ -2,10 +2,8 @@
 .wrap { width: min(calc(100% - 2rem), 84rem); margin-inline: auto; }
 .hero { background: var(--vcp-stage); color: var(--vcp-stage-ink); padding: clamp(4rem, 5vw, 6rem) 0; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.eyebrow, .cardNumber { font: 800 .76rem/1.4 var(--vcp-code); letter-spacing: .08em; text-transform: uppercase; color: var(--vcp-link); }
-.eyebrow::before { content: ''; display: inline-block; width: 1.2rem; height: .32rem; margin-inline-end: .7rem; background: var(--vcp-cue); transform: skewX(-22deg); vertical-align: middle; }
 .hero h1, .sections h2, .card strong { font-family: var(--vcp-display); font-weight: 700; line-height: .95; letter-spacing: -.015em; }
-.hero h1 { max-width: 12ch; margin: 1.1rem 0; font-size: clamp(4.3rem, 6vw, 7rem); }
+.hero h1 { max-width: 14ch; margin: 0 0 1.1rem; font-size: clamp(3.4rem, 5.4vw, 6rem); overflow-wrap: break-word; }
 .lede { max-width: 46rem; color: var(--vcp-stage-muted); font-size: clamp(1.08rem, 1.8vw, 1.4rem); line-height: 1.55; }
 .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 2rem; }
 .primary, .secondary { display: inline-flex; align-items: center; min-height: 3rem; padding: .72rem 1.15rem; border: 1px solid var(--vcp-rule); border-radius: .5rem; font-weight: 750; text-decoration: none; }
@@ -22,10 +20,25 @@
 .card:hover { border-color: var(--vcp-blue); color: var(--vcp-ink); text-decoration: none; }
 .card strong { font-size: clamp(2rem, 3vw, 3rem); }
 .card small { margin-top: auto; color: var(--vcp-link); font-weight: 800; }
-.credit { max-width: 52rem; margin: 2rem 0 0; color: var(--vcp-ink); line-height: 1.6; }
+.sections + .sections { padding-top: 0; }
+.split { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: start; }
+.split h2, .questionBand h2, .startBand h2 { font: 700 clamp(2.4rem, 4vw, 4rem)/1 var(--vcp-display); letter-spacing: -.015em; margin: 0; }
+.updated { margin: 1rem 0 0; color: var(--vcp-link); font: 700 .85rem/1.4 var(--vcp-code); }
+.prose p { max-width: 68ch; margin: 0 0 1.2rem; font-size: 1.1rem; line-height: 1.65; }
+.startBand, .questionBand { padding: clamp(3rem, 6vw, 5.5rem) 0; background: var(--vcp-paper); color: var(--vcp-ink); border-block: 1px solid var(--vcp-rule); }
+.steps { list-style: none; counter-reset: step; margin: 0; padding: 0; }
+.steps li { counter-increment: step; position: relative; padding-block-end: 1.6rem; padding-inline-start: 3.4rem; }
+.steps li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: -.1rem; font: 700 2.2rem/1 var(--vcp-display); color: var(--vcp-link); }
+.steps h3, .questions h3 { margin: 0 0 .4rem; font-size: 1.25rem; line-height: 1.3; }
+.steps p, .questions p { margin: 0; max-width: 62ch; line-height: 1.6; }
+.questions > div { padding: 0 0 1.5rem; }
+.guides { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 4vw, 4rem); }
+.guides li { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 0; border-top: 1px solid var(--vcp-rule); }
+.guides a { min-height: 2.75rem; display: inline-flex; align-items: center; font-size: 1.2rem; font-weight: 750; }
+.credit { max-width: 52rem; margin: 0 0 1.5rem; color: var(--vcp-ink); line-height: 1.6; }
 .sitemapBand { padding: 4rem 0; background: var(--vcp-paper-raised); }
 .sitemapBand a { font-weight: 750; }
-@media (max-width: 799px) { .hero .wrap, .grid { grid-template-columns: 1fr; } .hero h1 { font-size: clamp(3.6rem, 13vw, 6rem); } .timeline { min-height: 11rem; } }
+@media (max-width: 799px) { .hero .wrap, .grid, .split, .guides { grid-template-columns: 1fr; } .hero h1 { font-size: clamp(2.6rem, 11vw, 5rem); } .timeline { min-height: 11rem; } }
 
 /* Hero "also on" row: every other released surface, small, above the fold (2026-11-20). */
 .also { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin: 1rem 0 0; font-size: .9rem; }

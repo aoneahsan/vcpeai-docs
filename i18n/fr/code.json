@@ -8,9 +8,6 @@
   "feed.heading": {
     "message": "Flux des nouveautés"
   },
-  "home.lede": {
-    "message": "Contrôlez la lecture des vidéos à votre façon et retrouvez des fonctions propres à chaque site."
-  },
   "home.gettingStarted.title": {
     "message": "Premiers pas"
   },
@@ -476,7 +473,7 @@
     "message": "Au-delà du lecteur / Zaions"
   },
   "ecosystem.intro": {
-    "message": "Zaions crée aussi des produits pour des usages qui dépassent la vidéo en ligne. Parcourez les autres projets de la même équipe : une application de messagerie, un carnet de santé, des outils pour les développeurs ou encore des utilitaires de nettoyage. Ouvrez une fiche pour découvrir ce que fait le produit, où il fonctionne et la limite à connaître avant de le visiter, puis suivez le lien vers son propre site. Chaque produit a ses comptes et son fonctionnement ; sa présence ici ne signifie pas qu’il est connecté à Video Controls Plus."
+    "message": "Zaions crée aussi des produits pour des usages qui dépassent la vidéo en ligne. Parcourez les autres projets de la même équipe : une application de messagerie, un jeu d’achat de propriétés, des outils pour les développeurs ou encore des utilitaires de nettoyage. Ouvrez une fiche pour découvrir ce que fait le produit, où il fonctionne et la limite à connaître avant de le visiter, puis suivez le lien vers son propre site. Chaque produit a ses comptes et son fonctionnement ; sa présence ici ne signifie pas qu’il est connecté à Video Controls Plus."
   },
   "ecosystem.viewsIntro": {
     "message": "Choisissez la grille pour parcourir les produits, la liste pour les lire dans l’ordre ou le tableau pour comparer les noms, les catégories et les plateformes. Les trois vues présentent les mêmes produits. Vous pouvez en changer sans perdre votre place."
@@ -581,7 +578,7 @@
     "message": "Service web et bibliothèque"
   },
   "ecosystem.product.achat.card": {
-    "message": "Retrouvez les personnes de votre choix par nom d’utilisateur, lien d’invitation ou code QR, sans donner votre numéro."
+    "message": "Discutez sur le web ou Android avec les personnes de votre choix. Un salon anonyme ne demande aucun compte."
   },
   "ecosystem.product.achat.heading": {
     "message": "À quoi sert AchatAI ?"
@@ -599,7 +596,7 @@
     "message": "Web et Android"
   },
   "ecosystem.product.callvault.card": {
-    "message": "Réécoutez, recherchez, annotez et exportez les appels de votre téléphone Android."
+    "message": "Enregistre les appels Android quand le téléphone le permet, et les garde sur l’appareil sauf si vous activez la sauvegarde cloud."
   },
   "ecosystem.product.callvault.heading": {
     "message": "À quoi sert CallVault ?"
@@ -617,7 +614,7 @@
     "message": "Android"
   },
   "ecosystem.product.capacitor-auth-manager.card": {
-    "message": "Utilisez le même appel pour la connexion Google sur le web, Android et iOS, sans dépendance à Firebase."
+    "message": "Un paquet npm pour la connexion Google dans une app Capacitor. Google est le seul fournisseur en version 4."
   },
   "ecosystem.product.capacitor-auth-manager.heading": {
     "message": "À quoi sert Capacitor Auth Manager ?"
@@ -635,7 +632,7 @@
     "message": "Bibliothèque npm"
   },
   "ecosystem.product.clearhire.card": {
-    "message": "Transformez un parcours professionnel structuré en CV lisible par les logiciels de recrutement, puis vérifiez le résultat."
+    "message": "Un ancien employeur peut confirmer ici votre poste et vos dates, et l’éditeur de CV exporte en PDF et DOCX."
   },
   "ecosystem.product.clearhire.heading": {
     "message": "À quoi sert ClearHire ?"
@@ -653,7 +650,7 @@
     "message": "Web et Android"
   },
   "ecosystem.product.eatthis.card": {
-    "message": "Cherchez des aliments selon un nutriment, une sensation ou un moment de la journée, puis examinez ce qu’apporte une portion."
+    "message": "Demandez du fer, ou une idée pour le petit-déjeuner. Il montre ce qu’apporte une portion, et un choix bon marché."
   },
   "ecosystem.product.eatthis.heading": {
     "message": "À quoi sert Eat This ?"
@@ -671,7 +668,7 @@
     "message": "Android"
   },
   "ecosystem.product.empora.card": {
-    "message": "Activez dans une seule extension WordPress les modules WooCommerce dont votre boutique a besoin."
+    "message": "Pour les boutiques WooCommerce : une extension WordPress, les modules de votre choix et un tableau de bord web pour les licences."
   },
   "ecosystem.product.empora.heading": {
     "message": "À quoi sert Empora ?"
@@ -689,7 +686,7 @@
     "message": "WordPress / WooCommerce"
   },
   "ecosystem.product.habitforge.card": {
-    "message": "Voyez une corde s’épaissir chaque fois que vous notez une habitude et s’effilocher lorsque vous interrompez la pratique."
+    "message": "Arrêtez de pointer et la corde s’effiloche ; continuez et elle s’épaissit. Le classement, vous pouvez le quitter."
   },
   "ecosystem.product.habitforge.heading": {
     "message": "À quoi sert HabitForge ?"
@@ -707,7 +704,7 @@
     "message": "Web et Android"
   },
   "ecosystem.product.labflow.card": {
-    "message": "Suivez un échantillon de diagnostic, de la demande à la validation puis à la publication du résultat."
+    "message": "Enregistrer le patient, saisir la demande, analyser l’échantillon, publier le résultat : la journée d’un laboratoire dans un seul système."
   },
   "ecosystem.product.labflow.heading": {
     "message": "À quoi sert LabFlow ?"
@@ -725,16 +722,16 @@
     "message": "Web et Android"
   },
   "ecosystem.product.lifewell.card": {
-    "message": "Réunissez constantes, eau, médicaments, sommeil et alimentation dans un même carnet de santé."
+    "message": "Chaque personne qui compte pour vous a sa page, et un arbre familial les relie. Sur le web et Android."
   },
   "ecosystem.product.lifewell.heading": {
     "message": "À quoi sert LifeWell ?"
   },
   "ecosystem.product.lifewell.paragraph.1": {
-    "message": "LifeWell regroupe vos constantes, votre consommation d’eau, vos médicaments, votre sommeil et votre alimentation dans un même carnet de santé. Vous pouvez aussi noter les étapes liées au cycle menstruel, à la fertilité et à la croissance du bébé au fil des jours. Lorsque vous souhaitez revenir en arrière, ces observations quotidiennes sont réunies plutôt que dispersées dans plusieurs notes. Gardez votre propre historique."
+    "message": "LifeWell rassemble au même endroit les personnes et les moments de votre vie. Chaque personne qui compte a sa page, avec ce qu’elle vous a raconté et ce qu’elle aime, et un arbre familial grandit au fil des générations. Photos et notes restent avec leurs personnes et leurs journées."
   },
   "ecosystem.product.lifewell.paragraph.2": {
-    "message": "Le produit fonctionne sur le web et sur Android et synchronise les données entre appareils : vous pouvez poursuivre une saisie sur un autre écran. Le carnet ne devient pas pour autant un diagnostic ou un traitement. Video Controls Plus gère les vidéos en ligne et les notes d’étude ; LifeWell conserve les données de santé dans son propre compte. Vous pouvez relire votre historique sur plusieurs jours : une seule entrée n’est qu’une partie de ce que vous suivez."
+    "message": "Le quotidien, la santé, l’esprit et les étapes de la vie y ont aussi leur place, si vous le souhaitez. LifeWell fonctionne sur le web et Android avec son propre compte : une note prise sur une vidéo dans Video Controls Plus y reste, et un souvenir écrit dans LifeWell reste dans LifeWell."
   },
   "ecosystem.product.lifewell.paragraph.3": {
     "message": "Ouvrez [LifeWell](https://lifewell.aoneahsan.com) pour découvrir sa page."
@@ -743,7 +740,7 @@
     "message": "Web et Android"
   },
   "ecosystem.product.linux-cleanup.card": {
-    "message": "Examinez d’abord les chemins de cache Linux, lancez une simulation et consultez le compte rendu après le nettoyage."
+    "message": "Une AppImage, un .deb ou une commande npx : dans tous les cas, une analyse ou une simulation ne supprime jamais rien."
   },
   "ecosystem.product.linux-cleanup.heading": {
     "message": "À quoi sert linux-cleanup ?"
@@ -761,7 +758,7 @@
     "message": "Application Linux de bureau et ligne de commande"
   },
   "ecosystem.product.macleanup.card": {
-    "message": "Examinez les sections de nettoyage macOS grâce à une véritable simulation avant de supprimer quoi que ce soit."
+    "message": "28 sections numérotées de fichiers superflus sur Mac. Parcourez-les, essayez la simulation, puis décidez."
   },
   "ecosystem.product.macleanup.heading": {
     "message": "À quoi sert macleanup ?"
@@ -773,13 +770,13 @@
     "message": "Ce projet sert à entretenir un Mac, pas à gérer les vidéos du navigateur. Si vous voulez libérer de l’espace, lisez la liste des sections et le résultat de la simulation avant de décider de lancer un vrai nettoyage. Video Controls Plus et macleanup viennent de la même équipe, mais ne partagent ni réglages ni parcours. La simulation vous donne une liste précise à examiner ; le refus des dossiers personnels reste en vigueur lors de la véritable exécution."
   },
   "ecosystem.product.macleanup.paragraph.3": {
-    "message": "Ouvrez [macleanup](https://github.com/aoneahsan/macleanup) pour découvrir sa page."
+    "message": "Ouvrez [macleanup](https://macleanup.aoneahsan.com) pour découvrir sa page."
   },
   "ecosystem.product.macleanup.platformLabel": {
     "message": "Application macOS de bureau et ligne de commande"
   },
   "ecosystem.product.native-update.card": {
-    "message": "Livrez des mises à jour de paquets d’applications Capacitor entre deux publications en boutique."
+    "message": "Si vous publiez une app Capacitor, il envoie le nouveau bundle aux téléphones sans attendre la validation du store."
   },
   "ecosystem.product.native-update.heading": {
     "message": "À quoi sert Native Update ?"
@@ -797,7 +794,7 @@
     "message": "Web et npm"
   },
   "ecosystem.product.netcage.card": {
-    "message": "Choisissez quelles applications Android peuvent utiliser le Wi-Fi ou les données mobiles, et quand chaque règle s’applique."
+    "message": "Une app Android doit rester hors ligne les matins de semaine ? Créez la règle ici ; le reste du téléphone reste connecté."
   },
   "ecosystem.product.netcage.heading": {
     "message": "À quoi sert NetCage ?"
@@ -815,7 +812,7 @@
     "message": "Android"
   },
   "ecosystem.product.pregnancypal.card": {
-    "message": "Regroupez semaines de grossesse, symptômes et rendez-vous, avec un PDF à apporter chez le médecin."
+    "message": "Tension, coups de pied, symptômes et rendez-vous, notés semaine après semaine pendant la grossesse."
   },
   "ecosystem.product.pregnancypal.heading": {
     "message": "À quoi sert PregnancyPal ?"
@@ -833,34 +830,34 @@
     "message": "Web et Android"
   },
   "ecosystem.product.rentparty.card": {
-    "message": "Mettez une partie de jeu immobilier en pause et retrouvez la banque et les titres de propriété tels que vous les avez laissés."
+    "message": "Trois façons de jouer : se passer un téléphone, affronter l’ordinateur ou ouvrir un salon en ligne. Arrêtez quand vous voulez ; les titres attendent."
   },
   "ecosystem.product.rentparty.heading": {
-    "message": "À quoi sert RentParty ?"
+    "message": "À quoi sert Rent Party ?"
   },
   "ecosystem.product.rentparty.paragraph.1": {
-    "message": "RentParty est un jeu de commerce immobilier que vous pouvez interrompre et reprendre un autre jour, que vous vous passiez un seul téléphone, affrontiez des personnages contrôlés par l’ordinateur ou ouvriez une salle en ligne. Lorsque vous arrêtez, le jeu conserve la banque et les titres de propriété pour la prochaine session. Reprenez la même partie."
+    "message": "Rent Party est un jeu de commerce immobilier que vous pouvez interrompre et reprendre un autre jour, que vous vous passiez un seul téléphone, affrontiez des personnages contrôlés par l’ordinateur ou ouvriez une salle en ligne. Lorsque vous arrêtez, le jeu conserve la banque et les titres de propriété pour la prochaine session. Reprenez la même partie."
   },
   "ecosystem.product.rentparty.paragraph.2": {
-    "message": "Cette possibilité compte davantage qu’une longue liste de modes de jeu lorsqu’il faut tous poser le téléphone. RentParty est un jeu de l’équipe Zaions ; Video Controls Plus est une extension pour les vidéos en ligne. Ils ont des sessions et des commandes distinctes. Ouvrez RentParty pour choisir comment les joueurs participeront. La personne suivante peut jouer sans reconstruire de mémoire la session précédente ni redistribuer toutes les propriétés."
+    "message": "Cette possibilité compte davantage qu’une longue liste de modes de jeu lorsqu’il faut tous poser le téléphone. Rent Party est un jeu de l’équipe Zaions ; Video Controls Plus est une extension pour les vidéos en ligne. Ils ont des sessions et des commandes distinctes. Ouvrez Rent Party pour choisir comment les joueurs participeront. La personne suivante peut jouer sans reconstruire de mémoire la session précédente ni redistribuer toutes les propriétés."
   },
   "ecosystem.product.rentparty.paragraph.3": {
-    "message": "Ouvrez [RentParty](https://rentparty.aoneahsan.com) pour découvrir sa page."
+    "message": "Ouvrez [Rent Party](https://rentparty.aoneahsan.com) pour découvrir sa page."
   },
   "ecosystem.product.rentparty.platformLabel": {
     "message": "Web et Android"
   },
   "ecosystem.product.smsapp.card": {
-    "message": "Envoyez des SMS seuls, par lots ou programmés depuis votre propre appareil Android."
+    "message": "Chargez des numéros depuis un CSV, écrivez le message une fois, lancez l’envoi. Votre téléphone Android s’en charge."
   },
   "ecosystem.product.smsapp.heading": {
     "message": "À quoi sert SMS App ?"
   },
   "ecosystem.product.smsapp.paragraph.1": {
-    "message": "SMS App envoie des messages texte depuis votre propre appareil Android. Il permet l’envoi d’un message, d’un lot ou d’un envoi programmé, avec l’enregistrement des appareils et la gestion d’un groupe d’appareils volontaires pour les opérations plus importantes. Le téléphone fait partie de la chaîne d’envoi : examinez cette configuration avant de prévoir une campagne. Utilisez votre appareil."
+    "message": "SMS App envoie un même texte à de nombreux numéros mobiles pakistanais ordinaires depuis votre propre téléphone Android. Vous préparez l’envoi à partir de vos contacts, d’un fichier CSV ou de numéros saisis, et rien ne part tant que vous ne l’avez pas lancé."
   },
   "ecosystem.product.smsapp.paragraph.2": {
-    "message": "Ce produit natif Android gère la livraison des SMS et les choix de confidentialité qui l’accompagnent. Il n’envoie aucun message depuis Video Controls Plus, et un compte de l’extension ne devient pas un expéditeur de SMS. Visitez SMS App pour examiner le parcours des appareils et des messages avant de préparer un lot. Un envoi programmé n’est utile que si le bon appareil enregistré est disponible à l’heure choisie."
+    "message": "Pendant l’envoi, le téléphone laisse des intervalles entre les messages et vous pouvez suspendre, reprendre ou annuler. C’est une application Android avec un tableau de bord web. Elle n’a aucun lien avec votre compte Video Controls Plus, qui ne peut pas envoyer de SMS."
   },
   "ecosystem.product.smsapp.paragraph.3": {
     "message": "Ouvrez [SMS App](https://smsapp.aoneahsan.com) pour découvrir sa page."
@@ -869,7 +866,7 @@
     "message": "Android"
   },
   "ecosystem.product.strata-storage.card": {
-    "message": "Utilisez une seule interface de stockage pour le navigateur et pour Keychain ou Keystore sur appareil."
+    "message": "Un paquet npm sans dépendance : localStorage, IndexedDB, cookies et stockage natif derrière la même API."
   },
   "ecosystem.product.strata-storage.heading": {
     "message": "À quoi sert Strata Storage ?"
@@ -881,13 +878,13 @@
     "message": "Une API commune peut rendre les appels de stockage cohérents sur le web, iOS et Android, sans effacer les différences entre ces couches. Cette bibliothèque s’adresse aux créateurs d’applications ; ce n’est pas un nouveau réglage de Video Controls Plus. Lisez ses instructions pour choisir la couche et le comportement de persistance dont votre application a besoin. Les stockages sécurisés natifs et ceux du web sont distincts : une interface commune ne leur donne pas les mêmes propriétés de sécurité."
   },
   "ecosystem.product.strata-storage.paragraph.3": {
-    "message": "Ouvrez la page de [Strata Storage](https://www.npmjs.com/package/strata-storage) pour découvrir le produit."
+    "message": "Ouvrez la page de [Strata Storage](https://stratastorage.aoneahsan.com) pour découvrir le produit."
   },
   "ecosystem.product.strata-storage.platformLabel": {
     "message": "Bibliothèque npm"
   },
   "ecosystem.product.tilawah.card": {
-    "message": "Suivez des leçons enregistrées de Tajweed et de Tafseer à votre rythme."
+    "message": "Apprenez le Tajweed avec des leçons enregistrées, ou réservez une séance en direct pour réciter en tête-à-tête, dans votre fuseau horaire."
   },
   "ecosystem.product.tilawah.heading": {
     "message": "À quoi sert Tilawah ?"
@@ -905,7 +902,7 @@
     "message": "Web"
   },
   "ecosystem.product.trizlink.card": {
-    "message": "Réunissez liens courts à votre image, page de liens pour votre bio et statistiques de clics."
+    "message": "Choisissez votre propre alias, recevez un code QR avec, et changez plus tard la destination du même lien."
   },
   "ecosystem.product.trizlink.heading": {
     "message": "À quoi sert Trizlink ?"
@@ -923,16 +920,16 @@
     "message": "Web et Android"
   },
   "ecosystem.product.waylock.card": {
-    "message": "Gardez certaines étapes fixes tout en réorganisant le reste d’un trajet sur Android."
+    "message": "Pas encore public : un planificateur Android qui ordonne vos arrêts et ouvre l’itinéraire dans Google Maps."
   },
   "ecosystem.product.waylock.heading": {
     "message": "À quoi sert Waylock ?"
   },
   "ecosystem.product.waylock.paragraph.1": {
-    "message": "Waylock est un outil de planification sur Android qui s’appuie sur Google Maps pour les conducteurs et les livreurs. Vous pouvez figer certaines étapes et réordonner les autres autour d’elles. Si vous manquez un virage, le trajet choisi reste visible avec deux options : y revenir ou prendre un nouvel itinéraire. Conservez vos étapes fixes."
+    "message": "Waylock est un planificateur d’itinéraire Android qui met vos arrêts en ordre et les ouvre dans Google Maps. Il est en test interne : aucune installation publique n’est encore proposée."
   },
   "ecosystem.product.waylock.paragraph.2": {
-    "message": "Cette distinction compte lorsque l’ordre de certaines livraisons ne peut pas changer, mais que le reste doit s’adapter au trajet. Il s’agit de planifier un itinéraire, indépendamment de la navigation dans le navigateur. Visitez Waylock pour voir comment un trajet est figé puis révisé sur Android. Un mauvais virage n’efface pas le choix initial du conducteur : l’affichage propose la décision suivante sans le masquer."
+    "message": "Deux commandes sont prévues. L’une garde en place l’arrêt que vous choisissez pendant que les autres sont réordonnés autour. L’autre laisse l’itinéraire choisi sur la carte après une erreur de route, à côté du choix d’y revenir ou d’en prendre un nouveau."
   },
   "ecosystem.product.waylock.paragraph.3": {
     "message": "Ouvrez [Waylock](https://waylock.aoneahsan.com) pour découvrir sa page."
@@ -941,13 +938,13 @@
     "message": "Android"
   },
   "ecosystem.product.windowsweep.card": {
-    "message": "Lisez chaque chemin de nettoyage Windows dans une véritable simulation avant de choisir ce qui sera supprimé."
+    "message": "Lancez npx windowsweep et parcourez 33 sections de restes Windows ; la simulation ne supprime rien."
   },
   "ecosystem.product.windowsweep.heading": {
     "message": "À quoi sert windowsweep ?"
   },
   "ecosystem.product.windowsweep.paragraph.1": {
-    "message": "windowsweep indique chaque chemin de nettoyage Windows avant d’y toucher. Ses 30 sections comprennent une véritable simulation, et les fichiers personnels sont sélectionnés ligne par ligne au lieu d’être ajoutés sans vous prévenir. L’outil n’effectue aucun appel réseau. Lisez d’abord les changements prévus."
+    "message": "windowsweep indique chaque chemin de nettoyage Windows avant d’y toucher. Ses 33 sections comprennent une véritable simulation, et les fichiers personnels sont sélectionnés ligne par ligne au lieu d’être ajoutés sans vous prévenir. L’outil n’effectue aucun appel réseau. Lisez d’abord les changements prévus."
   },
   "ecosystem.product.windowsweep.paragraph.2": {
     "message": "Vous pouvez le lancer avec npx ou utiliser l’application de bureau Windows. Le nettoyage se fait sur l’ordinateur dont vous voulez examiner les chemins ; il est indépendant de Video Controls Plus dans le navigateur. Commencez par la simulation, examinez chaque section et décidez ensuite si un véritable nettoyage convient à cet ordinateur. Le choix ligne par ligne des fichiers personnels rend l’exécution réelle vérifiable, au lieu de suivre un réglage invisible."
@@ -959,16 +956,16 @@
     "message": "Application Windows de bureau et ligne de commande"
   },
   "ecosystem.product.ztools.card": {
-    "message": "Trouvez des outils de mise en forme, conversion, encodage et génération utilisables dans le navigateur sans téléverser de fichier."
+    "message": "Une boîte à outils pour ce qu’une extension vidéo ne fait pas : formater du code, encoder une chaîne, tirer un nom au sort dans une liste."
   },
   "ecosystem.product.ztools.heading": {
     "message": "À quoi sert ZTools ?"
   },
   "ecosystem.product.ztools.paragraph.1": {
-    "message": "ZTools rassemble des outils de mise en forme, de conversion, d’encodage et de génération dans un catalogue consultable. Ouvrez l’outil qui répond à votre tâche et travaillez dans le navigateur ; selon le catalogue du produit, rien n’est téléversé. Trouvez d’abord le bon outil."
+    "message": "ZTools réunit formateurs, convertisseurs, encodeurs et générateurs au même endroit : sur le web, sur Google Play et dans le Chrome Web Store. Beaucoup d’outils fonctionnent dans votre navigateur. D’autres envoient votre fichier ou votre texte à un serveur, et chaque outil le précise."
   },
   "ecosystem.product.ztools.paragraph.2": {
-    "message": "Le produit propose aussi un mode sombre et une utilisation hors ligne. ZTools s’occupe des fichiers et du texte, tandis que Video Controls Plus se concentre sur la lecture et l’apprentissage à partir des vidéos en ligne. Si vous cherchiez un convertisseur plutôt qu’une commande vidéo, suivez le lien vers ZTools et choisissez l’outil adapté à votre contenu. Le catalogue avec recherche aide lorsque vous connaissez la tâche à accomplir, mais pas le nom précis de l’outil."
+    "message": "Deux outils autrefois présents sur le site de Video Controls Plus s’y trouvent désormais : le téléchargement de miniatures et la conversion de vidéo en GIF. Pour convertir un extrait plutôt que contrôler sa lecture, commencez là."
   },
   "ecosystem.product.ztools.paragraph.3": {
     "message": "Ouvrez [ZTools](https://ztools.zaions.com) pour découvrir sa page."
@@ -1096,23 +1093,11 @@
   "home.allApps": {
     "message": "Toutes les plateformes"
   },
-  "home.factsLabel": {
-    "message": "01 / Avant de commencer"
-  },
-  "home.factsTitle": {
-    "message": "Quatre questions à se poser d’abord."
-  },
   "home.openArticle": {
     "message": "Lire l’article"
   },
-  "home.sectionsLabel": {
-    "message": "02 / Rubriques de la documentation"
-  },
   "home.pickNext": {
     "message": "Choisissez la prochaine page."
-  },
-  "home.documentation": {
-    "message": "Documentation"
   },
   "home.searchSitemap": {
     "message": "Rechercher dans le plan du site"
@@ -1152,5 +1137,314 @@
   },
   "home.blogName": {
     "message": "blog Video Controls Plus"
+  },
+  "ecosystem.category.developer": {
+    "message": "Développeur"
+  },
+  "ecosystem.category.browser-extension": {
+    "message": "Extension de navigateur"
+  },
+  "ecosystem.product.aoneahsan-portfolio.card": {
+    "message": "C’est lui qui fait l’extension expliquée dans ces pages. Son site montre ce qu’il a publié d’autre depuis janvier 2018."
+  },
+  "ecosystem.product.aoneahsan-portfolio.heading": {
+    "message": "Qui est Ahsan Mahmood ?"
+  },
+  "ecosystem.product.aoneahsan-portfolio.platformLabel": {
+    "message": "Web et Android"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.1": {
+    "message": "Ahsan Mahmood est un développeur full stack installé à Lahore, au Pakistan, qui travaille avec des clients du monde entier. Il compte 29 produits en ligne sur le web, Google Play et les boutiques Chrome, Firefox et Edge ; il a conçu, développé et publié chacun d’eux. Video Controls Plus en fait partie."
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.2": {
+    "message": "Il propose neuf services d’ingénierie. Chaque mission est cadrée lors d’un appel avant d’être chiffrée, et les petites fonctions bien définies commencent à 800 $. Vous recevez le dépôt avec tout son historique, un README à partir duquel un autre développeur peut démarrer et trente jours de corrections sans frais."
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.3": {
+    "message": "Visitez [aoneahsan.com](https://aoneahsan.com) pour voir son travail et le contacter."
+  },
+  "ecosystem.product.slackvault.card": {
+    "message": "Côté Slack, il ne fait que lire : il copie les messages de votre équipe et ne peut en publier, modifier ni supprimer aucun."
+  },
+  "ecosystem.product.slackvault.heading": {
+    "message": "À quoi sert SlackVault ?"
+  },
+  "ecosystem.product.slackvault.platformLabel": {
+    "message": "Extension de navigateur"
+  },
+  "ecosystem.product.slackvault.paragraph.1": {
+    "message": "SlackVault copie les messages, fils et réactions que votre offre Slack renvoie encore dans un projet Firebase qui appartient à votre équipe. La synchronisation a lieu toutes les 15 minutes tant que le navigateur est ouvert, et le passage suivant rattrape ce qui a été manqué."
+  },
+  "ecosystem.product.slackvault.paragraph.2": {
+    "message": "Toutes les autorisations demandées à Slack sont en lecture seule : il ne peut rien publier, modifier ni supprimer. Vous pouvez exporter un canal ou toute l’archive en JSON, CSV, HTML ou Markdown, et importer un export Slack officiel. Il coûte 0 $, avec une seule offre."
+  },
+  "ecosystem.product.slackvault.paragraph.3": {
+    "message": "Ouvrez [SlackVault](https://slackvault.aoneahsan.com) pour voir comment le mettre en place."
+  },
+  "home.docsTitle": {
+    "message": "Documentation de Video Controls Plus"
+  },
+  "home.docsLede": {
+    "message": "Ce que fait chaque commande, la touche qui la lance et quoi vérifier quand rien ne se passe."
+  },
+  "home.updated": {
+    "message": "Dernière mise à jour : {date}"
+  },
+  "home.introTitle": {
+    "message": "Ce que vous trouverez ici"
+  },
+  "home.intro1": {
+    "message": "Video Controls Plus est une extension pour Chrome, Edge et Firefox. Elle ajoute ses propres commandes à la vidéo que vous regardez, sur tout site qui lit une vidéo HTML5 standard. Cette documentation en est le manuel : une page par groupe de commandes, avec les touches, les limites et le réglage qui les modifie."
+  },
+  "home.intro2": {
+    "message": "Quand une commande demande un compte, sa page l’indique. La vitesse, les vitesses prédéfinies, l’avance image par image et les signets gardés dans votre navigateur s’en passent. La boucle A-B, l’amplification du son, les filtres, les captures d’écran et les notes s’ouvrent une fois le compte connecté. Pour le connecter, vous comparez un code court sur le site : vous ne saisissez jamais de mot de passe dans l’extension."
+  },
+  "home.intro3": {
+    "message": "Les pages de chaque site détaillent ce qui s’ajoute sur [YouTube](/docs/platforms/youtube), [Netflix](/docs/platforms/netflix) et [LinkedIn](/docs/platforms/linkedin), et ce qui est actif dès le départ. Pour accéder à votre compte depuis une autre application, la rubrique [Développeurs](/docs/developers) présente les clés d’accès, l’API, les webhooks, Claude et ChatGPT."
+  },
+  "home.intro4": {
+    "message": "Pour découvrir le produit, son prix ou l’endroit où l’obtenir, rendez-vous sur le [site de Video Controls Plus](https://vcpeai.aoneahsan.com), ses [offres](https://vcpeai.aoneahsan.com/plans) et sa [page d’installation](https://vcpeai.aoneahsan.com/install)."
+  },
+  "home.startTitle": {
+    "message": "Commencez ici"
+  },
+  "home.step1Title": {
+    "message": "Ajoutez-la à votre navigateur"
+  },
+  "home.step1Text": {
+    "message": "Ouvrez la page de la boutique Chrome, Edge ou Firefox, ajoutez l’extension et épinglez-la à la barre d’outils."
+  },
+  "home.step2Title": {
+    "message": "Appuyez sur ] devant une vidéo"
+  },
+  "home.step2Text": {
+    "message": "Elle accélère de 0,1×. `[` la ralentit et `=` revient à votre vitesse par défaut."
+  },
+  "home.step3Title": {
+    "message": "Repérez le widget"
+  },
+  "home.step3Text": {
+    "message": "C’est le panneau flottant sur la page. Placez-le où vous voulez et appuyez sur `Esc` pour le masquer."
+  },
+  "home.step4Title": {
+    "message": "Connectez votre compte"
+  },
+  "home.step4Text": {
+    "message": "Faites-le quand vous voulez la boucle, l’amplification du son, les filtres, les captures ou les notes."
+  },
+  "home.guidesTitle": {
+    "message": "Guides pour les tâches courantes"
+  },
+  "home.guide1Title": {
+    "message": "Répéter un passage"
+  },
+  "home.guide1Text": {
+    "message": "Marquez un début et une fin : le passage tourne jusqu’à ce que vous l’effaciez."
+  },
+  "home.guide2Title": {
+    "message": "Monter un son trop faible"
+  },
+  "home.guide2Text": {
+    "message": "Augmentez l’amplification par paliers, jusqu’à 400 %."
+  },
+  "home.guide3Title": {
+    "message": "Enregistrer une image de la vidéo"
+  },
+  "home.guide3Text": {
+    "message": "En PNG ou JPEG, en téléchargement, dans le presse-papiers ou les deux."
+  },
+  "home.guide4Title": {
+    "message": "Prendre des notes horodatées"
+  },
+  "home.guide4Text": {
+    "message": "Notez un moment précis, puis exportez vos notes en Markdown, texte ou JSON."
+  },
+  "home.guide5Title": {
+    "message": "Changer l’aspect de l’image"
+  },
+  "home.guide5Text": {
+    "message": "Luminosité, contraste et saturation, avec de la place pour 20 préréglages à vous."
+  },
+  "home.guide6Title": {
+    "message": "Empêcher les vidéos de démarrer seules"
+  },
+  "home.guide6Text": {
+    "message": "Bloquez la lecture automatique, gardez la vitesse d’un site ou demandez un rappel."
+  },
+  "home.guide7Title": {
+    "message": "Donner une autre touche à un raccourci"
+  },
+  "home.guide7Text": {
+    "message": "Comment changer une touche, et pourquoi la nouvelle est parfois refusée."
+  },
+  "home.guide8Title": {
+    "message": "Activer les options Netflix"
+  },
+  "home.guide8Text": {
+    "message": "Elles sont désactivées au départ. Cette page montre où se trouvent les interrupteurs."
+  },
+  "home.guide9Title": {
+    "message": "La mettre en pause sur un site"
+  },
+  "home.guide9Text": {
+    "message": "Pendant 1 heure, 4 heures, 1 jour, 1 semaine ou jusqu’à ce que vous la réactiviez."
+  },
+  "home.guide10Title": {
+    "message": "Venir d’une autre extension"
+  },
+  "home.guide10Text": {
+    "message": "Les étapes pour chacune, avec ses prix et ses fonctions tels que ses propres pages les indiquent."
+  },
+  "home.questionsTitle": {
+    "message": "Avant d’installer"
+  },
+  "home.q1": {
+    "message": "Faut-il un compte pour changer la vitesse ?"
+  },
+  "home.a1": {
+    "message": "Non. La vitesse, les vitesses prédéfinies et l’avance image par image fonctionnent dès que l’extension est installée."
+  },
+  "home.q2": {
+    "message": "Sur quels sites fonctionne-t-elle ?"
+  },
+  "home.a2": {
+    "message": "Sur tout site qui lit une vidéo HTML5 standard, et sur les vidéos intégrées à d’autres pages. YouTube, Netflix et LinkedIn ont en plus leurs propres outils."
+  },
+  "home.q3": {
+    "message": "Pourquoi une touche de lettre ne fait-elle rien ?"
+  },
+  "home.a3": {
+    "message": "Les lettres et les chiffres se combinent avec `Ctrl + Alt`, pour ne pas gêner les touches que le site utilise déjà. Seuls les crochets, la ponctuation et `Esc` fonctionnent sans combinaison."
+  },
+  "home.q4": {
+    "message": "Enregistre-t-elle ce que je regarde ?"
+  },
+  "home.a4": {
+    "message": "L’historique de visionnage reste désactivé tant que vous ne l’activez pas. Ce que vous enregistrez, comme une note ou une vidéo à voir plus tard, garde le titre et l’adresse de la vidéo. Les événements d’utilisation sont envoyés avec ou sans compte ; sur Firefox, seulement si vous l’acceptez. La liste complète est dans [Confidentialité et autorisations](/docs/privacy-and-permissions)."
+  },
+  "home.q5": {
+    "message": "Où acheter Pro ?"
+  },
+  "home.a5": {
+    "message": "Sur la [page des offres](https://vcpeai.aoneahsan.com/plans) du site. Rien n’est vendu dans l’extension ni dans l’application Android."
+  },
+  "home.developers.text": {
+    "message": "Clés d’accès, API, Claude et ChatGPT, webhooks et connexion en deux étapes."
+  },
+  "home.whiteLabel.text": {
+    "message": "Proposez Video Controls Plus sous votre marque, ou achetez le code source."
+  },
+  "home.developers.title": {
+    "message": "Développeurs"
+  },
+  "home.whiteLabel.title": {
+    "message": "Marque blanche et licences"
+  },
+  "compare.checked": {
+    "message": "Dernière vérification le {date}."
+  },
+  "compare.notStated": {
+    "message": "Non indiqué sur les pages vérifiées"
+  },
+  "compare.status.yes": {
+    "message": "Oui"
+  },
+  "compare.status.no": {
+    "message": "Non"
+  },
+  "compare.status.partial": {
+    "message": "Partiellement"
+  },
+  "compare.browser.yes": {
+    "message": "Oui"
+  },
+  "compare.browser.no": {
+    "message": "Non"
+  },
+  "compare.browser.partial": {
+    "message": "Partiellement"
+  },
+  "compare.withLimit": {
+    "message": "{status}, {limit}"
+  },
+  "compare.limit.account": {
+    "message": "avec un compte associé"
+  },
+  "compare.limit.history": {
+    "message": "à activer vous-même, désactivé par défaut"
+  },
+  "compare.limit.website": {
+    "message": "sur le site, ouvert depuis l’extension"
+  },
+  "compare.limit.facebook": {
+    "message": "nous y détectons seulement la vidéo"
+  },
+  "compare.period.forever": {
+    "message": "{amount} sans limite de durée"
+  },
+  "compare.period.month": {
+    "message": "{amount} par mois"
+  },
+  "compare.period.year": {
+    "message": "{amount} par an"
+  },
+  "compare.period.oneTime": {
+    "message": "{amount} en une fois"
+  },
+  "compare.storeListing": {
+    "message": "Fiche en boutique"
+  },
+  "compare.source": {
+    "message": "Source"
+  },
+  "compare.head.plan": {
+    "message": "Formule"
+  },
+  "compare.head.price": {
+    "message": "Prix"
+  },
+  "compare.head.notes": {
+    "message": "Note"
+  },
+  "compare.head.what": {
+    "message": "Fonction"
+  },
+  "compare.row.speed": {
+    "message": "Contrôle de la vitesse"
+  },
+  "compare.row.loop": {
+    "message": "Boucle A-B"
+  },
+  "compare.row.filters": {
+    "message": "Filtres vidéo"
+  },
+  "compare.row.notes": {
+    "message": "Notes"
+  },
+  "compare.row.transcripts": {
+    "message": "Transcriptions"
+  },
+  "compare.row.flashcards": {
+    "message": "Fiches de révision"
+  },
+  "compare.row.history": {
+    "message": "Historique de visionnage"
+  },
+  "compare.row.watch-later": {
+    "message": "À regarder plus tard"
+  },
+  "compare.row.sync": {
+    "message": "Synchronisation entre appareils"
+  },
+  "compare.row.youtube": {
+    "message": "Fonctions propres à YouTube"
+  },
+  "compare.row.linkedin": {
+    "message": "Fonctions propres à LinkedIn"
+  },
+  "compare.row.facebook": {
+    "message": "Fonctions propres à Facebook"
+  },
+  "compare.row.netflix": {
+    "message": "Fonctions propres à Netflix"
   }
 }

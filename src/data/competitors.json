@@ -1,0 +1,1855 @@
+{
+  "lastChecked": "2026-12-20",
+  "days": {
+    "2026-12-20": {
+      "en": "December 20, 2026",
+      "zh-Hans": "2026 年 12 月 20 日",
+      "hi": "20 दिसंबर 2026",
+      "es": "20 de diciembre de 2026",
+      "ar": "20 ديسمبر 2026",
+      "fr": "20 décembre 2026",
+      "pt-BR": "20 de dezembro de 2026",
+      "ru": "20 декабря 2026 года",
+      "ja": "2026 年 12 月 20 日",
+      "ur": "20 دسمبر 2026"
+    }
+  },
+  "features": [
+    {
+      "key": "speed",
+      "label": "Speed control"
+    },
+    {
+      "key": "loop",
+      "label": "A-B loop"
+    },
+    {
+      "key": "filters",
+      "label": "Video filters"
+    },
+    {
+      "key": "notes",
+      "label": "Notes"
+    },
+    {
+      "key": "transcripts",
+      "label": "Transcripts"
+    },
+    {
+      "key": "flashcards",
+      "label": "Flashcards"
+    },
+    {
+      "key": "history",
+      "label": "Watch history"
+    },
+    {
+      "key": "watch-later",
+      "label": "Watch later"
+    },
+    {
+      "key": "sync",
+      "label": "Cross-device sync"
+    },
+    {
+      "key": "youtube",
+      "label": "Special features for YouTube"
+    },
+    {
+      "key": "linkedin",
+      "label": "Special features for LinkedIn"
+    },
+    {
+      "key": "facebook",
+      "label": "Special features for Facebook"
+    },
+    {
+      "key": "netflix",
+      "label": "Special features for Netflix"
+    },
+    {
+      "key": "chrome",
+      "label": "Chrome"
+    },
+    {
+      "key": "firefox",
+      "label": "Firefox"
+    },
+    {
+      "key": "edge",
+      "label": "Edge"
+    }
+  ],
+  "ours": {
+    "speed": {
+      "status": "yes"
+    },
+    "loop": {
+      "status": "yes",
+      "limit": "account"
+    },
+    "filters": {
+      "status": "yes",
+      "limit": "account"
+    },
+    "notes": {
+      "status": "yes"
+    },
+    "transcripts": {
+      "status": "yes"
+    },
+    "flashcards": {
+      "status": "yes",
+      "limit": "website"
+    },
+    "history": {
+      "status": "yes",
+      "limit": "history"
+    },
+    "watch-later": {
+      "status": "yes"
+    },
+    "sync": {
+      "status": "yes"
+    },
+    "youtube": {
+      "status": "yes"
+    },
+    "linkedin": {
+      "status": "yes"
+    },
+    "facebook": {
+      "status": "no",
+      "limit": "facebook"
+    },
+    "netflix": {
+      "status": "yes"
+    },
+    "chrome": {
+      "status": "yes"
+    },
+    "firefox": {
+      "status": "yes"
+    },
+    "edge": {
+      "status": "yes"
+    }
+  },
+  "competitors": [
+    {
+      "slug": "video-roll-all-in-one-video-enhancements",
+      "name": "Video Roll",
+      "officialUrl": "https://videoroll.app/",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "forever",
+          "note": {
+            "en": "No login or payment required; limited video, audio, download and AI features",
+            "zh-Hans": "无需登录或付费；视频、音频、下载和 AI 功能有使用限制",
+            "hi": "खाता या भुगतान ज़रूरी नहीं; वीडियो, ऑडियो, डाउनलोड और AI सुविधाएँ सीमित हैं",
+            "es": "No requiere cuenta ni pago; las funciones de vídeo, audio, descarga e IA son limitadas",
+            "ar": "لا يلزم تسجيل دخول أو دفع؛ ميزات الفيديو والصوت والتنزيل والذكاء الاصطناعي محدودة",
+            "fr": "Aucun compte ni paiement requis ; fonctions vidéo, audio, de téléchargement et d’IA limitées",
+            "pt-BR": "Não exige conta nem pagamento; recursos de vídeo, áudio, download e IA são limitados.",
+            "ru": "Вход и оплата не требуются; возможности видео, аудио, скачивания и ИИ ограничены",
+            "ja": "ログインや支払いは不要。動画、音声、ダウンロード、AIの機能には制限があります",
+            "ur": "لاگ اِن یا ادائیگی ضروری نہیں؛ ویڈیو، آواز، ڈاؤن لوڈ اور AI خصوصیات محدود ہیں"
+          },
+          "source": "https://videoroll.app/en/pricing",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Pro Monthly",
+          "amount": 2,
+          "currency": "USD",
+          "period": "month",
+          "note": {
+            "en": "Advertised at $2/month; the purchase button currently says Coming Soon",
+            "zh-Hans": "宣传价格为每月 $2；购买按钮目前显示“即将推出”",
+            "hi": "विज्ञापित कीमत $2 प्रति माह है; खरीद बटन पर अभी “Coming Soon” लिखा है",
+            "es": "Se anuncia a $2 al mes; el botón de compra dice actualmente «Próximamente»",
+            "ar": "السعر المعلن $2 شهريًا؛ زر الشراء يعرض حاليًا «قريبًا»",
+            "fr": "Annoncé à 2 $/mois ; le bouton d’achat indique actuellement « Bientôt disponible »",
+            "pt-BR": "Anunciado por $2/mês; o botão de compra ainda diz “Em breve”.",
+            "ru": "Заявлено $2 в месяц; сейчас на кнопке покупки написано Coming Soon",
+            "ja": "月額$2と案内されていますが、購入ボタンには現在「Coming Soon」と表示されています",
+            "ur": "ماہانہ $2 کی قیمت بتائی گئی ہے؛ خریداری بٹن فی الحال «جلد آرہا ہے» کہتا ہے"
+          },
+          "source": "https://videoroll.app/en/pricing",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Pro Annual",
+          "amount": 19.2,
+          "currency": "USD",
+          "period": "year",
+          "note": {
+            "en": "Advertised at $19.2/year beside $24; the purchase button currently says Coming Soon",
+            "zh-Hans": "宣传价格为每年 $19.2，旁边标有 $24；购买按钮目前显示“即将推出”",
+            "hi": "विज्ञापित सालाना कीमत $19.2 है, साथ में $24 भी दिखता है; खरीद बटन पर अभी “Coming Soon” लिखा है",
+            "es": "Se anuncia a $19.20 al año junto a $24; el botón de compra dice actualmente «Próximamente»",
+            "ar": "السعر المعلن $19.2 سنويًا إلى جانب $24؛ زر الشراء يعرض حاليًا «قريبًا»",
+            "fr": "Annoncé à 19,20 $/an, à côté de 24 $ ; le bouton d’achat indique actuellement « Bientôt disponible »",
+            "pt-BR": "Anunciado por $19,20/ano ao lado de $24; o botão de compra ainda diz “Em breve”.",
+            "ru": "Заявлено $19.2 в год рядом с $24; сейчас на кнопке покупки написано Coming Soon",
+            "ja": "年額$24の横に$19.2と案内されていますが、購入ボタンには現在「Coming Soon」と表示されています",
+            "ur": "سالانہ $19.2 کی قیمت $24 کے ساتھ دکھائی گئی ہے؛ خریداری بٹن فی الحال «جلد آرہا ہے» کہتا ہے"
+          },
+          "source": "https://videoroll.app/en/pricing",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-roll-allinone-v/indeeigndpaahbcegcanpmbenmkbkmmn",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-roll-allinone-v/indeeigndpaahbcegcanpmbenmkbkmmn",
+          "checkedOn": "2026-12-20"
+        },
+        "filters": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-roll-allinone-v/indeeigndpaahbcegcanpmbenmkbkmmn",
+          "checkedOn": "2026-12-20"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "yes",
+          "source": "https://videoroll.app/",
+          "checkedOn": "2026-12-20"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "yes",
+          "source": "https://videoroll.app/",
+          "checkedOn": "2026-12-20"
+        },
+        "firefox": {
+          "status": "partial",
+          "source": "https://videoroll.app/",
+          "checkedOn": "2026-12-20"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-roll-allinone-v/indeeigndpaahbcegcanpmbenmkbkmmn",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "super-video-speed-controller",
+      "name": "Super Video Speed Controller",
+      "officialUrl": "https://super-video-speed-controller.com/",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "forever",
+          "note": {
+            "en": "Free to install, no account needed",
+            "zh-Hans": "免费安装，无需账户",
+            "hi": "इंस्टॉल करना मुफ़्त है; खाते की ज़रूरत नहीं",
+            "es": "Instalación gratuita; no requiere cuenta",
+            "ar": "تثبيتها دون دفع، ولا يلزم حساب",
+            "fr": "Installation gratuite, sans compte",
+            "pt-BR": "Instalação gratuita, sem precisar de conta.",
+            "ru": "Бесплатная установка, аккаунт не нужен",
+            "ja": "無料でインストールでき、アカウントは不要です",
+            "ur": "مفت انسٹال ہوتی ہے، اکاؤنٹ ضروری نہیں"
+          },
+          "source": "https://super-video-speed-controller.com/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://super-video-speed-controller.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "yes",
+          "source": "https://super-video-speed-controller.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://super-video-speed-controller.com/",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-speed-control",
+      "name": "Video Speed Control",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-speed-control/fgggaiedigajhlidjmmmengcpoipjeko",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-speed-control/fgggaiedigajhlidjmmmengcpoipjeko",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-speed-control/fgggaiedigajhlidjmmmengcpoipjeko",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-speed-control/fgggaiedigajhlidjmmmengcpoipjeko",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-speed-controller-overlay",
+      "name": "Video Speed Controller",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-speed-controller/nkajomkdmekhjcjhaaidcinjkmhkkmeo",
+      "lastChecked": "2026-12-20",
+      "gone": true,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "note": {
+            "en": "Official Edge listing unavailable; price cannot be verified",
+            "zh-Hans": "Edge 官方商店页面无法访问，价格无法核实",
+            "hi": "Edge की आधिकारिक लिस्टिंग उपलब्ध नहीं है; कीमत की पुष्टि नहीं हो सकती",
+            "es": "La ficha oficial de Edge no está disponible; no podemos verificar el precio",
+            "ar": "صفحة Edge الرسمية غير متاحة؛ لا يمكن التحقق من السعر",
+            "fr": "Fiche officielle Edge indisponible ; prix impossible à vérifier",
+            "pt-BR": "Anúncio oficial no Edge indisponível; não foi possível confirmar o preço.",
+            "ru": "Официальная страница Edge недоступна; проверить цену нельзя",
+            "ja": "Edgeの公式掲載ページを確認できず、価格は検証できません",
+            "ur": "Edge کی آفیشل فہرست دستیاب نہیں؛ قیمت کی تصدیق نہیں ہو سکتی"
+          },
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-speed-controller/nkajomkdmekhjcjhaaidcinjkmhkkmeo",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "floating-video-player",
+      "name": "Floating Video Player",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/floating-video-player/lgjgiogmekdcfheiidohdogofdmgoaki",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/floating-video-player/lgjgiogmekdcfheiidohdogofdmgoaki",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/floating-video-player/lgjgiogmekdcfheiidohdogofdmgoaki",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "html5-video-speed-control",
+      "name": "HTML5 Video Speed Control",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/html5-video-speed-control/dpidphhdlkjaipgecjejekdeheeokfkf",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/html5-video-speed-control/dpidphhdlkjaipgecjejekdeheeokfkf",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/html5-video-speed-control/dpidphhdlkjaipgecjejekdeheeokfkf",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/html5-video-speed-control/dpidphhdlkjaipgecjejekdeheeokfkf",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-popout",
+      "name": "Video Popout",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-popout/odihcnhicdilemcminjlkanojghdeoam",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-popout/odihcnhicdilemcminjlkanojghdeoam",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-popout/odihcnhicdilemcminjlkanojghdeoam",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "videocontrols",
+      "name": "VideoControls",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/videocontrols/eekpapilfneiildichepmllmkjocpgpf",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/videocontrols/eekpapilfneiildichepmllmkjocpgpf",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/videocontrols/eekpapilfneiildichepmllmkjocpgpf",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/videocontrols/eekpapilfneiildichepmllmkjocpgpf",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-controls-for-tiktok",
+      "name": "Video Controls for TikTok",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-controls-for-tiktok/ebdnngofmgnaionkomakdfobijebolcn",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "note": {
+            "en": "The listing names 'Pro features' but no price; not stated on the pages we checked",
+            "zh-Hans": "商店页面提到“Pro 功能”，但没有列出价格；我们查看的页面未说明",
+            "hi": "लिस्टिंग में “Pro features” लिखा है, लेकिन कीमत नहीं; हमने जो पेज देखे, उन पर कीमत नहीं दी गई है",
+            "es": "La ficha menciona «funciones Pro», pero no indica el precio en las páginas que consultamos",
+            "ar": "تذكر صفحة الإضافة «ميزات Pro» دون سعر؛ لم تذكر الصفحات التي راجعناها المبلغ",
+            "fr": "La fiche mentionne des « fonctions Pro » sans indiquer de prix ; rien n’est précisé sur les pages consultées",
+            "pt-BR": "O anúncio menciona “recursos Pro”, mas não informa o preço nas páginas consultadas.",
+            "ru": "На странице упомянуты функции Pro, но цена на проверенных страницах не указана",
+            "ja": "掲載ページには「Pro features」とありますが価格はなく、確認したページでは金額を確認できませんでした",
+            "ur": "فہرست میں «Pro خصوصیات» کا ذکر ہے لیکن قیمت نہیں؛ ہم نے جو صفحات دیکھے، ان پر درج نہیں"
+          },
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-controls-for-tiktok/ebdnngofmgnaionkomakdfobijebolcn",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-controls-for-tiktok/ebdnngofmgnaionkomakdfobijebolcn",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-controls-for-tiktok/ebdnngofmgnaionkomakdfobijebolcn",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "better-youtube-controls",
+      "name": "Better YouTube Controls",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/better-youtube-controls/bpljafjhnmghkiedehilngmbcpibahci",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/better-youtube-controls/bpljafjhnmghkiedehilngmbcpibahci",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/better-youtube-controls/bpljafjhnmghkiedehilngmbcpibahci",
+          "checkedOn": "2026-12-20"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/better-youtube-controls/bpljafjhnmghkiedehilngmbcpibahci",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "web-video-controller-nudgeplay",
+      "name": "Web Video Controller - NudgePlay",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/web-video-controller-nu/dmacnkcmaabfmgjdeobmjiehgdnppipi",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/web-video-controller-nu/dmacnkcmaabfmgjdeobmjiehgdnppipi",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/web-video-controller-nu/dmacnkcmaabfmgjdeobmjiehgdnppipi",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/web-video-controller-nu/dmacnkcmaabfmgjdeobmjiehgdnppipi",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-speed-controller-streaming",
+      "name": "Video Speed Controller",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-speed-controller/pnljgpklkppofcagkccdhbkfaepionah",
+      "lastChecked": "2026-12-20",
+      "gone": true,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "note": {
+            "en": "Official Edge listing unavailable; price cannot be verified",
+            "zh-Hans": "Edge 官方商店页面无法访问，价格无法核实",
+            "hi": "Edge की आधिकारिक लिस्टिंग उपलब्ध नहीं है; कीमत की पुष्टि नहीं हो सकती",
+            "es": "La ficha oficial de Edge no está disponible; no podemos verificar el precio",
+            "ar": "صفحة Edge الرسمية غير متاحة؛ لا يمكن التحقق من السعر",
+            "fr": "Fiche officielle Edge indisponible ; prix impossible à vérifier",
+            "pt-BR": "Anúncio oficial no Edge indisponível; não foi possível confirmar o preço.",
+            "ru": "Официальная страница Edge недоступна; проверить цену нельзя",
+            "ja": "Edgeの公式掲載ページを確認できず、価格は検証できません",
+            "ur": "Edge کی آفیشل فہرست دستیاب نہیں؛ قیمت کی تصدیق نہیں ہو سکتی"
+          },
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-speed-controller/pnljgpklkppofcagkccdhbkfaepionah",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "video-image-control-new-gamma",
+      "name": "Video Image Control ( new gamma )",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-image-control-new/gjjblcgfmgbgjlnffmdkojoikfpcidba",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-image-control-new/gjjblcgfmgbgjlnffmdkojoikfpcidba",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-image-control-new/gjjblcgfmgbgjlnffmdkojoikfpcidba",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-image-control-new/gjjblcgfmgbgjlnffmdkojoikfpcidba",
+          "checkedOn": "2026-12-20"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-image-control-new/gjjblcgfmgbgjlnffmdkojoikfpcidba",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-dominator",
+      "name": "Video Dominator",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-dominator/hlejfomdddipabpeainiooiobjnkepoo",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-dominator/hlejfomdddipabpeainiooiobjnkepoo",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-dominator/hlejfomdddipabpeainiooiobjnkepoo",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-dominator/hlejfomdddipabpeainiooiobjnkepoo",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-player-extension",
+      "name": "Video Player",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-player/bobjnignhcpkfnjcgegmdjijonimcmke",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-player/bobjnignhcpkfnjcgegmdjijonimcmke",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-player/bobjnignhcpkfnjcgegmdjijonimcmke",
+          "checkedOn": "2026-12-20"
+        },
+        "loop": {
+          "status": "partial",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-player/bobjnignhcpkfnjcgegmdjijonimcmke",
+          "checkedOn": "2026-12-20"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-player/bobjnignhcpkfnjcgegmdjijonimcmke",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "ivideos-video-accelerator",
+      "name": "ivideos - Video Accelerator",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/ivideos-video-accelerat/ekpnmlnjmodhkdikdjjiidnfcbfchiel",
+      "lastChecked": "2026-12-20",
+      "gone": true,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "note": {
+            "en": "Official Edge listing unavailable; price cannot be verified",
+            "zh-Hans": "Edge 官方商店页面无法访问，价格无法核实",
+            "hi": "Edge की आधिकारिक लिस्टिंग उपलब्ध नहीं है; कीमत की पुष्टि नहीं हो सकती",
+            "es": "La ficha oficial de Edge no está disponible; no podemos verificar el precio",
+            "ar": "صفحة Edge الرسمية غير متاحة؛ لا يمكن التحقق من السعر",
+            "fr": "Fiche officielle Edge indisponible ; prix impossible à vérifier",
+            "pt-BR": "Anúncio oficial no Edge indisponível; não foi possível confirmar o preço.",
+            "ru": "Официальная страница Edge недоступна; проверить цену нельзя",
+            "ja": "Edgeの公式掲載ページを確認できず、価格は検証できません",
+            "ur": "Edge کی آفیشل فہرست دستیاب نہیں؛ قیمت کی تصدیق نہیں ہو سکتی"
+          },
+          "source": "https://microsoftedge.microsoft.com/addons/detail/ivideos-video-accelerat/ekpnmlnjmodhkdikdjjiidnfcbfchiel",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "qspeed-video-speed-controller",
+      "name": "Video Speed Controller",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-speed-controller/nfehohaaaaefcbjionggenjokbhepfcm",
+      "lastChecked": "2026-12-20",
+      "gone": true,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "note": {
+            "en": "Official Edge listing unavailable; price cannot be verified",
+            "zh-Hans": "Edge 官方商店页面无法访问，价格无法核实",
+            "hi": "Edge की आधिकारिक लिस्टिंग उपलब्ध नहीं है; कीमत की पुष्टि नहीं हो सकती",
+            "es": "La ficha oficial de Edge no está disponible; no podemos verificar el precio",
+            "ar": "صفحة Edge الرسمية غير متاحة؛ لا يمكن التحقق من السعر",
+            "fr": "Fiche officielle Edge indisponible ; prix impossible à vérifier",
+            "pt-BR": "Anúncio oficial no Edge indisponível; não foi possível confirmar o preço.",
+            "ru": "Официальная страница Edge недоступна; проверить цену нельзя",
+            "ja": "Edgeの公式掲載ページを確認できず、価格は検証できません",
+            "ur": "Edge کی آفیشل فہرست دستیاب نہیں؛ قیمت کی تصدیق نہیں ہو سکتی"
+          },
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-speed-controller/nfehohaaaaefcbjionggenjokbhepfcm",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "not-stated"
+        }
+      }
+    },
+    {
+      "slug": "video-downloadhelper",
+      "name": "Video Download Helper",
+      "officialUrl": "https://downloadhelper.net/",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "forever",
+          "note": {
+            "en": "Free to use, no time limit, core features",
+            "zh-Hans": "核心功能免费使用，没有时间限制",
+            "hi": "मुफ़्त उपयोग; समय सीमा नहीं; बुनियादी सुविधाएँ शामिल हैं",
+            "es": "Uso gratuito sin límite de tiempo y con funciones básicas",
+            "ar": "الاستخدام دون دفع وبلا حد زمني، مع الميزات الأساسية",
+            "fr": "Utilisation gratuite sans limite de durée, fonctions de base",
+            "pt-BR": "Uso gratuito, sem limite de tempo, com os recursos principais.",
+            "ru": "Бесплатно без ограничения времени, доступны основные функции",
+            "ja": "主要機能を期限なく無料で利用できます",
+            "ur": "مفت استعمال، وقت کی حد نہیں، بنیادی خصوصیات"
+          },
+          "source": "https://downloadhelper.net/",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Subscription 12 months",
+          "amount": 9,
+          "currency": "USD",
+          "period": "year",
+          "note": {
+            "en": "Unlimited downloads, video subtitles and priority support",
+            "zh-Hans": "无限次下载、视频字幕和优先支持",
+            "hi": "असीमित डाउनलोड, वीडियो के सबटाइटल और प्राथमिकता वाला सहायता समर्थन",
+            "es": "Descargas ilimitadas, subtítulos y asistencia prioritaria",
+            "ar": "تنزيلات غير محدودة وترجمات للفيديو ودعم ذو أولوية",
+            "fr": "Téléchargements illimités, sous-titres vidéo et assistance prioritaire",
+            "pt-BR": "Downloads ilimitados, legendas de vídeo e suporte prioritário.",
+            "ru": "Неограниченные скачивания, субтитры к видео и приоритетная поддержка",
+            "ja": "ダウンロード回数が無制限になり、動画字幕と優先サポートが付きます",
+            "ur": "لامحدود ڈاؤن لوڈ، ویڈیو سب ٹائٹل اور ترجیحی مدد"
+          },
+          "source": "https://downloadhelper.net/premium",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "For Life",
+          "amount": 17,
+          "currency": "USD",
+          "period": "one-time",
+          "note": {
+            "en": "Pay once, use forever",
+            "zh-Hans": "一次付费，永久使用",
+            "hi": "एक बार भुगतान करें, हमेशा इस्तेमाल करें",
+            "es": "Un único pago para usarla indefinidamente",
+            "ar": "دفعة واحدة مقابل استخدام دائم",
+            "fr": "Paiement unique, utilisation sans limite de durée",
+            "pt-BR": "Pague uma vez e use para sempre.",
+            "ru": "Разовая оплата, бессрочное использование",
+            "ja": "一度購入すれば継続して利用できます",
+            "ur": "ایک بار ادائیگی، ہمیشہ استعمال"
+          },
+          "source": "https://downloadhelper.net/premium",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "yes",
+          "source": "https://downloadhelper.net/",
+          "checkedOn": "2026-12-20"
+        },
+        "firefox": {
+          "status": "yes",
+          "source": "https://downloadhelper.net/",
+          "checkedOn": "2026-12-20"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://downloadhelper.net/",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-downloader-cococut",
+      "name": "video downloader - CocoCut",
+      "officialUrl": "https://cococut.net/",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "forever",
+          "note": {
+            "en": "Free version downloads almost any video",
+            "zh-Hans": "免费版几乎可以下载任何视频",
+            "hi": "मुफ़्त संस्करण से लगभग कोई भी वीडियो डाउनलोड किया जा सकता है",
+            "es": "La versión gratuita descarga casi cualquier vídeo",
+            "ar": "يتيح الإصدار دون دفع تنزيل معظم مقاطع الفيديو",
+            "fr": "La version gratuite télécharge presque toutes les vidéos",
+            "pt-BR": "A versão gratuita baixa quase qualquer vídeo.",
+            "ru": "Бесплатная версия скачивает почти любое видео",
+            "ja": "無料版でほとんどの動画をダウンロードできます",
+            "ur": "مفت ورژن تقریباً ہر ویڈیو ڈاؤن لوڈ کرتا ہے"
+          },
+          "source": "https://cococut.net/articles/faq.html",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "plan": "Premium",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "note": {
+            "en": "Optional, by one-time purchase or subscription; amounts not stated on the pages we checked",
+            "zh-Hans": "可选高级版支持一次性购买或订阅；我们查看的页面没有列出金额",
+            "hi": "वैकल्पिक; एक बार की खरीद या सदस्यता से मिलता है। हमने जो पेज देखे, उन पर रकम नहीं दी गई है",
+            "es": "Opción por compra única o suscripción; los importes no se indican en las páginas que consultamos",
+            "ar": "خيار مدفوع بدفعة واحدة أو باشتراك؛ لم تذكر الصفحات التي راجعناها المبالغ",
+            "fr": "Formule facultative, par achat unique ou abonnement ; montants non indiqués sur les pages consultées",
+            "pt-BR": "Opcional, por compra única ou assinatura; valores não informados nas páginas consultadas.",
+            "ru": "Необязательная разовая покупка или подписка; суммы на проверенных страницах не указаны",
+            "ja": "買い切りまたはサブスクリプションの有料版を選べます。確認したページには金額の記載がありません",
+            "ur": "اختیاری، ایک بار ادائیگی یا رکنیت کے ذریعے؛ ہم نے جو صفحات دیکھے، ان پر رقم درج نہیں"
+          },
+          "source": "https://cococut.net/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "not-stated"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "yes",
+          "source": "https://cococut.net/",
+          "checkedOn": "2026-12-20"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://cococut.net/",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "video-audio-downloader",
+      "name": "Video & Audio Downloader",
+      "officialUrl": "https://microsoftedge.microsoft.com/addons/detail/video-audio-downloader/ijgjhlfeehehjgionndhjjfckmobedee",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Store listing",
+          "amount": null,
+          "currency": null,
+          "period": null,
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-audio-downloader/ijgjhlfeehehjgionndhjjfckmobedee",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "not-stated"
+        },
+        "filters": {
+          "status": "not-stated"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "no",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-audio-downloader/ijgjhlfeehehjgionndhjjfckmobedee",
+          "checkedOn": "2026-12-20"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "not-stated"
+        },
+        "firefox": {
+          "status": "not-stated"
+        },
+        "edge": {
+          "status": "yes",
+          "source": "https://microsoftedge.microsoft.com/addons/detail/video-audio-downloader/ijgjhlfeehehjgionndhjjfckmobedee",
+          "checkedOn": "2026-12-20"
+        }
+      }
+    },
+    {
+      "slug": "magic-actions-for-youtube",
+      "name": "Magic Actions for YouTube",
+      "officialUrl": "https://www.chromeactions.com/",
+      "lastChecked": "2026-12-20",
+      "gone": false,
+      "prices": [
+        {
+          "plan": "Free",
+          "amount": 0,
+          "currency": "USD",
+          "period": "forever",
+          "note": {
+            "en": "100% free for everyone, per the vendor",
+            "zh-Hans": "供应商表示所有人均可完全免费使用",
+            "hi": "विक्रेता के अनुसार सभी के लिए 100% मुफ़्त",
+            "es": "Gratis para todos, según el proveedor",
+            "ar": "مجانية بالكامل للجميع بحسب الشركة المقدمة",
+            "fr": "100 % gratuit pour tous, selon l’éditeur",
+            "pt-BR": "Segundo o fornecedor, é 100% gratuito para todos.",
+            "ru": "По заявлению разработчика, на 100 % бесплатно для всех",
+            "ja": "提供元によると、すべての人が完全無料で使えます",
+            "ur": "فراہم کنندہ کے مطابق سب کے لیے 100% مفت"
+          },
+          "source": "https://www.chromeactions.com/",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "features": {
+        "speed": {
+          "status": "not-stated"
+        },
+        "loop": {
+          "status": "yes",
+          "source": "https://www.chromeactions.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "filters": {
+          "status": "yes",
+          "source": "https://www.chromeactions.com/features.html",
+          "checkedOn": "2026-12-20"
+        },
+        "notes": {
+          "status": "not-stated"
+        },
+        "transcripts": {
+          "status": "not-stated"
+        },
+        "flashcards": {
+          "status": "not-stated"
+        },
+        "history": {
+          "status": "not-stated"
+        },
+        "watch-later": {
+          "status": "not-stated"
+        },
+        "sync": {
+          "status": "not-stated"
+        },
+        "youtube": {
+          "status": "yes",
+          "source": "https://www.chromeactions.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "linkedin": {
+          "status": "not-stated"
+        },
+        "facebook": {
+          "status": "not-stated"
+        },
+        "netflix": {
+          "status": "not-stated"
+        },
+        "chrome": {
+          "status": "yes",
+          "source": "https://chromewebstore.google.com/detail/magic-actions-for-youtube/abjcfabbhafbcdfjoecdgepllmpfceif",
+          "checkedOn": "2026-12-20"
+        },
+        "firefox": {
+          "status": "yes",
+          "source": "https://www.chromeactions.com/",
+          "checkedOn": "2026-12-20"
+        },
+        "edge": {
+          "status": "not-stated"
+        }
+      }
+    }
+  ]
+}

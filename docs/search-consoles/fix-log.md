@@ -5,6 +5,36 @@ Newest entry first, one section per filed issue. This folder is excluded from th
 `live-verified` is ours; `indexed` belongs to Google. The website half is in `aoneahsan/video-controls-plus-extension`
 → `docs/search-consoles/fix-log.md`.
 
+## vcpeai-docs#1 — three open boxes: compare pages, 19 other pages, docs home · 2026-12-20
+
+Status: **built in source, pending deploy**. Live proof for every row: pending deploy. No page was set to `noindex` or removed. The pages were read as built HTML, not in a browser.
+
+| Box | What was wrong | Fix (file:line) | Check |
+|---|---|---|---|
+| Docs home distinct from the product home | The home opened with the product site's tagline, and its section cards stayed in English in nine languages | `src/pages/index.tsx`, `src/data/home.ts`, `src/data/home.json` and `i18n/*/code.json`: own 187-word introduction, four first steps, ten guides by job, five questions with FAQPage, a visible date, links to the product home, plans and install page, in ten languages | `plugins/seo-contract.ts:62` (500 words, FAQPage, links, every question readable) |
+| 3 compare pages | Already carry price, sources, "Which one fits you", the checked date and a nofollow link to the rival's own page; long titles were cut in results | `src/theme/ThemeProvider/TitleFormatter/index.tsx` keeps every title at 70 characters or fewer. No rival fact was changed here | titles at most 70 and unique per language |
+| Rival facts copied by hand | Each compare guide kept its own copy of the prices, the feature rows and the check date, in ten languages, so a refresh of the comparison data reached none of them | `yarn compare:data` (`src/data/comparison-data.ts`) copies the printable facts into `src/data/competitors.json` and stamps each guide's front matter date before every build; `src/components/compare/index.tsx` draws the check date, the price table and the rows from that file; the 180 guides are now `.mdx` and call it. Words for the tables are in `i18n/*/code.json` (`compare.*`). Facts refreshed to 2026-12-20; one row moved (Magic Actions for YouTube, Chrome: partly → yes) and its sentence is corrected in the nine languages that had it | `yarn compare:data --check` (copy and dates match the source) and `--built` (every built guide shows each price, its terms, the rows, nofollow sources and the date, in ten languages) |
+| 19 other pages | Four release notes linked no guide; the website-tours guide linked no other guide | One closing line with translated guide links in `blog/*15-2-0.md`, `*15-3-0.md`, `*16-0-0.md`, `*16-3-0.md` and `docs/getting-started/website-tours.md`, in ten languages. The other pages already had a subject of their own and at least two guide links, so their words and dates stay | sitemap and link checks |
+
+Also in this pass:
+
+- The "More from Zaions" band shows the 19 main products in the roster's order and `/ecosystem` shows all 24; every product has a line written for these docs. `src/data/ecosystem.json`, `src/components/ecosystem/Showcase.tsx`, `src/data/ecosystem.ts:31`.
+- The footer links the product's project page (`docusaurus.config.ts:528`). One `@id` per person and organization on every page; Team and yearly offers added (`plugins/site-json-ld.ts`).
+- Product and home dates in the sitemap come from the date their words changed (`src/data/ecosystem.json` `updated`, `src/data/home-updated.json`).
+
+The contract was seen failing on 10 planted defects, one for each new check, and passing once each was restored.
+
+The comparison check was seen failing on a planted price ($19 for a $9 plan: `--check` named the stale copy, `--built` named the page in all ten languages) and on a source price with no source, and passing once each was restored.
+
+### Pending
+
+| Item | Why | Next |
+|---|---|---|
+| Live proof, "Validate fix" | needs the deploy | curl the pages above, then the console |
+| Hand-written lines in `docs/compare/` | the paragraph above each rows table still names, by hand, the rows a rival's pages are silent on, and "Which one fits you" is hand-written | reread those two places when a refresh moves a row |
+| Render check of a compare guide at 1440 and 390 | no browser in this pass | look at one guide in English, Japanese and Urdu |
+| Ecosystem detail paragraphs | all 24 products still use the same longer paragraphs as the product website; only the card lines differ | rewrite for this site |
+
 ## 2026-11-28 link-law build gate — published HTML verified
 
 The fresh 134-page docs output has zero followed third-party links and zero nofollow links to our own products, stores or packages. Source `801669c` makes `plugins/seo-contract.ts` check rendered anchors on every page, using the product roster and five canonical platform URLs while excluding Docusaurus's diagnostic script string. It caught the install guide's old Chrome listing URL; the guide now points at the canonical listing. A planted missing `nofollow` in the built API page made the gate fail; restoring the file made it pass. GitHub Pages `e853065` serves the install guide, API guide and home at HTTP 200, each byte-identical to the fresh local build; their SHA-256 values are `036069b8a2006aea2a548cb08be1f3a3da0677f21d579f9ff17e1e114a3aa46e`, `e44184aa2fe6525ec567ec1d9bd59f7849c952d5435fe4fe609963015a24d10c` and `10044efb8db957f1a9b546a0239a51fb0da4d3d465c8849992f7ddc5775a1985`. IndexNow accepted the changed install URL with HTTP 200. Browser rendering and search-console indexing remain desktop task `VCP-DESKTOP-001`.

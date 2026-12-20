@@ -1,8 +1,8 @@
 /**
  * The structured data every docs page carries in its initial HTML (aoneahsan/vcpeai-docs#1, SA-P30): the docs
  * WebSite, the Zaions organization that publishes it, the developer behind it and the product it documents.
- * Names and profiles come from the owner profile in projects-finalization-record (`ecosystem/owner-profile.json`,
- * 2026-11-26); plan prices match the product's pricing.md (Free $0, Pro $9.99 a month, 2026-10-20).
+ * Names and profiles come from `src/data/owner-profile.json`; plan prices match
+ * the product's pricing.md (Free, Pro and Team, 2026-10-20).
  */
 
 /**
@@ -66,7 +66,16 @@ export function siteJsonLd(siteUrl: string, productUrl: string): Record<string, 
         softwareHelp: { '@type': 'CreativeWork', url: `${siteUrl}/docs/intro/` },
         offers: [
           { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD', url: `${productUrl}/plans` },
-          { '@type': 'Offer', name: 'Pro', price: '9.99', priceCurrency: 'USD', url: `${productUrl}/plans`, priceSpecification: { '@type': 'UnitPriceSpecification', price: '9.99', priceCurrency: 'USD', unitText: 'MONTH' } },
+          ...[
+            { name: 'Pro', price: '9.99', unitText: 'MONTH' }, { name: 'Pro, yearly', price: '99.90', unitText: 'YEAR' },
+            { name: 'Team', price: '8.99', unitText: 'MONTH' }, { name: 'Team, yearly', price: '89.90', unitText: 'YEAR' },
+          ].map(({ name, price, unitText }) => ({
+            '@type': 'Offer', name, price, priceCurrency: 'USD', url: `${productUrl}/plans`,
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification', price, priceCurrency: 'USD', unitText,
+              ...(name.startsWith('Team') ? { referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: 'member' } } : {}),
+            },
+          })),
         ],
         author: { '@id': person },
         creator: { '@id': person },

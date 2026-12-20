@@ -8,9 +8,6 @@
   "feed.heading": {
     "message": "फ़ीड"
   },
-  "home.lede": {
-    "message": "ऑनलाइन वीडियो प्लेयर को अपने हिसाब से नियंत्रित करें और हर वेबसाइट के लिए खास सुविधाएँ पाएँ।"
-  },
   "home.gettingStarted.title": {
     "message": "शुरू करें"
   },
@@ -476,7 +473,7 @@
     "message": "वीडियो प्लेयर से आगे / Zaions"
   },
   "ecosystem.intro": {
-    "message": "Zaions ऑनलाइन वीडियो के अलावा भी कई कामों के लिए उत्पाद बनाता है। इसी टीम के दूसरे उत्पाद देखें: मैसेजिंग ऐप और स्वास्थ्य रिकॉर्ड से लेकर डेवलपर पैकेज और कंप्यूटर साफ़ करने वाले टूल तक। किसी कार्ड को खोलकर जानें कि वह उत्पाद क्या करता है, कहाँ चलता है और उसकी कौन-सी सीमा पहले जानना ज़रूरी है। फिर उसके अपने पेज पर जाएँ। इन उत्पादों के अकाउंट और काम करने के तरीके अलग हैं; यहाँ दिखने का मतलब यह नहीं कि वे Video Controls Plus से जुड़े हैं।"
+    "message": "Zaions ऑनलाइन वीडियो के अलावा भी कई कामों के लिए उत्पाद बनाता है। इसी टीम के दूसरे उत्पाद देखें: मैसेजिंग ऐप और प्रॉपर्टी गेम से लेकर डेवलपर पैकेज और कंप्यूटर साफ़ करने वाले टूल तक। किसी कार्ड को खोलकर जानें कि वह उत्पाद क्या करता है, कहाँ चलता है और उसकी कौन-सी सीमा पहले जानना ज़रूरी है। फिर उसके अपने पेज पर जाएँ। इन उत्पादों के अकाउंट और काम करने के तरीके अलग हैं; यहाँ दिखने का मतलब यह नहीं कि वे Video Controls Plus से जुड़े हैं।"
   },
   "ecosystem.viewsIntro": {
     "message": "उत्पादों पर नज़र डालने के लिए ग्रिड, एक-एक के बारे में पढ़ने के लिए सूची या नाम, श्रेणी और प्लेटफ़ॉर्म मिलाने के लिए तालिका चुनें। तीनों में वही उत्पाद हैं। देखने का तरीका बदलने पर आपकी जगह बनी रहती है।"
@@ -581,7 +578,7 @@
     "message": "वेब सेवा और पैकेज"
   },
   "ecosystem.product.achat.card": {
-    "message": "फ़ोन नंबर बताए बिना यूज़रनेम, आमंत्रण लिंक या QR कोड से उन लोगों से जुड़ें जिनसे बात करना चाहते हैं।"
+    "message": "वेब या Android पर अपने चुने लोगों से चैट करें। गुमनाम कमरे के लिए खाते की ज़रूरत ही नहीं।"
   },
   "ecosystem.product.achat.heading": {
     "message": "AchatAI क्या करता है?"
@@ -599,7 +596,7 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.callvault.card": {
-    "message": "अपने Android फ़ोन में रखी कॉल रिकॉर्डिंग सुनें, खोजें, उन पर नोट लिखें और एक्सपोर्ट करें।"
+    "message": "जहाँ फ़ोन अनुमति दे, वहाँ Android कॉल रिकॉर्ड करता है और क्लाउड बैकअप चालू न करने तक उन्हें फ़ोन में ही रखता है।"
   },
   "ecosystem.product.callvault.heading": {
     "message": "CallVault क्या करता है?"
@@ -617,7 +614,7 @@
     "message": "Android"
   },
   "ecosystem.product.capacitor-auth-manager.card": {
-    "message": "Firebase पर निर्भर हुए बिना वेब, Android और iOS पर Google साइन-इन के लिए एक ही कॉल करें।"
+    "message": "Capacitor ऐप में Google साइन-इन के लिए एक npm पैकेज। संस्करण 4 में केवल Google उपलब्ध है।"
   },
   "ecosystem.product.capacitor-auth-manager.heading": {
     "message": "Capacitor Auth Manager क्या करता है?"
@@ -635,7 +632,7 @@
     "message": "npm पैकेज"
   },
   "ecosystem.product.clearhire.card": {
-    "message": "अपने व्यवस्थित कार्य अनुभव से भर्ती सॉफ़्टवेयर के अनुकूल रिज़्यूमे बनाएँ और जाँचें कि वह कैसे पढ़ा जाता है।"
+    "message": "पुराना नियोक्ता यहाँ आपके पद और तारीखों की पुष्टि कर सकता है, और रिज़्यूमे PDF व DOCX में निकलता है।"
   },
   "ecosystem.product.clearhire.heading": {
     "message": "ClearHire क्या करता है?"
@@ -653,7 +650,7 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.eatthis.card": {
-    "message": "पोषक तत्व, महसूस होने वाली ज़रूरत या दिन के समय के आधार पर खाना खोजें और एक सर्विंग में क्या मिलता है, देखें।"
+    "message": "आयरन के बारे में पूछें, या नाश्ते के लिए कुछ। यह बताता है कि एक सर्विंग से क्या मिलता है, और एक सस्ता विकल्प भी।"
   },
   "ecosystem.product.eatthis.heading": {
     "message": "Eat This क्या करता है?"
@@ -671,7 +668,7 @@
     "message": "Android"
   },
   "ecosystem.product.empora.card": {
-    "message": "एक ही WordPress प्लगइन में अपनी दुकान के लिए ज़रूरी WooCommerce मॉड्यूल चालू करें।"
+    "message": "WooCommerce दुकानों के लिए: एक WordPress प्लगइन, आपके चुने मॉड्यूल और लाइसेंस के लिए वेब डैशबोर्ड।"
   },
   "ecosystem.product.empora.heading": {
     "message": "Empora क्या करता है?"
@@ -689,7 +686,7 @@
     "message": "WordPress / WooCommerce"
   },
   "ecosystem.product.habitforge.card": {
-    "message": "हर आदत दर्ज करने पर रस्सी को बढ़ते और आदत छूटने पर उसे उधड़ते देखें।"
+    "message": "चेक-इन छोड़ें तो रस्सी उधड़ने लगती है, जारी रखें तो मोटी होती है। लीडरबोर्ड से आप कभी भी हट सकते हैं।"
   },
   "ecosystem.product.habitforge.heading": {
     "message": "HabitForge क्या करता है?"
@@ -707,7 +704,7 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.labflow.card": {
-    "message": "जाँच के नमूने को ऑर्डर से सत्यापन और जारी किए गए नतीजे तक ट्रैक करें।"
+    "message": "मरीज़ दर्ज करें, ऑर्डर लिखें, सैंपल जाँचें, नतीजा जारी करें: डायग्नोस्टिक लैब का पूरा दिन एक सिस्टम में।"
   },
   "ecosystem.product.labflow.heading": {
     "message": "LabFlow क्या करता है?"
@@ -725,16 +722,16 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.lifewell.card": {
-    "message": "स्वास्थ्य के एक रिकॉर्ड में माप, पानी, दवाएँ, नींद और पोषण साथ रखें।"
+    "message": "आपके हर अपने का एक पेज, और उन्हें जोड़ता एक वंश-वृक्ष। वेब और Android पर।"
   },
   "ecosystem.product.lifewell.heading": {
     "message": "LifeWell क्या करता है?"
   },
   "ecosystem.product.lifewell.paragraph.1": {
-    "message": "LifeWell आपके स्वास्थ्य संबंधी माप, पानी, दवाएँ, नींद और पोषण को एक रिकॉर्ड में रखता है। समय के साथ मासिक चक्र, प्रजनन और बच्चे की विकास संबंधी उपलब्धियाँ भी दर्ज की जा सकती हैं। पीछे मुड़कर देखना हो, तो रोज़ की प्रविष्टियाँ अलग-अलग नोट में बिखरी नहीं मिलेंगी। अपना रिकॉर्ड एक जगह रखें।"
+    "message": "LifeWell आपके जीवन के लोगों और पलों को एक जगह रखता है। हर खास व्यक्ति का अपना पेज होता है, जिसमें उसकी बताई बातें और उसकी पसंद रहती है, और वंश-वृक्ष पीढ़ी दर पीढ़ी बढ़ता है। तस्वीरें और नोट अपने लोगों और दिनों के साथ रहते हैं।"
   },
   "ecosystem.product.lifewell.paragraph.2": {
-    "message": "यह वेब और Android पर चलता है और डिवाइसों के बीच सिंक करता है, जिससे दूसरी स्क्रीन पर प्रविष्टि जारी रखी जा सकती है। इससे रिकॉर्ड कोई निदान या इलाज नहीं बन जाता। Video Controls Plus ऑनलाइन वीडियो और पढ़ाई के नोट सँभालता है; LifeWell अपने अकाउंट में स्वास्थ्य प्रविष्टियाँ रखता है। कई दिनों का रिकॉर्ड देखा जा सकता है; कोई एक प्रविष्टि पूरी तस्वीर नहीं है।"
+    "message": "चाहें तो रोज़मर्रा, सेहत, मन और जीवन के पड़ाव भी इसमें हैं। LifeWell वेब और Android पर अपने अलग खाते से चलता है: Video Controls Plus में वीडियो पर लिखा नोट वहीं रहता है, और LifeWell में लिखी याद LifeWell में रहती है।"
   },
   "ecosystem.product.lifewell.paragraph.3": {
     "message": "इसके बारे में जानने के लिए [LifeWell](https://lifewell.aoneahsan.com) का पेज खोलें।"
@@ -743,7 +740,7 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.linux-cleanup.card": {
-    "message": "पहले Linux कैश के रास्ते देखें, फिर ड्राई रन चलाएँ और सफ़ाई के बाद रिपोर्ट पढ़ें।"
+    "message": "AppImage, .deb या एक npx कमांड: कुछ भी चुनें, स्कैन या ड्राई रन कभी कुछ नहीं मिटाता।"
   },
   "ecosystem.product.linux-cleanup.heading": {
     "message": "linux-cleanup क्या करता है?"
@@ -761,7 +758,7 @@
     "message": "Linux डेस्कटॉप और कमांड लाइन"
   },
   "ecosystem.product.macleanup.card": {
-    "message": "कुछ भी मिटाने से पहले ड्राई रन में macOS सफ़ाई के हिस्से जाँचें।"
+    "message": "Mac की फालतू फ़ाइलों के 28 क्रमांकित हिस्से। उन्हें देखें, ड्राई रन आज़माएँ, फिर फ़ैसला करें।"
   },
   "ecosystem.product.macleanup.heading": {
     "message": "macleanup क्या करता है?"
@@ -773,13 +770,13 @@
     "message": "यह प्रोजेक्ट Mac के रखरखाव के लिए है, ब्राउज़र में वीडियो सँभालने के लिए नहीं। जगह खाली करनी हो तो वास्तविक सफ़ाई का निर्णय लेने से पहले हिस्सों की सूची और ड्राई रन का नतीजा पढ़ें। Video Controls Plus और macleanup एक ही टीम के हैं, लेकिन इनकी सेटिंग और काम करने के तरीके अलग हैं। ड्राई रन जाँचने के लिए ठोस सूची देता है; वास्तविक सफ़ाई में भी निजी फ़ोल्डर सुरक्षित रहते हैं।"
   },
   "ecosystem.product.macleanup.paragraph.3": {
-    "message": "इसके बारे में जानने के लिए [macleanup](https://github.com/aoneahsan/macleanup) का पेज खोलें।"
+    "message": "इसके बारे में जानने के लिए [macleanup](https://macleanup.aoneahsan.com) का पेज खोलें।"
   },
   "ecosystem.product.macleanup.platformLabel": {
     "message": "macOS डेस्कटॉप और कमांड लाइन"
   },
   "ecosystem.product.native-update.card": {
-    "message": "स्टोर रिलीज़ के बीच Capacitor ऐप के बंडल अपडेट भेजें।"
+    "message": "अगर आप Capacitor ऐप चलाते हैं, तो यह स्टोर की समीक्षा का इंतज़ार किए बिना नया बंडल फ़ोन तक पहुँचाता है।"
   },
   "ecosystem.product.native-update.heading": {
     "message": "Native Update क्या करता है?"
@@ -797,7 +794,7 @@
     "message": "वेब और npm"
   },
   "ecosystem.product.netcage.card": {
-    "message": "चुनें कि कौन-से Android ऐप Wi-Fi या मोबाइल डेटा इस्तेमाल कर सकते हैं और नियम कब लागू होगा।"
+    "message": "किसी Android ऐप को कामकाजी दिनों की सुबह ऑफ़लाइन रखना है? यहाँ नियम बनाएँ; बाकी फ़ोन जुड़ा रहता है।"
   },
   "ecosystem.product.netcage.heading": {
     "message": "NetCage क्या करता है?"
@@ -815,7 +812,7 @@
     "message": "Android"
   },
   "ecosystem.product.pregnancypal.card": {
-    "message": "गर्भावस्था के हफ़्ते, लक्षण और अपॉइंटमेंट एक साथ रखें; डॉक्टर को दिखाने के लिए PDF बनाएँ।"
+    "message": "ब्लड प्रेशर, बच्चे की हलचल, लक्षण और डॉक्टर से मुलाकातें, गर्भावस्था में हफ़्ते दर हफ़्ते दर्ज।"
   },
   "ecosystem.product.pregnancypal.heading": {
     "message": "PregnancyPal क्या करता है?"
@@ -833,34 +830,34 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.rentparty.card": {
-    "message": "प्रॉपर्टी खरीद-बिक्री का खेल रोकें और बाद में बैंक व स्वामित्व रिकॉर्ड उसी स्थिति में पाएँ।"
+    "message": "खेलने के तीन तरीके: एक फ़ोन बारी-बारी से दें, CPU से खेलें या ऑनलाइन कमरा खोलें। जब चाहें रुकें; संपत्तियाँ वहीं मिलेंगी।"
   },
   "ecosystem.product.rentparty.heading": {
-    "message": "RentParty क्या करता है?"
+    "message": "Rent Party क्या करता है?"
   },
   "ecosystem.product.rentparty.paragraph.1": {
-    "message": "RentParty प्रॉपर्टी खरीद-बिक्री का खेल है, जिसे रोककर किसी और दिन फिर से खेला जा सकता है। एक फ़ोन सबको बारी-बारी से दें, कंप्यूटर के किरदारों से खेलें या ऑनलाइन रूम खोलें। खेल रुकने पर बैंक और स्वामित्व रिकॉर्ड अगली बार के लिए बने रहते हैं। उसी खेल में लौटें।"
+    "message": "Rent Party प्रॉपर्टी खरीद-बिक्री का खेल है, जिसे रोककर किसी और दिन फिर से खेला जा सकता है। एक फ़ोन सबको बारी-बारी से दें, कंप्यूटर के किरदारों से खेलें या ऑनलाइन रूम खोलें। खेल रुकने पर बैंक और स्वामित्व रिकॉर्ड अगली बार के लिए बने रहते हैं। उसी खेल में लौटें।"
   },
   "ecosystem.product.rentparty.paragraph.2": {
-    "message": "जब सबको फ़ोन छोड़ना पड़े, तो ढेर सारे मोड से ज़्यादा यह रुककर लौटने की सुविधा काम आती है। RentParty Zaions टीम का खेल है; Video Controls Plus ऑनलाइन वीडियो के लिए एक्सटेंशन है। दोनों के सत्र और नियंत्रण अलग हैं। खिलाड़ी कैसे जुड़ेंगे, यह चुनने के लिए RentParty खोलें। अगला खिलाड़ी पिछली स्थिति याद से दोबारा बनाए या हर प्रॉपर्टी फिर बाँटे बिना अपनी बारी खेल सकता है।"
+    "message": "जब सबको फ़ोन छोड़ना पड़े, तो ढेर सारे मोड से ज़्यादा यह रुककर लौटने की सुविधा काम आती है। Rent Party Zaions टीम का खेल है; Video Controls Plus ऑनलाइन वीडियो के लिए एक्सटेंशन है। दोनों के सत्र और नियंत्रण अलग हैं। खिलाड़ी कैसे जुड़ेंगे, यह चुनने के लिए Rent Party खोलें। अगला खिलाड़ी पिछली स्थिति याद से दोबारा बनाए या हर प्रॉपर्टी फिर बाँटे बिना अपनी बारी खेल सकता है।"
   },
   "ecosystem.product.rentparty.paragraph.3": {
-    "message": "इसके बारे में जानने के लिए [RentParty](https://rentparty.aoneahsan.com) का पेज खोलें।"
+    "message": "इसके बारे में जानने के लिए [Rent Party](https://rentparty.aoneahsan.com) का पेज खोलें।"
   },
   "ecosystem.product.rentparty.platformLabel": {
     "message": "वेब और Android"
   },
   "ecosystem.product.smsapp.card": {
-    "message": "अपने Android डिवाइस से एक SMS, कई SMS या तय समय पर SMS भेजें।"
+    "message": "CSV से नंबर लें, संदेश एक बार लिखें, जॉब शुरू करें। भेजने का काम आपका Android फ़ोन करता है।"
   },
   "ecosystem.product.smsapp.heading": {
     "message": "SMS App क्या करता है?"
   },
   "ecosystem.product.smsapp.paragraph.1": {
-    "message": "SMS App आपके अपने Android डिवाइस से टेक्स्ट मैसेज भेजता है। एक संदेश, बैच और तय समय पर भेजना संभव है। बड़े काम के लिए डिवाइस रजिस्ट्रेशन और स्वेच्छा से जुड़े डिवाइसों के समूह का प्रबंधन भी है। भेजने की प्रक्रिया में फ़ोन शामिल है, इसलिए अभियान की योजना बनाने से पहले यह सेटअप समझें। अपना डिवाइस इस्तेमाल करें।"
+    "message": "SMS App आपके अपने Android फ़ोन से एक ही संदेश पाकिस्तान के कई सामान्य मोबाइल नंबरों पर भेजता है। आप संपर्कों, CSV फ़ाइल या टाइप किए नंबरों से जॉब बनाते हैं, और आपके शुरू करने तक कुछ नहीं जाता।"
   },
   "ecosystem.product.smsapp.paragraph.2": {
-    "message": "यह Android उत्पाद SMS पहुँचाने और उससे जुड़ी निजता के फैसलों के लिए है। यह Video Controls Plus से संदेश नहीं भेजता और एक्सटेंशन अकाउंट SMS भेजने वाला अकाउंट नहीं बन जाता। बैच तैयार करने से पहले SMS App में डिवाइस और संदेश का तरीका देखें। तय समय पर संदेश तभी जाएगा जब सही रजिस्टर्ड डिवाइस उस समय भेजने के लिए उपलब्ध हो।"
+    "message": "जॉब चलते समय फ़ोन संदेशों के बीच अंतराल रखता है, और आप उसे रोक, फिर शुरू या रद्द कर सकते हैं। यह वेब डैशबोर्ड वाला Android ऐप है। आपके Video Controls Plus खाते से इसका कोई संबंध नहीं है; उससे SMS नहीं भेजा जा सकता।"
   },
   "ecosystem.product.smsapp.paragraph.3": {
     "message": "इसके बारे में जानने के लिए [SMS App](https://smsapp.aoneahsan.com) का पेज खोलें।"
@@ -869,7 +866,7 @@
     "message": "Android"
   },
   "ecosystem.product.strata-storage.card": {
-    "message": "ब्राउज़र स्टोरेज और डिवाइस के Keychain या Keystore के लिए एक ही इंटरफ़ेस इस्तेमाल करें।"
+    "message": "बिना किसी निर्भरता वाला एक npm पैकेज: localStorage, IndexedDB, कुकी और नेटिव स्टोरेज एक ही API के पीछे।"
   },
   "ecosystem.product.strata-storage.heading": {
     "message": "Strata Storage क्या करता है?"
@@ -881,13 +878,13 @@
     "message": "साझा API से वेब, iOS और Android पर स्टोरेज कॉल एक जैसी रखी जा सकती हैं, लेकिन हर स्टोरेज के अपने गुण बने रहते हैं। यह ऐप बनाने वालों का पैकेज है, Video Controls Plus की नई सेटिंग नहीं। पैकेज के निर्देश पढ़कर तय करें कि आपके ऐप को कौन-सा स्टोरेज और कितनी स्थायी डेटा बचत चाहिए। मोबाइल के सुरक्षित स्टोरेज और वेब स्टोरेज अलग जगहें हैं; एक इंटरफ़ेस होने से उनकी सुरक्षा एक जैसी नहीं हो जाती।"
   },
   "ecosystem.product.strata-storage.paragraph.3": {
-    "message": "इसके बारे में जानने के लिए [Strata Storage](https://www.npmjs.com/package/strata-storage) का पेज खोलें।"
+    "message": "इसके बारे में जानने के लिए [Strata Storage](https://stratastorage.aoneahsan.com) का पेज खोलें।"
   },
   "ecosystem.product.strata-storage.platformLabel": {
     "message": "npm पैकेज"
   },
   "ecosystem.product.tilawah.card": {
-    "message": "अपनी गति से Tajweed और Tafseer के रिकॉर्ड किए गए पाठ देखें।"
+    "message": "रिकॉर्ड किए पाठों से तजवीद सीखें, या अपने समय क्षेत्र में लाइव सत्र बुक करके अकेले शिक्षक को तिलावत सुनाएँ।"
   },
   "ecosystem.product.tilawah.heading": {
     "message": "Tilawah क्या करता है?"
@@ -905,7 +902,7 @@
     "message": "वेब"
   },
   "ecosystem.product.trizlink.card": {
-    "message": "अपने ब्रांड के छोटे लिंक, बायो में लगाने वाले लिंक पेज और क्लिक के आँकड़े एक जगह रखें।"
+    "message": "अपना छोटा पता चुनें, साथ में QR कोड पाएँ, और बाद में उसी लिंक को कहीं और भेजें।"
   },
   "ecosystem.product.trizlink.heading": {
     "message": "Trizlink क्या करता है?"
@@ -923,16 +920,16 @@
     "message": "वेब और Android"
   },
   "ecosystem.product.waylock.card": {
-    "message": "Android पर कुछ ठहराव तय रखें और बाकी को रास्ते के हिसाब से नए क्रम में लगाएँ।"
+    "message": "अभी सार्वजनिक नहीं: Android का प्लानर जो पड़ावों को क्रम देता है और रास्ता Google Maps में खोलता है।"
   },
   "ecosystem.product.waylock.heading": {
     "message": "Waylock क्या करता है?"
   },
   "ecosystem.product.waylock.paragraph.1": {
-    "message": "Waylock ड्राइवरों और डिलीवरी करने वालों के लिए Android पर Google Maps के ऊपर काम करने वाला रूट प्लानर है। कुछ ठहराव तय रखकर बाकी का क्रम बदला जा सकता है। गलत मोड़ लेने पर चुना हुआ रास्ता दिखाई देता रहता है; वापस लौटने या नया रास्ता लेने का विकल्प भी मिलता है। तय ठहराव न बदलें।"
+    "message": "Waylock Android का रूट प्लानर है, जो आपके पड़ावों को क्रम में रखकर Google Maps में खोलता है। यह आंतरिक परीक्षण में है, इसलिए अभी सबके लिए इंस्टॉल उपलब्ध नहीं है।"
   },
   "ecosystem.product.waylock.paragraph.2": {
-    "message": "जब कुछ डिलीवरी का क्रम बदल नहीं सकता, लेकिन बाकी रास्ते के अनुसार ढलनी चाहिए, तब यह फ़र्क अहम है। यह रूट बनाने का काम है, ब्राउज़र नेविगेशन से अलग। Android पर रूट को कैसे तय और फिर संशोधित किया जाता है, यह Waylock में देखें। गलत मोड़ ड्राइवर का पहला चुनाव नहीं मिटाता; रूट व्यू उसे छिपाए बिना अगला फैसला करने देता है।"
+    "message": "दो नियंत्रण बनाने की योजना है। एक आपके चुने पड़ाव को उसकी जगह पर रोके रखता है और बाकी का क्रम उसके आसपास बदलता है। दूसरा गलत मोड़ के बाद भी चुना हुआ रास्ता नक्शे पर रखता है, साथ में उस पर लौटने या नया रास्ता लेने का विकल्प।"
   },
   "ecosystem.product.waylock.paragraph.3": {
     "message": "इसके बारे में जानने के लिए [Waylock](https://waylock.aoneahsan.com) का पेज खोलें।"
@@ -941,13 +938,13 @@
     "message": "Android"
   },
   "ecosystem.product.windowsweep.card": {
-    "message": "क्या हटाना है यह तय करने से पहले ड्राई रन में Windows की हर सफ़ाई का रास्ता पढ़ें।"
+    "message": "npx windowsweep चलाएँ और Windows की बची-खुची फ़ाइलों के 33 हिस्से देखें; ड्राई रन कुछ नहीं हटाता।"
   },
   "ecosystem.product.windowsweep.heading": {
     "message": "windowsweep क्या करता है?"
   },
   "ecosystem.product.windowsweep.paragraph.1": {
-    "message": "windowsweep किसी Windows सफ़ाई रास्ते को छूने से पहले उसका नाम दिखाता है। इसके 30 हिस्सों में ड्राई रन शामिल है और निजी फ़ाइलें चुपचाप जोड़ने के बजाय हर पंक्ति पर चुनी जाती हैं। यह नेटवर्क कॉल नहीं करता। पहले प्रस्तावित बदलाव पढ़ें।"
+    "message": "windowsweep किसी Windows सफ़ाई रास्ते को छूने से पहले उसका नाम दिखाता है। इसके 33 हिस्सों में ड्राई रन शामिल है और निजी फ़ाइलें चुपचाप जोड़ने के बजाय हर पंक्ति पर चुनी जाती हैं। यह नेटवर्क कॉल नहीं करता। पहले प्रस्तावित बदलाव पढ़ें।"
   },
   "ecosystem.product.windowsweep.paragraph.2": {
     "message": "इसे npx से चलाएँ या Windows डेस्कटॉप ऐप इस्तेमाल करें। सफ़ाई उसी कंप्यूटर पर होती है जिसके रास्ते जाँचने हैं; ब्राउज़र के Video Controls Plus से इसका कोई संबंध नहीं। ड्राई रन से शुरू करें, हर हिस्सा देखें और फिर तय करें कि उस कंप्यूटर पर वास्तविक सफ़ाई सही रहेगी या नहीं। निजी फ़ाइलों का पंक्ति-दर-पंक्ति चुनाव वास्तविक सफ़ाई को जाँचने योग्य बनाता है, कोई छिपी हुई डिफ़ॉल्ट क्रिया नहीं।"
@@ -959,16 +956,16 @@
     "message": "Windows डेस्कटॉप और कमांड लाइन"
   },
   "ecosystem.product.ztools.card": {
-    "message": "फ़ाइल अपलोड किए बिना ब्राउज़र में चलने वाले फ़ॉर्मैटर, कन्वर्टर, एन्कोडर और जनरेटर खोजें।"
+    "message": "जो काम वीडियो एक्सटेंशन नहीं करता, उनका टूलबॉक्स: कोड फ़ॉर्मैट करना, स्ट्रिंग एनकोड करना, सूची से कोई नाम चुनना।"
   },
   "ecosystem.product.ztools.heading": {
     "message": "ZTools क्या करता है?"
   },
   "ecosystem.product.ztools.paragraph.1": {
-    "message": "ZTools ब्राउज़र में चलने वाले फ़ॉर्मैटर, कन्वर्टर, एन्कोडर और जनरेटर को खोजने योग्य टूलबॉक्स में रखता है। अपने काम का टूल खोलें और ब्राउज़र में ही काम करें; उत्पाद सूची के अनुसार कुछ भी अपलोड नहीं होता। पहले सही टूल ढूँढें।"
+    "message": "ZTools फ़ॉर्मैटर, कन्वर्टर, एनकोडर और जनरेटर एक जगह रखता है: वेब पर, Google Play पर और Chrome Web Store में। कई टूल आपके ब्राउज़र में चलते हैं। कुछ आपकी फ़ाइल या टेक्स्ट सर्वर पर भेजते हैं, और हर टूल यह बताता है।"
   },
   "ecosystem.product.ztools.paragraph.2": {
-    "message": "डार्क मोड और ऑफ़लाइन उपयोग भी उपलब्ध हैं। फ़ाइल या टेक्स्ट संबंधी टूल के लिए ZTools है, जबकि Video Controls Plus ऑनलाइन वीडियो प्लेबैक और सीखने पर केंद्रित है। वीडियो नियंत्रण के बजाय कन्वर्टर चाहिए, तो ZTools लिंक खोलकर अपने इनपुट के अनुरूप टूल चुनें। खोजने योग्य सूची तब मदद करती है जब काम पता हो, लेकिन ठीक टूल का नाम न पता हो।"
+    "message": "पहले Video Controls Plus की वेबसाइट पर रहे दो टूल अब वहीं हैं: थंबनेल डाउनलोडर और वीडियो से GIF। अगर आपको क्लिप का प्लेबैक नियंत्रित नहीं करना, उसे बदलना है, तो वहाँ से शुरू करें।"
   },
   "ecosystem.product.ztools.paragraph.3": {
     "message": "इसके बारे में जानने के लिए [ZTools](https://ztools.zaions.com) का पेज खोलें।"
@@ -1096,12 +1093,6 @@
   "home.allApps": {
     "message": "सभी प्लेटफ़ॉर्म"
   },
-  "home.factsLabel": {
-    "message": "01 / पहले जानें"
-  },
-  "home.factsTitle": {
-    "message": "शुरू में पूछी जाने वाली चार बातें।"
-  },
   "home.openArticle": {
     "message": "लेख पढ़ें"
   },
@@ -1111,14 +1102,8 @@
   "home.blogName": {
     "message": "Video Controls Plus ब्लॉग"
   },
-  "home.sectionsLabel": {
-    "message": "02 / दस्तावेज़ के भाग"
-  },
   "home.pickNext": {
     "message": "अब क्या पढ़ेंगे?"
-  },
-  "home.documentation": {
-    "message": "दस्तावेज़"
   },
   "home.searchSitemap": {
     "message": "दस्तावेज़ों के साइटमैप में खोजें"
@@ -1152,5 +1137,314 @@
   },
   "sitemap.ecosystemAll": {
     "message": "Zaions के और उत्पाद: पूरी सूची"
+  },
+  "ecosystem.category.developer": {
+    "message": "डेवलपर"
+  },
+  "ecosystem.category.browser-extension": {
+    "message": "ब्राउज़र एक्सटेंशन"
+  },
+  "ecosystem.product.aoneahsan-portfolio.card": {
+    "message": "ये पेज जिस एक्सटेंशन को समझाते हैं, उसे वही बनाते हैं। जनवरी 2018 से उन्होंने और क्या जारी किया, यह उनकी साइट पर है।"
+  },
+  "ecosystem.product.aoneahsan-portfolio.heading": {
+    "message": "Ahsan Mahmood कौन हैं?"
+  },
+  "ecosystem.product.aoneahsan-portfolio.platformLabel": {
+    "message": "वेब और Android"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.1": {
+    "message": "Ahsan Mahmood लाहौर, पाकिस्तान के फ़ुल-स्टैक डेवलपर हैं, जो दुनिया भर के ग्राहकों के साथ काम करते हैं। उनके 29 उत्पाद वेब, Google Play और Chrome, Firefox व Edge स्टोर पर चल रहे हैं; हर एक को उन्होंने खुद डिज़ाइन किया, बनाया और जारी किया। Video Controls Plus उन्हीं में से एक है।"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.2": {
+    "message": "वे नौ इंजीनियरिंग सेवाएँ देते हैं। कीमत बताने से पहले हर काम का दायरा कॉल पर तय होता है, और छोटे, स्पष्ट फ़ीचर 800 डॉलर से शुरू होते हैं। आपको पूरे इतिहास के साथ रिपॉज़िटरी, ऐसा README जिससे दूसरा डेवलपर शुरू कर सके, और तीस दिन तक मुफ़्त बग सुधार मिलते हैं।"
+  },
+  "ecosystem.product.aoneahsan-portfolio.paragraph.3": {
+    "message": "उनका काम देखने और संपर्क करने के लिए [aoneahsan.com](https://aoneahsan.com) पर जाएँ।"
+  },
+  "ecosystem.product.slackvault.card": {
+    "message": "Slack में यह केवल पढ़ता है: टीम के संदेश कॉपी करता है, पर किसी को पोस्ट, संपादित या मिटा नहीं सकता।"
+  },
+  "ecosystem.product.slackvault.heading": {
+    "message": "SlackVault क्या करता है?"
+  },
+  "ecosystem.product.slackvault.platformLabel": {
+    "message": "ब्राउज़र एक्सटेंशन"
+  },
+  "ecosystem.product.slackvault.paragraph.1": {
+    "message": "SlackVault आपके Slack प्लान से अब भी मिलने वाले संदेश, थ्रेड और रिएक्शन आपकी टीम के अपने Firebase प्रोजेक्ट में कॉपी करता है। ब्राउज़र खुला रहने पर यह हर 15 मिनट में सिंक होता है, और जो छूट गया उसे अगली बार ले लेता है।"
+  },
+  "ecosystem.product.slackvault.paragraph.2": {
+    "message": "Slack से माँगी गई हर अनुमति केवल पढ़ने की है, इसलिए यह कुछ भी पोस्ट, संपादित या मिटा नहीं सकता। आप एक चैनल या पूरा संग्रह JSON, CSV, HTML या Markdown में निर्यात कर सकते हैं, और Slack का आधिकारिक निर्यात आयात कर सकते हैं। कीमत 0 डॉलर है, और प्लान एक ही है।"
+  },
+  "ecosystem.product.slackvault.paragraph.3": {
+    "message": "इसे सेट करने का तरीका देखने के लिए [SlackVault](https://slackvault.aoneahsan.com) खोलें।"
+  },
+  "home.docsTitle": {
+    "message": "Video Controls Plus के दस्तावेज़"
+  },
+  "home.docsLede": {
+    "message": "हर कंट्रोल क्या करता है, किस कुंजी से चलता है, और न चले तो क्या देखें।"
+  },
+  "home.updated": {
+    "message": "पिछला अपडेट: {date}"
+  },
+  "home.introTitle": {
+    "message": "यहाँ क्या मिलेगा"
+  },
+  "home.intro1": {
+    "message": "Video Controls Plus, Chrome, Edge और Firefox का ब्राउज़र एक्सटेंशन है। जिस साइट पर भी सामान्य HTML5 वीडियो चलता है, वहाँ यह आपके वीडियो पर अपने कंट्रोल जोड़ देता है। ये दस्तावेज़ इसकी निर्देशिका हैं: कंट्रोल के हर समूह का एक पेज, जिसमें कुंजियाँ, सीमाएँ और उन्हें बदलने वाली सेटिंग बताई गई है।"
+  },
+  "home.intro2": {
+    "message": "जिस कंट्रोल के लिए अकाउंट चाहिए, उसके पेज पर यह लिखा है। स्पीड, प्रीसेट स्पीड, एक-एक फ़्रेम आगे बढ़ना और ब्राउज़र में रखे बुकमार्क बिना अकाउंट के चलते हैं। A-B लूप, ऑडियो बूस्ट, फ़िल्टर, स्क्रीनशॉट और नोट्स अकाउंट जोड़ने के बाद खुलते हैं। जोड़ते समय आप वेबसाइट पर एक छोटा कोड मिलाते हैं, इसलिए एक्सटेंशन में कभी पासवर्ड नहीं लिखना पड़ता।"
+  },
+  "home.intro3": {
+    "message": "साइट वाले पेज बताते हैं कि [YouTube](/docs/platforms/youtube), [Netflix](/docs/platforms/netflix) और [LinkedIn](/docs/platforms/linkedin) पर क्या जुड़ता है और कौन-से अतिरिक्त टूल शुरू से चालू हैं। अपने अकाउंट तक किसी दूसरे ऐप से पहुँचना हो, तो [डेवलपर](/docs/developers) भाग में एक्सेस कुंजियाँ, API, वेबहुक, Claude और ChatGPT के बारे में पढ़ें।"
+  },
+  "home.intro4": {
+    "message": "प्रोडक्ट को पहली बार देखना हो, कीमत जाननी हो या इसे लेना हो, तो [Video Controls Plus की वेबसाइट](https://vcpeai.aoneahsan.com), उसके [प्लान](https://vcpeai.aoneahsan.com/plans) और [इंस्टॉल पेज](https://vcpeai.aoneahsan.com/install) पर जाएँ।"
+  },
+  "home.startTitle": {
+    "message": "यहाँ से शुरू करें"
+  },
+  "home.step1Title": {
+    "message": "इसे ब्राउज़र में जोड़ें"
+  },
+  "home.step1Text": {
+    "message": "Chrome, Edge या Firefox का स्टोर पेज खोलें, एक्सटेंशन जोड़ें और उसे टूलबार पर पिन करें।"
+  },
+  "home.step2Title": {
+    "message": "किसी भी वीडियो पर ] दबाएँ"
+  },
+  "home.step2Text": {
+    "message": "वीडियो 0.1x तेज़ हो जाएगा। `[` से वापस धीमा करें और `=` से अपनी डिफ़ॉल्ट स्पीड पर लौटें।"
+  },
+  "home.step3Title": {
+    "message": "विजेट ढूँढ़ें"
+  },
+  "home.step3Text": {
+    "message": "यह पेज पर तैरता पैनल है। इसे जहाँ चाहें खिसकाएँ, और छिपाने के लिए `Esc` दबाएँ।"
+  },
+  "home.step4Title": {
+    "message": "अपना अकाउंट जोड़ें"
+  },
+  "home.step4Text": {
+    "message": "यह तब करें जब आपको लूप, ऑडियो बूस्ट, फ़िल्टर, स्क्रीनशॉट या नोट्स चाहिए हों।"
+  },
+  "home.guidesTitle": {
+    "message": "आम कामों की गाइड"
+  },
+  "home.guide1Title": {
+    "message": "वीडियो का एक हिस्सा दोहराएँ"
+  },
+  "home.guide1Text": {
+    "message": "शुरुआत और अंत चुनें। वह हिस्सा तब तक चलता रहेगा जब तक आप उसे हटा न दें।"
+  },
+  "home.guide2Title": {
+    "message": "धीमी आवाज़ तेज़ करें"
+  },
+  "home.guide2Text": {
+    "message": "बूस्ट को थोड़ा-थोड़ा बढ़ाएँ, ज़्यादा से ज़्यादा 400% तक।"
+  },
+  "home.guide3Title": {
+    "message": "एक फ़्रेम को तस्वीर बनाएँ"
+  },
+  "home.guide3Text": {
+    "message": "PNG या JPEG, डाउनलोड के रूप में, क्लिपबोर्ड पर, या दोनों।"
+  },
+  "home.guide4Title": {
+    "message": "समय के साथ नोट्स रखें"
+  },
+  "home.guide4Text": {
+    "message": "किसी पल पर नोट लिखें, फिर नोट्स को Markdown, टेक्स्ट या JSON में एक्सपोर्ट करें।"
+  },
+  "home.guide5Title": {
+    "message": "तस्वीर का रूप बदलें"
+  },
+  "home.guide5Text": {
+    "message": "ब्राइटनेस, कॉन्ट्रास्ट और सैचुरेशन, और अपने 20 प्रीसेट रखने की जगह।"
+  },
+  "home.guide6Title": {
+    "message": "वीडियो को अपने-आप चलने से रोकें"
+  },
+  "home.guide6Text": {
+    "message": "ऑटोप्ले रोकें, किसी साइट की स्पीड बनाए रखें, या रिमाइंडर लगाएँ।"
+  },
+  "home.guide7Title": {
+    "message": "शॉर्टकट को दूसरी कुंजी दें"
+  },
+  "home.guide7Text": {
+    "message": "कुंजी कैसे बदलें, और नई कुंजी कभी-कभी क्यों नहीं मानी जाती।"
+  },
+  "home.guide8Title": {
+    "message": "Netflix के अतिरिक्त टूल चालू करें"
+  },
+  "home.guide8Text": {
+    "message": "ये शुरू में बंद रहते हैं। इस पेज पर देखें कि स्विच कहाँ हैं।"
+  },
+  "home.guide9Title": {
+    "message": "इसे किसी एक साइट पर रोकें"
+  },
+  "home.guide9Text": {
+    "message": "1 घंटे, 4 घंटे, 1 दिन या 1 हफ़्ते के लिए, या जब तक आप दोबारा चालू न करें।"
+  },
+  "home.guide10Title": {
+    "message": "किसी दूसरे एक्सटेंशन से यहाँ आएँ"
+  },
+  "home.guide10Text": {
+    "message": "हर एक्सटेंशन के लिए चरण, और उसकी कीमतें और सुविधाएँ, जैसी उसके अपने पेज पर लिखी हैं।"
+  },
+  "home.questionsTitle": {
+    "message": "इंस्टॉल करने से पहले"
+  },
+  "home.q1": {
+    "message": "क्या स्पीड बदलने के लिए अकाउंट चाहिए?"
+  },
+  "home.a1": {
+    "message": "नहीं। एक्सटेंशन इंस्टॉल होते ही स्पीड, प्रीसेट स्पीड और एक-एक फ़्रेम आगे बढ़ना काम करता है।"
+  },
+  "home.q2": {
+    "message": "यह किन साइटों पर चलता है?"
+  },
+  "home.a2": {
+    "message": "हर उस साइट पर जहाँ सामान्य HTML5 वीडियो चलता है, और दूसरे पेजों में लगे वीडियो पर भी। YouTube, Netflix और LinkedIn के लिए अलग टूल भी हैं।"
+  },
+  "home.q3": {
+    "message": "अक्षर वाली कुंजी दबाने पर कुछ क्यों नहीं होता?"
+  },
+  "home.a3": {
+    "message": "अक्षर और अंक वाली कुंजियों के साथ `Ctrl + Alt` दबाना होता है, ताकि वे साइट की अपनी कुंजियों से न टकराएँ। केवल ब्रैकेट, विराम-चिह्न वाली कुंजियाँ और `Esc` अकेले काम करती हैं।"
+  },
+  "home.q4": {
+    "message": "क्या यह रिकॉर्ड करता है कि मैं क्या देखता हूँ?"
+  },
+  "home.a4": {
+    "message": "देखने का इतिहास तब तक बंद रहता है जब तक आप उसे चालू न करें। आप जो सहेजते हैं, जैसे नोट या बाद में देखने की सूची का वीडियो, उसके साथ वीडियो का शीर्षक और पता रहता है। उपयोग की जानकारी अकाउंट हो या न हो, भेजी जाती है; Firefox पर केवल आपकी अनुमति के बाद। पूरी सूची [गोपनीयता और अनुमतियाँ](/docs/privacy-and-permissions) में है।"
+  },
+  "home.q5": {
+    "message": "Pro कहाँ से खरीदें?"
+  },
+  "home.a5": {
+    "message": "वेबसाइट के [प्लान पेज](https://vcpeai.aoneahsan.com/plans) से। एक्सटेंशन या Android ऐप के भीतर कुछ नहीं बेचा जाता।"
+  },
+  "home.developers.text": {
+    "message": "एक्सेस कुंजियाँ, API, Claude और ChatGPT, वेबहुक और दो-चरणीय साइन-इन।"
+  },
+  "home.whiteLabel.text": {
+    "message": "Video Controls Plus को अपने ब्रांड के नाम से चलाएँ, या इसका सोर्स कोड पूरा खरीद लें।"
+  },
+  "home.developers.title": {
+    "message": "डेवलपर"
+  },
+  "home.whiteLabel.title": {
+    "message": "व्हाइट-लेबल और लाइसेंस"
+  },
+  "compare.checked": {
+    "message": "अंतिम जाँच {date}।"
+  },
+  "compare.notStated": {
+    "message": "जाँचे गए पेजों पर नहीं बताई गई"
+  },
+  "compare.status.yes": {
+    "message": "हाँ"
+  },
+  "compare.status.no": {
+    "message": "नहीं"
+  },
+  "compare.status.partial": {
+    "message": "आंशिक"
+  },
+  "compare.browser.yes": {
+    "message": "हाँ"
+  },
+  "compare.browser.no": {
+    "message": "नहीं"
+  },
+  "compare.browser.partial": {
+    "message": "आंशिक"
+  },
+  "compare.withLimit": {
+    "message": "{status}, {limit}"
+  },
+  "compare.limit.account": {
+    "message": "जुड़े अकाउंट पर"
+  },
+  "compare.limit.history": {
+    "message": "आप इसे चालू करते हैं, शुरू में बंद रहता है"
+  },
+  "compare.limit.website": {
+    "message": "वेबसाइट पर, एक्सटेंशन से खुलता है"
+  },
+  "compare.limit.facebook": {
+    "message": "वहाँ हम सिर्फ़ वीडियो ढूँढते हैं"
+  },
+  "compare.period.forever": {
+    "message": "हमेशा {amount}"
+  },
+  "compare.period.month": {
+    "message": "{amount} / महीना"
+  },
+  "compare.period.year": {
+    "message": "{amount} / वर्ष"
+  },
+  "compare.period.oneTime": {
+    "message": "एक बार {amount}"
+  },
+  "compare.storeListing": {
+    "message": "स्टोर लिस्टिंग"
+  },
+  "compare.source": {
+    "message": "स्रोत"
+  },
+  "compare.head.plan": {
+    "message": "प्लान"
+  },
+  "compare.head.price": {
+    "message": "कीमत"
+  },
+  "compare.head.notes": {
+    "message": "टिप्पणी"
+  },
+  "compare.head.what": {
+    "message": "क्या"
+  },
+  "compare.row.speed": {
+    "message": "स्पीड नियंत्रण"
+  },
+  "compare.row.loop": {
+    "message": "A-B लूप"
+  },
+  "compare.row.filters": {
+    "message": "वीडियो फ़िल्टर"
+  },
+  "compare.row.notes": {
+    "message": "नोट्स"
+  },
+  "compare.row.transcripts": {
+    "message": "ट्रांसक्रिप्ट"
+  },
+  "compare.row.flashcards": {
+    "message": "फ़्लैशकार्ड"
+  },
+  "compare.row.history": {
+    "message": "देखने का इतिहास"
+  },
+  "compare.row.watch-later": {
+    "message": "बाद में देखें"
+  },
+  "compare.row.sync": {
+    "message": "डिवाइसों के बीच सिंक"
+  },
+  "compare.row.youtube": {
+    "message": "YouTube की खास सुविधाएँ"
+  },
+  "compare.row.linkedin": {
+    "message": "LinkedIn की खास सुविधाएँ"
+  },
+  "compare.row.facebook": {
+    "message": "Facebook की खास सुविधाएँ"
+  },
+  "compare.row.netflix": {
+    "message": "Netflix की खास सुविधाएँ"
   }
 }
