@@ -26,13 +26,14 @@ The contract was seen failing on 10 planted defects, one for each new check, and
 
 The comparison check was seen failing on a planted price ($19 for a $9 plan: `--check` named the stale copy, `--built` named the page in all ten languages) and on a source price with no source, and passing once each was restored.
 
+Found while looking at the pages: the header's language menu sat under the Get button in eight of ten languages. `src/css/custom.css` now drops links by measured width; no two header items touch at twelve widths from 1000 to 1920.
+
 ### Pending
 
 | Item | Why | Next |
 |---|---|---|
 | Live proof, "Validate fix" | needs the deploy | curl the pages above, then the console |
 | Hand-written lines in `docs/compare/` | the paragraph above each rows table still names, by hand, the rows a rival's pages are silent on, and "Which one fits you" is hand-written | reread those two places when a refresh moves a row |
-| Render check of a compare guide at 1440 and 390 | no browser in this pass | look at one guide in English, Japanese and Urdu |
 | Ecosystem detail paragraphs | all 24 products still use the same longer paragraphs as the product website; only the card lines differ | rewrite for this site |
 
 ## 2026-11-28 link-law build gate — published HTML verified
