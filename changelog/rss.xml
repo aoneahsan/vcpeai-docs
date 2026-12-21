@@ -14,7 +14,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/other-apps-and-two-step/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/other-apps-and-two-step/</guid>
             <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Reach your own library from a script, Claude, ChatGPT or your own server, and add a code from your phone after Google on the website.]]></description>
+            <description><![CDATA[The website adds Other apps and Security: reach your library from a script, Claude, ChatGPT or your own server, and add a phone code after Google sign-in.]]></description>
             <content:encoded><![CDATA[<p>Your account on the website has two new pages: <strong>Other apps</strong>, for tools you connect to your own library, and <strong>Security</strong>, for a second step after Google.</p>
 <ul>
 <li class=""><strong>New: access keys.</strong> Make a key on <strong>Other apps</strong> for a script or a spreadsheet sync, tick what it reaches, and use it with the API. <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/developers/access-keys/">Access keys</a>.</li>
@@ -43,7 +43,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/16-3-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/16-3-0/</guid>
             <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[The widget does a lot more now: comfort for your eyes and captions, study tools, your library, looks and zoom, voices and rooms, GIFs and clips, automatic playback, and watch parties.]]></description>
+            <description><![CDATA[Version 16.3.0: eye comfort and captions, study tools, your library, looks and zoom, voices and rooms, GIFs and clips, auto playback and watch parties.]]></description>
             <content:encoded><![CDATA[<p>The widget does a lot more now: comfort for your eyes and captions, study tools, your library, looks and zoom, voices and rooms, GIFs and clips, automatic playback, and watch parties. It also carries 16.1.0 and 16.2.0.</p>
 <ul>
 <li class=""><strong>New: comfort for your eyes and captions.</strong> Comfort (View tab) warms the picture, makes colors clearer, restyles a site's own captions and adds a reading guide. It needs no account and sends nothing.</li>
@@ -66,7 +66,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/16-1-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/16-1-0/</guid>
             <pubDate>Tue, 20 Oct 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[You can now say a note instead of typing it, every AI run has a level, and a new Plans page shows what each plan gives.]]></description>
+            <description><![CDATA[Version 16.1.0: say a note instead of typing it, every AI run has a level (Spark, Pulse or Surge), and a new Plans page shows what each plan gives you.]]></description>
             <content:encoded><![CDATA[<p>You can now say a note instead of typing it: on a video in the extension, and on the website and in the Android app, where Speak also fills flashcards, a report or a feature request. Every AI run now has a level, Spark, Pulse or Surge, and a new Plans page shows what each plan gives.</p>
 <ul>
 <li class=""><strong>New: Speak a note on a video.</strong> On the widget's Tools tab, press "Speak a note", record up to 2 minutes, then check the note and save it. It's pinned where the video was when you started. The first time, a tab opens so you can allow the microphone once. You can switch Speak off in Settings → AI Features.</li>
@@ -100,7 +100,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/15-3-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/15-3-0/</guid>
             <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Netflix and LinkedIn menu actions now run at once, and Settings shows only the switches and shortcuts that do something.]]></description>
+            <description><![CDATA[Version 15.3.0: Netflix and LinkedIn menu actions run at once, and Settings shows only the switches and shortcuts that do something on your browser.]]></description>
             <content:encoded><![CDATA[<p>Netflix and LinkedIn menu actions now run at once, and Settings shows only the switches and shortcuts that do something. The website and the store descriptions were corrected to list only what the extension does today.</p>
 <ul>
 <li class=""><strong>Improved: Netflix and LinkedIn actions run straight away.</strong> Opening a panel, starting a timer, exporting or downloading from the widget or the right-click menu now happens immediately. Before, most of these only switched the feature on and asked you to reload the page. On/off switches still apply after a reload.</li>
@@ -117,7 +117,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/15-2-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/15-2-0/</guid>
             <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[When the extension clears Netflix's 'device isn't part of the Netflix Household' screen, Netflix hides its own player controls.]]></description>
+            <description><![CDATA[Version 15.2.0: keyboard controls take over on Netflix after the extension clears the Household screen, and every shortcut can be changed and follows you.]]></description>
             <content:encoded><![CDATA[<p>When the extension clears Netflix's "device isn't part of the Netflix Household" screen, Netflix hides its own player controls, so keyboard controls now take over in that case. Every keyboard shortcut can be changed. A key can belong to only one shortcut, and your shortcuts follow you when you are signed in.</p>
 <ul>
 <li class=""><strong>New: Netflix recovery controls.</strong> After the extension clears the Household screen, Netflix keeps its player controls hidden. Only then, keyboard controls switch on: <code>Space</code> to play or pause, <code>←</code> / <code>→</code> for 10 seconds, <code>Shift + ←</code> / <code>Shift + →</code> for 1 minute, <code>Ctrl + ←</code> / <code>Ctrl + →</code> for 5 minutes, <code>Ctrl + 0</code> to <code>Ctrl + 9</code> to jump to the start or 10% to 90%, <code>Ctrl + -</code> to jump to 1 minute before the end, <code>V</code> for subtitles, <code>B</code> for the audio track, plus volume, mute and fullscreen. A small notice on the player tells you they are on and links to the full list.</li>
@@ -132,7 +132,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/15-1-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/15-1-0/</guid>
             <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[The team's other apps get a permanent home in Settings, and the promotional panel comes off the top of every Settings page.]]></description>
+            <description><![CDATA[Version 15.1.0: the team's other apps get a permanent tab in Settings, and the promotional panel comes off the top of every Settings page for good.]]></description>
             <content:encoded><![CDATA[<p>The team's other apps get a permanent home in Settings, and the promotional panel comes off the top of every Settings page, so only one banner can sit above your settings.</p>
 <ul>
 <li class=""><strong>New: "More from the developer" tab.</strong> Settings has a new tab that collects the team's other apps in one place, with a logo, a short description and a link for each. Until now the list appeared only as one step of the welcome page, so skipping setup meant losing it. The list is bundled with the extension, and nothing is fetched to show it. Opening a product is not tracked.</li>
@@ -146,7 +146,7 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/15-0-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/15-0-0/</guid>
             <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[AI features arrive (video summaries and LinkedIn writing help), playback controls reach videos embedded on other sites.]]></description>
+            <description><![CDATA[Version 15.0.0: AI video summaries and LinkedIn writing help, playback controls for videos embedded on other sites, and every Netflix extra made opt-in.]]></description>
             <content:encoded><![CDATA[<p>AI features arrive (video summaries and LinkedIn writing help), playback controls reach videos embedded on other sites, and every Netflix extra becomes opt-in.</p>
 <ul>
 <li class=""><strong>New: AI features.</strong> A new AI Features tab lets you summarize videos and get LinkedIn writing help. Use a small daily allowance after you sign in, bring your own OpenAI or Anthropic key, or run a local model. Every AI feature falls back to the built-in generators when AI is not available.</li>
