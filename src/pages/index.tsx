@@ -7,6 +7,8 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { PRIMARY_PLATFORM, SECONDARY_PLATFORMS } from '../data/platforms';
 import { GUIDES, homeText, INTRO, QUESTIONS, SECTIONS, STEPS } from '../data/home';
 import { updated } from '../data/home-updated.json';
+import { HomeManual } from '../components/home/HomeManual';
+import { Line, plain } from '../components/home/Line';
 import styles from './index.module.css';
 
 // The page's own summary for search results: what these docs cover, in this product's numbers (vcpeai-docs#1 box 2).
@@ -15,22 +17,7 @@ const DESCRIPTION = translate({
   message: 'Docs for Video Controls Plus: speed from 0.1x to 16x, the A-B loop, 400% audio boost, the YouTube, Netflix and LinkedIn extras, shortcuts and your data.',
 });
 
-const PART = /(\[[^\]]+\]\([^)]+\)|`[^`]+`)/g;
-const LINK = /^\[([^\]]+)\]\(([^)]+)\)$/;
-
-/** A line of copy with its links and keys drawn. */
-function Line({ text }: { text: string }): React.JSX.Element {
-  return <>{text.split(PART).map((part, index) => {
-    const link = LINK.exec(part);
-    if (link) return link[2].startsWith('/') ? <Link key={index} to={link[2]}>{link[1]}</Link> : <Link key={index} href={link[2]}>{link[1]}</Link>;
-    return part.startsWith('`') ? <kbd key={index} dir="ltr">{part.slice(1, -1)}</kbd> : part;
-  })}</>;
-}
-
-/** The same line as plain words, for structured data. */
-const plain = (text: string): string => text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/`/g, '');
-
-/** The docs front page: what is covered, four first steps, guides by job, every section, and questions before installing. */
+/** The docs front page: what is covered, four first steps, guides by job, the manual blocks, every section, and questions before installing. */
 export default function Home(): React.JSX.Element {
   const { i18n } = useDocusaurusContext();
   const date = new Intl.DateTimeFormat(i18n.localeConfigs[i18n.currentLocale]?.htmlLang ?? i18n.currentLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updated));
@@ -59,7 +46,7 @@ export default function Home(): React.JSX.Element {
     <section className={styles.startBand} aria-labelledby="docs-start-title"><div className={`${styles.wrap} ${styles.split}`}>
       <h2 id="docs-start-title">{homeText('startTitle')}</h2>
       <ol className={styles.steps}>{STEPS.map(({ key, to }) => <li key={key}>
-        <h3><Link to={to}>{homeText(`${key}Title`)}</Link></h3><p><Line text={homeText(`${key}Text`)} /></p></li>)}</ol>
+        <h3 id={`docs-${key}`}><Link to={to}>{homeText(`${key}Title`)}</Link></h3><p><Line text={homeText(`${key}Text`)} /></p></li>)}</ol>
     </div></section>
 
     <section className={styles.sections} aria-labelledby="docs-guides-title"><div className={styles.wrap}>
@@ -67,6 +54,8 @@ export default function Home(): React.JSX.Element {
       <ul className={styles.guides}>{GUIDES.map(({ key, to }) => <li key={key}>
         <Link to={to}>{homeText(`${key}Title`)}</Link><span>{homeText(`${key}Text`)}</span></li>)}</ul>
     </div></section>
+
+    <HomeManual />
 
     <section className={styles.sections} aria-labelledby="docs-sections-title"><div className={styles.wrap}>
       <h2 id="docs-sections-title"><Translate id="home.pickNext">Pick the next page.</Translate></h2>
@@ -81,7 +70,7 @@ export default function Home(): React.JSX.Element {
     <section className={styles.questionBand} aria-labelledby="docs-questions-title"><div className={`${styles.wrap} ${styles.split}`}>
       <h2 id="docs-questions-title">{homeText('questionsTitle')}</h2>
       <div className={styles.questions}>{QUESTIONS.map((id) => <div key={id}>
-        <h3>{homeText(`q${id}`)}</h3><p><Line text={homeText(`a${id}`)} /></p></div>)}</div>
+        <h3 id={`docs-q${id}`}>{homeText(`q${id}`)}</h3><p><Line text={homeText(`a${id}`)} /></p></div>)}</div>
     </div></section>
 
     <div className={styles.sitemapBand}><div className={styles.wrap}>

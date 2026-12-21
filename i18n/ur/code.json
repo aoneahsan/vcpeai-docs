@@ -1450,5 +1450,458 @@
   "home.pageTitle": {
     "message": "ہر کنٹرول اور کنجی کی رہنما کتاب",
     "description": "The docs home page title, before the site name"
+  },
+  "home.setupTitle": {
+    "message": "انسٹال کرنا"
+  },
+  "home.setup1": {
+    "message": "Video Controls Plus تین اسٹورز سے ملتی ہے: [Chrome Web Store](https://chromewebstore.google.com/detail/video-controls-plus/ihafdbecgnhendhckoknblmcminoikdb)، [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/video-controls-plus/ghjcpobkbbhefdlgffopfhlepkgcknlb) اور [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-controls-plus)۔ اسے شامل کریں، براؤزر جو اجازتیں دکھائے انہیں منظور کریں، پھر Extensions بٹن سے اسے پن کریں تاکہ پاپ اپ ایک کلک پر کھلے۔"
+  },
+  "home.setup2": {
+    "message": "شامل کرتے ہی ایکسٹینشن کے اندر ایک خوش آمدید صفحہ کھلتا ہے۔ اسے دیکھیں یا چھوڑ دیں۔ اس کے ایک قدم پر اکاؤنٹ جوڑنے کا کہا جاتا ہے، جسے بعد کے لیے چھوڑا جا سکتا ہے، کیونکہ رفتار کنٹرول اکاؤنٹ کے بغیر چلتا ہے۔"
+  },
+  "home.setup3": {
+    "message": "ایکسٹینشن تمام سائٹس پڑھنے کی اجازت مانگتی ہے۔ آپ جو بھی صفحہ کھولیں، اس پر ویڈیو ڈھونڈنے کے لیے یہ ضروری ہے، اور [پرائیویسی اور اجازتیں](/docs/privacy-and-permissions) میں ہر اجازت اس کی وجہ کے ساتھ لکھی ہے۔"
+  },
+  "home.setup4": {
+    "message": "Firefox پر ایڈ آن کو Firefox 140 یا اس سے نیا چاہیے۔ Firefox دو اختیاری ڈیٹا اجازتیں بھی مانگتا ہے۔ یوزیج ایونٹس تبھی جاتے ہیں جب آپ \"technical and interaction data\" کی اجازت دیں۔ صفحے کا مواد، جیسے آپ کا اپ لوڈ کیا اسکرین شاٹ یا کسی AI رن کے کیپشن، \"website content\" کی اجازت کے بعد ہی جاتا ہے، اور ایڈ آن یہ اجازت پہلی بار ضرورت پڑنے پر مانگتا ہے۔"
+  },
+  "home.firstTitle": {
+    "message": "آپ کے پہلے دس منٹ"
+  },
+  "home.firstLede": {
+    "message": "ایک لمبا لیکچر، شروع سے آخر تک۔ ان میں سے کسی قدم کے لیے اکاؤنٹ نہیں چاہیے۔"
+  },
+  "home.first1Title": {
+    "message": "کسی پری سیٹ پر جائیں"
+  },
+  "home.first1Text": {
+    "message": "`Ctrl + Alt + 4` ویڈیو کو سیدھا 2x پر لے جاتا ہے۔ آٹھ پری سیٹ `Ctrl + Alt + 1` پر 0.5x سے `Ctrl + Alt + 8` پر 4x تک ہیں، اور انہیں Keyboard Shortcuts ٹیب پر بدلا یا ہٹایا جا سکتا ہے۔"
+  },
+  "home.first2Title": {
+    "message": "4x سے آگے جائیں"
+  },
+  "home.first2Text": {
+    "message": "سلائیڈر اور بریکٹ کیز 4x پر رک جاتی ہیں۔ وجیٹ کے Speed ٹیب کے کسٹم خانے میں، یا سیٹنگز کے General ٹیب پر Custom Speed خانوں میں رفتار لکھیں، اور ویڈیو 16x تک چلتی ہے۔"
+  },
+  "home.first3Title": {
+    "message": "ایک فریم دیکھیں"
+  },
+  "home.first3Text": {
+    "message": "روکیں، پھر ایک فریم پیچھے جانے کے لیے `,` اور آگے جانے کے لیے `.` دبائیں۔ تیزی سے گزر جانے والی سلائیڈ پڑھنے کا یہ سب سے جلدی طریقہ ہے۔"
+  },
+  "home.first4Title": {
+    "message": "رفتار دیکھیں"
+  },
+  "home.first4Text": {
+    "message": "`\\` موجودہ رفتار دکھاتا ہے۔ `'` Current Dynamic Speed لگاتا ہے، یعنی General ٹیب پر رکھی دوسری رفتار، تاکہ ایک کی سے دو رفتاروں کے درمیان بدل سکیں۔"
+  },
+  "home.first5Title": {
+    "message": "پینل ہٹائیں"
+  },
+  "home.first5Text": {
+    "message": "`Esc` یا `Ctrl + Alt + H` وجیٹ چھپاتا ہے، اور وہی کی اسے واپس لاتی ہے۔ اگر کوئی پینل نہیں چاہیے تو General ٹیب پر Display Mode کو Notification Only کر دیں۔"
+  },
+  "home.first6Title": {
+    "message": "لمحے پر نشان لگائیں"
+  },
+  "home.first6Text": {
+    "message": "`Ctrl + Alt + O` موجودہ وقت پر بُک مارک لگاتا ہے۔ اکاؤنٹ کے بغیر یہ اسی براؤزر میں رہتا ہے۔ جوڑنے کے بعد نئے بُک مارکس آپ کے اکاؤنٹ میں سنک ہوتے ہیں۔"
+  },
+  "home.first7Title": {
+    "message": "کل پھر آئیں"
+  },
+  "home.first7Text": {
+    "message": "وہی ویڈیو کھولیں اور وہ اسی رفتار سے شروع ہو گی جہاں آپ نے چھوڑی تھی۔ رفتار کی یادداشت شروع سے آن ہے، اور پوری پلے لسٹ یا کورس کے لیے ایک رفتار Advanced ٹیب کا ایک سوئچ ہے۔"
+  },
+  "home.conceptsTitle": {
+    "message": "پانچ چیزیں جو آپ کو ملیں گی"
+  },
+  "home.concept1Title": {
+    "message": "وجیٹ"
+  },
+  "home.concept1Text": {
+    "message": "ویڈیو صفحے پر تیرتا پینل۔ کلک کر کے کھولیں اور کہیں بھی گھسیٹیں۔ General ٹیب پر آپ اس کا کونا، سائز (Normal، Compact یا Minimal) اور یہ چنتے ہیں کہ وہ کلک پر کھلے یا ہوور پر۔"
+  },
+  "home.concept2Title": {
+    "message": "پاپ اپ"
+  },
+  "home.concept2Text": {
+    "message": "ٹول بار آئیکن سے جو کھلتا ہے۔ یہ آپ کی سائٹ کا نام دکھاتا ہے، بتاتا ہے کہ ایکسٹینشن وہاں چل رہی ہے یا نہیں، اور اس میں \"اس سائٹ پر روکیں\" اور جوڑنے کا بٹن ہیں۔ YouTube واچ پیج پر یہ ویڈیو کا خلاصہ بھی دیتا ہے۔"
+  },
+  "home.concept3Title": {
+    "message": "سیٹنگز"
+  },
+  "home.concept3Text": {
+    "message": "اپنے ٹیب میں کھلنے والا پورا صفحہ، جو موضوع کے حساب سے ٹیبز میں بٹا ہے۔ ان ڈاکس کے زیادہ تر صفحات بتاتے ہیں کہ کوئی سیٹنگ کس ٹیب پر ہے، اور نیچے کا نقشہ سارے ٹیبز دکھاتا ہے۔"
+  },
+  "home.concept4Title": {
+    "message": "Display Mode"
+  },
+  "home.concept4Text": {
+    "message": "ڈیفالٹ Floating Widget ہے۔ Notification Only پینل ہٹا دیتا ہے اور رفتار بدلنے پر ایک چھوٹا اشارہ دکھاتا ہے، جو تب ٹھیک ہے جب آپ سب کچھ کی بورڈ سے کرتے ہیں۔"
+  },
+  "home.concept5Title": {
+    "message": "سائٹ کی حالت"
+  },
+  "home.concept5Text": {
+    "message": "پاپ اپ تین میں سے ایک لفظ دکھاتا ہے۔ Supported کا مطلب سائٹ بلٹ اِن فہرست میں ہے، Enabled کا مطلب آپ نے اسے وہاں آن کیا، اور Not enabled کا مطلب ایکسٹینشن وہاں نہیں چل رہی۔ Enable on this site آخری والی کو ٹھیک کرتا ہے۔"
+  },
+  "home.tabsTitle": {
+    "message": "ہر سیٹنگ کہاں ہے"
+  },
+  "home.tabsLede": {
+    "message": "سیٹنگز براؤزر کے اپنے ٹیب میں کھلتی ہیں۔ یہ اس کے ٹیبز ہیں، اور ہر ایک کو سمجھانے والا صفحہ۔"
+  },
+  "home.tab1Title": {
+    "message": "General"
+  },
+  "home.tab1Text": {
+    "message": "Display Mode، وجیٹ کی جگہ، سائز اور کھلنے کا طریقہ، آپ کی ڈیفالٹ رفتار اور Custom Speed خانے۔"
+  },
+  "home.tab2Title": {
+    "message": "کی بورڈ شارٹ کٹس"
+  },
+  "home.tab2Text": {
+    "message": "ہر کی، ہر سیکشن کا سوئچ اور آپ کے پری سیٹ۔ ٹکراؤ کو ایسے پیغام کے ساتھ منع کیا جاتا ہے جو دوسری شارٹ کٹ کا نام بتاتا ہے۔"
+  },
+  "home.tab3Title": {
+    "message": "ظاہری شکل"
+  },
+  "home.tab3Text": {
+    "message": "20 رنگ اسکیمیں، ایکسٹینشن کے ساتھ آنے والے 11 فونٹس، 6 کونوں کے انداز، 5 ٹیکسٹ سائز، compact mode اور reduced motion۔"
+  },
+  "home.tab4Title": {
+    "message": "ویڈیو کی خصوصیات"
+  },
+  "home.tab4Text": {
+    "message": "Remember Volume، Screenshot کارڈ، آڈیو ٹولز، آرام اور رسائی، اسٹڈی ٹائمر اور پلے بیک آٹومیشن۔"
+  },
+  "home.tab5Title": {
+    "message": "Advanced"
+  },
+  "home.tab5Text": {
+    "message": "پوری پلے لسٹ یا کورس کے لیے ایک رفتار، جو شروع میں بند رہتی ہے، اور Picture-in-Picture کے آپشنز۔"
+  },
+  "home.tab6Title": {
+    "message": "ڈاؤن لوڈ اور ریکارڈنگ"
+  },
+  "home.tab6Text": {
+    "message": "Clip Recording، اور Audio Download، جو آواز کو WebM یا WAV میں محفوظ کرتا ہے، MP3 میں نہیں۔"
+  },
+  "home.tab7Title": {
+    "message": "سائٹ کی ترتیبات"
+  },
+  "home.tab7Text": {
+    "message": "بلٹ اِن Supported Sites فہرست، اس وقت کے لیے جب پاپ اپ کہے کہ سائٹ آن نہیں ہے۔"
+  },
+  "home.tab8Title": {
+    "message": "اکاؤنٹ اور ہم آہنگی"
+  },
+  "home.tab8Text": {
+    "message": "جوڑنے کا بٹن، Enable Cloud Sync، اور Upload to Cloud و Load from Cloud بٹن۔"
+  },
+  "home.tab9Title": {
+    "message": "رازداری اور ڈیٹا"
+  },
+  "home.tab9Text": {
+    "message": "واچ ہسٹری، یوزیج کاؤنٹرز کی وضاحت، Export My Data اور Delete All Data۔"
+  },
+  "home.tab10Title": {
+    "message": "ڈیٹا کا انتظام"
+  },
+  "home.tab10Text": {
+    "message": "Export Settings اور Import Settings، جہاں آپ Replace All یا Merge چنتے ہیں۔"
+  },
+  "home.tab11Title": {
+    "message": "AI خصوصیات"
+  },
+  "home.tab11Text": {
+    "message": "AI provider کارڈ، جہاں آپ چنتے ہیں کہ ہر AI رن کیسے ہو۔"
+  },
+  "home.tab12Title": {
+    "message": "YouTube، Netflix اور LinkedIn"
+  },
+  "home.tab12Text": {
+    "message": "ہر سائٹ فیچر کا ایک سوئچ۔ یہ ٹیبز کھلنے سے پہلے اکاؤنٹ جوڑنے کو کہتے ہیں۔"
+  },
+  "home.accountTitle": {
+    "message": "اکاؤنٹ کے ساتھ اور بغیر"
+  },
+  "home.account1Title": {
+    "message": "انسٹال ہوتے ہی چلتا ہے"
+  },
+  "home.account1Text": {
+    "message": "رفتار، پری سیٹ، فریم اسٹیپ، ٹائم اسٹیمپ شیئر، تھیٹر موڈ، اس براؤزر میں رکھے بُک مارکس اور وجیٹ۔ شروع سے آن YouTube اور LinkedIn فیچرز بھی اکاؤنٹ کے بغیر چلتے ہیں۔"
+  },
+  "home.account2Title": {
+    "message": "جوڑنے کے بعد کھلتا ہے"
+  },
+  "home.account2Text": {
+    "message": "A-B لوپ، Picture-in-Picture، آڈیو بوسٹ، ویڈیو فلٹرز، اسکرین شاٹس، آٹو اسکپ، وقت والے نوٹس، کلاؤڈ سنک، سیٹنگز میں سائٹس کے ٹیبز اور شیئرڈ AI الاؤنس۔"
+  },
+  "home.account3Title": {
+    "message": "جوڑنا کیسے ہوتا ہے"
+  },
+  "home.account3Text": {
+    "message": "آپ ایکسٹینشن میں کبھی پاس ورڈ نہیں لکھتے۔ جوڑنے کا بٹن دبائیں، [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com) پر Google سے سائن اِن کریں، دیکھیں کہ دونوں اسکرینوں پر ایک ہی کوڈ ہے، اور تصدیق کریں۔ کوڈ 10 منٹ چلتا ہے۔"
+  },
+  "home.account4Title": {
+    "message": "سائن آؤٹ"
+  },
+  "home.account4Text": {
+    "message": "سائن آؤٹ صرف اس براؤزر کو الگ کرتا ہے۔ آپ کا اکاؤنٹ رہتا ہے، اور جڑے ہوئے باقی براؤزر بھی۔ دو مرحلہ سائن اِن آن ہو تو جڑی ہوئی ایکسٹینشن پر 7 دن بھروسا رہتا ہے، پھر وہ دوبارہ جوڑنے کو کہتی ہے۔"
+  },
+  "home.account5Title": {
+    "message": "پلانز"
+  },
+  "home.account5Text": {
+    "message": "مفت پلان پر ہر فیچر چلتا ہے۔ Pro اور ٹیم روزانہ AI رنز اور AI لیول بڑھاتے ہیں، اور انہیں ویب سائٹ کے [Plans صفحے](https://vcpeai.aoneahsan.com/plans) پر خریدا جاتا ہے، ایکسٹینشن کے اندر کبھی نہیں۔"
+  },
+  "home.aiTitle": {
+    "message": "AI فیچرز چلانے کے تین طریقے"
+  },
+  "home.aiLede": {
+    "message": "تین AI فیچرز ہیں: کیپشنز سے YouTube ویڈیو کا خلاصہ، LinkedIn پر رائٹنگ ہیلپ، اور Speak۔ ہر ایک تبھی چلتا ہے جب آپ شروع کریں، اور طریقہ آپ AI provider کارڈ پر چنتے ہیں۔ ہر پلے بیک کنٹرول AI کے بغیر چلتا ہے۔"
+  },
+  "home.ai1Title": {
+    "message": "شیئرڈ الاؤنس"
+  },
+  "home.ai1Text": {
+    "message": "جڑا ہوا اکاؤنٹ چاہیے۔ آپ کا ٹیکسٹ Video Controls Plus کے سرور پر جاتا ہے، جو اسے Anthropic کو بھیجتا ہے، اور ہر رن آپ کے پلان کا ایک روزانہ رن لیتا ہے۔ مفت پلان پر AI کبھی کبھی آرام کرتا ہے، کارڈ یہ بتاتا ہے اور آپ کے رنز نہیں گھٹتے۔ Pro اور ٹیم پر دوسرا پرووائیڈر کام سنبھال لیتا ہے۔"
+  },
+  "home.ai2Title": {
+    "message": "آپ کی اپنی OpenAI یا Anthropic کی"
+  },
+  "home.ai2Text": {
+    "message": "اکاؤنٹ کی ضرورت نہیں۔ ٹیکسٹ آپ کے براؤزر سے سیدھا اس پرووائیڈر تک جاتا ہے، اور ٹیم کی طرف سے کوئی حد نہیں۔"
+  },
+  "home.ai3Title": {
+    "message": "لوکل (Ollama)"
+  },
+  "home.ai3Text": {
+    "message": "آپ کی اپنی مشین پر Ollama۔ ٹیکسٹ آپ کے ڈیوائس پر ہی رہتا ہے۔"
+  },
+  "home.ai4Title": {
+    "message": "Speak"
+  },
+  "home.ai4Text": {
+    "message": "ٹائپ کرنے کے بجائے نوٹ بولیں، 2 منٹ تک، اور کچھ محفوظ کرنے سے پہلے لکھا ہوا پڑھ لیں۔ Speak صرف شیئرڈ الاؤنس پر چلتا ہے، اور ریکارڈنگ، اس کے ٹرانسکرپٹس اور تجویز 24 گھنٹوں کے اندر حذف ہو جاتے ہیں۔"
+  },
+  "home.dataTitle": {
+    "message": "آپ کا ڈیٹا، مختصراً"
+  },
+  "home.data1": {
+    "message": "آپ کی سیٹنگز، شارٹ کٹس، ہر ویڈیو کی یاد رکھی رفتار، فلٹر پری سیٹس اور آڈیو سیٹنگز آپ کے براؤزر میں رہتی ہیں۔ یہ آپ کے اکاؤنٹ میں تبھی جاتی ہیں جب آپ جوڑ کر سنک آن کریں۔ روکی گئی سائٹس کی فہرست کبھی اس ڈیوائس سے باہر نہیں جاتی جس پر آپ نے انہیں روکا۔"
+  },
+  "home.data2": {
+    "message": "جڑا ہوا اکاؤنٹ وہی رکھتا ہے جو آپ محفوظ کرتے ہیں: نوٹس، بُک مارکس، Watch Later آئٹمز، اپ لوڈ کیے اسکرین شاٹس اور آپ کی نکالی ویڈیو تفصیلات۔ واچ ہسٹری ہر اکاؤنٹ اور ہر براؤزر پر تب تک بند ہے جب تک آپ اسے Privacy & Data ٹیب پر آن نہ کریں۔"
+  },
+  "home.data3": {
+    "message": "یوزیج ایونٹس اکاؤنٹ کے ساتھ یا بغیر گنے جاتے ہیں، اور Firefox پر صرف technical and interaction data کی اجازت کے بعد۔ AI رن کیپشنز یا آپ کا لکھا جا رہا ٹیکسٹ بھیجتا ہے، ویڈیو کبھی نہیں۔"
+  },
+  "home.data4": {
+    "message": "Export My Data سب کچھ ایک JSON فائل میں ڈاؤن لوڈ کرتا ہے۔ Delete All Data اکاؤنٹ اور اس میں رکھی ہر چیز حذف کر دیتا ہے، اور یہ واپس نہیں ہوتا۔ [پرائیویسی اور اجازتیں](/docs/privacy-and-permissions) میں ہر سروس کی پوری جدول ہے۔"
+  },
+  "home.updatesTitle": {
+    "message": "اپ ڈیٹس کیسے آتی ہیں"
+  },
+  "home.updates1": {
+    "message": "جس اسٹور سے براؤزر نے اسے انسٹال کیا، وہی نئے ورژن بھیجتا ہے، اور براؤزر انہیں پس منظر میں انسٹال کرتا ہے۔ ایکسٹینشن بھی شروع ہونے پر، پاپ اپ یا سیٹنگز کھولنے پر اور ہر 6 گھنٹے میں اپ ڈیٹ مانگتی ہے، اور ان کے بند ہونے کے بعد ری لوڈ ہوتی ہے۔"
+  },
+  "home.updates2": {
+    "message": "پیغام تبھی دکھتا ہے جب آپ کی کاپی ضروری بتائے گئے ورژن سے پرانی ہو۔ پہلے وجہ، اسٹور کے بٹن اور کام جاری رکھنے کے آپشن والا ایک نوٹس آتا ہے۔ اگلی بار پاپ اپ یا سیٹنگز کھولنے پر اپ ڈیٹ اسکرین تب تک رہتی ہے جب تک آپ اپ ڈیٹ نہ کریں۔ فوری ریلیز سیدھی اسی اسکرین پر لے جاتی ہے۔"
+  },
+  "home.updates3": {
+    "message": "ویب سائٹ اگلی بار صفحہ بدلنے یا اس کے ٹیب پر لوٹنے پر خود بخود نئے بلڈ پر چلی جاتی ہے۔ تفصیل [اپ ڈیٹس اور ورژنز](/docs/updates-and-versions) میں ہے۔"
+  },
+  "home.troubleTitle": {
+    "message": "جب کچھ گڑبڑ ہو"
+  },
+  "home.troubleLede": {
+    "message": "ہر سطر [ٹربل شوٹنگ](/docs/troubleshooting) کا صحیح حصہ کھولتی ہے۔ پہلا قدم ہمیشہ ایک ہی ہے: پاپ اپ میں دیکھیں کہ سائٹ رکی ہوئی نہیں، پھر صفحہ ری لوڈ کریں۔"
+  },
+  "home.trouble1Title": {
+    "message": "کسی سائٹ پر کنٹرولز نہیں دکھتے"
+  },
+  "home.trouble1Text": {
+    "message": "عام طور پر سائٹ رکی ہوئی ہے، آن نہیں ہے، یا وجیٹ چھپا ہے۔"
+  },
+  "home.trouble2Title": {
+    "message": "حرف یا ہندسے کی کی کچھ نہیں کرتی"
+  },
+  "home.trouble2Text": {
+    "message": "ان کیز کو `Ctrl + Alt` چاہیے۔ اکیلے صرف بریکٹس، رموز اوقاف والی کیز اور `Esc` چلتی ہیں۔"
+  },
+  "home.trouble3Title": {
+    "message": "لوپ، بوسٹ، فلٹرز یا اسکرین شاٹس دستیاب نہیں"
+  },
+  "home.trouble3Text": {
+    "message": "یہ اکاؤنٹ جوڑنے کے بعد کھلتے ہیں۔"
+  },
+  "home.trouble4Title": {
+    "message": "جوڑنے کا ٹیب نہیں کھلا"
+  },
+  "home.trouble4Text": {
+    "message": "ایکسٹینشن پر واپس جائیں اور وہیں سے صفحہ دوبارہ کھولیں۔"
+  },
+  "home.trouble5Title": {
+    "message": "ویب سائٹ پر کوڈ مختلف ہے"
+  },
+  "home.trouble5Text": {
+    "message": "ویب سائٹ پر منسوخ کریں اور ایکسٹینشن سے دوبارہ شروع کریں۔"
+  },
+  "home.trouble6Title": {
+    "message": "جوڑنے کی درخواست کا وقت ختم ہو گیا"
+  },
+  "home.trouble6Text": {
+    "message": "کوڈ 10 منٹ چلتا ہے۔ دوبارہ کوشش کریں اور جلدی تصدیق کریں۔"
+  },
+  "home.trouble7Title": {
+    "message": "جڑے ہوئے ہیں، مگر فہرستیں خالی ہیں"
+  },
+  "home.trouble7Text": {
+    "message": "دیکھیں کہ ویب سائٹ پر کون سا Google اکاؤنٹ سائن اِن ہے۔"
+  },
+  "home.trouble8Title": {
+    "message": "Firefox کہتا ہے اسے آپ کی اجازت چاہیے"
+  },
+  "home.trouble8Text": {
+    "message": "Firefox پوچھے تو \"website content\" کی اجازت دیں، یا ایڈ آن کی اجازتوں میں دیں۔"
+  },
+  "home.trouble9Title": {
+    "message": "رفتار 4x پر رک جاتی ہے"
+  },
+  "home.trouble9Text": {
+    "message": "رفتار کسٹم خانے میں لکھیں۔ وہ 16x تک جاتا ہے۔"
+  },
+  "home.trouble10Title": {
+    "message": "Netflix یا LinkedIn کے سوئچ نے کچھ نہیں بدلا"
+  },
+  "home.trouble10Text": {
+    "message": "سوئچ اس سائٹ پر صفحہ ری لوڈ کرنے کے بعد لاگو ہوتے ہیں۔"
+  },
+  "home.trouble11Title": {
+    "message": "وجیٹ پرانی زبان دکھاتا ہے"
+  },
+  "home.trouble11Text": {
+    "message": "زبان بدلتے وقت کھلا ویڈیو صفحہ ری لوڈ کریں۔"
+  },
+  "home.trouble12Title": {
+    "message": "نئی کی منع کر دی گئی"
+  },
+  "home.trouble12Text": {
+    "message": "پیغام اس شارٹ کٹ کا نام بتاتا ہے جس کے پاس وہ کی پہلے سے ہے۔"
+  },
+  "home.trouble13Title": {
+    "message": "دوسرے ڈیوائس پر شارٹ کٹس مختلف ہیں"
+  },
+  "home.trouble13Text": {
+    "message": "وہاں جوڑیں، پھر ایک بار سیٹنگز کھولیں۔"
+  },
+  "home.glossaryTitle": {
+    "message": "ان ڈاکس کے الفاظ"
+  },
+  "home.term1Title": {
+    "message": "عام ویڈیو"
+  },
+  "home.term1Text": {
+    "message": "صفحے پر ایک سادہ HTML5 ویڈیو، YouTube یا Vimeo سے ایمبیڈ کی ہوئی بھی۔ اس کے بغیر صفحے پر ایکسٹینشن کے پاس کنٹرول کرنے کو کچھ نہیں۔"
+  },
+  "home.term2Title": {
+    "message": "کسٹم رفتار"
+  },
+  "home.term2Text": {
+    "message": "0.1x سے 16x تک کوئی بھی رفتار، ہاتھ سے لکھی ہوئی۔ قدم ہمیشہ 0.1x ہے۔"
+  },
+  "home.term3Title": {
+    "message": "ڈیفالٹ پلے بیک رفتار"
+  },
+  "home.term3Text": {
+    "message": "وہ رفتار جس پر نئی ویڈیو لوڈ ہوتی ہے، اور جس پر `=` لوٹاتا ہے۔"
+  },
+  "home.term4Title": {
+    "message": "ڈائنامک رفتار"
+  },
+  "home.term4Text": {
+    "message": "General ٹیب پر سیٹ کی گئی دوسری رفتار، جو `'` سے لگتی ہے۔ یہ ویڈیو کے لیے محفوظ کی گئی رفتار نہیں۔"
+  },
+  "home.term5Title": {
+    "message": "رفتار کی یادداشت"
+  },
+  "home.term5Text": {
+    "message": "وہ رفتار جو ایکسٹینشن ہر ویڈیو کے لیے رکھتی ہے اور اگلی بار کھولنے پر لگاتی ہے۔"
+  },
+  "home.term6Title": {
+    "message": "صرف اطلاع"
+  },
+  "home.term6Text": {
+    "message": "بغیر پینل والا ڈسپلے موڈ، جس میں رفتار بدلنے پر بس ایک چھوٹا اشارہ آتا ہے۔"
+  },
+  "home.term7Title": {
+    "message": "سائٹ کی تین حالتیں: Supported، Enabled، Not enabled"
+  },
+  "home.term7Text": {
+    "message": "کسی سائٹ کے لیے پاپ اپ کی دکھائی تین حالتیں۔"
+  },
+  "home.term8Title": {
+    "message": "کلاؤڈ سنک"
+  },
+  "home.term8Text": {
+    "message": "آپ کی رفتاریں، کی بائنڈنگز اور سائٹ سیٹنگز آپ کے اکاؤنٹ میں رکھتا ہے۔ Upload to Cloud اس ڈیوائس کی کاپی محفوظ کرتا ہے، اور Load from Cloud اسے اکاؤنٹ کی کاپی سے بدل دیتا ہے۔"
+  },
+  "home.term9Title": {
+    "message": "Replace All اور Merge"
+  },
+  "home.term9Text": {
+    "message": "Import Settings کے فائل واپس لانے کے دو طریقے: سب کچھ بدلنا، یا جہاں فائل میں کوئی قدر نہیں وہاں آپ کی موجودہ قدریں رکھنا۔"
+  },
+  "home.term10Title": {
+    "message": "شیئرڈ الاؤنس"
+  },
+  "home.term10Text": {
+    "message": "AI رنز جو ہمارے سرور سے گزرتے ہیں اور آپ کے پلان کے روزانہ رنز میں گنے جاتے ہیں۔"
+  },
+  "home.term11Title": {
+    "message": "ضروری ورژن"
+  },
+  "home.term11Text": {
+    "message": "وہ ریلیز جو آپ کو چاہیے۔ پرانی کاپی پہلے نوٹس دکھاتی ہے، پھر اپ ڈیٹ اسکرین۔"
+  },
+  "home.term12Title": {
+    "message": "جوڑنے کا کوڈ"
+  },
+  "home.term12Text": {
+    "message": "جوڑتے وقت ایکسٹینشن اور ویب سائٹ دونوں پر دکھنے والا چھوٹا کوڈ۔ دونوں مختلف ہوں تو منسوخ کریں۔"
+  },
+  "home.keysTitle": {
+    "message": "کیز کا ایک اصول"
+  },
+  "home.keys1": {
+    "message": "حروف اور ہندسوں کی کیز کو `Ctrl + Alt` چاہیے۔ اس سے وہ سائٹ کے پلیئر کی کیز سے نہیں ٹکراتیں۔ اکیلے صرف `[`، `]`، `=`، `\\`، `'`، `,`، `.` اور `Esc` چلتی ہیں۔"
+  },
+  "home.keys2": {
+    "message": "کوئی بھی کی بدلی جا سکتی ہے۔ Keyboard Shortcuts ٹیب کھولیں، شارٹ کٹ کو اس کے سیکشن میں ڈھونڈیں اور نئی کی سیٹ کریں، `Ctrl`، `Shift` اور `Alt` کے کسی بھی ملاپ کے ساتھ۔ ایک کی صرف ایک شارٹ کٹ کی ہوتی ہے۔ پہلے سے لی گئی کی چنیں تو سیٹنگز اس شارٹ کٹ کا نام بتاتی ہیں جس کے پاس وہ ہے، سیدھے لنک کے ساتھ۔"
+  },
+  "home.keys3": {
+    "message": "ہر شارٹ کٹ کا اپنا سوئچ ہے، اور ہر سیکشن کا بھی۔ Reset All ہر کی اور پری سیٹ واپس کر دیتا ہے۔ Netflix Recovery Controls بلاک کا اپنا Reset ہے، جو صرف Netflix کی کیز کو چھوتا ہے۔"
+  },
+  "home.keys4": {
+    "message": "نواں پری سیٹ شامل کریں اور اسے `Ctrl + Alt + 9` ملتی ہے۔ [ڈیفالٹ شارٹ کٹس](/docs/keyboard-shortcuts/defaults) میں شروع کی ساری کیز ہیں۔"
+  },
+  "home.sitesTitle": {
+    "message": "اضافی فیچرز والی تین سائٹس"
+  },
+  "home.sites1": {
+    "message": "YouTube، Netflix اور LinkedIn کو انہی کے لیے بنے ٹولز ملتے ہیں۔ باقی ہر سائٹ کو بنیادی کنٹرولز ملتے ہیں، بس وہی۔"
+  },
+  "home.sites2": {
+    "message": "YouTube پر ہر فیچر کا اپنا سوئچ ہے، اور زیادہ تر شروع سے آن ہیں۔ Netflix پر ہر فیچر شروع میں بند ہے۔ LinkedIn پر جو ٹول آپ کے چننے کا انتظار کرتا ہے وہ آن ہے، اور جو صفحہ یا فیڈ بدلتا ہے وہ تب تک بند ہے جب تک آپ اسے آن نہ کریں۔"
+  },
+  "home.sites3": {
+    "message": "کوئی سوئچ بدلا؟ اس سائٹ پر صفحہ ری لوڈ کریں۔ [YouTube](/docs/platforms/youtube)، [Netflix](/docs/platforms/netflix) اور [LinkedIn](/docs/platforms/linkedin) کے صفحات ہر فیچر اور اس کے سوئچ کی جگہ بتاتے ہیں۔"
+  },
+  "home.sites4": {
+    "message": "ایمبیڈ کیے پلیئرز بھی گنے جاتے ہیں۔ کسی مضمون یا کورس صفحے میں YouTube یا Vimeo پلیئر کو فلوٹنگ کنٹرولز، کیز اور رائٹ کلک کے آپشنز ملتے ہیں۔"
   }
 }

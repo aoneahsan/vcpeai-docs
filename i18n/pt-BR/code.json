@@ -1450,5 +1450,458 @@
   "home.pageTitle": {
     "message": "Manual de cada controle e tecla",
     "description": "The docs home page title, before the site name"
+  },
+  "home.setupTitle": {
+    "message": "A instalação"
+  },
+  "home.setup1": {
+    "message": "O Video Controls Plus vem de três lojas: a [Chrome Web Store](https://chromewebstore.google.com/detail/video-controls-plus/ihafdbecgnhendhckoknblmcminoikdb), o [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/video-controls-plus/ghjcpobkbbhefdlgffopfhlepkgcknlb) e o [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-controls-plus). Adicione, aceite as permissões que o navegador mostrar e fixe pelo botão Extensões para deixar o pop-up a um clique."
+  },
+  "home.setup2": {
+    "message": "Depois de adicionar, uma página de boas-vindas abre dentro da extensão. Siga ou pule. Um dos passos oferece conectar sua conta, e dá para deixar para depois, porque o controle de velocidade funciona sem ela."
+  },
+  "home.setup3": {
+    "message": "A extensão pede para ler todos os sites. Ela precisa disso para achar o vídeo em qualquer página que você abrir, e [Privacidade e permissões](/docs/privacy-and-permissions) lista cada permissão com o motivo."
+  },
+  "home.setup4": {
+    "message": "No Firefox, o complemento precisa do Firefox 140 ou mais novo. O Firefox também pede duas permissões de dados opcionais. Os eventos de uso só saem se você permitir \"dados técnicos e de interação\". O conteúdo da página, como uma captura que você envia ou as legendas de uma execução de IA, só sai depois de \"conteúdo do site\", que o complemento pede na primeira vez que precisa."
+  },
+  "home.firstTitle": {
+    "message": "Seus primeiros dez minutos"
+  },
+  "home.firstLede": {
+    "message": "Uma aula longa, do começo ao fim. Nenhum destes passos precisa de conta."
+  },
+  "home.first1Title": {
+    "message": "Vá para uma predefinição"
+  },
+  "home.first1Text": {
+    "message": "`Ctrl + Alt + 4` leva o vídeo direto a 2x. As oito predefinições vão de `Ctrl + Alt + 1` em 0,5x até `Ctrl + Alt + 8` em 4x, e você edita ou remove cada uma na aba Atalhos de teclado."
+  },
+  "home.first2Title": {
+    "message": "Passe de 4x"
+  },
+  "home.first2Text": {
+    "message": "O controle deslizante e as teclas de colchete param em 4x. Digite uma velocidade no campo personalizado da aba Velocidade do widget, ou nas caixas Velocidade personalizada da aba Geral das Configurações, e o vídeo vai até 16x."
+  },
+  "home.first3Title": {
+    "message": "Veja um quadro só"
+  },
+  "home.first3Text": {
+    "message": "Pause e aperte `,` para voltar um quadro e `.` para avançar. É o jeito mais rápido de ler um slide que passou correndo."
+  },
+  "home.first4Title": {
+    "message": "Confira a velocidade"
+  },
+  "home.first4Text": {
+    "message": "`\\` mostra a velocidade atual. `'` aplica a velocidade dinâmica, uma segunda velocidade guardada na aba Geral para trocar entre dois ritmos com uma tecla."
+  },
+  "home.first5Title": {
+    "message": "Tire o painel do caminho"
+  },
+  "home.first5Text": {
+    "message": "`Esc` ou `Ctrl + Alt + H` esconde o widget, e a mesma tecla traz de volta. Se preferir nenhum painel, mude o modo de exibição para Só notificação na aba Geral."
+  },
+  "home.first6Title": {
+    "message": "Marque o momento"
+  },
+  "home.first6Text": {
+    "message": "`Ctrl + Alt + O` cria um marcador no tempo atual. Sem conta, ele fica neste navegador. Depois de conectar, os novos marcadores sincronizam com a sua conta."
+  },
+  "home.first7Title": {
+    "message": "Volte amanhã"
+  },
+  "home.first7Text": {
+    "message": "Abra o mesmo vídeo e ele começa na velocidade em que você deixou. A memória de velocidade já vem ligada, e uma velocidade única para uma playlist ou um curso inteiro é um botão na aba Avançado."
+  },
+  "home.conceptsTitle": {
+    "message": "Cinco coisas que você vai encontrar"
+  },
+  "home.concept1Title": {
+    "message": "O widget"
+  },
+  "home.concept1Text": {
+    "message": "O painel flutuante numa página com vídeo. Clique para abrir e arraste para onde quiser. Na aba Geral você escolhe o canto, o tamanho (Normal, Compacto ou Mínimo) e se ele abre no clique ou ao passar o mouse."
+  },
+  "home.concept2Title": {
+    "message": "O pop-up"
+  },
+  "home.concept2Text": {
+    "message": "O que abre pelo ícone da barra de ferramentas. Ele mostra o site em que você está, diz se a extensão roda ali e tem Pausar neste site e o botão de conectar. Numa página de vídeo do YouTube ele também oferece um resumo do vídeo."
+  },
+  "home.concept3Title": {
+    "message": "Configurações"
+  },
+  "home.concept3Text": {
+    "message": "Uma página inteira na própria aba, dividida em abas por assunto. Quase todas as páginas desta documentação dizem em que aba fica cada ajuste, e o mapa abaixo lista as abas."
+  },
+  "home.concept4Title": {
+    "message": "Modo de exibição"
+  },
+  "home.concept4Text": {
+    "message": "O widget flutuante é o padrão. Só notificação tira o painel e mostra um indicador pequeno sempre que a velocidade muda, o que serve bem se você faz tudo pelo teclado."
+  },
+  "home.concept5Title": {
+    "message": "O estado do site"
+  },
+  "home.concept5Text": {
+    "message": "O pop-up mostra uma de três palavras. Compatível quer dizer que o site está na lista embutida, Ativado que você ligou ali, e Não ativado que a extensão não está rodando. Ativar neste site resolve o último caso."
+  },
+  "home.tabsTitle": {
+    "message": "Onde fica cada ajuste"
+  },
+  "home.tabsLede": {
+    "message": "As Configurações abrem numa aba própria do navegador. Estas são as abas e a página que explica cada uma."
+  },
+  "home.tab1Title": {
+    "message": "Geral"
+  },
+  "home.tab1Text": {
+    "message": "O modo de exibição, a posição, o tamanho e a abertura do widget, sua velocidade padrão e as caixas de Velocidade personalizada."
+  },
+  "home.tab2Title": {
+    "message": "Atalhos de teclado"
+  },
+  "home.tab2Text": {
+    "message": "Todas as teclas, um botão por seção e suas predefinições. Um conflito é recusado com uma mensagem que diz o outro atalho."
+  },
+  "home.tab3Title": {
+    "message": "Aparência"
+  },
+  "home.tab3Text": {
+    "message": "20 esquemas de cores, 11 fontes que vêm com a extensão, 6 estilos de canto, 5 tamanhos de texto, modo compacto e movimento reduzido."
+  },
+  "home.tab4Title": {
+    "message": "Recursos de vídeo"
+  },
+  "home.tab4Text": {
+    "message": "Lembrar volume, o cartão Captura, as ferramentas de áudio, conforto e acessibilidade, o timer de estudo e a automação de reprodução."
+  },
+  "home.tab5Title": {
+    "message": "Avançado"
+  },
+  "home.tab5Text": {
+    "message": "Uma velocidade única para uma playlist ou um curso inteiro, que começa desligada, e as opções de picture-in-picture."
+  },
+  "home.tab6Title": {
+    "message": "Download e captura"
+  },
+  "home.tab6Text": {
+    "message": "A gravação de clipes, e o download de áudio, que salva o som em WebM ou WAV, mas não em MP3."
+  },
+  "home.tab7Title": {
+    "message": "Configurações de sites"
+  },
+  "home.tab7Text": {
+    "message": "A lista embutida de sites compatíveis, para quando o pop-up diz que um site não está ativado."
+  },
+  "home.tab8Title": {
+    "message": "Conta e sincronização"
+  },
+  "home.tab8Text": {
+    "message": "O botão de conectar, Ativar sincronização e os botões Enviar para a nuvem e Carregar da nuvem."
+  },
+  "home.tab9Title": {
+    "message": "Privacidade e dados"
+  },
+  "home.tab9Text": {
+    "message": "O Histórico de exibição, uma explicação dos contadores de uso, Exportar meus dados e Excluir todos os dados."
+  },
+  "home.tab10Title": {
+    "message": "Gerenciamento de dados"
+  },
+  "home.tab10Text": {
+    "message": "Exportar e importar configurações, onde você escolhe Substituir tudo ou Mesclar."
+  },
+  "home.tab11Title": {
+    "message": "Recursos de IA"
+  },
+  "home.tab11Text": {
+    "message": "O cartão do provedor de IA, onde você escolhe como cada execução é feita."
+  },
+  "home.tab12Title": {
+    "message": "YouTube, Netflix e LinkedIn"
+  },
+  "home.tab12Text": {
+    "message": "Um botão para cada extra do site. Essas abas pedem que você conecte uma conta antes de abrir."
+  },
+  "home.accountTitle": {
+    "message": "Com conta e sem conta"
+  },
+  "home.account1Title": {
+    "message": "Funciona assim que instala"
+  },
+  "home.account1Text": {
+    "message": "A velocidade, as predefinições, o quadro a quadro, compartilhar o horário, o modo cinema, os marcadores guardados neste navegador e o widget. Os extras do YouTube e do LinkedIn que começam ligados também rodam sem conta."
+  },
+  "home.account2Title": {
+    "message": "Abre depois de conectar"
+  },
+  "home.account2Text": {
+    "message": "O loop A-B, picture-in-picture, o reforço de áudio, os filtros de vídeo, as capturas, o pulo automático, as notas com horário, a sincronização, as abas de sites nas Configurações e a cota de IA compartilhada."
+  },
+  "home.account3Title": {
+    "message": "Como a conexão funciona"
+  },
+  "home.account3Text": {
+    "message": "Você nunca digita senha na extensão. Aperte o botão de conectar, entre com o Google em [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com), confira se as duas telas mostram o mesmo código e confirme. O código vale por 10 minutos."
+  },
+  "home.account4Title": {
+    "message": "Sair"
+  },
+  "home.account4Text": {
+    "message": "Sair desconecta só este navegador. Sua conta continua, e cada outro navegador conectado também. Com o login em duas etapas ligado, uma extensão conectada fica confiável por 7 dias e depois pede para conectar de novo."
+  },
+  "home.account5Title": {
+    "message": "Planos"
+  },
+  "home.account5Text": {
+    "message": "Todos os recursos funcionam no Free. Pro e Team aumentam suas execuções de IA por dia e seu nível de IA, e você compra na [página de planos](https://vcpeai.aoneahsan.com/plans) do site, nunca dentro da extensão."
+  },
+  "home.aiTitle": {
+    "message": "Três jeitos de usar os recursos de IA"
+  },
+  "home.aiLede": {
+    "message": "São três recursos de IA: um resumo de um vídeo do YouTube feito das legendas, ajuda de escrita no LinkedIn, e o Speak. Cada um só roda quando você inicia, e você escolhe como no cartão do provedor de IA. Todos os controles de reprodução funcionam sem IA."
+  },
+  "home.ai1Title": {
+    "message": "Cota compartilhada"
+  },
+  "home.ai1Text": {
+    "message": "Precisa de uma conta conectada. Seu texto vai ao servidor do Video Controls Plus, que envia à Anthropic, e cada execução usa uma das execuções diárias do seu plano. No Free a IA às vezes descansa, e o cartão avisa sem mexer nas suas execuções. No Pro e no Team, um segundo provedor assume."
+  },
+  "home.ai2Title": {
+    "message": "Sua própria chave OpenAI ou Anthropic"
+  },
+  "home.ai2Text": {
+    "message": "Sem conta. O texto vai direto do seu navegador para esse provedor, sem limite da equipe."
+  },
+  "home.ai3Title": {
+    "message": "Local (Ollama)"
+  },
+  "home.ai3Text": {
+    "message": "O Ollama na sua própria máquina. O texto fica no seu dispositivo."
+  },
+  "home.ai4Title": {
+    "message": "Speak"
+  },
+  "home.ai4Text": {
+    "message": "Fale uma nota em vez de digitar, por até 2 minutos, e leia o que foi escrito antes de salvar qualquer coisa. O Speak só roda na cota compartilhada, e a gravação, as transcrições e a proposta são apagadas em até 24 horas."
+  },
+  "home.dataTitle": {
+    "message": "Seus dados, em resumo"
+  },
+  "home.data1": {
+    "message": "Suas configurações, seus atalhos, a velocidade lembrada de cada vídeo, suas predefinições de filtro e seus ajustes de áudio ficam no seu navegador. Eles só vão para a sua conta quando você conecta e liga a sincronização. A lista de sites pausados nunca sai do dispositivo em que você pausou."
+  },
+  "home.data2": {
+    "message": "Uma conta conectada guarda o que você salva: notas, marcadores, itens de Assistir depois, capturas enviadas e os dados de vídeo que você extrai. O Histórico de exibição fica desligado em cada conta e cada navegador até você ligar, na aba Privacidade e dados."
+  },
+  "home.data3": {
+    "message": "Os eventos de uso são contados com ou sem conta, e no Firefox só depois que você permite os dados técnicos e de interação. Uma execução de IA envia as legendas ou o texto que você está escrevendo, nunca o vídeo."
+  },
+  "home.data4": {
+    "message": "Exportar meus dados baixa tudo num arquivo JSON. Excluir todos os dados apaga a conta e tudo o que está guardado nela, e não tem volta. [Privacidade e permissões](/docs/privacy-and-permissions) tem a tabela completa, serviço por serviço."
+  },
+  "home.updatesTitle": {
+    "message": "Como as atualizações chegam"
+  },
+  "home.updates1": {
+    "message": "A loja de onde o navegador instalou a extensão envia as versões novas, e o navegador instala em segundo plano. A extensão também pede atualização ao iniciar, ao abrir o pop-up ou as Configurações e a cada 6 horas, e recarrega quando eles estão fechados."
+  },
+  "home.updates2": {
+    "message": "Você só vê uma mensagem quando a sua cópia é mais antiga que uma versão marcada como necessária. Primeiro vem um aviso com o motivo, um botão para a loja e um jeito de continuar trabalhando. Na próxima vez que abrir o pop-up ou as Configurações, a tela de atualização fica até você atualizar. Uma versão urgente vai direto para essa tela."
+  },
+  "home.updates3": {
+    "message": "O site passa sozinho para uma versão nova na próxima vez que você muda de página ou volta para a aba dele. [Atualizações e versões](/docs/updates-and-versions) tem os detalhes."
+  },
+  "home.troubleTitle": {
+    "message": "Quando algo dá errado"
+  },
+  "home.troubleLede": {
+    "message": "Cada linha abre a parte certa de [Solução de problemas](/docs/troubleshooting). A primeira coisa a tentar é sempre a mesma: confira no pop-up que o site não está pausado e recarregue a página."
+  },
+  "home.trouble1Title": {
+    "message": "Os controles não aparecem num site"
+  },
+  "home.trouble1Text": {
+    "message": "Geralmente é um site pausado, um site não ativado ou um widget escondido."
+  },
+  "home.trouble2Title": {
+    "message": "Uma letra ou um número não faz nada"
+  },
+  "home.trouble2Text": {
+    "message": "Essas teclas precisam de `Ctrl + Alt`. Só os colchetes, a pontuação e `Esc` funcionam sozinhos."
+  },
+  "home.trouble3Title": {
+    "message": "Loop, reforço, filtros ou capturas indisponíveis"
+  },
+  "home.trouble3Text": {
+    "message": "Eles abrem depois que você conecta uma conta."
+  },
+  "home.trouble4Title": {
+    "message": "A aba de conexão não abriu"
+  },
+  "home.trouble4Text": {
+    "message": "Volte à extensão e abra a página de novo por lá."
+  },
+  "home.trouble5Title": {
+    "message": "O código no site é diferente"
+  },
+  "home.trouble5Text": {
+    "message": "Cancele no site e comece de novo pela extensão."
+  },
+  "home.trouble6Title": {
+    "message": "O pedido de conexão expirou"
+  },
+  "home.trouble6Text": {
+    "message": "O código vale por 10 minutos. Tente de novo e confirme mais rápido."
+  },
+  "home.trouble7Title": {
+    "message": "Conectado, mas suas listas estão vazias"
+  },
+  "home.trouble7Text": {
+    "message": "Confira qual conta do Google está conectada no site."
+  },
+  "home.trouble8Title": {
+    "message": "O Firefox diz que precisa da sua permissão"
+  },
+  "home.trouble8Text": {
+    "message": "Permita \"conteúdo do site\" quando o Firefox pedir, ou nas permissões do complemento."
+  },
+  "home.trouble9Title": {
+    "message": "A velocidade para em 4x"
+  },
+  "home.trouble9Text": {
+    "message": "Digite a velocidade no campo personalizado. Ele vai até 16x."
+  },
+  "home.trouble10Title": {
+    "message": "Um botão da Netflix ou do LinkedIn não mudou nada"
+  },
+  "home.trouble10Text": {
+    "message": "Os botões valem depois que você recarrega a página naquele site."
+  },
+  "home.trouble11Title": {
+    "message": "O widget mostra o idioma antigo"
+  },
+  "home.trouble11Text": {
+    "message": "Recarregue a página do vídeo que estava aberta quando você trocou."
+  },
+  "home.trouble12Title": {
+    "message": "Uma tecla nova é recusada"
+  },
+  "home.trouble12Text": {
+    "message": "A mensagem diz qual atalho já tem a tecla."
+  },
+  "home.trouble13Title": {
+    "message": "Seus atalhos são diferentes em outro dispositivo"
+  },
+  "home.trouble13Text": {
+    "message": "Conecte lá e abra as Configurações uma vez."
+  },
+  "home.glossaryTitle": {
+    "message": "Palavras desta documentação"
+  },
+  "home.term1Title": {
+    "message": "Vídeo padrão"
+  },
+  "home.term1Text": {
+    "message": "Um vídeo HTML5 comum numa página, inclusive um incorporado do YouTube ou do Vimeo. Uma página sem ele não deixa nada para controlar."
+  },
+  "home.term2Title": {
+    "message": "Velocidade personalizada"
+  },
+  "home.term2Text": {
+    "message": "Qualquer velocidade de 0,1x a 16x, digitada. O passo é sempre de 0,1x."
+  },
+  "home.term3Title": {
+    "message": "Velocidade padrão de reprodução"
+  },
+  "home.term3Text": {
+    "message": "A velocidade com que um vídeo novo carrega e para a qual `=` volta."
+  },
+  "home.term4Title": {
+    "message": "Velocidade dinâmica"
+  },
+  "home.term4Text": {
+    "message": "Uma segunda velocidade definida na aba Geral e aplicada com `'`. Não é a velocidade salva para o vídeo."
+  },
+  "home.term5Title": {
+    "message": "Memória de velocidade"
+  },
+  "home.term5Text": {
+    "message": "A velocidade que a extensão guarda para cada vídeo e aplica na próxima vez que você abre."
+  },
+  "home.term6Title": {
+    "message": "Só notificação"
+  },
+  "home.term6Text": {
+    "message": "O modo de exibição sem painel, só com um indicador pequeno quando a velocidade muda."
+  },
+  "home.term7Title": {
+    "message": "Compatível, Ativado, Não ativado"
+  },
+  "home.term7Text": {
+    "message": "Os três estados que o pop-up mostra para um site."
+  },
+  "home.term8Title": {
+    "message": "Sincronização"
+  },
+  "home.term8Text": {
+    "message": "Guarda suas velocidades, teclas e ajustes de sites na sua conta. Enviar para a nuvem salva a cópia deste dispositivo, e Carregar da nuvem troca pela da conta."
+  },
+  "home.term9Title": {
+    "message": "Substituir tudo e Mesclar"
+  },
+  "home.term9Text": {
+    "message": "Os dois jeitos de a importação restaurar um arquivo: substituir tudo, ou manter seus valores atuais onde o arquivo não tem nenhum."
+  },
+  "home.term10Title": {
+    "message": "Cota compartilhada"
+  },
+  "home.term10Text": {
+    "message": "Execuções de IA que passam pelo nosso servidor e contam nas execuções diárias do seu plano."
+  },
+  "home.term11Title": {
+    "message": "Versão necessária"
+  },
+  "home.term11Text": {
+    "message": "Uma versão de que você precisa. Uma cópia mais antiga mostra primeiro um aviso, depois a tela de atualização."
+  },
+  "home.term12Title": {
+    "message": "Código de conexão"
+  },
+  "home.term12Text": {
+    "message": "O código curto que a extensão e o site mostram ao mesmo tempo enquanto você conecta. Se forem diferentes, cancele."
+  },
+  "home.keysTitle": {
+    "message": "As teclas, numa regra só"
+  },
+  "home.keys1": {
+    "message": "Letras e números precisam de `Ctrl + Alt`. Assim não brigam com as teclas do player do site. Só `[`, `]`, `=`, `\\`, `'`, `,`, `.` e `Esc` funcionam sozinhas."
+  },
+  "home.keys2": {
+    "message": "Qualquer tecla pode mudar. Abra a aba Atalhos de teclado, ache o atalho na seção dele e defina a nova tecla, com qualquer mistura de `Ctrl`, `Shift` e `Alt`. Uma tecla pertence a um atalho só. Escolha uma que já está em uso e as Configurações dizem qual atalho a tem, com um link direto."
+  },
+  "home.keys3": {
+    "message": "Cada atalho tem seu botão, e cada seção também. Redefinir tudo volta todas as teclas e predefinições. O bloco de teclas de recuperação da Netflix tem um Redefinir próprio, que só mexe nas teclas da Netflix."
+  },
+  "home.keys4": {
+    "message": "Adicione uma nona predefinição e ela ganha `Ctrl + Alt + 9`. [Atalhos padrão](/docs/keyboard-shortcuts/defaults) lista todas as teclas iniciais."
+  },
+  "home.sitesTitle": {
+    "message": "Os três sites com extras"
+  },
+  "home.sites1": {
+    "message": "YouTube, Netflix e LinkedIn têm ferramentas feitas para cada um. Todos os outros sites ganham os controles básicos, e só eles."
+  },
+  "home.sites2": {
+    "message": "No YouTube, cada extra tem seu botão, e a maioria começa ligada. Na Netflix, todos os extras começam desligados. No LinkedIn, uma ferramenta que espera você escolher fica ligada, e uma que muda a página ou o feed fica desligada até você ligar."
+  },
+  "home.sites3": {
+    "message": "Mudou um botão? Recarregue a página naquele site. As páginas do [YouTube](/docs/platforms/youtube), da [Netflix](/docs/platforms/netflix) e do [LinkedIn](/docs/platforms/linkedin) listam cada extra e onde fica o botão dele."
+  },
+  "home.sites4": {
+    "message": "Players incorporados também contam. Um player do YouTube ou do Vimeo dentro de um artigo ou de uma página de curso recebe os controles flutuantes, as teclas e as ações do clique direito."
   }
 }

@@ -1450,5 +1450,458 @@
   "home.pageTitle": {
     "message": "每个控件和按键的使用手册",
     "description": "The docs home page title, before the site name"
+  },
+  "home.setupTitle": {
+    "message": "安装"
+  },
+  "home.setup1": {
+    "message": "Video Controls Plus 可以从三个商店获取：[Chrome Web Store](https://chromewebstore.google.com/detail/video-controls-plus/ihafdbecgnhendhckoknblmcminoikdb)、[Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/video-controls-plus/ghjcpobkbbhefdlgffopfhlepkgcknlb) 和 [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-controls-plus)。添加后确认浏览器显示的权限，再通过浏览器的“扩展程序”按钮把它固定到工具栏，弹出窗口就一点即开。"
+  },
+  "home.setup2": {
+    "message": "添加后，扩展内会打开一个欢迎页。可以一步步看，也可以跳过。其中一步会请你连接账户，可以以后再做，因为调速不需要账户。"
+  },
+  "home.setup3": {
+    "message": "扩展会请求读取所有网站的权限。它需要这个权限才能在你打开的任何页面上找到视频，[隐私与权限](/docs/privacy-and-permissions) 列出了每项权限及其用途。"
+  },
+  "home.setup4": {
+    "message": "在 Firefox 上，附加组件需要 Firefox 140 或更新版本。Firefox 还会请求两项可选的数据权限。只有你允许“技术和交互数据”后，使用事件才会发送。页面内容，比如你上传的截图或 AI 运行所需的字幕，只有在你允许“网站内容”后才会发送，附加组件会在第一次需要时请求它。"
+  },
+  "home.firstTitle": {
+    "message": "最初的十分钟"
+  },
+  "home.firstLede": {
+    "message": "一节长课，从头看到尾。下面每一步都不需要账户。"
+  },
+  "home.first1Title": {
+    "message": "跳到预设速度"
+  },
+  "home.first1Text": {
+    "message": "`Ctrl + Alt + 4` 直接把视频调到 2x。八个预设从 `Ctrl + Alt + 1` 的 0.5x 到 `Ctrl + Alt + 8` 的 4x，可以在“键盘快捷键”标签页里修改或删除。"
+  },
+  "home.first2Title": {
+    "message": "超过 4x"
+  },
+  "home.first2Text": {
+    "message": "滑块和方括号键最高到 4x。在小组件“速度”标签页的自定义输入框里，或在设置“常规”标签页的“自定义速度”框里输入速度，视频就能播放到 16x。"
+  },
+  "home.first3Title": {
+    "message": "只看一帧"
+  },
+  "home.first3Text": {
+    "message": "暂停后按 `,` 后退一帧，按 `.` 前进一帧。闪过去的幻灯片，这样看最快。"
+  },
+  "home.first4Title": {
+    "message": "查看速度"
+  },
+  "home.first4Text": {
+    "message": "`\\` 显示当前速度。`'` 应用“当前动态速度”，这是你在“常规”标签页里保存的第二个速度，用一个键在两种节奏之间切换。"
+  },
+  "home.first5Title": {
+    "message": "把面板挪开"
+  },
+  "home.first5Text": {
+    "message": "`Esc` 或 `Ctrl + Alt + H` 隐藏小组件，再按一次又会出现。如果完全不想要面板，就在“常规”标签页把显示模式设为“仅通知”。"
+  },
+  "home.first6Title": {
+    "message": "标记这一刻"
+  },
+  "home.first6Text": {
+    "message": "`Ctrl + Alt + O` 在当前时间添加一个书签。没有账户时它留在这个浏览器里；连接账户后，新书签会同步到你的账户。"
+  },
+  "home.first7Title": {
+    "message": "明天接着看"
+  },
+  "home.first7Text": {
+    "message": "再打开同一个视频，它会从你上次的速度开始。速度记忆一开始就是开启的；整个播放列表或课程使用同一速度，则是“高级”标签页里的一个开关。"
+  },
+  "home.conceptsTitle": {
+    "message": "你会遇到的五样东西"
+  },
+  "home.concept1Title": {
+    "message": "小组件"
+  },
+  "home.concept1Text": {
+    "message": "视频页面上的浮动面板。点击打开，可以拖到任何位置。在“常规”标签页里选择它所在的角落、大小（常规、紧凑或最小）以及点击还是悬停时打开。"
+  },
+  "home.concept2Title": {
+    "message": "弹出窗口"
+  },
+  "home.concept2Text": {
+    "message": "点击工具栏图标打开的窗口。它显示你所在的网站、扩展是否在这里运行，并有“在此网站暂停”和连接按钮。在 YouTube 观看页面上，它还提供视频摘要。"
+  },
+  "home.concept3Title": {
+    "message": "设置"
+  },
+  "home.concept3Text": {
+    "message": "在独立标签页中打开的完整页面，按主题分成多个标签页。这份文档的大多数页面都会写明设置在哪个标签页，下面的地图列出了全部标签页。"
+  },
+  "home.concept4Title": {
+    "message": "显示模式"
+  },
+  "home.concept4Text": {
+    "message": "默认是浮动小组件。“仅通知”去掉面板，只在速度变化时显示一个小小的速度提示，适合全靠键盘操作的人。"
+  },
+  "home.concept5Title": {
+    "message": "网站状态"
+  },
+  "home.concept5Text": {
+    "message": "弹出窗口会显示三种状态之一。“支持”表示网站在内置列表里，“已启用”表示你在那里开启了它，“未启用”表示扩展没有在那里运行。“在此网站启用”可以解决最后一种。"
+  },
+  "home.tabsTitle": {
+    "message": "每个设置在哪里"
+  },
+  "home.tabsLede": {
+    "message": "设置在浏览器的独立标签页中打开。下面是它的各个标签页，以及讲解每一项的页面。"
+  },
+  "home.tab1Title": {
+    "message": "常规"
+  },
+  "home.tab1Text": {
+    "message": "显示模式、小组件的位置、大小和打开方式、默认速度，以及“自定义速度”框。"
+  },
+  "home.tab2Title": {
+    "message": "键盘快捷键"
+  },
+  "home.tab2Text": {
+    "message": "所有按键、每个分组的开关和你的预设。冲突会被拒绝，并提示是哪个快捷键。"
+  },
+  "home.tab3Title": {
+    "message": "外观"
+  },
+  "home.tab3Text": {
+    "message": "20 种配色、11 种随扩展附带的字体、6 种圆角样式、5 种字号、紧凑模式和减少动效。"
+  },
+  "home.tab4Title": {
+    "message": "视频功能"
+  },
+  "home.tab4Text": {
+    "message": "记住音量、截图卡片、音频工具、舒适与无障碍、学习计时器和播放自动化。"
+  },
+  "home.tab5Title": {
+    "message": "高级"
+  },
+  "home.tab5Text": {
+    "message": "整个播放列表或课程使用同一速度（默认关闭），以及画中画选项。"
+  },
+  "home.tab6Title": {
+    "message": "下载与截取"
+  },
+  "home.tab6Text": {
+    "message": "片段录制，以及音频下载，它把声音保存为 WebM 或 WAV，但不支持 MP3。"
+  },
+  "home.tab7Title": {
+    "message": "站点设置"
+  },
+  "home.tab7Text": {
+    "message": "内置的支持网站列表，弹出窗口显示网站未启用时可以来这里看。"
+  },
+  "home.tab8Title": {
+    "message": "账户与同步"
+  },
+  "home.tab8Text": {
+    "message": "连接按钮、“启用云同步”，以及“上传到云端”和“从云端加载”按钮。"
+  },
+  "home.tab9Title": {
+    "message": "隐私与数据"
+  },
+  "home.tab9Text": {
+    "message": "观看记录、使用统计的说明、“导出我的数据”和“删除所有数据”。"
+  },
+  "home.tab10Title": {
+    "message": "数据管理"
+  },
+  "home.tab10Text": {
+    "message": "导出和导入设置，可选择“全部替换”或“合并”。"
+  },
+  "home.tab11Title": {
+    "message": "AI 功能"
+  },
+  "home.tab11Text": {
+    "message": "AI 提供方卡片，在这里选择每次 AI 运行的方式。"
+  },
+  "home.tab12Title": {
+    "message": "YouTube、Netflix 和 LinkedIn"
+  },
+  "home.tab12Text": {
+    "message": "每个网站额外功能各有一个开关。这些标签页打开前会请你先连接账户。"
+  },
+  "home.accountTitle": {
+    "message": "有账户和没有账户"
+  },
+  "home.account1Title": {
+    "message": "装好就能用"
+  },
+  "home.account1Text": {
+    "message": "速度、预设、逐帧、分享时间点、影院模式、保存在这个浏览器里的书签以及小组件。默认开启的 YouTube 和 LinkedIn 额外功能也不需要账户。"
+  },
+  "home.account2Title": {
+    "message": "连接后才开放"
+  },
+  "home.account2Text": {
+    "message": "A-B 循环、画中画、音量增强、视频滤镜、截图、自动跳过、带时间点的笔记、云同步、设置里的网站标签页，以及共享 AI 额度。"
+  },
+  "home.account3Title": {
+    "message": "连接是怎么完成的"
+  },
+  "home.account3Text": {
+    "message": "你永远不需要在扩展里输入密码。点击连接按钮，在 [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com) 用 Google 登录，确认两个界面显示同一个代码，然后确认。代码有效期 10 分钟。"
+  },
+  "home.account4Title": {
+    "message": "退出"
+  },
+  "home.account4Text": {
+    "message": "退出只会断开这个浏览器。你的账户还在，其他已连接的浏览器也不受影响。开启两步登录后，已连接的扩展会被信任 7 天，之后会请你重新连接。"
+  },
+  "home.account5Title": {
+    "message": "计划"
+  },
+  "home.account5Text": {
+    "message": "Free 包含全部功能。Pro 和 Team 提高每日 AI 次数和 AI 等级，只能在网站的 [计划页面](https://vcpeai.aoneahsan.com/plans) 购买，扩展里不卖任何东西。"
+  },
+  "home.aiTitle": {
+    "message": "使用 AI 功能的三种方式"
+  },
+  "home.aiLede": {
+    "message": "共有三项 AI 功能：根据字幕生成 YouTube 视频摘要、LinkedIn 写作帮助，以及 Speak。每一项都只在你启动时运行，运行方式在 AI 提供方卡片上选择。所有播放控制都不需要 AI。"
+  },
+  "home.ai1Title": {
+    "message": "共享额度"
+  },
+  "home.ai1Text": {
+    "message": "需要已连接的账户。你的文字会发送到 Video Controls Plus 服务器，再转给 Anthropic，每次运行消耗你计划的一次每日次数。在 Free 上，AI 有时会休息，卡片会说明，你的次数不受影响。在 Pro 和 Team 上，会由第二个提供方接手。"
+  },
+  "home.ai2Title": {
+    "message": "你自己的 OpenAI 或 Anthropic 密钥"
+  },
+  "home.ai2Text": {
+    "message": "不需要账户。文字直接从你的浏览器发送给该提供方，团队不设任何限制。"
+  },
+  "home.ai3Title": {
+    "message": "本地（Ollama）"
+  },
+  "home.ai3Text": {
+    "message": "在你自己电脑上运行的 Ollama。文字留在你的设备上。"
+  },
+  "home.ai4Title": {
+    "message": "Speak"
+  },
+  "home.ai4Text": {
+    "message": "用说的代替打字记笔记，最长 2 分钟，在保存之前先看它写了什么。Speak 只能使用共享额度，录音、转写和提案会在 24 小时内删除。"
+  },
+  "home.dataTitle": {
+    "message": "你的数据，简要说明"
+  },
+  "home.data1": {
+    "message": "你的设置、快捷键、每个视频记住的速度、滤镜预设和音频设置都保存在浏览器里。只有在你连接账户并开启同步后，它们才会进入你的账户。暂停网站的列表永远不会离开你暂停它们的那台设备。"
+  },
+  "home.data2": {
+    "message": "已连接的账户保存你主动保存的内容：笔记、书签、稍后观看、上传的截图和你提取的视频信息。观看记录对每个账户、每个浏览器默认关闭，要在“隐私与数据”标签页里开启。"
+  },
+  "home.data3": {
+    "message": "无论是否有账户，都会统计使用事件；在 Firefox 上，只有你允许技术和交互数据后才会统计。AI 运行只发送字幕或你正在写的文字，从不发送视频本身。"
+  },
+  "home.data4": {
+    "message": "“导出我的数据”会把全部内容下载为一个 JSON 文件。“删除所有数据”会删除账户及其中保存的一切，且无法撤销。[隐私与权限](/docs/privacy-and-permissions) 有按服务逐项列出的完整表格。"
+  },
+  "home.updatesTitle": {
+    "message": "更新如何送达"
+  },
+  "home.updates1": {
+    "message": "浏览器从哪个商店安装的扩展，新版本就从那里送来，浏览器会在后台安装。扩展也会在启动时、打开弹出窗口或设置时以及每 6 小时请求一次更新，并在它们关闭后重新加载。"
+  },
+  "home.updates2": {
+    "message": "只有当你的版本比标记为必需的版本更旧时，才会看到提示。先出现一条带原因的通知，有前往商店的按钮，也可以继续工作。下次打开弹出窗口或设置时，更新界面会一直显示，直到你更新。紧急版本会直接显示这个界面。"
+  },
+  "home.updates3": {
+    "message": "网站会在你下次切换页面或回到它的标签页时自动切换到新版本。详情见 [更新与版本](/docs/updates-and-versions)。"
+  },
+  "home.troubleTitle": {
+    "message": "出问题时"
+  },
+  "home.troubleLede": {
+    "message": "每一行都会打开 [故障排除](/docs/troubleshooting) 里对应的部分。第一步永远一样：在弹出窗口里确认网站没有被暂停，然后刷新页面。"
+  },
+  "home.trouble1Title": {
+    "message": "网站上没有出现控制"
+  },
+  "home.trouble1Text": {
+    "message": "通常是网站被暂停、网站未启用，或者小组件被隐藏了。"
+  },
+  "home.trouble2Title": {
+    "message": "字母键或数字键没反应"
+  },
+  "home.trouble2Text": {
+    "message": "这些键需要 `Ctrl + Alt`。只有方括号、标点键和 `Esc` 可以单独使用。"
+  },
+  "home.trouble3Title": {
+    "message": "循环、增强、滤镜或截图用不了"
+  },
+  "home.trouble3Text": {
+    "message": "它们在连接账户后才开放。"
+  },
+  "home.trouble4Title": {
+    "message": "连接标签页没有打开"
+  },
+  "home.trouble4Text": {
+    "message": "回到扩展，从那里重新打开页面。"
+  },
+  "home.trouble5Title": {
+    "message": "网站上的代码不一样"
+  },
+  "home.trouble5Text": {
+    "message": "在网站上取消，再从扩展重新开始。"
+  },
+  "home.trouble6Title": {
+    "message": "连接请求超时"
+  },
+  "home.trouble6Text": {
+    "message": "代码有效期 10 分钟。再试一次，尽快确认。"
+  },
+  "home.trouble7Title": {
+    "message": "已连接，但列表是空的"
+  },
+  "home.trouble7Text": {
+    "message": "检查网站上登录的是哪个 Google 账户。"
+  },
+  "home.trouble8Title": {
+    "message": "Firefox 说需要你的授权"
+  },
+  "home.trouble8Text": {
+    "message": "在 Firefox 询问时允许“网站内容”，或在附加组件的权限里允许。"
+  },
+  "home.trouble9Title": {
+    "message": "速度停在 4x"
+  },
+  "home.trouble9Text": {
+    "message": "改为在自定义输入框里输入速度，最高 16x。"
+  },
+  "home.trouble10Title": {
+    "message": "Netflix 或 LinkedIn 的开关没起作用"
+  },
+  "home.trouble10Text": {
+    "message": "开关要在那个网站上刷新页面后才生效。"
+  },
+  "home.trouble11Title": {
+    "message": "小组件还是旧语言"
+  },
+  "home.trouble11Text": {
+    "message": "刷新你修改语言时已经打开的视频页面。"
+  },
+  "home.trouble12Title": {
+    "message": "新按键被拒绝"
+  },
+  "home.trouble12Text": {
+    "message": "提示会写明是哪个快捷键已经占用了这个按键。"
+  },
+  "home.trouble13Title": {
+    "message": "另一台设备上的快捷键不一样"
+  },
+  "home.trouble13Text": {
+    "message": "在那台设备上连接账户，然后打开一次设置。"
+  },
+  "home.glossaryTitle": {
+    "message": "这份文档里的用语"
+  },
+  "home.term1Title": {
+    "message": "标准视频"
+  },
+  "home.term1Text": {
+    "message": "页面上普通的 HTML5 视频，包括从 YouTube 或 Vimeo 嵌入的视频。没有它的页面，扩展就没有可控制的东西。"
+  },
+  "home.term2Title": {
+    "message": "自定义速度"
+  },
+  "home.term2Text": {
+    "message": "手动输入的 0.1x 到 16x 之间的任意速度。步长始终是 0.1x。"
+  },
+  "home.term3Title": {
+    "message": "默认播放速度"
+  },
+  "home.term3Text": {
+    "message": "新视频加载时的速度，也是 `=` 回到的速度。"
+  },
+  "home.term4Title": {
+    "message": "当前动态速度"
+  },
+  "home.term4Text": {
+    "message": "在“常规”标签页设定、用 `'` 应用的第二个速度。它不是为视频保存的速度。"
+  },
+  "home.term5Title": {
+    "message": "速度记忆"
+  },
+  "home.term5Text": {
+    "message": "扩展为每个视频保存的速度，下次打开该视频时自动应用。"
+  },
+  "home.term6Title": {
+    "message": "仅通知"
+  },
+  "home.term6Text": {
+    "message": "没有面板的显示模式，只在速度变化时显示一个小提示。"
+  },
+  "home.term7Title": {
+    "message": "支持、已启用、未启用"
+  },
+  "home.term7Text": {
+    "message": "弹出窗口为网站显示的三种状态。"
+  },
+  "home.term8Title": {
+    "message": "云同步"
+  },
+  "home.term8Text": {
+    "message": "把你的速度、按键绑定和网站设置保存在账户里。“上传到云端”保存这台设备的副本，“从云端加载”用账户里的副本替换它。"
+  },
+  "home.term9Title": {
+    "message": "全部替换和合并"
+  },
+  "home.term9Text": {
+    "message": "导入设置恢复文件的两种方式：全部替换，或在文件没有值的地方保留你当前的值。"
+  },
+  "home.term10Title": {
+    "message": "共享额度"
+  },
+  "home.term10Text": {
+    "message": "经过我们服务器、计入你计划每日次数的 AI 运行。"
+  },
+  "home.term11Title": {
+    "message": "必需版本"
+  },
+  "home.term11Text": {
+    "message": "你需要安装的版本。旧版本会先显示通知，再显示更新界面。"
+  },
+  "home.term12Title": {
+    "message": "连接代码"
+  },
+  "home.term12Text": {
+    "message": "连接时扩展和网站同时显示的短代码。如果两个不一样，请取消。"
+  },
+  "home.keysTitle": {
+    "message": "按键，一条规则"
+  },
+  "home.keys1": {
+    "message": "字母键和数字键需要配合 `Ctrl + Alt`，这样就不会和网站播放器自己的按键冲突。只有 `[`、`]`、`=`、`\\`、`'`、`,`、`.` 和 `Esc` 可以单独使用。"
+  },
+  "home.keys2": {
+    "message": "任何按键都可以改。打开“键盘快捷键”标签页，在对应分组里找到快捷键，设置新按键，可以任意组合 `Ctrl`、`Shift` 和 `Alt`。一个按键只能属于一个快捷键。选了已被占用的按键，设置会写明是哪个快捷键占用了它，并附上直达链接。"
+  },
+  "home.keys3": {
+    "message": "每个快捷键都有自己的开关，每个分组也有。“全部重置”会恢复所有按键和预设。Netflix 恢复按键区块有单独的“重置”，只影响 Netflix 的按键。"
+  },
+  "home.keys4": {
+    "message": "添加第九个预设，它会用 `Ctrl + Alt + 9`。[默认快捷键](/docs/keyboard-shortcuts/defaults) 列出了所有初始按键。"
+  },
+  "home.sitesTitle": {
+    "message": "有额外功能的三个网站"
+  },
+  "home.sites1": {
+    "message": "YouTube、Netflix 和 LinkedIn 各有专门为它们做的工具。其他网站只有核心控制，仅此而已。"
+  },
+  "home.sites2": {
+    "message": "在 YouTube 上，每个额外功能都有自己的开关，大多数一开始就是开启的。在 Netflix 上，所有额外功能一开始都是关闭的。在 LinkedIn 上，等你选择才运行的工具是开启的，会改变页面或信息流的工具则保持关闭，直到你打开它。"
+  },
+  "home.sites3": {
+    "message": "改了开关？在那个网站上刷新页面。[YouTube](/docs/platforms/youtube)、[Netflix](/docs/platforms/netflix) 和 [LinkedIn](/docs/platforms/linkedin) 页面列出了每个额外功能及其开关位置。"
+  },
+  "home.sites4": {
+    "message": "嵌入的播放器也算。文章或课程页面里的 YouTube 或 Vimeo 播放器，同样有浮动控制、快捷键和右键操作。"
   }
 }

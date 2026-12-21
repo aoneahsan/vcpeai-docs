@@ -1450,5 +1450,458 @@
   "home.pageTitle": {
     "message": "हर कंट्रोल और कुंजी की निर्देशिका",
     "description": "The docs home page title, before the site name"
+  },
+  "home.setupTitle": {
+    "message": "इंस्टॉल करना"
+  },
+  "home.setup1": {
+    "message": "Video Controls Plus तीन स्टोर से मिलता है: [Chrome Web Store](https://chromewebstore.google.com/detail/video-controls-plus/ihafdbecgnhendhckoknblmcminoikdb), [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/video-controls-plus/ghjcpobkbbhefdlgffopfhlepkgcknlb) और [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/video-controls-plus)। इसे जोड़ें, ब्राउज़र जो अनुमतियाँ दिखाए उन्हें मंज़ूर करें, फिर Extensions बटन से इसे पिन करें ताकि पॉपअप एक क्लिक पर खुले।"
+  },
+  "home.setup2": {
+    "message": "जोड़ते ही एक्सटेंशन के अंदर एक वेलकम पेज खुलता है। उसे पूरा देखें या छोड़ दें। उसके एक कदम पर खाता कनेक्ट करने का विकल्प आता है, जिसे आप बाद के लिए छोड़ सकते हैं, क्योंकि स्पीड कंट्रोल खाते के बिना चलता है।"
+  },
+  "home.setup3": {
+    "message": "एक्सटेंशन सभी साइटें पढ़ने की अनुमति माँगता है। आप जो भी पेज खोलें, उस पर वीडियो ढूँढने के लिए यह ज़रूरी है, और [प्राइवेसी और अनुमतियाँ](/docs/privacy-and-permissions) में हर अनुमति उसकी वजह के साथ लिखी है।"
+  },
+  "home.setup4": {
+    "message": "Firefox पर ऐड-ऑन को Firefox 140 या उससे नया चाहिए। Firefox दो वैकल्पिक डेटा अनुमतियाँ भी माँगता है। यूसेज इवेंट तभी भेजे जाते हैं जब आप \"technical and interaction data\" की अनुमति दें। पेज की सामग्री, जैसे आपका अपलोड किया स्क्रीनशॉट या किसी AI रन के कैप्शन, \"website content\" की अनुमति के बाद ही भेजी जाती है, और ऐड-ऑन यह अनुमति पहली बार ज़रूरत पड़ने पर माँगता है।"
+  },
+  "home.firstTitle": {
+    "message": "आपके पहले दस मिनट"
+  },
+  "home.firstLede": {
+    "message": "एक लंबा लेक्चर, शुरू से आख़िर तक। इनमें से किसी कदम के लिए खाता नहीं चाहिए।"
+  },
+  "home.first1Title": {
+    "message": "किसी प्रीसेट पर जाएँ"
+  },
+  "home.first1Text": {
+    "message": "`Ctrl + Alt + 4` वीडियो को सीधे 2x पर ले जाता है। आठ प्रीसेट `Ctrl + Alt + 1` पर 0.5x से `Ctrl + Alt + 8` पर 4x तक हैं, और इन्हें Keyboard Shortcuts टैब पर बदला या हटाया जा सकता है।"
+  },
+  "home.first2Title": {
+    "message": "4x से आगे जाएँ"
+  },
+  "home.first2Text": {
+    "message": "स्लाइडर और ब्रैकेट कीज़ 4x पर रुकती हैं। विजेट के Speed टैब के कस्टम इनपुट में, या सेटिंग्स के General टैब पर Custom Speed बॉक्स में स्पीड लिखें, और वीडियो 16x तक चलता है।"
+  },
+  "home.first3Title": {
+    "message": "एक फ़्रेम देखें"
+  },
+  "home.first3Text": {
+    "message": "रोकें, फिर एक फ़्रेम पीछे जाने के लिए `,` और आगे जाने के लिए `.` दबाएँ। तेज़ी से निकल गई स्लाइड पढ़ने का यह सबसे जल्दी तरीका है।"
+  },
+  "home.first4Title": {
+    "message": "स्पीड देखें"
+  },
+  "home.first4Text": {
+    "message": "`\\` मौजूदा स्पीड दिखाता है। `'` Current Dynamic Speed लगाता है, यानी General टैब पर रखी दूसरी स्पीड, ताकि एक की से दो रफ़्तारों के बीच बदल सकें।"
+  },
+  "home.first5Title": {
+    "message": "पैनल हटाएँ"
+  },
+  "home.first5Text": {
+    "message": "`Esc` या `Ctrl + Alt + H` विजेट छिपाता है, और वही की उसे वापस लाती है। अगर कोई पैनल नहीं चाहिए, तो General टैब पर Display Mode को Notification Only कर दें।"
+  },
+  "home.first6Title": {
+    "message": "पल को चिह्नित करें"
+  },
+  "home.first6Text": {
+    "message": "`Ctrl + Alt + O` मौजूदा समय पर बुकमार्क जोड़ता है। खाते के बिना यह इसी ब्राउज़र में रहता है। कनेक्ट करने के बाद नए बुकमार्क आपके खाते में सिंक होते हैं।"
+  },
+  "home.first7Title": {
+    "message": "कल फिर आएँ"
+  },
+  "home.first7Text": {
+    "message": "वही वीडियो खोलें और वह उसी स्पीड से शुरू होगा जहाँ आपने छोड़ा था। स्पीड मेमोरी शुरू से चालू है, और पूरी प्लेलिस्ट या कोर्स के लिए एक स्पीड Advanced टैब का एक स्विच है।"
+  },
+  "home.conceptsTitle": {
+    "message": "पाँच चीज़ें जो आपको मिलेंगी"
+  },
+  "home.concept1Title": {
+    "message": "विजेट"
+  },
+  "home.concept1Text": {
+    "message": "वीडियो पेज पर तैरता पैनल। क्लिक करके खोलें और कहीं भी खींचें। General टैब पर आप उसका कोना, उसका साइज़ (Normal, Compact या Minimal) और यह चुनते हैं कि वह क्लिक पर खुले या होवर पर।"
+  },
+  "home.concept2Title": {
+    "message": "पॉपअप"
+  },
+  "home.concept2Text": {
+    "message": "टूलबार आइकन से जो खुलता है। यह आपकी साइट का नाम दिखाता है, बताता है कि एक्सटेंशन वहाँ चल रहा है या नहीं, और इसमें \"इस साइट पर रोकें\" और कनेक्ट बटन हैं। YouTube वॉच पेज पर यह वीडियो का सारांश भी देता है।"
+  },
+  "home.concept3Title": {
+    "message": "सेटिंग्स"
+  },
+  "home.concept3Text": {
+    "message": "अपने टैब में खुलने वाला पूरा पेज, जो विषय के हिसाब से टैबों में बँटा है। इन डॉक्स के ज़्यादातर पेज बताते हैं कि कोई सेटिंग किस टैब पर है, और नीचे का नक्शा सारे टैब दिखाता है।"
+  },
+  "home.concept4Title": {
+    "message": "Display Mode"
+  },
+  "home.concept4Text": {
+    "message": "डिफ़ॉल्ट Floating Widget है। Notification Only पैनल हटा देता है और स्पीड बदलने पर एक छोटा संकेत दिखाता है, जो तब ठीक है जब आप सब कुछ कीबोर्ड से करते हैं।"
+  },
+  "home.concept5Title": {
+    "message": "साइट की स्थिति"
+  },
+  "home.concept5Text": {
+    "message": "पॉपअप तीन में से एक शब्द दिखाता है। Supported का मतलब साइट बिल्ट-इन सूची में है, Enabled का मतलब आपने उसे वहाँ चालू किया, और Not enabled का मतलब एक्सटेंशन वहाँ नहीं चल रहा। Enable on this site आख़िरी वाले को ठीक करता है।"
+  },
+  "home.tabsTitle": {
+    "message": "हर सेटिंग कहाँ है"
+  },
+  "home.tabsLede": {
+    "message": "सेटिंग्स ब्राउज़र के अपने टैब में खुलती हैं। ये उसके टैब हैं, और हर एक को समझाने वाला पेज।"
+  },
+  "home.tab1Title": {
+    "message": "General"
+  },
+  "home.tab1Text": {
+    "message": "Display Mode, विजेट की जगह, साइज़ और खुलने का तरीका, आपकी डिफ़ॉल्ट स्पीड और Custom Speed बॉक्स।"
+  },
+  "home.tab2Title": {
+    "message": "Keyboard Shortcuts"
+  },
+  "home.tab2Text": {
+    "message": "हर की, हर सेक्शन का स्विच और आपके प्रीसेट। टकराव को ऐसे संदेश के साथ मना किया जाता है जो दूसरे शॉर्टकट का नाम बताता है।"
+  },
+  "home.tab3Title": {
+    "message": "Appearance"
+  },
+  "home.tab3Text": {
+    "message": "20 रंग योजनाएँ, एक्सटेंशन के साथ आने वाले 11 फ़ॉन्ट, 6 कोने के स्टाइल, 5 टेक्स्ट साइज़, compact mode और reduced motion।"
+  },
+  "home.tab4Title": {
+    "message": "Video Features"
+  },
+  "home.tab4Text": {
+    "message": "Remember Volume, Screenshot कार्ड, ऑडियो टूल, आराम और एक्सेसिबिलिटी, स्टडी टाइमर और प्लेबैक ऑटोमेशन।"
+  },
+  "home.tab5Title": {
+    "message": "Advanced"
+  },
+  "home.tab5Text": {
+    "message": "पूरी प्लेलिस्ट या कोर्स के लिए एक स्पीड, जो शुरू में बंद रहती है, और Picture-in-Picture के विकल्प।"
+  },
+  "home.tab6Title": {
+    "message": "डाउनलोड और कैप्चर (Download & Capture)"
+  },
+  "home.tab6Text": {
+    "message": "Clip Recording, और Audio Download, जो आवाज़ को WebM या WAV में सहेजता है, MP3 में नहीं।"
+  },
+  "home.tab7Title": {
+    "message": "Site Settings"
+  },
+  "home.tab7Text": {
+    "message": "बिल्ट-इन Supported Sites सूची, उस समय के लिए जब पॉपअप कहे कि साइट चालू नहीं है।"
+  },
+  "home.tab8Title": {
+    "message": "खाता और सिंक (Account & Sync)"
+  },
+  "home.tab8Text": {
+    "message": "कनेक्ट बटन, Enable Cloud Sync, और Upload to Cloud व Load from Cloud बटन।"
+  },
+  "home.tab9Title": {
+    "message": "प्राइवेसी और डेटा (Privacy & Data)"
+  },
+  "home.tab9Text": {
+    "message": "वॉच हिस्ट्री, यूसेज काउंटर की जानकारी, Export My Data और Delete All Data।"
+  },
+  "home.tab10Title": {
+    "message": "Data Management"
+  },
+  "home.tab10Text": {
+    "message": "Export Settings और Import Settings, जहाँ आप Replace All या Merge चुनते हैं।"
+  },
+  "home.tab11Title": {
+    "message": "AI Features"
+  },
+  "home.tab11Text": {
+    "message": "AI provider कार्ड, जहाँ आप चुनते हैं कि हर AI रन कैसे हो।"
+  },
+  "home.tab12Title": {
+    "message": "YouTube, Netflix और LinkedIn"
+  },
+  "home.tab12Text": {
+    "message": "हर साइट फ़ीचर का एक स्विच। ये टैब खुलने से पहले खाता कनेक्ट करने को कहते हैं।"
+  },
+  "home.accountTitle": {
+    "message": "खाते के साथ और बिना"
+  },
+  "home.account1Title": {
+    "message": "इंस्टॉल होते ही चलता है"
+  },
+  "home.account1Text": {
+    "message": "स्पीड, प्रीसेट, फ़्रेम स्टेप, टाइमस्टैम्प शेयर, थिएटर मोड, इस ब्राउज़र में रखे बुकमार्क और विजेट। शुरू से चालू YouTube और LinkedIn फ़ीचर भी खाते के बिना चलते हैं।"
+  },
+  "home.account2Title": {
+    "message": "कनेक्ट करने के बाद खुलता है"
+  },
+  "home.account2Text": {
+    "message": "A-B लूप, Picture-in-Picture, ऑडियो बूस्ट, वीडियो फ़िल्टर, स्क्रीनशॉट, ऑटो-स्किप, समय वाले नोट्स, क्लाउड सिंक, सेटिंग्स में साइटों के टैब और शेयर्ड AI अलाउंस।"
+  },
+  "home.account3Title": {
+    "message": "कनेक्ट कैसे होता है"
+  },
+  "home.account3Text": {
+    "message": "आप एक्सटेंशन में कभी पासवर्ड नहीं लिखते। कनेक्ट बटन दबाएँ, [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com) पर Google से साइन इन करें, देखें कि दोनों स्क्रीन पर एक ही कोड है, और पुष्टि करें। कोड 10 मिनट चलता है।"
+  },
+  "home.account4Title": {
+    "message": "साइन आउट"
+  },
+  "home.account4Text": {
+    "message": "साइन आउट सिर्फ़ इस ब्राउज़र को डिस्कनेक्ट करता है। आपका खाता रहता है, और जुड़े हुए बाकी ब्राउज़र भी। दो-चरण साइन-इन चालू हो, तो कनेक्ट किया एक्सटेंशन 7 दिन भरोसेमंद रहता है, फिर दोबारा कनेक्ट करने को कहता है।"
+  },
+  "home.account5Title": {
+    "message": "प्लान"
+  },
+  "home.account5Text": {
+    "message": "Free पर हर फ़ीचर चलता है। Pro और Team रोज़ के AI रन और AI लेवल बढ़ाते हैं, और इन्हें वेबसाइट के [Plans पेज](https://vcpeai.aoneahsan.com/plans) पर ख़रीदा जाता है, एक्सटेंशन के अंदर कभी नहीं।"
+  },
+  "home.aiTitle": {
+    "message": "AI फ़ीचर चलाने के तीन तरीके"
+  },
+  "home.aiLede": {
+    "message": "तीन AI फ़ीचर हैं: कैप्शन से YouTube वीडियो का सारांश, LinkedIn पर राइटिंग हेल्प, और Speak। हर एक तभी चलता है जब आप शुरू करें, और तरीका आप AI provider कार्ड पर चुनते हैं। हर प्लेबैक कंट्रोल AI के बिना चलता है।"
+  },
+  "home.ai1Title": {
+    "message": "शेयर्ड अलाउंस"
+  },
+  "home.ai1Text": {
+    "message": "कनेक्ट किया खाता चाहिए। आपका टेक्स्ट Video Controls Plus के सर्वर पर जाता है, जो उसे Anthropic को भेजता है, और हर रन आपके प्लान का एक रोज़ का रन लेता है। Free पर AI कभी-कभी आराम करता है, कार्ड यह बताता है और आपके रन नहीं घटते। Pro और Team पर दूसरा प्रोवाइडर काम सँभाल लेता है।"
+  },
+  "home.ai2Title": {
+    "message": "आपकी अपनी OpenAI या Anthropic की"
+  },
+  "home.ai2Text": {
+    "message": "खाते की ज़रूरत नहीं। टेक्स्ट आपके ब्राउज़र से सीधे उस प्रोवाइडर तक जाता है, और टीम की तरफ़ से कोई सीमा नहीं।"
+  },
+  "home.ai3Title": {
+    "message": "लोकल (Ollama)"
+  },
+  "home.ai3Text": {
+    "message": "आपकी अपनी मशीन पर Ollama। टेक्स्ट आपके डिवाइस पर ही रहता है।"
+  },
+  "home.ai4Title": {
+    "message": "Speak"
+  },
+  "home.ai4Text": {
+    "message": "टाइप करने के बजाय नोट बोलें, 2 मिनट तक, और कुछ सहेजने से पहले लिखा हुआ पढ़ लें। Speak सिर्फ़ शेयर्ड अलाउंस पर चलता है, और रिकॉर्डिंग, उसके ट्रांसक्रिप्ट और प्रस्ताव 24 घंटे के भीतर हटा दिए जाते हैं।"
+  },
+  "home.dataTitle": {
+    "message": "आपका डेटा, संक्षेप में"
+  },
+  "home.data1": {
+    "message": "आपकी सेटिंग्स, शॉर्टकट, हर वीडियो की याद रखी स्पीड, फ़िल्टर प्रीसेट और ऑडियो सेटिंग्स आपके ब्राउज़र में रहती हैं। ये आपके खाते में तभी जाती हैं जब आप कनेक्ट करके सिंक चालू करें। रोकी गई साइटों की सूची कभी उस डिवाइस से बाहर नहीं जाती जिस पर आपने उन्हें रोका।"
+  },
+  "home.data2": {
+    "message": "कनेक्ट किया खाता वही रखता है जो आप सहेजते हैं: नोट्स, बुकमार्क, Watch Later आइटम, अपलोड किए स्क्रीनशॉट और आपके निकाले वीडियो विवरण। वॉच हिस्ट्री हर खाते और हर ब्राउज़र पर तब तक बंद है जब तक आप उसे Privacy & Data टैब पर चालू न करें।"
+  },
+  "home.data3": {
+    "message": "यूसेज इवेंट खाते के साथ या बिना गिने जाते हैं, और Firefox पर सिर्फ़ technical and interaction data की अनुमति के बाद। AI रन कैप्शन या आपका लिखा जा रहा टेक्स्ट भेजता है, वीडियो कभी नहीं।"
+  },
+  "home.data4": {
+    "message": "Export My Data सब कुछ एक JSON फ़ाइल में डाउनलोड करता है। Delete All Data खाता और उसमें रखी हर चीज़ हटा देता है, और यह वापस नहीं होता। [प्राइवेसी और अनुमतियाँ](/docs/privacy-and-permissions) में हर सेवा की पूरी तालिका है।"
+  },
+  "home.updatesTitle": {
+    "message": "अपडेट कैसे आते हैं"
+  },
+  "home.updates1": {
+    "message": "जिस स्टोर से ब्राउज़र ने इसे इंस्टॉल किया, वही नए वर्ज़न भेजता है, और ब्राउज़र उन्हें बैकग्राउंड में इंस्टॉल करता है। एक्सटेंशन भी शुरू होने पर, पॉपअप या सेटिंग्स खोलने पर और हर 6 घंटे में अपडेट माँगता है, और उनके बंद होने के बाद रीलोड होता है।"
+  },
+  "home.updates2": {
+    "message": "संदेश तभी दिखता है जब आपकी कॉपी ज़रूरी बताए गए वर्ज़न से पुरानी हो। पहले वजह, स्टोर के बटन और काम जारी रखने के विकल्प वाला एक नोटिस आता है। अगली बार पॉपअप या सेटिंग्स खोलने पर अपडेट स्क्रीन तब तक रहती है जब तक आप अपडेट न करें। ज़रूरी रिलीज़ सीधे उसी स्क्रीन पर ले जाती है।"
+  },
+  "home.updates3": {
+    "message": "वेबसाइट अगली बार पेज बदलने या उसके टैब पर लौटने पर अपने आप नए बिल्ड पर चली जाती है। ब्योरा [अपडेट और वर्ज़न](/docs/updates-and-versions) में है।"
+  },
+  "home.troubleTitle": {
+    "message": "जब कुछ गड़बड़ हो"
+  },
+  "home.troubleLede": {
+    "message": "हर पंक्ति [ट्रबलशूटिंग](/docs/troubleshooting) का सही हिस्सा खोलती है। पहला कदम हमेशा एक ही है: पॉपअप में देखें कि साइट रुकी हुई नहीं है, फिर पेज रीलोड करें।"
+  },
+  "home.trouble1Title": {
+    "message": "किसी साइट पर कंट्रोल नहीं दिखते"
+  },
+  "home.trouble1Text": {
+    "message": "आमतौर पर साइट रुकी हुई है, चालू नहीं है, या विजेट छिपा है।"
+  },
+  "home.trouble2Title": {
+    "message": "अक्षर या अंक की की कुछ नहीं करती"
+  },
+  "home.trouble2Text": {
+    "message": "इन कीज़ को `Ctrl + Alt` चाहिए। अकेले सिर्फ़ ब्रैकेट, विराम चिह्न वाली कीज़ और `Esc` चलती हैं।"
+  },
+  "home.trouble3Title": {
+    "message": "लूप, बूस्ट, फ़िल्टर या स्क्रीनशॉट उपलब्ध नहीं"
+  },
+  "home.trouble3Text": {
+    "message": "ये खाता कनेक्ट करने के बाद खुलते हैं।"
+  },
+  "home.trouble4Title": {
+    "message": "कनेक्ट टैब नहीं खुला"
+  },
+  "home.trouble4Text": {
+    "message": "एक्सटेंशन पर लौटें और वहीं से पेज दोबारा खोलें।"
+  },
+  "home.trouble5Title": {
+    "message": "वेबसाइट पर कोड अलग है"
+  },
+  "home.trouble5Text": {
+    "message": "वेबसाइट पर रद्द करें और एक्सटेंशन से फिर शुरू करें।"
+  },
+  "home.trouble6Title": {
+    "message": "कनेक्ट अनुरोध का समय ख़त्म हो गया"
+  },
+  "home.trouble6Text": {
+    "message": "कोड 10 मिनट चलता है। फिर कोशिश करें और जल्दी पुष्टि करें।"
+  },
+  "home.trouble7Title": {
+    "message": "कनेक्ट हैं, पर सूचियाँ ख़ाली हैं"
+  },
+  "home.trouble7Text": {
+    "message": "देखें कि वेबसाइट पर कौन-सा Google खाता साइन इन है।"
+  },
+  "home.trouble8Title": {
+    "message": "Firefox कहता है उसे आपकी अनुमति चाहिए"
+  },
+  "home.trouble8Text": {
+    "message": "Firefox पूछे तो \"website content\" की अनुमति दें, या ऐड-ऑन की अनुमतियों में दें।"
+  },
+  "home.trouble9Title": {
+    "message": "स्पीड 4x पर रुक जाती है"
+  },
+  "home.trouble9Text": {
+    "message": "स्पीड कस्टम इनपुट में लिखें। वह 16x तक जाता है।"
+  },
+  "home.trouble10Title": {
+    "message": "Netflix या LinkedIn का स्विच कुछ नहीं बदला"
+  },
+  "home.trouble10Text": {
+    "message": "स्विच उस साइट पर पेज रीलोड करने के बाद लागू होते हैं।"
+  },
+  "home.trouble11Title": {
+    "message": "विजेट पुरानी भाषा दिखाता है"
+  },
+  "home.trouble11Text": {
+    "message": "भाषा बदलते समय खुला वीडियो पेज रीलोड करें।"
+  },
+  "home.trouble12Title": {
+    "message": "नई की मना कर दी गई"
+  },
+  "home.trouble12Text": {
+    "message": "संदेश उस शॉर्टकट का नाम बताता है जिसके पास वह की पहले से है।"
+  },
+  "home.trouble13Title": {
+    "message": "दूसरे डिवाइस पर शॉर्टकट अलग हैं"
+  },
+  "home.trouble13Text": {
+    "message": "वहाँ कनेक्ट करें, फिर एक बार सेटिंग्स खोलें।"
+  },
+  "home.glossaryTitle": {
+    "message": "इन डॉक्स के शब्द"
+  },
+  "home.term1Title": {
+    "message": "सामान्य वीडियो"
+  },
+  "home.term1Text": {
+    "message": "पेज पर एक साधारण HTML5 वीडियो, YouTube या Vimeo से एम्बेड किया हुआ भी। इसके बिना पेज पर एक्सटेंशन के पास नियंत्रित करने को कुछ नहीं।"
+  },
+  "home.term2Title": {
+    "message": "Custom Speed"
+  },
+  "home.term2Text": {
+    "message": "0.1x से 16x तक कोई भी स्पीड, हाथ से लिखी हुई। कदम हमेशा 0.1x है।"
+  },
+  "home.term3Title": {
+    "message": "डिफ़ॉल्ट प्लेबैक स्पीड (Default Playback Speed)"
+  },
+  "home.term3Text": {
+    "message": "वह स्पीड जिस पर नया वीडियो लोड होता है, और जिस पर `=` लौटाता है।"
+  },
+  "home.term4Title": {
+    "message": "डायनेमिक स्पीड (Current Dynamic Speed)"
+  },
+  "home.term4Text": {
+    "message": "General टैब पर सेट की गई दूसरी स्पीड, जो `'` से लगती है। यह वीडियो के लिए सहेजी गई स्पीड नहीं है।"
+  },
+  "home.term5Title": {
+    "message": "स्पीड मेमोरी"
+  },
+  "home.term5Text": {
+    "message": "वह स्पीड जो एक्सटेंशन हर वीडियो के लिए रखता है और अगली बार खोलने पर लगाता है।"
+  },
+  "home.term6Title": {
+    "message": "Notification Only"
+  },
+  "home.term6Text": {
+    "message": "बिना पैनल वाला डिस्प्ले मोड, जिसमें स्पीड बदलने पर बस एक छोटा संकेत आता है।"
+  },
+  "home.term7Title": {
+    "message": "Supported, Enabled, Not enabled: साइट की स्थितियाँ"
+  },
+  "home.term7Text": {
+    "message": "किसी साइट के लिए पॉपअप की दिखाई तीन स्थितियाँ।"
+  },
+  "home.term8Title": {
+    "message": "Cloud Sync"
+  },
+  "home.term8Text": {
+    "message": "आपकी स्पीड, की बाइंडिंग और साइट सेटिंग्स को आपके खाते में रखता है। Upload to Cloud इस डिवाइस की कॉपी सहेजता है, और Load from Cloud उसे खाते की कॉपी से बदल देता है।"
+  },
+  "home.term9Title": {
+    "message": "Replace All और Merge"
+  },
+  "home.term9Text": {
+    "message": "Import Settings के फ़ाइल वापस लाने के दो तरीके: सब कुछ बदलना, या जहाँ फ़ाइल में कोई मान नहीं वहाँ आपके मौजूदा मान रखना।"
+  },
+  "home.term10Title": {
+    "message": "शेयर्ड अलाउंस"
+  },
+  "home.term10Text": {
+    "message": "AI रन जो हमारे सर्वर से होकर जाते हैं और आपके प्लान के रोज़ के रन में गिने जाते हैं।"
+  },
+  "home.term11Title": {
+    "message": "ज़रूरी वर्ज़न"
+  },
+  "home.term11Text": {
+    "message": "वह रिलीज़ जो आपको चाहिए। पुरानी कॉपी पहले नोटिस दिखाती है, फिर अपडेट स्क्रीन।"
+  },
+  "home.term12Title": {
+    "message": "कनेक्ट कोड"
+  },
+  "home.term12Text": {
+    "message": "कनेक्ट करते समय एक्सटेंशन और वेबसाइट दोनों पर दिखने वाला छोटा कोड। दोनों अलग हों, तो रद्द करें।"
+  },
+  "home.keysTitle": {
+    "message": "कीज़ का एक नियम"
+  },
+  "home.keys1": {
+    "message": "अक्षर और अंक की कीज़ को `Ctrl + Alt` चाहिए। इससे वे साइट के प्लेयर की कीज़ से नहीं टकरातीं। अकेले सिर्फ़ `[`, `]`, `=`, `\\`, `'`, `,`, `.` और `Esc` चलती हैं।"
+  },
+  "home.keys2": {
+    "message": "कोई भी की बदली जा सकती है। Keyboard Shortcuts टैब खोलें, शॉर्टकट को उसके सेक्शन में ढूँढें और नई की सेट करें, `Ctrl`, `Shift` और `Alt` के किसी भी मेल के साथ। एक की सिर्फ़ एक शॉर्टकट की होती है। पहले से ली गई की चुनें, तो सेटिंग्स उस शॉर्टकट का नाम बताती हैं जिसके पास वह है, सीधे लिंक के साथ।"
+  },
+  "home.keys3": {
+    "message": "हर शॉर्टकट का अपना स्विच है, और हर सेक्शन का भी। Reset All हर की और प्रीसेट वापस कर देता है। Netflix Recovery Controls ब्लॉक का अपना Reset है, जो सिर्फ़ Netflix की कीज़ को छूता है।"
+  },
+  "home.keys4": {
+    "message": "नौवाँ प्रीसेट जोड़ें और उसे `Ctrl + Alt + 9` मिलती है। [डिफ़ॉल्ट शॉर्टकट](/docs/keyboard-shortcuts/defaults) में शुरुआती सारी कीज़ हैं।"
+  },
+  "home.sitesTitle": {
+    "message": "अतिरिक्त फ़ीचर वाली तीन साइटें"
+  },
+  "home.sites1": {
+    "message": "YouTube, Netflix और LinkedIn को उन्हीं के लिए बने टूल मिलते हैं। बाकी हर साइट को मुख्य कंट्रोल मिलते हैं, बस वही।"
+  },
+  "home.sites2": {
+    "message": "YouTube पर हर फ़ीचर का अपना स्विच है, और ज़्यादातर शुरू से चालू हैं। Netflix पर हर फ़ीचर शुरू में बंद है। LinkedIn पर जो टूल आपके चुनने का इंतज़ार करता है वह चालू है, और जो पेज या फ़ीड बदलता है वह तब तक बंद है जब तक आप उसे चालू न करें।"
+  },
+  "home.sites3": {
+    "message": "कोई स्विच बदला? उस साइट पर पेज रीलोड करें। [YouTube](/docs/platforms/youtube), [Netflix](/docs/platforms/netflix) और [LinkedIn](/docs/platforms/linkedin) के पेज हर फ़ीचर और उसके स्विच की जगह बताते हैं।"
+  },
+  "home.sites4": {
+    "message": "एम्बेड किए प्लेयर भी गिने जाते हैं। किसी लेख या कोर्स पेज में YouTube या Vimeo प्लेयर को फ़्लोटिंग कंट्रोल, कीज़ और राइट-क्लिक के विकल्प मिलते हैं।"
   }
 }
