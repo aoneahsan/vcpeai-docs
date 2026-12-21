@@ -304,7 +304,7 @@ The docs describe what the extension does today, and a control that needs an acc
 
 Use the contact page on the website. Tell us which site, which browser and which key, and we can find the problem faster.
 Edit this page
-Last updated on Oct 3, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -399,7 +399,7 @@ Plans are bought on the website only, never inside the extension or the Android 
 
 For anything else about your account, use the contact page .
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -445,7 +445,7 @@ Your recording, its transcripts and the proposal are deleted within 24 hours, or
 
 Without AI, a summary falls back to the extension's built-in generator, with no model. The microphone and everything else are on Privacy and permissions .
 Edit this page
-Last updated on Oct 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2284,7 +2284,7 @@ Letter and digit keys need Ctrl + Alt . Only [ , ] , = , \ , ' , , , . and Esc w
 
 Next: Speed control .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2364,7 +2364,7 @@ The pause button appears only on a site where the extension is running. If the p
 
 Pausing has no shortcut. To hide only the widget, press Esc or Ctrl + Alt + H . Both are in Default shortcuts , and Change a shortcut moves them.
 Edit this page
-Last updated on Oct 3, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2468,7 +2468,7 @@ The page shows your confirmed count, points, marks and plan time. It never shows
 
 We can close invitations at any time. Your earned rewards stay on the page, and new invites stop counting until invitations open again.
 Edit this page
-Last updated on Nov 16, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2536,7 +2536,7 @@ Netflix has its own set, which switches on only in one case, and the table is on
 
 To give one of these another key, see Change a shortcut .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2698,7 +2698,7 @@ The general keys are in Default shortcuts , and any key, recovery or general, is
 
 Next site: LinkedIn .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2796,7 +2796,7 @@ Ctrl + Alt + X copies a link to the video with the current timestamp. The rest o
 
 Next: Netflix .
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3039,7 +3039,7 @@ Why: a device picks up your keys the next time you open Settings on it, while it
 
 Write to the team through the contact page . Say which site, which browser and which key.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3077,7 +3077,7 @@ The website switches to a new build on its own, the next time you change page or
 
 Offline, the extension and the website open as usual. If you had already seen the notice, the update screen still appears, because the version you need is known.
 Edit this page
-Last updated on Nov 16, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3119,7 +3119,7 @@ With Times, a progress indicator shows how far through the repeats you are, and 
 
 Next: Audio boost .
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3165,7 +3165,7 @@ The three audio keys are part of the full table in Default shortcuts , and each 
 
 The picture is next: Video filters .
 Edit this page
-Last updated on Oct 3, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3215,7 +3215,7 @@ Two optional shortcuts start with no key: "Turn audio tools on or off" and "Swap
 
 Next: Capture and export .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3265,7 +3265,7 @@ Ctrl + Alt + S is the only skip key. Its row is in Default shortcuts , and Chang
 
 Next: Display and widget .
 Edit this page
-Last updated on Oct 3, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3315,7 +3315,7 @@ To share a clip shaped for social posts, see Share and watch together .
 
 Next: Playback automation .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3419,7 +3419,7 @@ Key What it does Esc Hide or show the widget Ctrl + Alt + H Hide or show the wid
 
 The starting keys are listed in Default shortcuts , and Change a shortcut shows how to move them.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3515,7 +3515,7 @@ To move any of them, start from Default shortcuts and follow Change a shortcut .
 
 Auto-skip comes next.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3563,7 +3563,7 @@ With Remember Playback Position on, a connected account and Watch History turned
 
 Next: Watch limits and Focus Mode .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3659,7 +3659,7 @@ Message What it means "This watch party has ended or the code is not right." Che
 
 Next: Default shortcuts .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3755,7 +3755,7 @@ Page What it shows Flashcards Your quiz moments and saved words, to review Vocab
 
 Next: Share and watch together .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3811,7 +3811,7 @@ On the widget's Loop tab, Practice helps you learn a hard part of an A-B loop , 
 
 Next: Your library from the video .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3899,7 +3899,7 @@ Two optional shortcuts start with no key: "Turn effects on or off" and "Blur a r
 
 Next: Audio tools .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3957,7 +3957,7 @@ Focus Mode is separate from Theater Mode, which Ctrl + Alt + Z switches ( Defaul
 
 Next: Study tools .
 Edit this page
-Last updated on Oct 24, 2026
+Last updated on Dec 21, 2026
 
 ---
 
