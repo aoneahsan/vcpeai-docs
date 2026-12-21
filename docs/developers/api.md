@@ -1,7 +1,7 @@
 ---
 title: The Video Controls Plus API
 sidebar_label: The API
-description: The REST API for your own Video Controls Plus library, with the request shape, pages, errors, limits and a curl example for every part.
+description: "The REST API for your own Video Controls Plus library over HTTPS with an access key: the request shape, pages, errors, limits and a curl example for each."
 last_update:
   date: 2026-11-21
 ---

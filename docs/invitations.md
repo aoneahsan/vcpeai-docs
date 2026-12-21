@@ -1,7 +1,7 @@
 ---
 title: Invitations and rewards
 sidebar_label: Invitations
-description: Share your invitation link. When a new account verifies its email, you earn points, a dated mark and months of Pro on Video Controls Plus.
+description: "Share your Video Controls Plus invitation link. When a new account signs up with it and verifies its email, you get points, a dated mark and months of Pro."
 ---
 
 Your invitation link is on the Invitations page of your account on [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com). Each new account that signs up with it and verifies its email is a confirmed invite.

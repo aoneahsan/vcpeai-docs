@@ -1,0 +1,176 @@
+{
+  "id": "video-controls-plus",
+  "name": "Video Controls Plus",
+  "alternateNames": [
+    "VCP",
+    "Udemy Video Playback Speed Controls"
+  ],
+  "kind": "product",
+  "tagline": "Make the player yours.",
+  "definition": "Control your online video player the way you want it, on any site that plays a standard video. Get extra tools for YouTube, Netflix and LinkedIn.",
+  "description": "Control video speed on any site with a standard video. Add A-B looping, audio boost, filters and site tools with a connected Video Controls Plus account.",
+  "primaryKeyword": "video speed controller extension",
+  "secondaryKeywords": [
+    "video playback speed control",
+    "a-b loop video",
+    "audio boost extension",
+    "youtube controls extension",
+    "netflix skip intro extension"
+  ],
+  "audience": "People who watch a lot of video in Chrome, Edge or Firefox (courses, lectures, tutorials, series) and want it to move at their pace.",
+  "category": "BrowserApplication",
+  "platforms": [
+    "Chrome",
+    "Edge",
+    "Firefox"
+  ],
+  "pages": {
+    "pricing": "/plans",
+    "features": "/features",
+    "download": "/install",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "/changelog",
+    "compare": "/competitor-comparison",
+    "faq": "/faq",
+    "privacy": "/privacy",
+    "terms": "/terms",
+    "contact": "/contact"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "every feature, 3 AI runs a day"
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "every feature, 50 AI runs a day"
+    },
+    {
+      "name": "Pro yearly",
+      "price": 99.9,
+      "currency": "USD",
+      "unit": "year",
+      "includes": "Pro, paid by the year"
+    },
+    {
+      "name": "Team",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "member a month",
+      "includes": "at least 3 members, 100 AI runs a day each"
+    },
+    {
+      "name": "Team yearly",
+      "price": 89.9,
+      "currency": "USD",
+      "unit": "member a year",
+      "includes": "Team, paid by the year"
+    }
+  ],
+  "releaseDate": "2022-03-29",
+  "version": "16.9.2",
+  "themeColor": "#6366f1",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512.png",
+    "og": "/og/home.png",
+    "screenshots": [
+      "/walkthrough/any-video-1440.webp",
+      "/walkthrough/extras-1440.webp"
+    ]
+  },
+  "alternatives": [],
+  "facts": [
+    {
+      "label": "First public listing",
+      "value": "2022-03-29, Firefox Add-ons",
+      "source": "https://addons.mozilla.org/api/v5/addons/addon/video-controls-plus/ (created)",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Price",
+      "value": "Free; Pro $9.99 a month; Team $8.99 per member a month",
+      "source": "/plans",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/admin",
+    "/backup",
+    "/collections",
+    "/connect-extension",
+    "/course-progress",
+    "/dashboard",
+    "/diary",
+    "/extracted-info",
+    "/files",
+    "/flashcards",
+    "/history",
+    "/learning-paths",
+    "/login",
+    "/my-submissions",
+    "/notes",
+    "/profile",
+    "/ref",
+    "/screenshots",
+    "/search",
+    "/sessions",
+    "/settings",
+    "/signup",
+    "/stats",
+    "/suggestions",
+    "/transcripts",
+    "/vocabulary",
+    "/watch-later"
+  ],
+  "locales": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://vcpeai.aoneahsan.com",
+      "indexNowKey": "b4bca58ec59042cf8414a6b9d3967492",
+      "touchIcon": "/icons/icon-128.png"
+    },
+    "docs": {
+      "origin": "https://vcpeai-docs.aoneahsan.com",
+      "indexNowKey": "a4e64025796b9b261a29e19bfeb1a1b4",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

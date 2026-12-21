@@ -1,7 +1,7 @@
 ---
 title: Add looks and effects, and zoom the picture
 sidebar_label: Visual effects and zoom
-description: With a connected account, add 20 color grades, four art looks, sharpen, vignette, film grain, a text overlay and blurred regions; Zoom & fit needs no account.
+description: "With a connected account, add color grades, art looks, sharpen, vignette, film grain, a text overlay and blurred regions. Zoom & fit needs no account."
 ---
 
 Looks & overlays adds color grades, art looks, sharpening, a vignette, film grain, a text overlay and blurred regions to the video. It sits on the widget's Filters tab, which needs [a connected account](/docs/account-and-sync), like the rest of that tab. **Zoom & fit** is on the View tab and needs no account.

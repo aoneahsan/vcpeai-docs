@@ -1,7 +1,7 @@
 ---
-title: Save quizzes, words, diary entries and videos to your library
+title: Save quizzes, words, diary entries and videos to the library
 sidebar_label: Your library from the video
-description: With a connected account, save a quiz moment, a word, a diary entry, a learning-path video or a collection item from the widget, and search everything you saved.
+description: "With a connected account, save a quiz moment, a word, a diary entry, a learning-path video or a collection item from the widget, then search all you saved."
 ---
 
 From the widget's Tools tab you can save a quiz at the current moment, a word with its caption line, a diary entry, and the video itself to a learning path or a collection. Each one needs [a connected account](/docs/account-and-sync) and is kept in your account, with the video's title and address.

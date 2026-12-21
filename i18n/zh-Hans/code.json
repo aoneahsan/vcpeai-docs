@@ -1193,7 +1193,7 @@
     "message": "这里有什么"
   },
   "home.intro1": {
-    "message": "Video Controls Plus 是适用于 Chrome、Edge 和 Firefox 的浏览器扩展。只要网站播放的是标准 HTML5 视频，它就会在你正在看的视频上加上自己的控件。这里是它的使用手册：每组控件一页，写明按键、限制，以及在哪个设置里更改。"
+    "message": "在任何播放标准视频的网站上，按你的习惯控制在线视频播放器。YouTube、Netflix 和 LinkedIn 还有各自的额外工具。Video Controls Plus 是适用于 Chrome、Edge 和 Firefox 的浏览器扩展。这里是它的使用手册：每组控件一页，写明按键、限制，以及在哪个设置里更改。"
   },
   "home.intro2": {
     "message": "需要账户的功能，会在它的页面上注明。调速、预设速度、逐帧播放和保存在浏览器里的书签都不需要账户。A-B 循环、音量增强、滤镜、截图和笔记要在连接账户后才能使用。连接时只需在网站上核对一个短代码，不必在扩展里输入密码。"
@@ -1446,5 +1446,9 @@
   },
   "compare.row.netflix": {
     "message": "Netflix 专属功能"
+  },
+  "home.pageTitle": {
+    "message": "每个控件和按键的使用手册",
+    "description": "The docs home page title, before the site name"
   }
 }

@@ -5,7 +5,7 @@ import Translate, { translate } from '@docusaurus/Translate';
 import { CURRENT_SURFACE, PLATFORMS, type PlatformId } from '../data/platforms';
 import styles from './index.module.css';
 
-const LEDE = translate({ id: 'apps.lede', message: 'Video Controls Plus lives in your browser. Add it from the store that matches it, and keep these guides a tab away.' });
+const LEDE = translate({ id: 'apps.lede', message: 'Video Controls Plus lives in your browser. Add it from the Chrome, Edge or Firefox store, open the website, and keep these guides a tab away.' });
 
 /** What each surface is for, in this product's words. */
 const COPY: Record<PlatformId, { title: string; text: string; cta: string }> = {

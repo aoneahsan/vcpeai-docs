@@ -1,7 +1,7 @@
 ---
 title: Share a moment and watch together
 sidebar_label: Share and watch together
-description: Share a link at the current time with a QR code, record a square or vertical clip, and start a watch party for up to 20 people that keeps play, pause, seeking and speed in step.
+description: "Share a link at the current time with a QR code, record a square or vertical clip, and start a watch party for up to 20 people that keeps playback in step."
 ---
 
 **Share & watch together** on the widget's Tools tab shares a link at the current moment and records a clip shaped for social posts. It also starts a watch party. Sharing a moment needs no account, while a social clip and a watch party need [a connected account](/docs/account-and-sync), and in a party every person who joins needs one.

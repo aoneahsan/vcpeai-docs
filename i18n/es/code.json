@@ -1193,7 +1193,7 @@
     "message": "Qué encontrarás aquí"
   },
   "home.intro1": {
-    "message": "Video Controls Plus es una extensión para Chrome, Edge y Firefox. Añade sus propios controles al vídeo que estás viendo, en cualquier sitio que reproduzca un vídeo HTML5 estándar. Esta documentación es su manual: una página por cada grupo de controles, con las teclas, los límites y el ajuste que los cambia."
+    "message": "Controla los videos en línea a tu manera en cualquier sitio que use un reproductor estándar. Obtén herramientas adicionales para YouTube, Netflix y LinkedIn. Video Controls Plus es una extensión para Chrome, Edge y Firefox. Esta documentación es su manual: una página por cada grupo de controles, con las teclas, los límites y el ajuste que los cambia."
   },
   "home.intro2": {
     "message": "Si un control necesita una cuenta, su página lo dice. La velocidad, las velocidades predefinidas, el avance fotograma a fotograma y los marcadores guardados en el navegador no la necesitan. El bucle A-B, el aumento de audio, los filtros, las capturas y las notas se abren al conectar una. Para conectarla comparas un código corto en el sitio web, así que nunca escribes una contraseña en la extensión."
@@ -1446,5 +1446,9 @@
   },
   "compare.row.netflix": {
     "message": "Funciones especiales para Netflix"
+  },
+  "home.pageTitle": {
+    "message": "Manual de cada control y tecla",
+    "description": "The docs home page title, before the site name"
   }
 }

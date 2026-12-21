@@ -38,8 +38,8 @@ export default function Feed(): React.JSX.Element {
       title={translate({ id: 'feed.title', message: 'Feed' })}
       description={
         hasPosts
-          ? translate({ id: 'feed.description_with_posts', message: 'Video Controls Plus changelog entries and posts, newest first, with RSS and Atom feeds.' })
-          : translate({ id: 'feed.description', message: 'Video Controls Plus changelog entries, newest first, with RSS and Atom feeds.' })
+          ? translate({ id: 'feed.description_with_posts', message: 'Video Controls Plus changelog entries and posts, newest first, with RSS and Atom feeds you can follow in any reader to hear about each new version.' })
+          : translate({ id: 'feed.description', message: 'Video Controls Plus changelog entries, newest first, with RSS and Atom feeds you can follow in any reader to hear about each new version of the extension.' })
       }>
       <main className="vcp-utility">
         <div className="vcp-utility-intro">

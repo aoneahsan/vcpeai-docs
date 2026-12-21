@@ -411,7 +411,7 @@ const config: Config = {
         blog: {
           routeBasePath: 'changelog',
           blogTitle: 'Video Controls Plus changelog',
-          blogDescription: 'Release notes for Video Controls Plus.',
+          blogDescription: 'Release notes for Video Controls Plus, newest first: what each version of the extension and its website added, changed and fixed, with RSS and Atom feeds.',
           blogSidebarTitle: 'Recent entries',
           showReadingTime: false,
           showLastUpdateTime: true,
@@ -464,7 +464,7 @@ const config: Config = {
       title: 'Video Controls Plus',
       logo: {
         alt: 'Video Controls Plus logo',
-        src: 'img/logo.svg',
+        src: 'img/logo.svg', width: 32, height: 32,
       },
       items: [
         { type: 'localeDropdown', position: 'right' },

@@ -1,7 +1,7 @@
 ---
 title: White-label updates and renewals
 sidebar_label: Updates and renewals
-description: What an update is for a white-label copy of Video Controls Plus, the six months included with every license and buyout, and how to renew with your license key.
+description: "What an update is for a white-label copy of Video Controls Plus, the six months every license and buyout includes, and how to renew with your license key."
 last_update:
   date: 2026-11-13
 ---

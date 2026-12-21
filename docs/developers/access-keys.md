@@ -1,6 +1,6 @@
 ---
 title: Access keys
-description: Make a Video Controls Plus access key for a tool you run, choose what it reaches and when it stops, and show, replace or remove it later.
+description: "Make a Video Controls Plus access key for a tool you run, choose what it reaches and when it stops, and show, replace or remove it later from Other apps."
 last_update:
   date: 2026-11-21
 ---

@@ -1,7 +1,7 @@
 ---
 title: Boost the audio past 100%
 sidebar_label: Audio boost
-description: Raise a video's volume up to 400% and switch on normalize to even out loud and quiet parts; audio boost needs an account.
+description: "Raise a video's volume up to 400% with Ctrl + Alt + U, lower it with Ctrl + Alt + Y, and use normalize to even out loud and quiet parts. Needs an account."
 ---
 
 Audio boost raises the volume beyond 100%, up to 400%, after you [connect an account](/docs/account-and-sync). Press `Ctrl + Alt + U` to raise the boost and `Ctrl + Alt + Y` to lower it.

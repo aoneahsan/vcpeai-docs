@@ -1,6 +1,6 @@
 ---
 title: "Website: Other apps and two-step sign-in"
-description: "Reach your own library from a script, Claude, ChatGPT or your own server, and add a code from your phone after Google on the website."
+description: "The website adds Other apps and Security: reach your library from a script, Claude, ChatGPT or your own server, and add a phone code after Google sign-in."
 slug: "other-apps-and-two-step"
 date: 2026-11-21T12:00:00Z
 last_update:

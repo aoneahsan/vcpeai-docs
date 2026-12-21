@@ -36,7 +36,7 @@ export default function Home(): React.JSX.Element {
   const date = new Intl.DateTimeFormat(i18n.localeConfigs[i18n.currentLocale]?.htmlLang ?? i18n.currentLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updated));
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: QUESTIONS.map((id) => ({
     '@type': 'Question', name: homeText(`q${id}`), acceptedAnswer: { '@type': 'Answer', text: plain(homeText(`a${id}`)) } })) };
-  return <Layout description={DESCRIPTION}>
+  return <Layout title={translate({ id: 'home.pageTitle', message: 'A manual for every control and key', description: 'The docs home page title, before the site name' })} description={DESCRIPTION}>
     <Head><script type="application/ld+json">{JSON.stringify(faq)}</script></Head>
     <main className={styles.page}>
     <section className={styles.hero}><div className={styles.wrap}>

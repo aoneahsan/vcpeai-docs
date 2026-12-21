@@ -1,7 +1,7 @@
 ---
 title: White-label questions
 sidebar_label: Questions
-description: Answers to what businesses ask first about a white-label license or a source buyout of Video Controls Plus.
+description: "Answers to what businesses ask first about a white-label license or source buyout of Video Controls Plus: the code, browsers, updates and store accounts."
 last_update:
   date: 2026-11-27
 ---

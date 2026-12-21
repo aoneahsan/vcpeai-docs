@@ -1,7 +1,7 @@
 ---
 title: Change the balance, voice, room and loudness
 sidebar_label: Audio tools
-description: With a connected account, set the left-right balance, change a voice without changing the speed, add a room, even out loudness and set a limiter; not on protected video.
+description: "With an account, set the left-right balance, change a voice but not the speed, add a room, even out loudness and set a limiter. Not on protected video."
 ---
 
 Audio tools change the balance, the voice, the room and the loudness of the video you are watching, and they sit on the widget's Audio tab, which needs [a connected account](/docs/account-and-sync) like the rest of that tab. They change only what you hear on the page.

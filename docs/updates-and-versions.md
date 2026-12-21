@@ -1,7 +1,7 @@
 ---
 title: Updates and required versions
 sidebar_label: Updates
-description: How Video Controls Plus updates itself in Chrome, Edge, Firefox and on the website, and what the update notice and the update screen mean.
+description: "How Video Controls Plus updates itself in Chrome, Edge, Firefox and on the website, when it checks, and what the update notice and the update screen mean."
 ---
 
 Your browser updates Video Controls Plus on its own, and the website does the same. You only see a message when your copy is older than a version we marked as required.

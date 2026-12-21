@@ -75,8 +75,8 @@ export default function Sitemap(): React.JSX.Element {
       title={translate({ id: 'sitemap.title', message: 'Sitemap' })}
       description={
         posts.length > 0
-          ? translate({ id: 'sitemap.description_with_posts', message: 'Every Video Controls Plus documentation page, changelog entry and post.' })
-          : translate({ id: 'sitemap.description', message: 'Every Video Controls Plus documentation page and changelog entry.' })
+          ? translate({ id: 'sitemap.description_with_posts', message: 'Every Video Controls Plus documentation page, changelog entry and post in one list you can filter, so you can find a guide, a release or a compare page.' })
+          : translate({ id: 'sitemap.description', message: 'Every Video Controls Plus documentation page and changelog entry in one list you can filter, so you can find a guide, a release note or a compare page.' })
       }>
       <main className="vcp-utility">
         <div className="vcp-utility-intro">

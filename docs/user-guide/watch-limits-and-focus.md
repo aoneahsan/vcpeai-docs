@@ -1,7 +1,7 @@
 ---
 title: Set watch limits and use Focus Mode
 sidebar_label: Watch limits and Focus Mode
-description: Set a daily amount of video, limits for single sites and blocked sites, lock them with a PIN, and choose what Focus Mode hides; no account, and nothing is sent.
+description: "Set a daily amount of video, limits for single sites and blocked sites, lock them with a PIN, and choose what Focus Mode hides. No account, nothing sent."
 ---
 
 Watch limits set how much video you watch in a day, on all sites or on one site, and block sites where videos should not play. Focus Mode darkens the page around the video and hides what pulls your eyes away. Both are on the Video Features tab in Settings. Neither needs an account.

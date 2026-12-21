@@ -1,7 +1,7 @@
 ---
 title: When Video Controls Plus is not working on a site
 sidebar_label: Troubleshooting
-description: What to check when Video Controls Plus does not appear on a site, a key does nothing, connecting fails, or a setting has no effect.
+description: "What to check when Video Controls Plus does not appear on a site, a key does nothing, connecting fails, or a setting has no effect, and how to fix each."
 ---
 
 Check that the site is not paused in the popup, then reload the page. That is the first thing to check, and the rest are below, each as what you see, why, and what to do.

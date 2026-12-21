@@ -1,7 +1,7 @@
 ---
 title: Watch in Picture-in-Picture
 sidebar_label: Picture-in-Picture
-description: Connect an account, then press Ctrl + Alt + P to put a video in a Picture-in-Picture window or let it enter when you scroll away.
+description: "Connect an account, then press Ctrl + Alt + P to put a video in a Picture-in-Picture window, press it again to bring it back, or let it enter on scroll."
 ---
 
 Connect an account, then press `Ctrl + Alt + P` to put the video in a Picture-in-Picture window. Press it again to bring the video back.

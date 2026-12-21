@@ -1,7 +1,7 @@
 ---
 title: Choose how the controls appear on the page
 sidebar_label: Display and widget
-description: Pick the floating widget or notification only, set the widget's position, size and how it opens, and choose a theme and a language.
+description: "Pick the floating widget or notification only, set the widget's position, size and how it opens, and choose a theme and a language for Video Controls Plus."
 ---
 
 You choose how the controls appear on the page in Settings, on the General tab under **Display Mode**. It works without an account.

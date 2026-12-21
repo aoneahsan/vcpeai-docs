@@ -5,6 +5,7 @@ import Head from '@docusaurus/Head';
 import { translate } from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { ecosystemSchema, localizedEcosystemProducts } from '../../data/ecosystem';
+import searchDescriptions from '../../data/ecosystem-search.json';
 
 /** Renders each approved unique-angle detail page from the vendored public copy. */
 export default function Detail({ id }: { id: string }): React.JSX.Element {
@@ -20,7 +21,7 @@ export default function Detail({ id }: { id: string }): React.JSX.Element {
     ] },
     ecosystemSchema(product),
   ] };
-  return <Layout title={`${product.name} | ${translate({ id: 'ecosystem.moreFromZaions', message: 'More from Zaions' })}`} description={product.card}>
+  return <Layout title={`${product.name} | ${translate({ id: 'ecosystem.moreFromZaions', message: 'More from Zaions' })}`} description={i18n.currentLocale === 'en' ? (searchDescriptions as Record<string, string>)[product.id] ?? product.card : product.card}>
     <Head><script type="application/ld+json">{JSON.stringify(schema)}</script></Head>
     <main className="vcp-ecosystem-page"><header className="vcp-ecosystem-hero"><p className="vcp-eyebrow"><Link to="/ecosystem">{translate({ id: 'ecosystem.moreFromZaions', message: 'More from Zaions' })}</Link> / {product.category}</p>
       <img src={product.logo} alt="" width="72" height="72" /><h1>{product.heading}</h1><p>{product.card}</p>

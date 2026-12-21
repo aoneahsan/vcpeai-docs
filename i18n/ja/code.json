@@ -1203,7 +1203,7 @@
     "message": "このドキュメントの内容"
   },
   "home.intro1": {
-    "message": "Video Controls Plus は Chrome、Edge、Firefox 向けのブラウザー拡張機能です。標準的な HTML5 動画を再生するサイトなら、見ている動画に独自の操作を追加します。このドキュメントはその使い方の説明書です。操作のまとまりごとに 1 ページあり、キー、上限、変更する設定を説明しています。"
+    "message": "標準的な動画を再生するサイトなら、プレーヤーを自分に合った方法で操作できます。YouTube、Netflix、LinkedIn では追加機能も使えます。Video Controls Plus は Chrome、Edge、Firefox 向けのブラウザー拡張機能です。このドキュメントはその使い方の説明書です。操作のまとまりごとに 1 ページあり、キー、上限、変更する設定を説明しています。"
   },
   "home.intro2": {
     "message": "アカウントが必要な操作は、そのページに書いてあります。速度、速度プリセット、フレーム送り、ブラウザー内のブックマークには必要ありません。A-B ループ、音量増幅、フィルター、スクリーンショット、メモは、アカウントを接続すると使えます。接続するときは、サイトで短いコードを見比べるだけです。拡張機能にパスワードを入力することはありません。"
@@ -1456,5 +1456,9 @@
   },
   "compare.row.netflix": {
     "message": "Netflix 専用機能"
+  },
+  "home.pageTitle": {
+    "message": "すべての操作とキーの説明書",
+    "description": "The docs home page title, before the site name"
   }
 }

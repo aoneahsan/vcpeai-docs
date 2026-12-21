@@ -1,7 +1,7 @@
 ---
 title: About Video Controls Plus
 sidebar_label: About
-description: Video Controls Plus is a browser extension for HTML5 video, built and maintained by the Video Controls Plus team.
+description: "Video Controls Plus began as a speed control for Udemy. Now it is a browser extension for Chrome, Edge and Firefox, built by the Video Controls Plus team."
 ---
 
 Video Controls Plus began as "Udemy Video Playback Speed Controls", a speed control for one site, and the Video Controls Plus team builds and maintains it. Today it ships for Chrome, Edge and Firefox.

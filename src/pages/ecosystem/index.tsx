@@ -19,7 +19,7 @@ export default function Ecosystem(): React.JSX.Element {
   const schema = { '@context': 'https://schema.org', '@type': 'ItemList',
     itemListElement: ecosystemProducts.map((product, position) => ({ '@type': 'ListItem', position: position + 1,
       item: ecosystemSchema(product) })) };
-  return <Layout title={translate({ id: 'ecosystem.title', message: 'What else does Zaions make?' })} description={translate({ id: 'ecosystem.description', message: 'Browse the other Zaions products from the team behind Video Controls Plus.' })}>
+  return <Layout title={translate({ id: 'ecosystem.title', message: 'What else does Zaions make?' })} description={translate({ id: 'ecosystem.description', message: 'Browse the other Zaions products from the team behind Video Controls Plus: web and Android apps, browser extensions, npm packages and cleanup tools.' })}>
     <Head><script type="application/ld+json">{JSON.stringify(schema)}</script></Head>
     <main className="vcp-ecosystem-page"><header className="vcp-ecosystem-hero"><p className="vcp-eyebrow">{translate({ id: 'ecosystem.eyebrow', message: 'Beyond the player / Zaions' })}</p>
       <h1>{translate({ id: 'ecosystem.title', message: 'What else does Zaions make?' })}</h1><p>{translate({ id: 'ecosystem.intro', message: 'Zaions makes products for jobs beyond online video. Look around. This page shows the other products from the same team, from a messaging app and a property game to developer packages and cleanup tools. Open a card to see what that product does, where it runs and the limit that matters before you visit it, then follow the link to the product\'s own site. These products have their own accounts and workflows; seeing them here does not mean they connect to Video Controls Plus.' })}</p>

@@ -1,6 +1,6 @@
 ---
 title: Developers changelog
-description: Changes to the Video Controls Plus API, assistant address, webhooks and two-step sign-in, newest first.
+description: "Changes to the Video Controls Plus API, access keys, assistant address, webhooks and two-step sign-in, newest first, for anyone building on their library."
 last_update:
   date: 2026-11-21
 ---

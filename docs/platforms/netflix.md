@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus on Netflix
 sidebar_label: Netflix
-description: Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on, and recovery keys take over in one case.
+description: "Speed and the core controls work on Netflix; the Netflix extras stay off until you switch them on, and recovery keys take over after the Household screen."
 ---
 
 Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You switch them on the Netflix Features tab in Settings, which needs an account, and [Account and sync](/docs/account-and-sync) covers that.

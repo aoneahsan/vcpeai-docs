@@ -1,7 +1,7 @@
 ---
 title: Pause the extension on one site
 sidebar_label: Pause per site
-description: Pause Video Controls Plus on a single site from the popup, for 1 hour, 4 hours, 1 day, 1 week, or until you turn it back on.
+description: "Pause Video Controls Plus on one site from the popup, for 1 hour, 4 hours, 1 day, 1 week, or until you turn it back on. Your other sites keep working."
 ---
 
 Open the popup on the site and click **Pause on this site**. That switches the whole extension off on that one site, with no widget and no shortcuts, and nothing changes on your other sites.

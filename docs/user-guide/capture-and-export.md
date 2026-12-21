@@ -1,7 +1,7 @@
 ---
 title: Make GIFs, clips, time-lapses and contact sheets
 sidebar_label: Capture and export
-description: With a connected account, make a GIF, record a clip or a time-lapse, take a screenshot burst, build a contact sheet and annotate a screenshot, all made on your device.
+description: "With a connected account, make a GIF, a clip or a time-lapse, take a screenshot burst, build a contact sheet and draw on a screenshot, all on your device."
 ---
 
 Capture & export makes a GIF, a clip, a time-lapse, a burst of screenshots or a contact sheet from the video, and it lets you draw on a screenshot. Open the widget's Tools tab and find **Capture & export**. It needs [a connected account](/docs/account-and-sync), like the [screenshot](/docs/user-guide/screenshots).

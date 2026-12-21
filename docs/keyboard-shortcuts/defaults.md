@@ -1,7 +1,7 @@
 ---
 title: Default keyboard shortcuts
 sidebar_label: Default shortcuts
-description: "Every default key in Video Controls Plus: letter and digit keys need Ctrl + Alt, only the bracket, punctuation and Esc keys work alone, and the optional shortcuts start with no key."
+description: "Every default key in Video Controls Plus: letter and digit keys need Ctrl + Alt, only bracket, punctuation and Esc keys work alone; extras start unset."
 ---
 
 Letter and digit keys need `Ctrl + Alt`; only `[`, `]`, `=`, `\`, `'`, `,`, `.` and `Esc` work alone. That keeps the extension's keys away from the keys a site's own player uses.

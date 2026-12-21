@@ -1,7 +1,7 @@
 ---
 title: AI features and what they send
 sidebar_label: AI features
-description: Video summaries and LinkedIn writing help run on the Shared allowance, your own OpenAI or Anthropic key, or a local model. Speak runs on the Shared allowance only. Here is what each one sends.
+description: "Video summaries, LinkedIn writing help and Speak: which runs on the Shared allowance, your own OpenAI or Anthropic key or a local model, and what it sends."
 ---
 
 Video Controls Plus has three AI features: a summary of a YouTube video made from its captions, writing help on LinkedIn, and Speak, which turns what you say into a note. Each runs only when you start it. Your own key or a local model needs no account, and the Shared allowance and Speak need a [connected account](/docs/account-and-sync).

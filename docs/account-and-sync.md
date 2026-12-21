@@ -1,7 +1,7 @@
 ---
 title: Account, sync, export and delete
 sidebar_label: Account and sync
-description: How to connect Video Controls Plus to your account on the website, what connecting adds, how sync works, how to buy Pro, and how to export or delete your data.
+description: "How to connect Video Controls Plus to your account on the website, what connecting adds, how sync works, how to buy Pro, and how to export or delete data."
 ---
 
 There is no sign-in inside the extension. You create your account on [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com), where you sign in with Google, and then you connect the extension to it. Connecting works the same way on Chrome, Edge and Firefox.

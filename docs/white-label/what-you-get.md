@@ -1,7 +1,7 @@
 ---
 title: What you get with a white-label license or a buyout
 sidebar_label: What you get
-description: What the Video Controls Plus team delivers with a white-label license of the browser extension, and what a source buyout hands over.
+description: "What the Video Controls Plus team delivers with a white-label license: the extension and site under your brand, kept current, or the source with a buyout."
 last_update:
   date: 2026-11-27
 ---

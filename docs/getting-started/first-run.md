@@ -1,7 +1,7 @@
 ---
 title: Your first video with Video Controls Plus
 sidebar_label: First run
-description: Open a video, change the speed with the bracket keys, find the widget and the popup, and see which controls need a connected account.
+description: "Open a video, press ] to go 0.1x faster, find the widget and the popup, and see which Video Controls Plus controls work now and which need an account."
 ---
 
 Open any page with a video and press `]`. The video goes 0.1x faster, and you've used the extension.

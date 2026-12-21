@@ -1,8 +1,8 @@
 import React, { type ReactNode } from 'react';
 import { TitleFormatterProvider } from '@docusaurus/theme-common/internal';
 
-/** Search results cut a title at about 70 characters. */
-const LIMIT = 70;
+/** Titles stay within 60 characters, the length search results show whole. */
+const LIMIT = 60;
 
 /** "Page | Video Controls Plus Docs" when it fits; a long page title keeps its own words and the shortest ending that does. */
 const formatter: React.ComponentProps<typeof TitleFormatterProvider>['formatter'] = (params) => {

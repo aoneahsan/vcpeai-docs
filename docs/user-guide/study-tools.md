@@ -1,7 +1,7 @@
 ---
 title: Study with a timer, a transcript and chapters
 sidebar_label: Study tools
-description: Run focus rounds and breaks with the Study timer, read a video's own captions as a transcript, turn them into chapters with one AI run, and practice a loop.
+description: "Run focus rounds and breaks with the Study timer, read a video's own captions as a transcript, make chapters with one AI run, and practice a loop."
 ---
 
 The Study timer runs focus rounds and breaks, the transcript panel shows the captions a video already has beside it, and **Make chapters with AI** turns those captions into chapters. The timer and the transcript need no account.

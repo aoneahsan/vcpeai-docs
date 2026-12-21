@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus on YouTube
 sidebar_label: YouTube
-description: On YouTube the core controls work as on any site, and each of the YouTube extras has its own switch in Settings; most are on by default.
+description: "On YouTube the core controls work as on any site, and each YouTube extra, like Comment Search or the Dislike Counter, has its own switch. Most start on."
 ---
 
 On YouTube you get the same controls as everywhere and a set of extras made for YouTube: Comment Search, a Dislike Counter, a Channel Blocker and subtitle and thumbnail downloads are on from the start, and each one has its own switch in Settings. The extras that are on by default run without an account. Only the YouTube Features tab in Settings, where you switch them, needs an account, and [Account and sync](/docs/account-and-sync) covers that.

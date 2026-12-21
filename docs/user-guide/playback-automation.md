@@ -1,7 +1,7 @@
 ---
 title: Let playback run on its own with Automation
 sidebar_label: Playback automation
-description: Block autoplay, keep a speed per site, ramp the speed up, set reminders and pause other tabs, with no account; Up next and resume from another device need a connected account.
+description: "Block autoplay, keep a speed per site, ramp the speed up, set reminders and pause other tabs with no account. Up next and cross-device resume need one."
 ---
 
 Automation blocks autoplay, keeps a speed for each site, ramps the speed up slowly and reminds you to watch a video later. Open the widget's Playback tab and find **Automation**. None of it needs an account.
