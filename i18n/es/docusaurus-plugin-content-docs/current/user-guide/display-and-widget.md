@@ -13,7 +13,7 @@ En Configuración → General → **Modo de visualización** eliges cómo aparec
 | Widget flotante | Panel de controles que puedes arrastrar a cualquier lugar. Es el modo inicial. |
 | Solo avisos | Un pequeño indicador cuando cambia la velocidad, sin panel |
 
-Herramientas → **Pantalla y tema** del widget ofrece la misma elección como **Flotante** y **Avisos**.
+Herramientas → **Modo de visualización** del widget ofrece la misma elección como **Flotante** y **Avisos**.
 
 Solo avisos es útil si controlas todo con el teclado, conoces tus atajos y no quieres un panel encima del vídeo.
 

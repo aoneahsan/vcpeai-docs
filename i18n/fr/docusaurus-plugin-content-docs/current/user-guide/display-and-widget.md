@@ -13,7 +13,7 @@ Vous pouvez choisir l’affichage des commandes dans **Paramètres → Général
 | **Widget flottant** | Un panneau de commande que vous pouvez déplacer ; c’est le mode initial |
 | **Notifications uniquement** | Un petit indicateur lors des changements de vitesse, sans panneau |
 
-Dans l’onglet **Outils** du widget, le réglage **Affichage et thème** propose les mêmes modes sous les noms **Flottant** et **Notifications**.
+Dans l’onglet **Outils** du widget, le réglage **Mode d’affichage** propose les mêmes modes sous les noms **Flottant** et **Notifications**.
 
 Le mode Notifications uniquement convient si vous utilisez déjà les raccourcis clavier et souhaitez garder l’image dégagée pendant la lecture.
 
