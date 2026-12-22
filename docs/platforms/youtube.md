@@ -1,10 +1,10 @@
 ---
 title: Video Controls Plus on YouTube
 sidebar_label: YouTube
-description: "On YouTube the core controls work as on any site, and each YouTube extra, like Comment Search or the Dislike Counter, has its own switch. Most start on."
+description: "On YouTube the core controls work as on any site, and each YouTube extra, like Comment Search or the Dislike Counter, has its own switch. 25 of the 60 start on."
 ---
 
-On YouTube you get the same controls as everywhere and a set of extras made for YouTube: Comment Search, a Dislike Counter, a Channel Blocker and subtitle and thumbnail downloads are on from the start, and each one has its own switch in Settings. The extras that are on by default run without an account. Only the YouTube Features tab in Settings, where you switch them, needs an account, and [Account and sync](/docs/account-and-sync) covers that.
+On YouTube you get the same controls as everywhere and a set of extras made for YouTube: Comment Search, a Dislike Counter, a Channel Blocker and subtitle and thumbnail downloads are on from the start, and each one has its own switch in Settings. The extras that are on by default run without an account. Only the YouTube features tab in Settings, where you switch them, needs an account, and [Account and sync](/docs/account-and-sync) covers that.
 
 ## The core controls
 
@@ -12,7 +12,7 @@ Speed, the widget and the shortcuts work on YouTube as they do everywhere. Press
 
 ## What is on by default
 
-Most YouTube extras are on from the start. A few are off until you turn them on.
+25 of the 60 YouTube extras are on from the start. The other 35 are off until you turn them on.
 
 | Extra | What it does | Default |
 |---|---|---|
@@ -30,10 +30,10 @@ Ad Skip clicks the button YouTube shows. It does not remove ads, and it does not
 ## Where the switches are
 
 1. Open Settings.
-2. Go to the **YouTube Features** tab.
+2. Go to the **YouTube features** tab.
 3. Connect an account if the tab asks you to.
 
-The extras are grouped: Comments, Discovery & Blocking, Navigation, Viewing Experience, Player, Productivity, Learning, Analytics, Advanced and Downloads. What each of the 62 does, and where it stops, is in [the guide to every YouTube extra](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide).
+The extras are grouped: Comments, Discovery & Blocking, Navigation, Viewing Experience, Player, Productivity, Learning, Analytics, Advanced and Downloads. What each of the 60 does, and where it stops, is in [the guide to every YouTube extra](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide).
 
 Each extra has two switches.
 

@@ -10,11 +10,11 @@ Chacun peut vérifier une licence sur la [page de vérification](https://vcpeai.
 
 ## Par clé de licence {#by-license-key}
 
-Choisissez **License key**, collez la clé et cliquez sur **Check**. La page indique si la licence est active, le titulaire, les domaines couverts, son statut et la date de fin des mises à jour. Elle ne révèle ni adresse e-mail, ni numéro de téléphone, ni tarif.
+Choisissez **Clé de licence**, collez la clé et cliquez sur **Vérifier**. La page indique si la licence est active, le titulaire, les domaines couverts, son statut et la date de fin des mises à jour. Elle ne révèle ni adresse e-mail, ni numéro de téléphone, ni tarif.
 
 ## Par domaine {#by-domain}
 
-Choisissez **Domain**, saisissez le nom d’hôte, par exemple `videos.example.com`, puis cliquez sur **Check**. Notre service de licences lit le fichier publié par ce domaine et vérifie la clé qu’il contient.
+Choisissez **Domaine**, saisissez le nom d’hôte, par exemple `videos.example.com`, puis cliquez sur **Vérifier**. Notre service de licences lit le fichier publié par ce domaine et vérifie la clé qu’il contient.
 
 | Réponse | Signification |
 |---|---|

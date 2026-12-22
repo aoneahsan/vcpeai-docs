@@ -4,7 +4,7 @@ sidebar_label: YouTube
 description: Sur YouTube, les commandes vidéo habituelles fonctionnent, et chaque outil YouTube possède son propre interrupteur dans les paramètres.
 ---
 
-Sur YouTube, vous disposez des mêmes commandes que sur les autres sites, plus des outils dédiés. La recherche dans les commentaires, le compteur de pouces vers le bas, le blocage de chaînes et le téléchargement de sous-titres et de miniatures sont activés au départ. Chacun possède son propre interrupteur dans les paramètres. Les outils activés par défaut fonctionnent sans compte. Seul l’onglet YouTube Features, qui permet de les modifier, demande d’[associer un compte](/fr/docs/account-and-sync).
+Sur YouTube, vous disposez des mêmes commandes que sur les autres sites, plus des outils dédiés. La recherche dans les commentaires, le compteur de pouces vers le bas, le blocage de chaînes et le téléchargement de sous-titres et de miniatures sont activés au départ. Chacun possède son propre interrupteur dans les paramètres. Les outils activés par défaut fonctionnent sans compte. Seul l’onglet Fonctions YouTube, qui permet de les modifier, demande d’[associer un compte](/fr/docs/account-and-sync).
 
 ## Commandes habituelles {#the-core-controls}
 
@@ -12,7 +12,7 @@ La vitesse, le widget et les raccourcis fonctionnent sur YouTube comme ailleurs.
 
 ## Outils activés par défaut {#what-is-on-by-default}
 
-La plupart des outils YouTube sont activés au départ. Quelques-uns doivent être activés dans les paramètres.
+Sur les 60 outils YouTube, 25 sont activés au départ. Les 35 autres s’activent dans les paramètres.
 
 | Outil | Fonction | Réglage initial |
 |---|---|---|
@@ -30,10 +30,10 @@ Ad Skip clique sur le bouton affiché par YouTube. Il ne retire pas les publicit
 ## Emplacement des interrupteurs {#where-the-switches-are}
 
 1. Ouvrez les paramètres.
-2. Sélectionnez l’onglet **YouTube Features**.
+2. Sélectionnez l’onglet **Fonctions YouTube**.
 3. Associez un compte si l’onglet le demande.
 
-Les outils sont regroupés par commentaires, découverte et blocage, navigation, visionnage, lecteur, productivité, apprentissage, analyse, fonctions avancées et téléchargements. Le [guide des 62 outils YouTube](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) explique le rôle et les limites de chacun.
+Les outils sont regroupés par commentaires, découverte et blocage, navigation, visionnage, lecteur, productivité, apprentissage, analyse, fonctions avancées et téléchargements. Le [guide des 60 outils YouTube](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) explique le rôle et les limites de chacun.
 
 Chaque outil possède deux interrupteurs :
 

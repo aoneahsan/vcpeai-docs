@@ -32,12 +32,12 @@ Ouvrez le panneau de l’extension sur le site. Il affiche son nom et l’un de 
 | Enabled | Vous avez activé l’extension sur ce site |
 | Not enabled | L’extension ne fonctionne pas sur ce site |
 
-Si l’état indique **Not enabled**, cliquez sur **Enable on this site**. La liste intégrée se trouve dans Paramètres → Site Settings → **Supported Sites**.
+Si l’état indique **Non activé**, cliquez sur **Activer sur ce site**. La liste intégrée se trouve dans Paramètres → Paramètres des sites → **Sites pris en charge**.
 
 ## Si les commandes n’apparaissent pas {#when-the-controls-do-not-appear}
 
-- Le site est en pause. Ouvrez le panneau et cliquez sur **Resume**. Voir [Mettre l’extension en pause sur un site](/fr/docs/getting-started/pause-per-site).
-- Le panneau indique **Not enabled**. Cliquez sur **Enable on this site**.
+- Le site est en pause. Ouvrez le panneau et cliquez sur **Reprendre**. Voir [Mettre l’extension en pause sur un site](/fr/docs/getting-started/pause-per-site).
+- Le panneau indique **Non activé**. Cliquez sur **Activer sur ce site**.
 - La page ne contient pas de vidéo HTML5 standard : l’extension n’a rien à contrôler.
 - Le widget est masqué. Appuyez sur `Esc` ou `Ctrl + Alt + H`.
 

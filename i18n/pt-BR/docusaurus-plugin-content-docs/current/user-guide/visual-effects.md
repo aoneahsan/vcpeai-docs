@@ -10,24 +10,24 @@ Cada efeito altera apenas a imagem na página, nunca o arquivo de vídeo. Alguns
 
 ## Efeitos e sobreposições
 
-Abra a aba Filtros do widget e encontre **Efeitos e sobreposições**.
+Abra a aba Filtros do widget e encontre **Visuais e textos**.
 
 | Controle | O que faz |
 |---|---|
-| **Gradação de cor** | Uma de 20, como Teal & orange, Film noir, Vintage 8mm, Golden hour e Moonlight, com controle de **Intensidade** |
-| **Estilo artístico** | Pintura a óleo, desenho a lápis, gravura ou relevo colorido |
+| **Tratamento de cor** | Uma de 20, como Teal & orange, Film noir, Vintage 8mm, Golden hour e Moonlight, com controle de **Intensidade** |
+| **Visual artístico** | Pintura a óleo, desenho a lápis, gravura ou relevo colorido |
 | **Nitidez** | De 0% a 100%, em passos de 10, antes dos ajustes de cor |
 | **Vinheta** | Escurece os cantos |
 | **Granulação de filme** | Adiciona grãos parados ou em movimento |
-| **Texto** | Coloca seu **Texto sobreposto** em um canto |
-| **Desfocar uma região** | Arraste um retângulo sobre o trecho a desfocar |
+| **Texto** | Coloca seu **Texto sobre o vídeo** em um canto |
+| **Desfocar uma área** | Arraste um retângulo sobre o trecho a desfocar |
 | **Desativar todos os efeitos** | Restaura a imagem |
 
 A região desfocada permanece até você usar **Remover regiões desfocadas** ou mudar de vídeo. Nenhum pixel do vídeo é lido; o desfoque ocorre na página.
 
 ## Configurações dos efeitos
 
-Configurações → Recursos de vídeo → **Efeitos** traz **Intensidade da vinheta**, **Intensidade da granulação**, **Granulação em movimento**, **Texto sobreposto** e **Canto do texto** (superior esquerdo, superior direito, inferior esquerdo ou inferior direito). **Redefinir efeitos** restaura os valores.
+Configurações → Recursos de vídeo → **Efeitos** traz **Intensidade da vinheta**, **Intensidade da granulação**, **Granulação em movimento**, **Texto sobre o vídeo** e **Canto do texto** (superior esquerdo, superior direito, inferior esquerdo ou inferior direito). **Redefinir efeitos** restaura os valores.
 
 Os efeitos funcionam junto com [Filtros de vídeo](/docs/user-guide/video-filters) e [Conforto](/docs/user-guide/comfort-and-accessibility), inclusive em tela cheia.
 
@@ -35,10 +35,10 @@ Os efeitos funcionam junto com [Filtros de vídeo](/docs/user-guide/video-filter
 
 Abra **Zoom e ajuste** na aba Visualização do widget. Não exige conta.
 
-1. Pressione **Ampliar** ou **Reduzir**. O zoom vai de 1x a 4x em passos de 0,25x; o gesto de pinça no trackpad também funciona.
+1. Pressione **Aumentar zoom** ou **Diminuir zoom**. O zoom vai de 1x a 4x em passos de 0,25x; o gesto de pinça no trackpad também funciona.
 2. Use as quatro setas para mover a imagem.
-3. Ative **Lupa: seguir o cursor** para acompanhar o mouse.
-4. Escolha um **Ajuste**: Original, Preencher (corta as faixas), Esticar, 4:3, 16:9 ou 21:9.
+3. Ative **Lupa: seguir o ponteiro** para acompanhar o mouse.
+4. Escolha um **Ajustar**: Original, Preencher (corta as faixas), Esticar, 4:3, 16:9 ou 21:9.
 
 **Voltar à imagem original** redefine o zoom. Ele funciona com rotação, espelhamento e inversão. **Redefinir transformação** não altera o zoom. Um vídeo novo começa em Original, e nada desta seção é armazenado.
 

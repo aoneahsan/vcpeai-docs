@@ -36,9 +36,9 @@ Les vitesses prédéfinies et leurs raccourcis se modifient dans le même onglet
 
 ## Rétablir les valeurs par défaut {#go-back-to-the-defaults}
 
-Cliquez sur **Reset All** en haut de l’onglet. Après confirmation, les raccourcis et les vitesses prédéfinies retrouvent leurs valeurs initiales.
+Cliquez sur **Tout réinitialiser** en haut de l’onglet. Après confirmation, les raccourcis et les vitesses prédéfinies retrouvent leurs valeurs initiales.
 
-La catégorie des commandes de récupération Netflix possède son propre bouton **Reset**, qui rétablit seulement les touches Netflix.
+La catégorie des commandes de récupération Netflix possède son propre bouton **Réinitialiser**, qui rétablit seulement les touches Netflix.
 
 ## Retrouver vos touches sur un autre appareil {#your-keys-on-another-device}
 

@@ -4,13 +4,13 @@ sidebar_label: Outils d’étude
 description: "Alternez sessions de concentration et pauses, lisez les sous-titres sous forme de transcription, créez des chapitres et répétez un passage."
 ---
 
-Le minuteur d’étude alterne concentration et pauses. Le panneau de transcription affiche les sous-titres déjà présents à côté de la vidéo. **Créer des chapitres avec l’IA** transforme ces sous-titres en chapitres. Le minuteur et la transcription ne demandent pas de compte.
+Le minuteur d’étude alterne concentration et pauses. Le panneau de transcription affiche les sous-titres déjà présents à côté de la vidéo. **Créer les chapitres avec l’IA** transforme ces sous-titres en chapitres. Le minuteur et la transcription ne demandent pas de compte.
 
 ## Minuteur d’étude {#study-timer}
 
 Ouvrez l’onglet **Intelligent** du widget, puis **Minuteur d’étude**.
 
-1. Choisissez un **préréglage** : classique 25/5, court 15/3, concentration longue 50/10, étude 45/10 ou **Durées personnalisées**.
+1. Choisissez un **préréglage** : classique 25/5, court 15/3, concentration longue 50/10, étude 45/10 ou **Vos propres durées**.
 2. Appuyez sur **Démarrer**. Le minuteur indique concentration, pause ou longue pause, ainsi que le tour en cours.
 3. Utilisez **Pause**, **Reprendre** ou **Passer à la pause** selon vos besoins.
 4. **Réinitialiser le minuteur** recommence la session.
@@ -32,9 +32,9 @@ Si la vidéo n’a pas de sous-titres, le panneau l’indique. L’extension ne 
 
 ## Chapitres à partir des sous-titres {#chapters-from-the-captions}
 
-Dans le panneau de transcription, appuyez sur **Créer des chapitres avec l’IA**. Une utilisation de l’IA crée entre 3 et 15 chapitres à partir des sous-titres. Elle suit le même accès que le résumé IA : votre allocation partagée avec un compte connecté, votre propre clé ou un modèle local. Consultez les [fonctions IA](/fr/docs/ai-features).
+Dans le panneau de transcription, appuyez sur **Créer les chapitres avec l’IA**. Une utilisation de l’IA crée entre 3 et 15 chapitres à partir des sous-titres. Elle suit le même accès que le résumé IA : votre allocation partagée avec un compte connecté, votre propre clé ou un modèle local. Consultez les [fonctions IA](/fr/docs/ai-features).
 
-Cliquez sur un chapitre pour y accéder ; le chapitre en cours est marqué. **Copier les chapitres** produit des lignes au format « 0:00 Titre ». **Recréer** utilise une nouvelle exécution. Les chapitres restent dans ce navigateur pour un maximum de 50 vidéos.
+Cliquez sur un chapitre pour y accéder ; le chapitre en cours est marqué. **Copier les chapitres** produit des lignes au format « 0:00 Titre ». **Recommencer** utilise une nouvelle exécution. Les chapitres restent dans ce navigateur pour un maximum de 50 vidéos.
 
 ## Répéter un passage {#practice-a-part}
 

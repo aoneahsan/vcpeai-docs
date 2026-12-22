@@ -8,7 +8,7 @@ En LinkedIn hace más que controlar vídeos: evalúa la integridad de tu perfil,
 
 ## Herramientas
 
-Una herramienta abre su panel, exporta o descarga al instante. Cada una de las 48 tiene su sección, pasos, ejemplo y preguntas frecuentes en las páginas de LinkedIn del sitio web, empezando por [herramientas del perfil](https://vcpeai.aoneahsan.com/features/linkedin-profile).
+Una herramienta abre su panel, exporta o descarga al instante. Cada una de las 48 tiene su sección, con lo que hace, los pasos y sus límites, en las páginas de LinkedIn del sitio web, empezando por [herramientas del perfil](https://vcpeai.aoneahsan.com/features/linkedin-profile).
 
 | Herramienta | Acción | Estado inicial |
 |---|---|---|

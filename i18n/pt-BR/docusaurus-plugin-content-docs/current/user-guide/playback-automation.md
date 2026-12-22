@@ -10,9 +10,9 @@ Configurações → Recursos de vídeo → **Automação da reprodução** lista
 
 ## Bloquear reprodução automática
 
-Pressione **Bloquear reprodução automática aqui**. Os vídeos deste site aguardam você pressionar reproduzir e mostram “Reprodução automática bloqueada — pressione reproduzir”.
+Pressione **Bloquear a reprodução automática aqui**. Os vídeos deste site aguardam você pressionar reproduzir e mostram “Reprodução automática bloqueada — pressione reproduzir”.
 
-Para bloquear em todos os sites, ative **Bloquear reprodução automática em todos os sites** nas Configurações e adicione exceções em **Sites em que a reprodução automática é permitida**. Marque **Avisar quando um vídeo bloqueado estiver pronto** para receber um aviso quando um vídeo em aba oculta puder ser iniciado.
+Para bloquear em todos os sites, ative **Bloquear a reprodução automática em todos os sites** nas Configurações e adicione exceções em **Sites com reprodução automática permitida**. Marque **Avisar quando um vídeo bloqueado estiver pronto** para receber um aviso quando um vídeo em aba oculta puder ser iniciado.
 
 ## Guardar uma velocidade para o site
 
@@ -24,7 +24,7 @@ Escolha a velocidade final entre 1.25x e 2.5x e o tempo entre 5 e 30 minutos. Pr
 
 ## Lembrar de assistir
 
-Pressione **Lembrar de assistir** e escolha **Em 1 hora**, **Hoje às 20:00**, **Amanhã às 08:00** ou **Escolher data e hora…**. Defina **Repetir** como **Uma vez**, **Diariamente** ou **Semanalmente** e pressione **Definir**. Uma notificação do navegador aparece no horário; clique para abrir o vídeo. No YouTube, ele abre no ponto salvo. Você pode manter até 50 lembretes ao mesmo tempo.
+Pressione **Me lembrar de assistir** e escolha **Daqui a 1 hora**, **Hoje às 20:00**, **Amanhã às 08:00** ou **Escolher data e hora…**. Defina **Repetir** como **Uma vez**, **Todo dia** ou **Toda semana** e pressione **Definir**. Uma notificação do navegador aparece no horário; clique para abrir o vídeo. No YouTube, ele abre no ponto salvo. Você pode manter até 50 lembretes ao mesmo tempo.
 
 ## Um vídeo por vez
 
@@ -32,11 +32,11 @@ Em Configurações → Recursos de vídeo, ative **Pausar vídeos em outras abas
 
 ## Próximo vídeo de Assistir mais tarde
 
-Exige [uma conta conectada](/docs/account-and-sync) e começa desativado. Em Configurações → Recursos de vídeo, ative **Reproduzir minha lista Assistir mais tarde em ordem** e escolha uma **Contagem regressiva** de 5, 10 ou 15 segundos. Ao terminar um vídeo, um cartão conta até o próximo item da lista, ou até o primeiro caso o vídeo atual não esteja nela. Há botões **Reproduzir agora** e **Cancelar**. Após o último item, nada começa. Voltar a reproduzir ou buscar um ponto anterior cancela a passagem; um vídeo em repetição não termina e, portanto, não avança.
+Exige [uma conta conectada](/docs/account-and-sync) e começa desativado. Em Configurações → Recursos de vídeo, ative **Tocar minha lista Assistir mais tarde em ordem** e escolha uma **Contagem regressiva** de 5, 10 ou 15 segundos. Ao terminar um vídeo, um cartão conta até o próximo item da lista, ou até o primeiro caso o vídeo atual não esteja nela. Há botões **Reproduzir agora** e **Cancelar**. Após o último item, nada começa. Voltar a reproduzir ou buscar um ponto anterior cancela a passagem; um vídeo em repetição não termina e, portanto, não avança.
 
 ## Retomar em outro dispositivo
 
-Com **Lembrar posição de reprodução** e Histórico de vídeos ativados, uma conta conectada permite continuar de onde outro dispositivo parou. A extensão pergunta: “Você chegou a 12:40 em outro dispositivo. Retomar?”. Isso ocorre apenas se este navegador não tiver uma posição própria salva e se o ponto não estiver muito perto do fim.
+Com **Lembrar onde parei** e Histórico de vídeos ativados, uma conta conectada permite continuar de onde outro dispositivo parou. A extensão pergunta: “Você chegou a 12:40 em outro dispositivo. Retomar?”. Isso ocorre apenas se este navegador não tiver uma posição própria salva e se o ponto não estiver muito perto do fim.
 
 ## Atalhos
 

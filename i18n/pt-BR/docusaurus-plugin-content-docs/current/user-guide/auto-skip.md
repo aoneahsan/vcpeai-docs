@@ -30,7 +30,7 @@ Ele usa os botões exibidos pelo site. Se não houver botão, não há o que cli
 
 ## Definir o atraso
 
-**Atraso do avanço** é quanto tempo a extensão espera depois que o botão aparece; o máximo é 2 segundos.
+**Espera para pular (ms)** é quanto tempo a extensão espera depois que o botão aparece; o máximo é 2 segundos.
 
 | Opção | Espera |
 |---|---|

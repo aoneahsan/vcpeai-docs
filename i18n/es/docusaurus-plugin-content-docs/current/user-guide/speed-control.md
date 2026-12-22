@@ -26,7 +26,7 @@ Pulsa `]` o `[` para cambiar la velocidad en pasos de 0,1x, o arrastra el contro
 
 ## Rango de velocidad
 
-Puedes elegir de 0,1x a 16x. El control deslizante y los corchetes llegan hasta 4x. Para ir más rápido, escribe un valor en el campo personalizado de la pestaña Velocidad del widget o en los campos **Velocidad personalizada (0,1x–16x)** de la pestaña General de Configuración.
+Puedes elegir de 0,1x a 16x. El control deslizante y los corchetes llegan hasta 4x. Para ir más rápido, escribe un valor en el campo personalizado de la pestaña Velocidad del widget o en los campos **Velocidad personalizada (0.1x - 16x)** de la pestaña General de Configuración.
 
 El paso siempre es 0,1x. Configuración no tiene controles para cambiar el mínimo, el máximo ni el tamaño del paso.
 

@@ -4,7 +4,7 @@ sidebar_label: Captura e exportação
 description: Com uma conta conectada, crie GIFs, clipes, vídeos acelerados, sequências e folhas de contato e anote capturas, tudo no dispositivo.
 ---
 
-**Captura e exportação** cria GIF, clipe, vídeo acelerado, sequência de capturas ou folha de contato a partir do vídeo e permite desenhar sobre uma captura. Abra a aba Ferramentas do widget. Como [Capturas de tela](/docs/user-guide/screenshots), exige [uma conta conectada](/docs/account-and-sync).
+**Capturar e exportar** cria GIF, clipe, vídeo acelerado, sequência de capturas ou folha de contato a partir do vídeo e permite desenhar sobre uma captura. Abra a aba Ferramentas do widget. Como [Capturas de tela](/docs/user-guide/screenshots), exige [uma conta conectada](/docs/account-and-sync).
 
 Tudo é produzido no dispositivo e salvo como download. Nada é enviado à nuvem.
 
@@ -35,7 +35,7 @@ Durante uma sequência, o botão mostra o número de capturas. **Salvar … como
 
 ## Configurações de captura
 
-Configurações → Recursos de vídeo → **Captura e exportação** define a **Duração do GIF**, **Largura do GIF**, **Velocidade do vídeo acelerado**, o intervalo **Capturar a cada** e o tamanho da **Folha de contato**. **Redefinir configurações de captura** restaura os padrões.
+Configurações → Recursos de vídeo → **Capturar e exportar** define a **Duração do GIF**, **Largura do GIF**, **Velocidade do time-lapse**, o intervalo **Sequência a cada** e o tamanho da **Folha de quadros**. **Redefinir capturas** restaura os padrões.
 
 ## Quando não funciona
 

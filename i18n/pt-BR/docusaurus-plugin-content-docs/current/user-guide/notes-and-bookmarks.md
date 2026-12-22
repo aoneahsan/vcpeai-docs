@@ -32,7 +32,7 @@ No arquivo Markdown, cada nota ocupa uma linha com seu horário, para ficar ao l
 
 ## Adicionar um favorito
 
-Clique em **Favorito** na aba Ferramentas, escolha **Adicionar favorito** no menu de contexto do vídeo ou pressione `Ctrl + Alt + O`. Você pode salvar sem conta; nesse caso, o favorito fica neste navegador.
+Clique em **Marcador** na aba Ferramentas, escolha **Adicionar marcador** no menu de contexto do vídeo ou pressione `Ctrl + Alt + O`. Você pode salvar sem conta; nesse caso, o favorito fica neste navegador.
 
 Com a extensão conectada, um novo favorito é salvo no ponto atual e sincronizado com sua conta. Escolha **Favoritos** em **Sua biblioteca** na aba Ferramentas ou abra a aba **Favoritos** na [página Notas](https://vcpeai.aoneahsan.com/notes?tab=bookmarks) do site para pesquisar, editar, excluir ou exportar favoritos da conta. Favoritos criados antes da conexão permanecem no navegador; conectar depois não os envia automaticamente. A opção **Ativar sincronização na nuvem** controla as configurações separadamente.
 

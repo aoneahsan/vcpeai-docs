@@ -6,13 +6,13 @@ description: Bloquea la reproducción automática, guarda una velocidad por siti
 
 Automatización bloquea el inicio automático, guarda una velocidad por sitio, aumenta la velocidad poco a poco y te recuerda ver vídeos más tarde. Abre Reproducción → **Automatización** en el widget. Estas funciones no necesitan cuenta.
 
-Configuración → Funciones de vídeo → **Automatización de reproducción** muestra los sitios bloqueados y permitidos, velocidades por sitio y recordatorios, con un botón **Eliminar** para cada uno.
+Configuración → Funciones de vídeo → **Automatización de la reproducción** muestra los sitios bloqueados y permitidos, velocidades por sitio y recordatorios, con un botón **Quitar** para cada uno.
 
 ## Bloquear la reproducción automática
 
-Pulsa **Bloquear reproducción automática aquí**. En ese sitio, los vídeos esperan hasta que pulses Reproducir y muestran «Reproducción automática bloqueada: pulsa para ver».
+Pulsa **Bloquear aquí la reproducción automática**. En ese sitio, los vídeos esperan hasta que pulses Reproducir y muestran «Reproducción automática bloqueada: pulsa para ver».
 
-Para bloquearla en todos los sitios, activa **Bloquear reproducción automática en todas partes** en Configuración y añade excepciones en **Sitios donde se permite**. Marca **Avisarme cuando un vídeo bloqueado esté listo** para recibir un aviso si está en una pestaña oculta.
+Para bloquearla en todos los sitios, activa **Bloquear la reproducción automática en todas partes** en Configuración y añade excepciones en **Sitios con la reproducción automática permitida**. Marca **Avisarme cuando un vídeo bloqueado esté listo** para recibir un aviso si está en una pestaña oculta.
 
 ## Guardar una velocidad para un sitio
 
@@ -28,15 +28,15 @@ Pulsa **Recordarme ver este vídeo**, elige **En 1 hora**, **Esta noche a las 20
 
 ## Un vídeo a la vez
 
-En Configuración → Funciones de vídeo, activa **Pausar los vídeos de otras pestañas al iniciar uno**. Cuando empieza un vídeo, se pausan los que se reproducen en otras pestañas de este navegador. Viene desactivado y no requiere cuenta.
+En Configuración → Funciones de vídeo, activa **Pausar los vídeos de otras pestañas al empezar uno**. Cuando empieza un vídeo, se pausan los que se reproducen en otras pestañas de este navegador. Viene desactivado y no requiere cuenta.
 
 ## Siguiente de Ver más tarde
 
-Esta función sí requiere [cuenta conectada](/docs/account-and-sync) y viene desactivada. En Configuración → Funciones de vídeo, activa **Reproducir Ver más tarde en orden** y elige una **Cuenta regresiva** de 5, 10 o 15 segundos. Al terminar un vídeo, una tarjeta muestra el siguiente de tu lista (o el primero si el vídeo actual no está en ella) con **Reproducir ahora** y **Cancelar**. Después del último no se reproduce nada. Repetir el vídeo o retroceder cancela el avance. Un vídeo en bucle nunca termina, así que no avanza al siguiente.
+Esta función sí requiere [cuenta conectada](/docs/account-and-sync) y viene desactivada. En Configuración → Funciones de vídeo, activa **Reproducir mi lista Ver más tarde en orden** y elige una **Cuenta atrás** de 5, 10 o 15 segundos. Al terminar un vídeo, una tarjeta muestra el siguiente de tu lista (o el primero si el vídeo actual no está en ella) con **Reproducir ahora** y **Cancelar**. Después del último no se reproduce nada. Repetir el vídeo o retroceder cancela el avance. Un vídeo en bucle nunca termina, así que no avanza al siguiente.
 
 ## Continuar desde otro dispositivo
 
-Con **Recordar posición de reproducción**, cuenta conectada e Historial de reproducción activado, puedes continuar donde se detuvo otro dispositivo. La extensión pregunta: «Llegaste a 12:40 en otro dispositivo. ¿Continuar?». Solo lo hace si este navegador no tiene su propia posición guardada y el vídeo no está casi terminado.
+Con **Recordar la posición de reproducción**, cuenta conectada e Historial de reproducción activado, puedes continuar donde se detuvo otro dispositivo. La extensión pregunta: «Llegaste a 12:40 en otro dispositivo. ¿Continuar?». Solo lo hace si este navegador no tiene su propia posición guardada y el vídeo no está casi terminado.
 
 ## Atajos
 

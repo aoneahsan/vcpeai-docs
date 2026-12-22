@@ -61,12 +61,16 @@ En **Tus datos**, dentro de la misma pestaña, puedes exportar o eliminar la inf
 | Sentry | Informes de fallos; en Firefox, solo después de conceder el permiso para datos técnicos y de interacción |
 | ipapi.co | Recibe tu IP para la consulta diaria de ubicación; en Firefox, solo después de conceder el permiso para datos técnicos y de interacción |
 | Anthropic, OpenAI y Groq | Texto de una ejecución de IA que inicies, y audio o transcripciones de Speak. [Funciones de IA](/docs/ai-features) detalla qué recibe cada uno. |
+| Native Update | Es un servicio nuestro. Desde la versión 16.10.0 recibe un identificador de instalación aleatorio y la versión de la extensión cuando abres una de sus páginas, y responde con la versión más antigua que aún admitimos. En Firefox, solo después de conceder el permiso para datos técnicos y de interacción |
+| aoneahsan.com | Lo que envías desde **Solicitudes e informes**, en Configuración, después de aprobar allí la conexión. Aparece con tu nombre en un tablón público. |
 
-Cinco funciones contactan con servicios propios solo al usarlas: SponsorBlock (`sponsor.ajay.app`), traducción o subtítulos dobles de Netflix (`api.mymemory.translated.net`), valoraciones de Netflix con tu clave (`www.omdbapi.com`), resúmenes de IA que necesitan obtener subtítulos (`video.google.com/timedtext`) y **Buscar** en **Guardar una palabra** del widget (`en.wiktionary.org`), que recibe únicamente la palabra escrita. La sección 5.9 de la política menciona otro servicio para una función aún no cubierta aquí.
+Cinco funciones contactan con servicios propios solo al usarlas: SponsorBlock (`sponsor.ajay.app`), traducción o subtítulos dobles de Netflix (`api.mymemory.translated.net`), valoraciones de Netflix con tu clave (`www.omdbapi.com`), resúmenes de IA que necesitan obtener subtítulos (`video.google.com/timedtext`) y **Buscar significado** en **Guardar una palabra** del widget (`en.wiktionary.org`), que recibe únicamente la palabra escrita.
+
+Contador de «No me gusta» viene activado y contacta con Return YouTube Dislike (`returnyoutubedislikeapi.com`) cada vez que abres un vídeo de YouTube. Envía el identificador del vídeo. Si lo desactivas en la pestaña **Funciones de YouTube**, no se envía nada. Cronología de patrocinio, desactivada de inicio, también consulta SponsorBlock. Si haces que la extensión lea los subtítulos con una voz en línea del navegador, las líneas leídas llegan al fabricante del navegador. La sección 5.9 de la política tiene la lista completa.
 
 ## Qué no se recopila
 
-Según la política, no se recopilan los vídeos que ves (salvo que actives Historial), contenido de vídeo o archivos multimedia excepto capturas que decidas subir, tu navegación en páginas donde la extensión no actúa, contraseñas, datos de pago ni contenido de las páginas visitadas, excepto el texto que envíes tú mismo a una función de IA y los datos que las cinco funciones anteriores envían a sus servicios.
+Según la política, no se recopilan los vídeos que ves (salvo que actives Historial), contenido de vídeo o archivos multimedia excepto capturas que decidas subir, tu navegación en páginas donde la extensión no actúa, contraseñas, datos de pago ni contenido de las páginas visitadas, excepto el texto que envíes tú mismo a una función de IA y los datos que las funciones anteriores envían a sus servicios.
 
 Tus datos no se venden.
 

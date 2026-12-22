@@ -32,12 +32,12 @@ Abre el popup en el sitio. Muestra su nombre y uno de estos tres estados:
 | Habilitado | Activaste la extensión en este sitio |
 | No habilitado | La extensión no funciona aquí |
 
-Si aparece **No habilitado**, pulsa **Habilitar en este sitio**. La lista integrada está en Configuración → Ajustes de sitios → **Sitios compatibles**.
+Si aparece **Sin activar**, pulsa **Activar en este sitio**. La lista integrada está en Configuración → Ajustes de sitios → **Sitios compatibles**.
 
 ## Si los controles no aparecen
 
 - El sitio está en pausa. Abre el popup y pulsa **Reanudar**. Consulta [Pausa por sitio](/docs/getting-started/pause-per-site).
-- El popup dice **No habilitado**. Pulsa **Habilitar en este sitio**.
+- El popup dice **Sin activar**. Pulsa **Activar en este sitio**.
 - La página no contiene un vídeo HTML5 estándar, así que no hay nada que controlar.
 - El widget está oculto. Pulsa `Esc` o `Ctrl + Alt + H`.
 

@@ -12,7 +12,7 @@ Comprueba primero en el popup que el sitio no esté en pausa y recarga la págin
 
 1. Abre el popup en ese sitio.
 2. Si muestra **En pausa**, pulsa **Reanudar**.
-3. Si muestra **No habilitado**, pulsa **Habilitar en este sitio**.
+3. Si muestra **Sin activar**, pulsa **Activar en este sitio**.
 4. Recarga la página.
 5. Pulsa `Esc` o `Ctrl + Alt + H` por si el widget estaba oculto.
 
@@ -32,7 +32,7 @@ La tabla completa está en [Atajos predeterminados](/docs/keyboard-shortcuts/def
 **Causa:** se habilitan al conectar la extensión a tu cuenta, al igual que el salto automático. El atajo de marcadores `Ctrl + Alt + O` sí funciona sin cuenta y los guarda en este navegador.
 
 1. Abre Configuración → Cuenta y sincronización.
-2. Pulsa **Conectar con tu cuenta** y confirma en el sitio web.
+2. Pulsa **Conecta tu cuenta** y confirma en el sitio web.
 
 Funciona igual en Chrome, Edge y Firefox. Consulta [los pasos y las funciones de la cuenta](/docs/account-and-sync).
 
@@ -40,15 +40,15 @@ Funciona igual en Chrome, Edge y Firefox. Consulta [los pasos y las funciones de
 
 **Causa:** el navegador no la abrió o la cerraste.
 
-1. Vuelve a la extensión. Muestra **Esperando a que conectes…** y tu código.
-2. Pulsa **Abrir la página de nuevo**.
+1. Vuelve a la extensión. Muestra **Esperando a que te conectes...** y tu código.
+2. Pulsa **Abrir la página otra vez**.
 
 ## El código del sitio web es distinto {#the-code-on-the-website-is-different}
 
 **Causa:** la página corresponde a otra solicitud, no a la que espera este navegador.
 
 1. Pulsa **Cancelar** en la página.
-2. Empieza de nuevo desde **Conectar con tu cuenta** en la extensión.
+2. Empieza de nuevo desde **Conecta tu cuenta** en la extensión.
 
 No pulses **Conectar este navegador** si los códigos son distintos.
 
@@ -84,7 +84,7 @@ Comprueba qué cuenta de Google aparece en el sitio web. Si es la que usabas ant
 **Causa:** el deslizador y las teclas `[` y `]` llegan hasta 4x.
 
 1. Escribe un valor hasta 16x en el campo personalizado del widget.
-2. O usa los campos **Velocidad personalizada (0,1x–16x)** en Configuración → General.
+2. O usa los campos **Velocidad personalizada (0.1x - 16x)** en Configuración → General.
 
 ## Cambiaste un interruptor de Netflix o LinkedIn y no pasó nada {#a-netflix-or-linkedin-switch-changed-nothing}
 

@@ -14,8 +14,8 @@ Escolha no cartão **Provedor de IA**, em Configurações → **Recursos de IA**
 
 | Opção | O que você precisa | Destino do texto |
 |---|---|---|
-| **Franquia compartilhada** | Conta conectada | Servidor do Video Controls Plus, que envia à Anthropic. No Pro ou Team, se essa rota estiver indisponível, envia à OpenAI. |
-| **Sua chave OpenAI** ou **Sua chave Anthropic** | Chave de API própria, sem conta | Diretamente do navegador ao provedor |
+| **Cota compartilhada** | Conta conectada | Servidor do Video Controls Plus, que envia à Anthropic. No Pro ou Team, se essa rota estiver indisponível, envia à OpenAI. |
+| **Sua chave da OpenAI** ou **Sua chave da Anthropic** | Chave de API própria, sem conta | Diretamente do navegador ao provedor |
 | **Local (Ollama)** | Ollama no computador | Fica no dispositivo |
 
 Um resumo, uma resposta para o LinkedIn ou uma proposta Speak consome 1 uso diário do seu plano na Franquia compartilhada. O cartão de IA do popup mostra quantos você usou hoje. Limites e nível (Spark, Pulse ou Surge) estão em [Planos](https://vcpeai.aoneahsan.com/plans).
@@ -26,7 +26,7 @@ No Free, a IA às vezes pausa. O cartão mostra “A IA descansa até …”; se
 
 Fale e confira o texto antes de salvar. Speak está em:
 
-- **Extensão:** **Speak a note** na aba **Ferramentas** do widget, em qualquer vídeo. A nota fica marcada no ponto da gravação.
+- **Extensão:** **Falar uma nota** na aba **Ferramentas** do widget, em qualquer vídeo. A nota fica marcada no ponto da gravação.
 - **Site:** Notas, Cartões de estudo, Contato e Sugestões de recursos.
 - **Aplicativo Android:** as mesmas quatro páginas.
 

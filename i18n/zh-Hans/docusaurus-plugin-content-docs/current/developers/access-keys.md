@@ -11,44 +11,44 @@ last_update:
 
 ## 创建密钥 {#making-a-key}
 
-1. 在网站打开“账户”→[“其他应用”](https://vcpeai.aoneahsan.com/account/apps)，按“创建密钥”。
+1. 在网站打开“账号”→[“其他应用”](https://vcpeai.aoneahsan.com/account/apps)，按“创建密钥”。
 2. 填写“名称”，用来辨认所用工具，例如“学习表格同步”。
-3. 勾选可访问的部分。每部分有“读取”“修改”和“删除”3 个选项，至少选择一项读取权限。
-4. 设置“多久后失效”：30、90、365 天或“永不”。只有只读密钥可以永不过期；能够修改或删除的密钥必须有到期日。
+3. 勾选可访问的部分。每部分有“读取”“更改”和“删除”3 个选项，至少选择一项读取权限。
+4. 设置“多久后停止使用”：30、90、365 天或“永不”。只有只读密钥可以永不过期；能够修改或删除的密钥必须有到期日。
 5. 按“创建密钥”并复制。此时是无需重新登录即可完整查看密钥的唯一机会。
 
-创建密钥需要在过去 10 分钟内登录；如果开启[两步登录](./two-step-sign-in.md)，还需要验证码。我们会发送创建通知邮件，邮件不包含密钥。
+创建密钥需要在过去 10 分钟内登录；如果开启[两步验证](./two-step-sign-in.md)，还需要验证码。我们会发送创建通知邮件，邮件不包含密钥。
 
 ## 各项权限控制什么 {#what-each-tick-reaches}
 
 勾选项会变成密钥权限。如果请求没有获准的内容，API 返回 `403 scope_required`，并指出缺少的权限。
 
-| 网站中的部分 | 读取 | 修改 | 删除 | API 资源 |
+| 网站中的部分 | 读取 | 更改 | 删除 | API 资源 |
 |---|---|---|---|---|
 | 书签 | `bookmarks:read` | `bookmarks:write` | `bookmarks:delete` | `bookmarks` |
 | 笔记 | `notes:read` | `notes:write` | `notes:delete` | `notes` |
 | 合集 | `collections:read` | `collections:write` | `collections:delete` | `collections`、`collection_videos` |
-| 闪卡 | `flashcards:read` | `flashcards:write` | `flashcards:delete` | `flashcards` |
+| 学习卡片 | `flashcards:read` | `flashcards:write` | `flashcards:delete` | `flashcards` |
 | 学习路径 | `paths:read` | `paths:write` | `paths:delete` | `learning_paths`、`path_videos` |
-| 观看历史 | `history:read` | | `history:delete` | `watch_history` |
+| 观看记录 | `history:read` | | `history:delete` | `watch_history` |
 | 稍后观看 | `later:read` | `later:write` | `later:delete` | `watch_later` |
-| 文字稿 | `transcripts:read` | `transcripts:write` | `transcripts:delete` | `transcripts`、`transcript_texts` |
+| 字幕文本 | `transcripts:read` | `transcripts:write` | `transcripts:delete` | `transcripts`、`transcript_texts` |
 | 截图 | `screenshots:read` | | | `screenshots` |
-| 设置与快捷键 | `settings:read` | `settings:write` | | `settings` |
+| 设置和快捷键 | `settings:read` | `settings:write` | | `settings` |
 | 设备 | `devices:read` | `devices:write` | `devices:delete` | `devices` |
-| 同步观看 | `parties:read` | | | `watch_parties`、`party_members` |
+| 一起看 | `parties:read` | | | `watch_parties`、`party_members` |
 | 社区网站修复 | `fixes:read` | | | `site_fixes` |
-| 功能请求 | `requests:read` | | | `feature_requests`、`request_votes` |
+| 功能建议 | `requests:read` | | | `feature_requests`、`request_votes` |
 
-空白栏表示网站不提供该操作：观看历史不能修改；截图和共享资源只能读取；设置不能删除。所有密钥无需勾选即可读取计划和当天用量，即 API 中 `account` 资源的 `account:read` 权限。
+空白栏表示网站不提供该操作：观看记录不能修改；截图和共享资源只能读取；设置不能删除。所有密钥无需勾选即可读取计划和当天用量，即 API 中 `account` 资源的 `account:read` 权限。
 
 ## 再次查看密钥 {#showing-a-key-again}
 
-在密钥旁按“再次显示”。只有过去 10 分钟内完成登录，才能再次查看，防止长期打开的浏览器直接交出密钥。开启两步登录时还需验证码；即使此浏览器已被记住，也仍需验证。密钥只会在屏幕上显示一小段时间，复制后请关闭。
+在密钥旁按“再次显示”。只有过去 10 分钟内完成登录，才能再次查看，防止长期打开的浏览器直接交出密钥。开启两步验证时还需验证码；即使此浏览器已被记住，也仍需验证。密钥只会在屏幕上显示一小段时间，复制后请关闭。
 
 ## 更换密钥 {#replacing-a-key}
 
-如果怀疑密钥泄露，或需要新密钥，请按“更换”。新密钥保留原名称和访问范围。旧密钥仍可使用 24 小时，供你完成切换，随后失效。
+如果怀疑密钥泄露，或需要新密钥，请按“替换”。新密钥保留原名称和访问范围。旧密钥仍可使用 24 小时，供你完成切换，随后失效。
 
 ## 移除密钥 {#removing-a-key}
 

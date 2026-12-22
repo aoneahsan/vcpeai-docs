@@ -29,7 +29,7 @@ Os limites de tempo assistido contam minutos apenas neste dispositivo; o PIN é 
 | Este navegador | Com conta conectada | Nome do dispositivo, navegador, sistema operacional, versão da extensão e data da última atividade |
 | Configurações | Com conta conectada e sincronização ativa | Configurações sincronizadas com a conta |
 | Itens que você salva na conta | Com conta conectada, apenas quando você salva cada item | Notas, favoritos, itens para assistir depois, capturas enviadas, detalhes de vídeo extraídos pelo menu de contexto e transcrições salvas, cada um com título e endereço do vídeo. Um favorito também guarda o horário; um registro no diário é um favorito com humor e texto escrito por você. Cartões de estudo criados de vídeos (um momento de questionário ou uma palavra com a linha de legenda como exemplo), vídeos de caminhos de aprendizado e itens de coleções são guardados da mesma forma. |
-| Histórico de vídeos | Somente depois que você ativa **Histórico de vídeos** na aba **Privacidade e dados** das Configurações e reproduz um vídeo com a conta conectada. Vem desativado para cada conta conectada em cada navegador. | Para cada sessão de pelo menos 15 segundos: título e endereço do vídeo, tempo assistido, última posição, partes reproduzidas, data, velocidade e recursos usados. Desativar a opção interrompe novas sessões. As anteriores permanecem na conta até você excluí-las no site ou excluir a conta. |
+| Histórico de vídeos | Somente depois que você ativa **Histórico de exibição** na aba **Privacidade e dados** das Configurações e reproduz um vídeo com a conta conectada. Vem desativado para cada conta conectada em cada navegador. | Para cada sessão de pelo menos 15 segundos: título e endereço do vídeo, tempo assistido, última posição, partes reproduzidas, data, velocidade e recursos usados. Desativar a opção interrompe novas sessões. As anteriores permanecem na conta até você excluí-las no site ou excluir a conta. |
 | Sessões para assistir em grupo | Ao criar ou entrar em uma sessão | Endereço e título do vídeo, código da sessão, participantes e horários de entrada. Durante a sessão, reproduzir, pausar, buscar outro ponto e mudar a velocidade são transmitidos aos participantes pelo Supabase Realtime e não são armazenados. |
 | Relatórios de erros | Por padrão no Chrome e Edge; no Firefox, após a permissão para dados técnicos e de interação | Relatórios de falha enviados ao Sentry |
 | Texto de IA | Apenas quando você inicia um recurso de IA | Legendas do vídeo ou texto que está redigindo. Um registro de cada uso da Franquia compartilhada é guardado por 13 meses, sem o texto. Veja [Recursos de IA](/docs/ai-features). |
@@ -61,12 +61,16 @@ Em **Seus dados**, na mesma aba, você pode exportar ou excluir dados. [Conta e 
 | Sentry | Relatórios de falha; no Firefox, somente após a permissão para dados técnicos e de interação |
 | ipapi.co | Seu IP para a consulta diária de localização; no Firefox, somente após a permissão para dados técnicos e de interação |
 | Anthropic, OpenAI e Groq | Texto de um uso de IA iniciado por você e áudio ou transcrições de Speak. [Recursos de IA](/docs/ai-features) descreve quem recebe o quê. |
+| Native Update | Um serviço nosso. A partir da versão 16.10.0, recebe um ID de instalação aleatório e a versão da extensão quando você abre uma das páginas dela, e responde com a versão mais antiga que ainda aceitamos. No Firefox, somente após a permissão para dados técnicos e de interação |
+| aoneahsan.com | O que você envia por **Pedidos e relatos**, nas Configurações, depois de aprovar a conexão naquele site. O envio aparece com seu nome em um quadro público. |
 
-Cinco recursos entram em contato com serviços próprios apenas enquanto você os usa: SponsorBlock (`sponsor.ajay.app`), tradução ou legendas duplas no Netflix (`api.mymemory.translated.net`), avaliações do Netflix com sua própria chave (`www.omdbapi.com`), resumo de IA que precisa buscar legendas do vídeo (`video.google.com/timedtext`) e **Consultar** em **Salvar uma palavra** no widget (`en.wiktionary.org`), que recebe apenas a palavra digitada. A seção 5.9 da política lista mais um serviço para um recurso ainda não coberto nesta documentação.
+Cinco recursos entram em contato com serviços próprios apenas enquanto você os usa: SponsorBlock (`sponsor.ajay.app`), tradução ou legendas duplas no Netflix (`api.mymemory.translated.net`), avaliações do Netflix com sua própria chave (`www.omdbapi.com`), resumo de IA que precisa buscar legendas do vídeo (`video.google.com/timedtext`) e **Consultar** em **Salvar uma palavra** no widget (`en.wiktionary.org`), que recebe apenas a palavra digitada.
+
+O contador de negativas vem ativado e entra em contato com o Return YouTube Dislike (`returnyoutubedislikeapi.com`) sempre que você abre um vídeo do YouTube. Ele envia o ID do vídeo. Desative-o na aba **Recursos do YouTube** e nada é enviado. A linha do tempo de patrocinadores, desativada por padrão, também consulta o SponsorBlock. Se você fizer a extensão ler as legendas com uma voz on-line do navegador, as linhas lidas vão para o fabricante do navegador. A seção 5.9 da política traz a lista completa.
 
 ## O que não é coletado
 
-A política enumera como não coletados: os vídeos que você assiste (salvo se ativar Histórico de vídeos); conteúdo do vídeo ou arquivos de mídia, exceto uma captura que você escolhe enviar; sua navegação em páginas nas quais a extensão não faz nada; senhas; informações de pagamento; e conteúdo das páginas visitadas, exceto o texto que você mesmo envia a um recurso de IA e o que os cinco recursos acima enviam aos respectivos serviços.
+A política enumera como não coletados: os vídeos que você assiste (salvo se ativar Histórico de vídeos); conteúdo do vídeo ou arquivos de mídia, exceto uma captura que você escolhe enviar; sua navegação em páginas nas quais a extensão não faz nada; senhas; informações de pagamento; e conteúdo das páginas visitadas, exceto o texto que você mesmo envia a um recurso de IA e o que os recursos acima enviam aos respectivos serviços.
 
 Seus dados não são vendidos.
 
@@ -76,7 +80,7 @@ Speak é o único recurso que envia sua voz. A permissão para o microfone é pe
 
 | Onde | O que aparece |
 |---|---|
-| Extensão | **Speak a note** mostra “Permita o microfone uma vez”. Pressione **Abrir a página do microfone**. Na aba “Permitir o microfone para Speak”, pressione **Permitir microfone** e depois Permitir na caixa do navegador. Você faz isso uma vez. |
+| Extensão | **Falar uma nota** mostra “Permita o microfone uma vez”. Pressione **Abrir a página do microfone**. Na aba “Permitir o microfone para Speak”, pressione **Permitir microfone** e depois Permitir na caixa do navegador. Você faz isso uma vez. |
 | Aplicativo Android | O aplicativo solicita o microfone quando você começa a primeira gravação em Speak. |
 | Complemento Firefox | O Firefox também pede sua permissão opcional para “Comunicações pessoais” antes de gravar ou enviar qualquer coisa. |
 

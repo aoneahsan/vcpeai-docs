@@ -34,7 +34,7 @@ En Markdown, cada nota ocupa una línea con su marca de tiempo; así puedes guar
 
 Pulsa **Marcador** en Herramientas, haz clic derecho en el vídeo y elige **Añadir marcador**, o pulsa `Ctrl + Alt + O`. Puedes guardarlo sin cuenta; permanecerá en este navegador.
 
-Con la cuenta conectada, los marcadores nuevos se guardan en el momento actual y se sincronizan. Elige **Marcadores** en **Tu biblioteca** del widget o abre la pestaña **Marcadores** de la [página Notas](https://vcpeai.aoneahsan.com/notes?tab=bookmarks) para buscar, modificar, eliminar o exportar los marcadores de la cuenta. Los que guardaste antes de conectar siguen solo en ese navegador; no se suben automáticamente. **Activar sincronización en la nube** controla por separado la sincronización de ajustes.
+Con la cuenta conectada, los marcadores nuevos se guardan en el momento actual y se sincronizan. Elige **Marcadores** en **Tu biblioteca** del widget o abre la pestaña **Marcadores** de la [página Notas](https://vcpeai.aoneahsan.com/notes?tab=bookmarks) para buscar, modificar, eliminar o exportar los marcadores de la cuenta. Los que guardaste antes de conectar siguen solo en ese navegador; no se suben automáticamente. **Activar la sincronización en la nube** controla por separado la sincronización de ajustes.
 
 ## Descargar la transcripción
 

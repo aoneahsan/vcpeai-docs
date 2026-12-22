@@ -13,7 +13,7 @@ Vous pouvez choisir l’affichage des commandes dans **Paramètres → Général
 | **Widget flottant** | Un panneau de commande que vous pouvez déplacer ; c’est le mode initial |
 | **Notifications uniquement** | Un petit indicateur lors des changements de vitesse, sans panneau |
 
-Dans l’onglet **Outils** du widget, le réglage **Affichage et thème** propose les mêmes modes sous les noms **Floating** et **Notify**.
+Dans l’onglet **Outils** du widget, le réglage **Affichage et thème** propose les mêmes modes sous les noms **Flottant** et **Notifications**.
 
 Le mode Notifications uniquement convient si vous utilisez déjà les raccourcis clavier et souhaitez garder l’image dégagée pendant la lecture.
 
@@ -50,7 +50,7 @@ Vous disposez aussi d’un mode compact et d’un réglage pour réduire les ani
 
 ## Changer la langue {#change-the-language}
 
-Les paramètres, la fenêtre de l’extension et le panneau sur la vidéo sont disponibles en anglais, espagnol, français, allemand et ourdou. **Détection automatique de la langue** utilise la langue du navigateur lorsqu’elle est prise en charge ; **Langue** vous permet d’en choisir une pour les trois surfaces de l’extension.
+Les paramètres, la fenêtre de l’extension et le panneau sur la vidéo sont disponibles en anglais, espagnol, français, allemand et ourdou. **Détecter la langue automatiquement** utilise la langue du navigateur lorsqu’elle est prise en charge ; **Langue** vous permet d’en choisir une pour les trois surfaces de l’extension.
 
 Si la langue de votre navigateur ne fait pas partie de ces cinq langues, l’extension utilise l’anglais jusqu’à ce que vous en choisissiez une autre dans les paramètres. Après un changement de langue, rechargez les pages vidéo déjà ouvertes pour que leur panneau applique votre choix.
 

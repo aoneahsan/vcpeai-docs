@@ -32,7 +32,7 @@ Chrome、Firefox 和 Edge。它们属于一个平台组，一同出售。
 
 ## 我的版本会保留 YouTube、Netflix 和 LinkedIn 功能吗？
 
-会。你的版本包含与 Video Controls Plus 相同的 3 份功能注册表：62 项 YouTube 附加功能、52 项 Netflix 附加功能和 48 项 LinkedIn 工具，默认状态相同。Netflix 附加功能也默认关闭。
+会。你的版本包含与 Video Controls Plus 相同的 3 份功能注册表：60 项 YouTube 附加功能、52 项 Netflix 附加功能和 48 项 LinkedIn 工具，默认状态相同。Netflix 附加功能也默认关闭。
 
 ## 商店一定会接受我的版本吗？
 

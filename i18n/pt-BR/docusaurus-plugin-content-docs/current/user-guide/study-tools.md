@@ -8,16 +8,16 @@ O cronômetro de estudo alterna períodos de foco e pausa. O painel de transcri�
 
 ## Cronômetro de estudo
 
-Abra **Cronômetro de estudo** na aba Inteligente do widget.
+Abra **Temporizador de estudo** na aba Inteligente do widget.
 
-1. Escolha uma **Predefinição**: Clássico 25/5, Curto 15/3, Foco longo 50/10, Estudo 45/10 ou **Durações próprias**.
+1. Escolha uma **Predefinição**: Clássico 25/5, Curto 15/3, Foco longo 50/10, Estudo 45/10 ou **Seus próprios tempos**.
 2. Pressione **Iniciar**. O cronômetro mostra Foco, Pausa ou Pausa longa e o número da rodada.
 3. Use **Pausar**, **Retomar** ou **Ir para a pausa**.
-4. **Redefinir cronômetro** recomeça.
+4. **Reiniciar o temporizador** recomeça.
 
 Ele compara os minutos de foco de hoje com sua **Meta diária de foco** e mostra uma sequência de dias. Um cronômetro funciona para o navegador inteiro, e as contagens permanecem nele.
 
-Em Configurações → Recursos de vídeo → **Cronômetro de estudo**, ajuste as durações, **Pausa longa após (rodadas)** e a meta. Você também pode **Pausar o vídeo durante as pausas**, **Reproduzi-lo novamente ao fim**, emitir **Som ao fim da rodada** ou **Notificação do navegador ao fim da rodada**.
+Em Configurações → Recursos de vídeo → **Temporizador de estudo**, ajuste as durações, **Pausa longa depois de (rodadas)** e a meta. Você também pode **Pausar o vídeo durante as pausas**, **Continuar o vídeo quando a pausa acabar**, emitir **Tocar um som no fim da rodada** ou **Notificação do navegador no fim da rodada**.
 
 ## Transcrição
 
@@ -34,11 +34,11 @@ Funciona apenas em vídeos com legendas. Se não houver, aparece “Este vídeo 
 
 No painel da transcrição, pressione **Criar capítulos com IA**. Um uso de IA transforma as legendas em 3 a 15 capítulos. A rota é a mesma do resumo: Franquia compartilhada com conta conectada, chave própria ou modelo local ([Recursos de IA](/docs/ai-features)).
 
-Clique em um capítulo para ir até ele. O capítulo atual é marcado. **Copiar capítulos** produz linhas “0:00 Título”; **Criar novamente** consome outro uso. Os capítulos ficam neste navegador por vídeo, para até 50 vídeos.
+Clique em um capítulo para ir até ele. O capítulo atual é marcado. **Copiar capítulos** produz linhas “0:00 Título”; **Criar de novo** consome outro uso. Os capítulos ficam neste navegador por vídeo, para até 50 vídeos.
 
 ## Praticar um trecho
 
-Na aba Repetição do widget, **Praticar** ajuda a estudar um trecho difícil da [repetição A-B](/docs/user-guide/ab-loop), que exige conta conectada. **Pausar antes de cada passagem** espera de 1 a 5 segundos em A. **Aumentar a velocidade a cada passagem** acrescenta 5% ou 10% até a velocidade normal. Comece em velocidade baixa.
+Na aba Repetição do widget, **Prática** ajuda a estudar um trecho difícil da [repetição A-B](/docs/user-guide/ab-loop), que exige conta conectada. **Pausar antes de cada repetição** espera de 1 a 5 segundos em A. **Acelerar a cada repetição** acrescenta 5% ou 10% até a velocidade normal. Comece em velocidade baixa.
 
 ## Atalhos
 

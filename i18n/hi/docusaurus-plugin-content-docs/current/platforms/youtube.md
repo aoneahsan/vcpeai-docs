@@ -1,10 +1,10 @@
 ---
 title: YouTube पर Video Controls Plus
 sidebar_label: YouTube
-description: YouTube पर मुख्य नियंत्रण बाकी साइटों जैसे चलते हैं और हर अतिरिक्त टूल का Settings में अपना स्विच है; अधिकांश शुरू में चालू हैं।
+description: YouTube पर मुख्य नियंत्रण बाकी साइटों जैसे चलते हैं और हर अतिरिक्त टूल का सेटिंग्स में अपना स्विच है; 60 में से 25 शुरू में चालू हैं।
 ---
 
-YouTube पर सामान्य नियंत्रणों के साथ YouTube के लिए बने अतिरिक्त टूल मिलते हैं। Comment Search, Dislike Counter, Channel Blocker और सबटाइटल तथा थंबनेल डाउनलोड शुरू में चालू हैं। हर एक का Settings में अपना स्विच है। शुरू में चालू टूल बिना अकाउंट के चलते हैं। केवल उन्हें बदलने वाला Settings का YouTube Features टैब अकाउंट माँगता है। [अकाउंट और सिंक](/docs/account-and-sync) में इसके बारे में पढ़ें।
+YouTube पर सामान्य नियंत्रणों के साथ YouTube के लिए बने अतिरिक्त टूल मिलते हैं। Comment Search, Dislike Counter, Channel Blocker और सबटाइटल तथा थंबनेल डाउनलोड शुरू में चालू हैं। हर एक का सेटिंग्स में अपना स्विच है। शुरू में चालू टूल बिना अकाउंट के चलते हैं। केवल उन्हें बदलने वाला सेटिंग्स का YouTube सुविधाएँ टैब अकाउंट माँगता है। [अकाउंट और सिंक](/docs/account-and-sync) में इसके बारे में पढ़ें।
 
 ## मुख्य नियंत्रण
 
@@ -12,7 +12,7 @@ YouTube पर सामान्य नियंत्रणों के स�
 
 ## शुरू में क्या चालू है
 
-अधिकांश अतिरिक्त टूल शुरू से चालू हैं। कुछ को आपको चालू करना होता है।
+60 में से 25 अतिरिक्त टूल शुरू से चालू हैं। बाकी 35 को आपको चालू करना होता है।
 
 | अतिरिक्त टूल | काम | शुरुआती स्थिति |
 |---|---|---|
@@ -29,11 +29,11 @@ Ad Skip केवल YouTube का दिखाया बटन दबाता
 
 ## स्विच कहाँ हैं
 
-1. Settings खोलें।
-2. **YouTube Features** टैब पर जाएँ।
+1. सेटिंग्स खोलें।
+2. **YouTube सुविधाएँ** टैब पर जाएँ।
 3. टैब कहे तो अकाउंट जोड़ें।
 
-अतिरिक्त टूल Comments, Discovery & Blocking, Navigation, Viewing Experience, Player, Productivity, Learning, Analytics, Advanced और Downloads समूहों में हैं। सभी 62 टूल का काम और सीमा [YouTube अतिरिक्त टूल की गाइड](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) में है।
+अतिरिक्त टूल Comments, Discovery & Blocking, Navigation, Viewing Experience, Player, Productivity, Learning, Analytics, Advanced और Downloads समूहों में हैं। सभी 60 टूल का काम और सीमा [YouTube अतिरिक्त टूल की गाइड](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) में है।
 
 हर टूल के दो स्विच हैं।
 

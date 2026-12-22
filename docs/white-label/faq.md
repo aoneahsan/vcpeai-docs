@@ -32,7 +32,7 @@ Yes, a royalty of 7% of the gross revenue Video Controls Plus earns, not countin
 
 ## Does my copy keep the YouTube, Netflix and LinkedIn extras?
 
-Yes. Your copy carries the same three registries as Video Controls Plus: 62 YouTube extras, 52 Netflix extras and 48 LinkedIn tools, with the same defaults. Netflix extras start off, as they do here.
+Yes. Your copy carries the same three registries as Video Controls Plus: 60 YouTube extras, 52 Netflix extras and 48 LinkedIn tools, with the same defaults. Netflix extras start off, as they do here.
 
 ## Will the stores accept my copy?
 

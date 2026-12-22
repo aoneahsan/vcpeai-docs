@@ -22,6 +22,6 @@ Un renouvellement ajoute 3, 6 ou 12 mois de mises à jour. Il commence à la plu
 
 1. Ouvrez la [page des mises à jour](https://vcpeai.aoneahsan.com/white-label/updates) et choisissez la durée. Le tarif s’affiche en direct.
 2. Saisissez votre clé de licence et l’adresse e-mail utilisée lors de l’achat.
-3. Cliquez sur **Continue to payment**.
+3. Cliquez sur **Continuer vers le paiement**.
 
 La clé commence par `VCPEAI-WL` et figure dans votre e-mail de licence. Si la page ne trouve pas votre licence, comparez la clé et l’adresse e-mail à celles de cet e-mail.

@@ -32,7 +32,7 @@ Le tableau complet figure dans [Raccourcis par défaut](/fr/docs/keyboard-shortc
 **Cause :** ces fonctions nécessitent un compte associé à l’extension, tout comme le saut automatique. Le raccourci des favoris, `Ctrl + Alt + O`, fonctionne aussi sans compte et les enregistre alors localement.
 
 1. Ouvrez l’onglet **Compte et synchronisation** des paramètres.
-2. Cliquez sur **Connecter à votre compte**, puis confirmez l’association sur le site.
+2. Cliquez sur **Connecter votre compte**, puis confirmez l’association sur le site.
 
 La procédure est identique sur Chrome, Edge et Firefox. Consultez [les étapes d’association et les fonctions disponibles](/fr/docs/account-and-sync).
 
@@ -40,21 +40,21 @@ La procédure est identique sur Chrome, Edge et Firefox. Consultez [les étapes 
 
 **Cause possible :** le navigateur n’a pas ouvert l’onglet ou vous l’avez fermé.
 
-1. Revenez à l’extension : elle affiche **Waiting for you to connect...** et votre code.
-2. Cliquez sur **Open the page again**.
+1. Revenez à l’extension : elle affiche **En attente de votre connexion…** et votre code.
+2. Cliquez sur **Rouvrir la page**.
 
 ## Les codes affichés ne correspondent pas {#the-code-on-the-website-is-different}
 
 **Cause :** la page correspond à une autre demande que celle attendue par ce navigateur.
 
-1. Cliquez sur **Cancel** sur la page.
-2. Recommencez depuis l’extension avec **Connecter à votre compte**.
+1. Cliquez sur **Annuler** sur la page.
+2. Recommencez depuis l’extension avec **Connecter votre compte**.
 
-Ne cliquez pas sur **Connect this browser** tant que les deux codes diffèrent.
+Ne cliquez pas sur **Connecter ce navigateur** tant que les deux codes diffèrent.
 
 ## La demande d’association a expiré {#the-connect-request-ran-out-of-time}
 
-**Cause :** le code est valable 10 minutes. Passé ce délai, le site indique **This request is no longer valid.** et l’extension signale l’expiration.
+**Cause :** le code est valable 10 minutes. Passé ce délai, le site indique **Cette demande n’est plus valide.** et l’extension signale l’expiration.
 
 1. Revenez à l’extension.
 2. Cliquez sur **Réessayer**, puis confirmez sur le site dans les 10 minutes.
@@ -84,7 +84,7 @@ Vérifiez quel compte Google est connecté sur le site. S’il s’agit du compt
 **Cause :** le curseur et les touches `[` et `]` sont limités à 4x.
 
 1. Saisissez une vitesse personnalisée dans le widget. Le champ accepte jusqu’à 16x.
-2. Vous pouvez aussi ouvrir l’onglet **Général** des paramètres et utiliser les champs **Custom Speed (0.1x - 16x)**.
+2. Vous pouvez aussi ouvrir l’onglet **Général** des paramètres et utiliser les champs **Vitesse personnalisée (0.1x - 16x)**.
 
 ## Un réglage Netflix ou LinkedIn ne change rien {#a-netflix-or-linkedin-switch-changed-nothing}
 

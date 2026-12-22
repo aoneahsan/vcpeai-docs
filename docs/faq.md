@@ -46,7 +46,7 @@ Yes. The add-on needs Firefox 140 or newer, and connecting to your account works
 
 ## Does it work on Netflix?
 
-Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You turn them on in Settings, on the Netflix Features tab. See [Netflix](/docs/platforms/netflix).
+Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You turn them on in Settings, on the Netflix features tab. See [Netflix](/docs/platforms/netflix).
 
 ## Does Video Controls Plus collect my personal data?
 

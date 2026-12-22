@@ -61,12 +61,16 @@ Video Controls Plus 将你的设置保存在浏览器中。无论是否连接账
 | Sentry | 崩溃报告；Firefox 上仅在允许“技术与交互数据”权限后发送 |
 | ipapi.co | 接收每日位置查询所用的 IP 地址；Firefox 上仅在允许“技术与交互数据”权限后发送 |
 | Anthropic、OpenAI 和 Groq | 你启动的 AI 运行所用文字，以及 Speak 录音的音频或转写文本。[AI 功能](/docs/ai-features)说明各服务会收到什么。 |
+| Native Update | 我们自己的服务。从 16.10.0 版起，当你打开扩展的页面时，它会收到随机安装 ID 和扩展版本，并返回我们仍支持的最低版本。Firefox 上仅在允许“技术与交互数据”权限后发送 |
+| aoneahsan.com | 你通过“设置”中的“请求与反馈”提交的内容，须先在该网站批准连接。内容会连同你的姓名显示在公开看板上。 |
 
-另有 5 项功能只在使用时联系各自的服务：SponsorBlock（`sponsor.ajay.app`）；Netflix 字幕翻译或双语字幕（`api.mymemory.translated.net`）；使用你自己的密钥查询 Netflix 评分（`www.omdbapi.com`）；AI 摘要需要获取视频字幕时（`video.google.com/timedtext`）；以及浮动控件“保存单词”中的“查询”（`en.wiktionary.org`，只接收你输入的单词）。政策第 5.9 节还列出一项服务，对应的功能尚未在本文档中介绍。
+另有 5 项功能只在使用时联系各自的服务：SponsorBlock（`sponsor.ajay.app`）；Netflix 字幕翻译或双语字幕（`api.mymemory.translated.net`）；使用你自己的密钥查询 Netflix 评分（`www.omdbapi.com`）；AI 摘要需要获取视频字幕时（`video.google.com/timedtext`）；以及浮动控件“保存单词”中的“查询”（`en.wiktionary.org`，只接收你输入的单词）。
+
+“点踩数量”默认开启，每次打开 YouTube 视频时都会联系 Return YouTube Dislike（`returnyoutubedislikeapi.com`），发送该视频的 ID。在“YouTube 功能”标签页中关闭它，就不会再发送。默认关闭的“赞助时间线”也会查询 SponsorBlock。如果你让扩展用浏览器的在线语音朗读字幕，正在朗读的字幕会发送给浏览器厂商。完整清单见政策第 5.9 节。
 
 ## 不收集什么
 
-隐私政策列明不会收集：你观看的视频（除非开启“观看历史”）；视频内容或媒体文件（你选择上传的截图除外）；扩展未运行页面上的浏览活动；密码；付款信息；访问页面的内容（你主动发送给 AI 功能的文字，以及上述 5 项功能发送到各自服务的内容除外）。
+隐私政策列明不会收集：你观看的视频（除非开启“观看历史”）；视频内容或媒体文件（你选择上传的截图除外）；扩展未运行页面上的浏览活动；密码；付款信息；访问页面的内容（你主动发送给 AI 功能的文字，以及上述功能发送到各自服务的内容除外）。
 
 你的数据不会被出售。
 

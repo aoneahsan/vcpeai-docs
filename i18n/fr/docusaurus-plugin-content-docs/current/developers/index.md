@@ -8,7 +8,7 @@ last_update:
 
 # Video Controls Plus pour les développeurs
 
-**Vous pouvez accéder à votre bibliothèque Video Controls Plus depuis des outils que vous associez vous-même** : un script avec une clé d’accès, un assistant comme Claude ou ChatGPT, ou votre serveur averti des changements par webhook. Les trois se configurent sur le site, dans **Account → [Other apps](https://vcpeai.aoneahsan.com/account/apps)**, avec toutes les formules, y compris Free.
+**Vous pouvez accéder à votre bibliothèque Video Controls Plus depuis des outils que vous associez vous-même** : un script avec une clé d’accès, un assistant comme Claude ou ChatGPT, ou votre serveur averti des changements par webhook. Les trois se configurent sur le site, dans **Compte → [Autres applications](https://vcpeai.aoneahsan.com/account/apps)**, avec toutes les formules, y compris Free.
 
 Chaque clé, assistant ou webhook accède seulement aux catégories que vous autorisez, en votre nom. Il ne peut voir aucune donnée que vous ne pourriez pas consulter vous-même sur le site.
 
@@ -26,8 +26,8 @@ Uniquement les catégories que vous autorisez, et uniquement vos données :
 
 - **Lecture et modification** de vos favoris, notes, collections et vidéos associées, fiches de révision, parcours d’apprentissage et leurs vidéos, liste « À regarder plus tard », transcriptions, réglages et navigateurs associés à l’extension.
 - **Lecture et suppression** de votre historique de visionnage. Seule l’extension y ajoute des éléments lorsque l’historique est activé.
-- **Lecture** de vos captures d’écran. Leur suppression reste dans l’extension.
-- **Suppression**, si vous l’autorisez pour la catégorie concernée. Une clé supprime immédiatement. Une demande de suppression faite par un assistant attend votre confirmation sur le site.
+- **Lire** de vos captures d’écran. Leur suppression reste dans l’extension.
+- **Supprimer**, si vous l’autorisez pour la catégorie concernée. Une clé supprime immédiatement. Une demande de suppression faite par un assistant attend votre confirmation sur le site.
 - **Lecture seule** des séances de visionnage que vous organisez ou auxquelles vous participez, des corrections de sites proposées par la communauté, et des demandes de fonctions ainsi que vos votes.
 - **Toujours consultables** : votre formule, ses limites et votre utilisation du jour.
 
@@ -62,7 +62,7 @@ Le document OpenAPI provient de la même liste de catégories et de champs que l
 | Adresses de webhook | 3 | 20 | 40 |
 | Connexions d’assistant | 3 | 10 | 25 |
 
-Les requêtes de vos clés et assistants sont comptées ensemble chaque jour et le compteur repart à zéro à minuit UTC. Chaque clé ou assistant est aussi limité à 120 requêtes par minute, pour arrêter un script qui s’emballe. **Other apps** montre votre utilisation par rapport aux limites de votre formule. Les formules et tarifs figurent sur la page [Plans](https://vcpeai.aoneahsan.com/plans).
+Les requêtes de vos clés et assistants sont comptées ensemble chaque jour et le compteur repart à zéro à minuit UTC. Chaque clé ou assistant est aussi limité à 120 requêtes par minute, pour arrêter un script qui s’emballe. **Autres applications** montre votre utilisation par rapport aux limites de votre formule. Les formules et tarifs figurent sur la page [Plans](https://vcpeai.aoneahsan.com/plans).
 
 ## Clés et secrets protégés jusqu’à une nouvelle connexion {#keys-and-secrets-stay-hidden}
 

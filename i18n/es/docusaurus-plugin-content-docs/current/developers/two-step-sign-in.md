@@ -13,10 +13,10 @@ last_update:
 
 Tardarás unos dos minutos. Necesitas tu teléfono y un lugar seguro para guardar diez códigos de recuperación.
 
-1. Abre **Seguridad** y pulsa **Configurar los dos pasos**.
+1. Abre **Seguridad** y pulsa **Configurar la verificación en dos pasos**.
 2. Escanea el código QR con Google Authenticator, Microsoft Authenticator, 1Password, Authy o cualquier aplicación compatible. Si no puedes escanearlo, introduce la clave de configuración como clave basada en tiempo.
-3. Introduce el código que la aplicación muestra para Video Controls Plus y pulsa **Activar los dos pasos**. El código cambia cada 30 segundos; usa el que ves en ese momento.
-4. Guarda los diez códigos de recuperación con **Copiar todos** o **Descargar .txt** y pulsa **Ya los guardé**.
+3. Introduce el código que la aplicación muestra para Video Controls Plus y pulsa **Activar la verificación en dos pasos**. El código cambia cada 30 segundos; usa el que ves en ese momento.
+4. Guarda los diez códigos de recuperación con **Copiar todo** o **Descargar .txt** y pulsa **Ya los guardé**.
 
 ## Códigos de recuperación {#recovery-codes}
 
@@ -36,7 +36,7 @@ Un navegador recordado sigue pidiendo un código antes de mostrar una clave de a
 
 ## Si pierdes el teléfono {#losing-your-phone}
 
-1. En la pantalla del código, elige **¿Perdiste tu teléfono?** y **Usar un código de recuperación**.
+1. En la pantalla del código, elige **¿Perdiste el teléfono?** y **Usar un código de recuperación**.
 2. Escribe uno de tus códigos. Accederás durante esa sesión y los dos pasos seguirán activados. Te enviamos un correo para avisarte de que se utilizó un código de recuperación.
 3. Pulsa **Añadir un teléfono nuevo** enseguida y escanea el nuevo código QR. Mostrar una clave o un secreto requiere un código del autenticador, así que configura el teléfono antes de necesitarlos.
 
@@ -45,20 +45,20 @@ Si perdiste el teléfono y todos los códigos de recuperación, escríbenos desd
 ## Teléfono nuevo o desactivar los dos pasos {#a-new-phone-or-turning-it-off}
 
 - **Teléfono nuevo:** introduce un código del teléfono actual y escanea el nuevo código QR. Los códigos del teléfono anterior dejan de funcionar.
-- **Desactivar:** introduce un código de tu autenticador y pulsa **Desactivar**. Volverás a necesitar solo Google para iniciar sesión; también se eliminan los códigos de recuperación y los navegadores recordados.
+- **Desactivar:** introduce un código de tu autenticador y pulsa **Desactivarla**. Volverás a necesitar solo Google para iniciar sesión; también se eliminan los códigos de recuperación y los navegadores recordados.
 
 Los dos pasos permanecen activados en las cuentas del personal.
 
 ## Inicios de sesión recientes {#recent-sign-ins}
 
-**Seguridad** muestra cada inicio de sesión en el sitio web o conexión de la extensión, con el método usado: Google, Google y dos pasos, navegador recordado, código de recuperación o conexión de extensión. **Cerrar todas las demás sesiones** finaliza las otras sesiones. También desconecta la extensión de esos navegadores hasta que la conectes otra vez.
+**Seguridad** muestra cada inicio de sesión en el sitio web o conexión de la extensión, con el método usado: Google, Google y dos pasos, navegador recordado, código de recuperación o conexión de extensión. **Cerrar sesión en los demás** finaliza las otras sesiones. También desconecta la extensión de esos navegadores hasta que la conectes otra vez.
 
 ## La extensión {#the-extension}
 
 La extensión no tiene contraseña ni inicio de sesión propio. Se conecta a tu cuenta del sitio web: abre el sitio, inicia sesión, compara el código breve y pulsa **Conectar este navegador** ([cómo funciona la conexión](/docs/account-and-sync#connect-the-extension-to-your-account)). Si tienes activados los dos pasos, introduces el código o usas un navegador recordado antes de aprobarla.
 
-- **Siete días.** Con los dos pasos activados, una extensión conectada es de confianza durante 7 días desde la conexión, nunca más. Luego muestra **Conectar de nuevo**; repites el proceso para seguir sincronizando. Mientras tanto, el control de velocidad y las funciones que no necesitan cuenta siguen funcionando.
+- **Siete días.** Con los dos pasos activados, una extensión conectada es de confianza durante 7 días desde la conexión, nunca más. Luego muestra **Volver a conectar**; repites el proceso para seguir sincronizando. Mientras tanto, el control de velocidad y las funciones que no necesitan cuenta siguen funcionando.
 - **Activación posterior.** Si activas los dos pasos después de conectar la extensión, esa conexión deja de ser de confianza. Vuelve a conectarla.
-- **Quitar un navegador.** Elimina un navegador en **La extensión** dentro de **Seguridad**, o mediante [la API](./api.md#devices). La extensión de ese navegador cierra sesión y muestra **Conectar de nuevo**.
+- **Quitar un navegador.** Elimina un navegador en **La extensión** dentro de **Seguridad**, o mediante [la API](./api.md#devices). La extensión de ese navegador cierra sesión y muestra **Volver a conectar**.
 
 Nunca se introduce un código de dos pasos dentro de la extensión. Todos los códigos se escriben en el sitio web.

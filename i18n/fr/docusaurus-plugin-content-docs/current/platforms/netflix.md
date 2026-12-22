@@ -4,7 +4,7 @@ sidebar_label: Netflix
 description: Vitesse et commandes de base sur Netflix, outils supplémentaires activés au choix et touches de récupération dans un cas précis.
 ---
 
-La vitesse et les commandes de base fonctionnent sur Netflix. Les outils Netflix supplémentaires restent désactivés tant que vous ne les activez pas dans l’onglet Netflix Features des paramètres. Cet onglet demande un compte associé ; voir [Compte et synchronisation](/fr/docs/account-and-sync).
+La vitesse et les commandes de base fonctionnent sur Netflix. Les outils Netflix supplémentaires restent désactivés tant que vous ne les activez pas dans l’onglet Fonctions Netflix des paramètres. Cet onglet demande un compte associé ; voir [Compte et synchronisation](/fr/docs/account-and-sync).
 
 ## Commandes habituelles {#the-core-controls}
 
@@ -13,7 +13,7 @@ Appuyez sur `]` pour accélérer de 0.1x et sur `[` pour ralentir de 0.1x, avec 
 ## Activer les outils Netflix au choix {#netflix-extras-are-opt-in}
 
 1. Ouvrez les paramètres.
-2. Sélectionnez l’onglet **Netflix Features**.
+2. Sélectionnez l’onglet **Fonctions Netflix**.
 3. Associez un compte si l’onglet le demande.
 4. Activez l’outil voulu avec son interrupteur.
 5. Rechargez la page Netflix.
@@ -55,7 +55,7 @@ Un petit avis sur le lecteur indique leur activation et renvoie à la liste comp
 | `V` | Passer à la piste de sous-titres suivante, y compris désactivée |
 | `B` | Passer à la piste audio suivante |
 
-Vous pouvez modifier ces touches dans Paramètres → Keyboard Shortcuts → **Netflix Recovery Controls**. Une combinaison ne peut servir qu’à un raccourci ; une touche de récupération ne peut pas aussi être attribuée à une commande générale.
+Vous pouvez modifier ces touches dans Paramètres → Raccourcis clavier → **Commandes de secours Netflix**. Une combinaison ne peut servir qu’à un raccourci ; une touche de récupération ne peut pas aussi être attribuée à une commande générale.
 
 ## Limites {#limits}
 

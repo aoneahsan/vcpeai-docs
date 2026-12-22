@@ -18,7 +18,7 @@ L’extension clique sur les boutons affichés par le site. Si aucun bouton n’
 ## Activer le saut automatique {#turn-it-on}
 
 1. Ouvrez l’onglet « Avancé » des paramètres.
-2. Repérez **Playback Features**.
+2. Repérez **Fonctions de lecture**.
 3. Activez les options souhaitées.
 
 | Interrupteur | Réglage initial | Effet |
@@ -30,7 +30,7 @@ L’extension clique sur les boutons affichés par le site. Si aucun bouton n’
 
 ## Régler le délai {#set-the-delay}
 
-**Skip Delay** règle l’attente après l’apparition du bouton, jusqu’à 2 secondes.
+**Délai avant le saut (ms)** règle l’attente après l’apparition du bouton, jusqu’à 2 secondes.
 
 | Option | Effet |
 |---|---|

@@ -35,7 +35,7 @@ Durante una ráfaga, el botón indica cuántas capturas lleva. Guárdalas con **
 
 ## Configuración de captura
 
-Configuración → Funciones de vídeo → **Captura y exportación** permite ajustar **Duración del GIF**, **Anchura del GIF**, **Velocidad del vídeo acelerado**, frecuencia de **Ráfaga cada** y tamaño de **Hoja de contactos**. **Restablecer ajustes de captura** devuelve los valores iniciales.
+Configuración → Funciones de vídeo → **Capturar y exportar** permite ajustar **Duración del GIF**, **Ancho del GIF**, **Velocidad del time-lapse**, frecuencia de **Ráfaga cada** y tamaño de **Hoja de contactos**. **Restablecer ajustes de captura** devuelve los valores iniciales.
 
 ## Si no funciona
 

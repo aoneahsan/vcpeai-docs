@@ -11,8 +11,8 @@ Primeiro, veja no popup se o site está pausado e recarregue a página. Os demai
 **Por quê:** o site está pausado, a extensão não está ativada ali ou o widget está oculto.
 
 1. Abra o popup nesse site.
-2. Se aparecer **Pausado**, clique em **Reativar**.
-3. Se aparecer **Não ativada**, clique em **Ativar neste site**.
+2. Se aparecer **Em pausa**, clique em **Retomar**.
+3. Se aparecer **Não ativado**, clique em **Ativar neste site**.
 4. Recarregue a página.
 5. Pressione `Esc` ou `Ctrl + Alt + H` caso o widget esteja oculto.
 
@@ -40,8 +40,8 @@ O procedimento é igual no Chrome, Edge e Firefox. Veja [as etapas e os recursos
 
 **Por quê:** o navegador não abriu a aba ou você a fechou.
 
-1. Volte à extensão. Ela mostra **Aguardando sua conexão...** e o código.
-2. Pressione **Abrir a página novamente**.
+1. Volte à extensão. Ela mostra **Aguardando você conectar...** e o código.
+2. Pressione **Abrir a página de novo**.
 
 ## O código no site é diferente {#the-code-on-the-website-is-different}
 
@@ -84,7 +84,7 @@ Confira qual conta Google está conectada no site. Se for a mesma usada antes da
 **Por quê:** o controle deslizante e as teclas `[` e `]` vão até 4x.
 
 1. Abra o widget e digite a velocidade no campo personalizado. Ele aceita até 16x.
-2. Ou abra a aba Geral das Configurações e use os campos **Velocidade personalizada (0.1x - 16x)**.
+2. Ou abra a aba Geral das Configurações e use os campos **Outra velocidade (0.1x - 16x)**.
 
 ## Uma opção do Netflix ou LinkedIn não surtiu efeito {#a-netflix-or-linkedin-switch-changed-nothing}
 

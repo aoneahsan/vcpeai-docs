@@ -44,15 +44,15 @@ Una casilla vacía indica que el sitio web no ofrece ese permiso: el historial n
 
 ## Volver a mostrar una clave {#showing-a-key-again}
 
-Pulsa **Mostrar de nuevo** en la clave. Solo la mostramos durante los diez minutos posteriores al inicio de sesión, para que un navegador que haya quedado abierto no pueda revelarla. Si tienes activados los dos pasos, también pedimos el código. Incluso un navegador recordado requiere el código en este caso. La clave permanece visible durante poco tiempo; cierra la vista al terminar de copiarla.
+Pulsa **Volver a mostrar** en la clave. Solo la mostramos durante los diez minutos posteriores al inicio de sesión, para que un navegador que haya quedado abierto no pueda revelarla. Si tienes activados los dos pasos, también pedimos el código. Incluso un navegador recordado requiere el código en este caso. La clave permanece visible durante poco tiempo; cierra la vista al terminar de copiarla.
 
 ## Reemplazar una clave {#replacing-a-key}
 
-Pulsa **Reemplazar** si crees que una clave quedó expuesta o quieres una nueva. Recibirás otra con el mismo nombre y los mismos permisos. La clave reemplazada sigue funcionando durante 24 horas para que puedas cambiarla en tu herramienta; después deja de funcionar.
+Pulsa **Sustituir** si crees que una clave quedó expuesta o quieres una nueva. Recibirás otra con el mismo nombre y los mismos permisos. La clave reemplazada sigue funcionando durante 24 horas para que puedas cambiarla en tu herramienta; después deja de funcionar.
 
 ## Eliminar una clave {#removing-a-key}
 
-Pulsa **Eliminar** y vuelve a pulsarlo para confirmar. La siguiente solicitud con esa clave recibe «no autorizado» (`401 invalid_token`). Tu biblioteca, las demás claves y los asistentes siguen como estaban.
+Pulsa **Quitar** y vuelve a pulsarlo para confirmar. La siguiente solicitud con esa clave recibe «no autorizado» (`401 invalid_token`). Tu biblioteca, las demás claves y los asistentes siguen como estaban.
 
 ## Comprobar los permisos de una clave {#checking-what-a-key-can-do}
 

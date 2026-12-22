@@ -8,11 +8,11 @@ Desde Herramientas del widget puedes guardar una pregunta en el momento actual, 
 
 Si no has iniciado sesión, cada sección te explica cómo conectarte.
 
-## Cuestionario en este momento
+## Pregunta en este momento
 
-Escribe una **Pregunta** y su **Respuesta** en **Cuestionario en este momento** y pulsa **Guardar pregunta**. Se guarda como tarjeta de estudio.
+Escribe una **Pregunta** y su **Respuesta** en **Pregunta en este momento** y pulsa **Guardar pregunta**. Se guarda como tarjeta de estudio.
 
-Al volver a pasar por ese momento del vídeo, la reproducción se pausa y aparece la pregunta. Pulsa **Mostrar respuesta** y después **Lo sabía** o **Todavía no** para calificarla como en la página Tarjetas de estudio. **Sin preguntas en este vídeo** las desactiva durante esta visita. Cada momento pregunta una vez por visita; saltar más allá de él no activa la pregunta.
+Al volver a pasar por ese momento del vídeo, la reproducción se pausa y aparece la pregunta. Pulsa **Mostrar respuesta** y después **La sabía** o **Todavía no** para calificarla como en la página Tarjetas de estudio. **No hay preguntas en este vídeo** las desactiva durante esta visita. Cada momento pregunta una vez por visita; saltar más allá de él no activa la pregunta.
 
 ## Guardar una palabra
 

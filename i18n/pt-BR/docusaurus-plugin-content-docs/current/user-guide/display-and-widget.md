@@ -13,7 +13,7 @@ Na aba Geral das Configurações, em **Modo de exibição**, você escolhe como 
 | Widget flutuante | Painel de controles que você pode arrastar pela página; é o padrão |
 | Apenas notificações | Pequeno indicador quando a velocidade muda, sem painel |
 
-A aba Ferramentas do widget oferece a mesma escolha em **Exibição e tema**, com os nomes **Flutuante** e **Notificar**.
+A aba Ferramentas do widget oferece a mesma escolha em **Exibição e tema**, com os nomes **Flutuante** e **Aviso**.
 
 O modo Apenas notificações serve para quem controla tudo pelo teclado e não quer um painel sobre a página.
 

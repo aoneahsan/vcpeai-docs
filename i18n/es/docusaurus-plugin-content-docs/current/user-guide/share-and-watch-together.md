@@ -16,18 +16,18 @@ Pulsa **Compartir este momento**. El panel muestra un enlace al tiempo actual, i
 
 ## Clip para redes sociales
 
-Elige una **Forma del clip**: Original, Cuadrado 1:1 o Vertical 9:16. Pulsa **Clip para redes**. Se graba con el [grabador de clips](/docs/user-guide/capture-and-export), recortando el centro de la imagen. **■ Detener clip** finaliza. No funciona en vídeo protegido.
+Elige una **Forma del clip**: Original, Cuadrado 1:1 o Vertical 9:16. Pulsa **Clip para redes sociales**. Se graba con el [grabador de clips](/docs/user-guide/capture-and-export), recortando el centro de la imagen. **■ Detener clip** finaliza. No funciona en vídeo protegido.
 
 ## Iniciar una sesión compartida
 
 1. Abre el vídeo que quieres ver con otras personas.
-2. Pulsa **Iniciar sesión compartida**.
+2. Pulsa **Abrir una sala para ver juntos**.
 3. Pulsa **Copiar enlace de invitación** o comparte el código de diez caracteres.
-4. Quien reciba el enlace verá una página llamada «Te invitaron a ver juntos» y pulsará **Abrir el vídeo y unirse**. Con el código, abre el mismo vídeo, lo escribe en **Código de sesión** y pulsa **Unirse**.
+4. Quien reciba el enlace verá una página llamada «Te invitaron a ver juntos» y pulsará **Abrir el vídeo y unirse**. Con el código, abre el mismo vídeo, lo escribe en **Código de la sala** y pulsa **Unirse**.
 
 Durante la sesión, el widget muestra quién está y el código. La reproducción, la pausa, los saltos y la velocidad se sincronizan para hasta 20 personas.
 
-**Salir** te retira. **Terminar sesión** está disponible para quien la organiza. También termina sola después de seis horas. Cada persona puede tener hasta tres sesiones en marcha.
+**Salir** te retira. **Cerrar la sala** está disponible para quien la organiza. También termina sola después de seis horas. Cada persona puede tener hasta tres sesiones en marcha.
 
 No hay chat; pueden usar el medio por el que ya hablan.
 

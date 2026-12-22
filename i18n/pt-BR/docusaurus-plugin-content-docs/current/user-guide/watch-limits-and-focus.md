@@ -8,8 +8,8 @@ Limites de tempo controlam quanto vídeo você assiste por dia em todos os sites
 
 ## Definir um limite
 
-1. Abra Configurações → Recursos de vídeo → **Limites de tempo assistido**.
-2. Ative **Limites de tempo assistido**.
+1. Abra Configurações → Recursos de vídeo → **Limites para assistir**.
+2. Ative **Limites para assistir**.
 3. Defina **Limite diário, todos os sites** entre 30 minutos e 4 horas.
 4. Escolha **Avisar antes do limite**: 5, 10 ou 15 minutos.
 5. Em **Limites por site**, digite o **Site** e os **Minutos por dia** e pressione **Adicionar**.
@@ -25,7 +25,7 @@ Em um site bloqueado, a mensagem é “Vídeos neste site estão bloqueados”.
 
 ## Proteger com PIN
 
-Digite um **Novo PIN** de 4 a 8 dígitos, repita em **PIN novamente** e pressione **Bloquear**. Para mudar limites, desbloquear um site ou usar mais 5 minutos, será necessário informá-lo. **Remover PIN** desativa a proteção.
+Digite um **Novo PIN** de 4 a 8 dígitos, repita em **PIN outra vez** e pressione **Bloquear**. Para mudar limites, desbloquear um site ou usar mais 5 minutos, será necessário informá-lo. **Remover o PIN** desativa a proteção.
 
 Guarde o PIN em lugar seguro. Ele é armazenado como hash apenas neste dispositivo e nunca é sincronizado.
 
@@ -39,13 +39,13 @@ O recurso de limites próprio do YouTube, descrito em [Recursos do YouTube](/doc
 
 ## Modo Foco
 
-Ative o modo pelo botão Foco do widget. Em Configurações → Recursos de vídeo → **Modo Foco**, escolha:
+Ative o modo pelo botão Foco do widget. Em Configurações → Recursos de vídeo → **Modo de foco**, escolha:
 
 | Configuração | O que faz |
 |---|---|
-| **Escurecimento da página** | Define quanto a área ao redor do vídeo escurece |
+| **Quanto a página escurece** | Define quanto a área ao redor do vídeo escurece |
 | **Ocultar** | Opções para comentários, barra lateral, cabeçalho, recomendações, telas finais e cartões e chat ao vivo |
-| **Iniciar modo Foco a cada vídeo** | Ativa-o quando um vídeo começa |
+| **Iniciar o Modo de foco em todos os vídeos** | Ativa-o quando um vídeo começa |
 
 As mudanças afetam imediatamente um modo Foco já aberto. Funciona no YouTube, Netflix, Vimeo, Twitch e Udemy e em outros sites até onde suas páginas permitem.
 

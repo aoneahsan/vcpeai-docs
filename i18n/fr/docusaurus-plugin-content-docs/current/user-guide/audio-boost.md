@@ -28,11 +28,11 @@ La normalisation réduit l’écart entre les passages les plus forts et les plu
 
 ## Mémorisation du volume {#volume-memory}
 
-L’extension mémorise le volume et l’état muet pour chaque site. Vous pouvez laisser YouTube à un niveau faible et un site de cours à un niveau plus élevé ; chacun retrouve son réglage. La carte **Remember Volume** se trouve dans l’onglet « Video Features » des paramètres.
+L’extension mémorise le volume et l’état muet pour chaque site. Vous pouvez laisser YouTube à un niveau faible et un site de cours à un niveau plus élevé ; chacun retrouve son réglage. La carte **Mémoriser le volume** se trouve dans l’onglet « Fonctions vidéo » des paramètres.
 
 ## Autres commandes audio {#more-audio-controls}
 
-Sous **Advanced Audio**, dans l’onglet « Audio » du widget, vous trouverez aussi l’amplification des basses, la réduction du bruit, l’isolation de la voix et cinq autres fonctions. Cet onglet nécessite un compte associé.
+Sous **Audio avancé**, dans l’onglet « Audio » du widget, vous trouverez aussi l’amplification des basses, la réduction du bruit, l’isolation de la voix et cinq autres fonctions. Cet onglet nécessite un compte associé.
 
 | Bouton | Fonction |
 |---|---|
@@ -47,7 +47,7 @@ Sous **Advanced Audio**, dans l’onglet « Audio » du widget, vous trouverez a
 
 ## Télécharger l’audio {#audio-download}
 
-Le téléchargement audio enregistre le son d’une vidéo au format WebM ou WAV, jamais MP3. L’option **Audio Download** se trouve dans l’onglet « Download & Capture » des paramètres. Le traitement se fait sur votre appareil.
+Le téléchargement audio enregistre le son d’une vidéo au format WebM ou WAV, jamais MP3. L’option **Téléchargement audio** se trouve dans l’onglet « Download & Capture » des paramètres. Le traitement se fait sur votre appareil.
 
 ## Raccourcis associés {#related-keys}
 

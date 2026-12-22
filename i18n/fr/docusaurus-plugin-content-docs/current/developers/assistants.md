@@ -14,7 +14,7 @@ last_update:
 https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/mcp
 ```
 
-L’assistant vous dirige vers le site Video Controls Plus. Vous vous y connectez, choisissez les données auxquelles il pourra accéder et confirmez. Vous ne lui remettez ni mot de passe ni clé. L’adresse figure aussi dans **Account → [Other apps](https://vcpeai.aoneahsan.com/account/apps)**, avec un bouton pour la copier.
+L’assistant vous dirige vers le site Video Controls Plus. Vous vous y connectez, choisissez les données auxquelles il pourra accéder et confirmez. Vous ne lui remettez ni mot de passe ni clé. L’adresse figure aussi dans **Account → [Autres applications](https://vcpeai.aoneahsan.com/account/apps)**, avec un bouton pour la copier.
 
 ## Associer un assistant {#connecting}
 
@@ -54,7 +54,7 @@ L’assistant vous dirige vers le site Video Controls Plus. Vous vous y connecte
 
 ## Ce que vous autorisez {#what-you-approve}
 
-La page de confirmation nomme l’assistant et l’adresse vers laquelle il reviendra. Elle propose ensuite les mêmes cases Lire, Modifier et Supprimer que pour une [clé d’accès](/fr/docs/developers/access-keys#what-each-tick-reaches). La suppression est désactivée au départ. Autorisez au moins une catégorie en lecture ou cliquez sur **Deny** ; un assistant refusé reçoit une réponse de refus et n’accède à rien.
+La page de confirmation nomme l’assistant et l’adresse vers laquelle il reviendra. Elle propose ensuite les mêmes cases Lire, Modifier et Supprimer que pour une [clé d’accès](/fr/docs/developers/access-keys#what-each-tick-reaches). La suppression est désactivée au départ. Autorisez au moins une catégorie en lecture ou cliquez sur **Refuser** ; un assistant refusé reçoit une réponse de refus et n’accède à rien.
 
 Si la [connexion en deux étapes](/fr/docs/developers/two-step-sign-in) est activée, vous saisissez votre code lors de l’autorisation. Un navigateur mémorisé ne saute ce code que si l’assistant reçoit uniquement des droits de lecture. Lui permettre de modifier ou supprimer des données demande aussi une connexion effectuée dans les dix dernières minutes. Nous vous envoyons un e-mail à chaque nouvelle association.
 
@@ -64,15 +64,15 @@ Quel que soit l’accès accordé, l’assistant consulte vos données en votre 
 
 Même si vous avez coché Supprimer, l’assistant ne supprime jamais une donnée de lui-même. Si vous lui demandez de retirer une note, il vous fournit un lien et la demande attend sur le site :
 
-1. L’assistant vous donne le lien ; **Other apps** affiche aussi la demande sous **Asked to delete, waiting for you**.
+1. L’assistant vous donne le lien ; **Autres applications** affiche aussi la demande sous **Suppressions demandées, en attente de votre réponse**.
 2. Ouvrez-la. La page indique ce qui serait supprimé, la vidéo concernée, la date de la demande et le délai de réponse.
-3. Cliquez sur **Delete the note** (ou le favori, la fiche, etc.) ou sur **Keep it**.
+3. Cliquez sur **Supprimer la note** (ou le favori, la fiche, etc.) ou sur **Conserver**.
 
 La demande expire après dix minutes. Ensuite, rien n’est supprimé ; redemandez l’opération à l’assistant si vous la souhaitez toujours. À sa prochaine vérification, l’assistant reçoit la réponse indiquant que la suppression a eu lieu.
 
 ## Renommer ou déconnecter {#renaming-and-disconnecting}
 
-Chaque assistant associé apparaît dans **Other apps** avec ses dates d’association et de dernière utilisation. Donnez-lui un nom reconnaissable, ou cliquez sur **Disconnect**, puis confirmez en cliquant une seconde fois. Sa prochaine requête sera refusée.
+Chaque assistant associé apparaît dans **Autres applications** avec ses dates d’association et de dernière utilisation. Donnez-lui un nom reconnaissable, ou cliquez sur **Déconnecter**, puis confirmez en cliquant une seconde fois. Sa prochaine requête sera refusée.
 
 ## Nombre d’assistants autorisés {#how-many-you-can-connect}
 

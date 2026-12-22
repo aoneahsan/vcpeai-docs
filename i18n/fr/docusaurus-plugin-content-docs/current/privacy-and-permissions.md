@@ -61,12 +61,16 @@ Dans **Vos données**, sur le même onglet, vous pouvez exporter ou supprimer vo
 | Sentry | Rapports de plantage ; sur Firefox, uniquement après autorisation des données techniques et d’interaction. |
 | ipapi.co | Votre adresse IP pour la recherche de région quotidienne ; sur Firefox, uniquement après autorisation des données techniques et d’interaction. |
 | Anthropic, OpenAI et Groq | Texte d’une utilisation de l’IA que vous lancez, ainsi que l’audio ou les transcriptions d’un enregistrement Speak. La page [Fonctions d’IA](/fr/docs/ai-features) précise ce que reçoit chaque service. |
+| Native Update | Notre propre service. Depuis la version 16.10.0, il reçoit un identifiant d’installation aléatoire et la version de l’extension quand vous ouvrez l’une de ses pages, et répond avec la version la plus ancienne que nous prenons encore en charge. Sur Firefox, uniquement après autorisation des données techniques et d’interaction. |
+| aoneahsan.com | Ce que vous envoyez depuis **Demandes et signalements**, dans les paramètres, après avoir approuvé la connexion sur ce site. Votre envoi apparaît avec votre nom sur un tableau public. |
 
-Cinq fonctions contactent chacune leur propre service, uniquement lorsque vous les utilisez : SponsorBlock (`sponsor.ajay.app`), la traduction ou les sous-titres bilingues de Netflix (`api.mymemory.translated.net`), les notes de films Netflix avec votre propre clé (`www.omdbapi.com`), un résumé par IA qui doit récupérer les sous-titres de la vidéo (`video.google.com/timedtext`) et **Rechercher** dans l’outil **Enregistrer un mot** du panneau (`en.wiktionary.org`), qui ne reçoit que le mot saisi. La section 5.9 de la politique mentionne un service supplémentaire pour une fonction qui n’est pas encore couverte par cette documentation.
+Cinq fonctions contactent chacune leur propre service, uniquement lorsque vous les utilisez : SponsorBlock (`sponsor.ajay.app`), la traduction ou les sous-titres bilingues de Netflix (`api.mymemory.translated.net`), les notes de films Netflix avec votre propre clé (`www.omdbapi.com`), un résumé par IA qui doit récupérer les sous-titres de la vidéo (`video.google.com/timedtext`) et **Chercher** dans l’outil **Enregistrer un mot** du panneau (`en.wiktionary.org`), qui ne reçoit que le mot saisi.
+
+Le compteur « Je n’aime pas » est activé au départ et contacte Return YouTube Dislike (`returnyoutubedislikeapi.com`) chaque fois que vous ouvrez une vidéo YouTube. Il envoie l’identifiant de la vidéo. Désactivez-le dans l’onglet **Fonctions YouTube** et rien n’est envoyé. La frise des sponsors, désactivée au départ, interroge aussi SponsorBlock. Si vous faites lire les sous-titres à voix haute par une voix en ligne de votre navigateur, les lignes lues sont envoyées à l’éditeur du navigateur. La section 5.9 de la politique donne la liste complète.
 
 ## Ce qui n’est pas collecté {#what-is-not-collected}
 
-Selon la politique, l’extension ne collecte pas les vidéos que vous regardez, sauf si vous activez l’historique de visionnage ; ni le contenu des vidéos ou des fichiers multimédias, hors capture d’écran que vous choisissez d’envoyer ; ni votre navigation sur les pages où l’extension n’agit pas ; ni vos mots de passe ou informations de paiement ; ni le contenu des pages visitées, à l’exception du texte que vous envoyez vous-même à une fonction d’IA et des données envoyées par les cinq fonctions décrites ci-dessus à leurs services respectifs.
+Selon la politique, l’extension ne collecte pas les vidéos que vous regardez, sauf si vous activez l’historique de visionnage ; ni le contenu des vidéos ou des fichiers multimédias, hors capture d’écran que vous choisissez d’envoyer ; ni votre navigation sur les pages où l’extension n’agit pas ; ni vos mots de passe ou informations de paiement ; ni le contenu des pages visitées, à l’exception du texte que vous envoyez vous-même à une fonction d’IA et des données envoyées par les fonctions décrites ci-dessus à leurs services respectifs.
 
 Vos données ne sont pas vendues.
 
@@ -80,7 +84,7 @@ Speak est la seule fonction qui envoie votre voix. L’autorisation du microphon
 | Dans l’application Android | L’application demande l’autorisation du microphone lorsque vous lancez un premier enregistrement avec Speak. |
 | Dans l’extension Firefox | Firefox demande aussi l’autorisation facultative « Communications personnelles » avant tout enregistrement ou envoi. |
 
-Le microphone n’est actif que pendant l’enregistrement. Si vous le bloquez, la page indique où rétablir l’autorisation. Pour masquer Speak, désactivez-le dans **Paramètres → Fonctions d’IA**.
+Le microphone n’est actif que pendant l’enregistrement. Si vous le bloquez, la page indique où rétablir l’autorisation. Pour masquer Speak, désactivez-le dans **Paramètres → Fonctions IA**.
 
 ## À quoi sert chaque autorisation {#what-each-permission-is-for}
 

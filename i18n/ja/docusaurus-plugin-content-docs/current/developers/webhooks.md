@@ -7,7 +7,7 @@ last_update:
 
 # Webhook
 
-**ライブラリーに変更があると、Webhook がすぐに自分のサーバーへ知らせます。** メモを保存すると、指定したアドレスに短い署名付きメッセージが届きます。初期状態では、何がいつ、どの項目に起きたかだけを伝えます。**記入した内容を含める**を選ばない限り、文章はライブラリーに残ります。
+**ライブラリーに変更があると、Webhook がすぐに自分のサーバーへ知らせます。** メモを保存すると、指定したアドレスに短い署名付きメッセージが届きます。初期状態では、何がいつ、どの項目に起きたかだけを伝えます。**書いた内容を含める**を選ばない限り、文章はライブラリーに残ります。
 
 拡張機能、ウェブサイト、アクセスキー、アシスタントのどこから変更しても送信されます。
 
@@ -16,7 +16,7 @@ last_update:
 1. ウェブサイトの**アカウント → [ほかのアプリ](https://vcpeai.aoneahsan.com/account/apps)**で**アドレスを追加**を押します。
 2. 自分のサーバーの `https://` アドレスを貼り付けます。必要なら「Obsidian の受信箱」のような説明も付けます。
 3. 送信するイベントを選びます。各対象の**すべての…イベント**で、その対象の全イベントを一度に選べます。
-4. ほかの人と共用する接続先では、**記入した内容を含める**をオフのままにします。
+4. ほかの人と共用する接続先では、**書いた内容を含める**をオフのままにします。
 5. **アドレスを追加**を押し、`whsec_` で始まる署名用シークレットをコピーします。
 
 追加には、過去 10 分以内のログインと、[二段階ログイン](./two-step-sign-in.md)がオンの場合はコードが必要です。追加をメールでお知らせしますが、シークレットは含めません。
@@ -33,14 +33,14 @@ last_update:
 - **メモ：** `note.saved`、`note.updated`、`note.deleted`
 - **コレクション：** `collection.created`、`collection.updated`、`collection.deleted`、`collection.video_added`、`collection.video_removed`
 - **フラッシュカード：** `flashcard.created`、`flashcard.updated`、`flashcard.reviewed`、`flashcard.deleted`
-- **学習経路：** `learning_path.created`、`learning_path.updated`、`learning_path.deleted`、`learning_path.video_added`、`learning_path.video_completed`、`learning_path.video_removed`
+- **学習パス：** `learning_path.created`、`learning_path.updated`、`learning_path.deleted`、`learning_path.video_added`、`learning_path.video_completed`、`learning_path.video_removed`
 - **視聴履歴：** `watch_history.added`、`watch_history.removed`
-- **あとで見る：** `watch_later.added`、`watch_later.removed`
+- **後で見る：** `watch_later.added`、`watch_later.removed`
 - **文字起こし：** `transcript.saved`、`transcript.deleted`
 - **スクリーンショット：** `screenshot.saved`、`screenshot.deleted`
 - **設定とショートカット：** `settings.updated`
-- **端末：** `device.added`、`device.removed`
-- **接続先の確認：** **テスト送信**から `webhook.test`
+- **デバイス：** `device.added`、`device.removed`
+- **接続先の確認：** **テストを送信**から `webhook.test`
 
 `updated` は自分が書いた内容の変更を示します。利用しただけでは発生しません。カードの復習による予定変更は `flashcard.reviewed` であり、`flashcard.updated` ではありません。学習経路の視聴分数にもイベントはありません。視聴履歴は動画の初回視聴時に `added`、削除時に `removed` を送り、再生位置が動くたびには送りません。共同視聴、サイト修正、機能リクエストのイベントはありません。
 
@@ -63,7 +63,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 
 `data` には項目の `id`、動画に関係する場合は `video_id` と `platform`、および `occurred_at` が入ります。`settings.updated` では `id` はアカウント ID です。残りの情報が必要なら [API](./api.md) で項目を取得してください。
 
-**記入した内容を含める**をオンにすると、対象ごとに次のフィールドも `data` に加わります。
+**書いた内容を含める**をオンにすると、対象ごとに次のフィールドも `data` に加わります。
 
 | 対象 | `data` に加わるもの |
 |---|---|
@@ -206,20 +206,20 @@ def is_from_video_controls_plus(secret, headers, raw_body, now_seconds=None):
 
 失敗時は 5 秒後、5 分後、30 分後、2 時間後、5 時間後、10 時間後、さらに 10 時間後に再送します。約 27 時間で合計 8 回です。同じメッセージの `webhook-id` は再送中も変わりません。処理済み ID を保存し、重複処理を避けてください。
 
-`410 Gone` が返るか、5 日連続で送信に失敗すると、その接続先をオフにします。最後の応答を記したメールを送ります。サーバーの準備ができたら、**ほかのアプリ**で**再びオンにする**を押してください。
+`410 Gone` が返るか、5 日連続で送信に失敗すると、その接続先をオフにします。最後の応答を記したメールを送ります。サーバーの準備ができたら、**ほかのアプリ**で**再開**を押してください。
 
 ## 接続先を管理する {#managing-an-address}
 
 **ほかのアプリ**には、送信するイベントとともに以下があります。
 
-- **テスト送信**で `webhook.test` を送ります。サーバーが応答すると配信記録に表示されます。
-- **一時停止**で送信を止めます。後から送るためにメッセージを溜めることはありません。**再びオンにする**以降の変更から送ります。
-- **配信記録**には新しい順に、結果、所要時間、試行回数を表示します。**再送**は同じ `webhook-id` で一件を送り直します。
+- **テストを送信**で `webhook.test` を送ります。サーバーが応答すると配信記録に表示されます。
+- **一時停止**で送信を止めます。後から送るためにメッセージを溜めることはありません。**再開**以降の変更から送ります。
+- **配信ログ**には新しい順に、結果、所要時間、試行回数を表示します。**もう一度送る**は同じ `webhook-id` で一件を送り直します。
 - **削除**すると、その接続先への送信をすべて止めます。
 
 ### シークレットの表示と交換 {#replacing-the-secret}
 
-**署名用シークレットを表示**するには、過去 10 分以内のログインと、有効な場合は二段階ログインのコードが必要です。**シークレットを交換**すると新しいものを発行します。24 時間は各メッセージに新旧二つの署名を新しいものから順に含めるので、その間にサーバーを切り替えられます。
+**署名シークレットを表示**するには、過去 10 分以内のログインと、有効な場合は二段階ログインのコードが必要です。**シークレットを置き換え**すると新しいものを発行します。24 時間は各メッセージに新旧二つの署名を新しいものから順に含めるので、その間にサーバーを切り替えられます。
 
 ## 接続先の数 {#how-many-you-can-have}
 

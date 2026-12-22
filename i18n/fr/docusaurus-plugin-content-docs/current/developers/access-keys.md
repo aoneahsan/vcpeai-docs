@@ -11,11 +11,11 @@ last_update:
 
 ## Créer une clé {#making-a-key}
 
-1. Sur le site, ouvrez **Account → [Other apps](https://vcpeai.aoneahsan.com/account/apps)** et cliquez sur **Make a key**.
-2. Donnez-lui un **Name** qui identifie l’outil, par exemple « Synchronisation des fiches d’étude ».
-3. Cochez ce à quoi elle peut accéder. Chaque catégorie possède trois cases : **Read**, **Change** et **Delete**. Cochez la lecture d’au moins une catégorie.
-4. Choisissez quand elle **Stops working after** : 30, 90 ou 365 jours, ou **Never**. Une clé sans expiration ne peut disposer que d’autorisations de lecture. Une clé autorisée à modifier ou supprimer doit avoir une date de fin.
-5. Cliquez sur **Make key**, puis copiez-la. C’est la seule fois où elle apparaît sans nouvelle connexion.
+1. Sur le site, ouvrez **Compte → [Autres applications](https://vcpeai.aoneahsan.com/account/apps)** et cliquez sur **Créer une clé**.
+2. Donnez-lui un **Nom** qui identifie l’outil, par exemple « Synchronisation des fiches d’étude ».
+3. Cochez ce à quoi elle peut accéder. Chaque catégorie possède trois cases : **Lire**, **Modifier** et **Supprimer**. Cochez la lecture d’au moins une catégorie.
+4. Choisissez quand elle **Cesse de fonctionner après** : 30, 90 ou 365 jours, ou **Jamais**. Une clé sans expiration ne peut disposer que d’autorisations de lecture. Une clé autorisée à modifier ou supprimer doit avoir une date de fin.
+5. Cliquez sur **Créer la clé**, puis copiez-la. C’est la seule fois où elle apparaît sans nouvelle connexion.
 
 Pour créer une clé, vous devez vous être connecté au cours des dix dernières minutes et, si la [connexion en deux étapes](/fr/docs/developers/two-step-sign-in) est activée, saisir votre code. Nous vous prévenons par e-mail de la création ; l’e-mail ne contient jamais la clé.
 
@@ -44,15 +44,15 @@ Une case vide correspond à une autorisation que le site ne propose pas : l’hi
 
 ## Afficher de nouveau une clé {#showing-a-key-again}
 
-Cliquez sur **Show again**. La clé ne s’affiche que dans les dix minutes suivant une nouvelle connexion, afin qu’un navigateur laissé ouvert ne puisse pas la révéler. Si la connexion en deux étapes est activée, vous devez également saisir son code, même sur un navigateur mémorisé. La clé reste affichée brièvement ; fermez l’affichage après l’avoir copiée.
+Cliquez sur **Réafficher**. La clé ne s’affiche que dans les dix minutes suivant une nouvelle connexion, afin qu’un navigateur laissé ouvert ne puisse pas la révéler. Si la connexion en deux étapes est activée, vous devez également saisir son code, même sur un navigateur mémorisé. La clé reste affichée brièvement ; fermez l’affichage après l’avoir copiée.
 
 ## Remplacer une clé {#replacing-a-key}
 
-Cliquez sur **Replace** si une clé a pu être exposée ou si vous en souhaitez une nouvelle. La nouvelle clé conserve le même nom et les mêmes autorisations. L’ancienne reste utilisable pendant 24 heures, le temps de la remplacer dans votre outil, puis cesse de fonctionner.
+Cliquez sur **Remplacer** si une clé a pu être exposée ou si vous en souhaitez une nouvelle. La nouvelle clé conserve le même nom et les mêmes autorisations. L’ancienne reste utilisable pendant 24 heures, le temps de la remplacer dans votre outil, puis cesse de fonctionner.
 
 ## Supprimer une clé {#removing-a-key}
 
-Cliquez sur **Remove**, puis confirmez avec le même bouton. La requête suivante utilisant cette clé est refusée (`401 invalid_token`). Votre bibliothèque, vos autres clés et vos assistants ne changent pas.
+Cliquez sur **Retirer**, puis confirmez avec le même bouton. La requête suivante utilisant cette clé est refusée (`401 invalid_token`). Votre bibliothèque, vos autres clés et vos assistants ne changent pas.
 
 ## Vérifier les autorisations d’une clé {#checking-what-a-key-can-do}
 
@@ -74,7 +74,7 @@ curl https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/api/v1/token \
 }
 ```
 
-**Other apps** indique également la date de création de chaque clé, sa dernière utilisation et sa date d’expiration.
+**Autres applications** indique également la date de création de chaque clé, sa dernière utilisation et sa date d’expiration.
 
 ## Nombre de clés autorisées {#how-many-you-can-have}
 

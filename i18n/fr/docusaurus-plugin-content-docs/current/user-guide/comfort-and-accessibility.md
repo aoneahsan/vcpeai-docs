@@ -18,7 +18,7 @@ Vos choix de confort sont conservés avec vos autres paramètres et synchronisé
 
 ## Reposer les yeux {#eye-comfort}
 
-Activez **Confort des yeux** et réglez la **chaleur** de 0 % à 100 % pour regarder une vidéo le soir. Seule la vidéo change, pas le reste de la page. L’option **Réduire aussi la luminosité** adoucit encore l’image.
+Activez **Confort visuel** et réglez la **chaleur** de 0 % à 100 % pour regarder une vidéo le soir. Seule la vidéo change, pas le reste de la page. L’option **Baisser aussi la luminosité** adoucit encore l’image.
 
 Vous pouvez programmer l’activation entre deux heures. Réglez **De** et **Jusqu’à** ; les horaires initiaux sont 21 h 00 et 7 h 00.
 
@@ -27,7 +27,7 @@ Vous pouvez programmer l’activation entre deux heures. Réglez **De** et **Jus
 Choisissez un **type** : difficulté à distinguer le vert, difficulté à distinguer le rouge, bleu-jaune ou absence de couleur. Puis choisissez un **mode** :
 
 - **Rendre les couleurs plus distinctes** modifie les couleurs pour aider à les différencier.
-- **Simuler la perception** montre la vidéo telle qu’elle peut apparaître avec la vision des couleurs choisie.
+- **Montrer le rendu** montre la vidéo telle qu’elle peut apparaître avec la vision des couleurs choisie.
 
 ## Style des sous-titres {#caption-style}
 

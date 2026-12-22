@@ -20,9 +20,9 @@ Les raccourcis de vitesse restent disponibles. `]` et `[` modifient aussi la vit
 Sur une longue page, la vidéo peut disparaître de l’écran pendant que vous lisez plus bas. L’extension peut alors la placer automatiquement dans une fenêtre indépendante.
 
 1. Ouvrez l’onglet « Avancé » des paramètres.
-2. Repérez **Playback Features**.
-3. Vérifiez que **Picture-in-Picture** est activé.
-4. Activez **Auto-enter PiP on Scroll**.
+2. Repérez **Fonctions de lecture**.
+3. Vérifiez que **Image dans l’image** est activé.
+4. Activez **Image dans l’image au défilement**.
 
 ## Raccourcis associés {#related-keys}
 

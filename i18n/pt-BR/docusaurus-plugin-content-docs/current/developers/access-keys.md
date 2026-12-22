@@ -11,10 +11,10 @@ last_update:
 
 ## Criar uma chave {#making-a-key}
 
-1. No site, abra **Conta → [Outros aplicativos](https://vcpeai.aoneahsan.com/account/apps)** e pressione **Criar chave**.
+1. No site, abra **Conta → [Outros aplicativos](https://vcpeai.aoneahsan.com/account/apps)** e pressione **Criar uma chave**.
 2. Dê um **Nome** que identifique a ferramenta, como “Sincronização da planilha de estudo”.
 3. Marque o que a chave pode acessar. Cada parte oferece **Ler**, **Alterar** e **Excluir**. Marque ao menos uma parte para leitura.
-4. Escolha quando **Deixa de funcionar após**: 30, 90 ou 365 dias, ou **Nunca**. Sem prazo só é permitido para uma chave de leitura; chaves que alteram ou excluem sempre expiram.
+4. Escolha quando **Para de funcionar depois de**: 30, 90 ou 365 dias, ou **Nunca**. Sem prazo só é permitido para uma chave de leitura; chaves que alteram ou excluem sempre expiram.
 5. Pressione **Criar chave** e copie-a. É a única vez que aparece sem nova entrada na conta.
 
 Criar exige entrada na conta nos últimos dez minutos e o código de duas etapas, se ativo. Enviamos um email avisando da criação, sem a chave.
@@ -44,7 +44,7 @@ Uma célula vazia indica permissão indisponível: Histórico de vídeos não po
 
 ## Revelar uma chave novamente {#showing-a-key-again}
 
-Pressione **Mostrar novamente**. Ela só aparece nos dez minutos após entrar na conta e, com duas etapas ativas, após informar o código. Mesmo um navegador lembrado pede o código aqui. A chave fica visível por pouco tempo; feche após copiá-la.
+Pressione **Mostrar de novo**. Ela só aparece nos dez minutos após entrar na conta e, com duas etapas ativas, após informar o código. Mesmo um navegador lembrado pede o código aqui. A chave fica visível por pouco tempo; feche após copiá-la.
 
 ## Substituir uma chave {#replacing-a-key}
 

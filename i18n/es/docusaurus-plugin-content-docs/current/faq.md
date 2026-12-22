@@ -42,7 +42,7 @@ En cualquier sitio que reproduzca vídeo HTML5 estándar, con herramientas adici
 
 ## ¿Funciona en Firefox? {#does-it-work-on-firefox}
 
-Sí. Requiere Firefox 140 o posterior. Para conectar tu cuenta, pulsa **Conectar con tu cuenta** en la extensión y confirma en el sitio web, igual que en Chrome y Edge. No hay un inicio de sesión dentro de la extensión. Consulta [Cuenta y sincronización](/docs/account-and-sync).
+Sí. Requiere Firefox 140 o posterior. Para conectar tu cuenta, pulsa **Conecta tu cuenta** en la extensión y confirma en el sitio web, igual que en Chrome y Edge. No hay un inicio de sesión dentro de la extensión. Consulta [Cuenta y sincronización](/docs/account-and-sync).
 
 ## ¿Funciona en Netflix? {#does-it-work-on-netflix}
 

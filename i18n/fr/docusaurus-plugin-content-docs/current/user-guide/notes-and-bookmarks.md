@@ -32,7 +32,7 @@ Dans le fichier Markdown, chaque note occupe une ligne avec son minutage.
 
 ## Ajouter un signet {#add-a-bookmark}
 
-Cliquez sur **Signet** dans l’onglet Outils, choisissez **Ajouter un signet** après un clic droit sur la vidéo, ou appuyez sur `Ctrl + Alt + O`. Vous pouvez enregistrer un signet sans compte ; il reste alors dans ce navigateur.
+Cliquez sur **Favori** dans l’onglet Outils, choisissez **Ajouter un favori** après un clic droit sur la vidéo, ou appuyez sur `Ctrl + Alt + O`. Vous pouvez enregistrer un signet sans compte ; il reste alors dans ce navigateur.
 
 Une fois l’extension connectée, les nouveaux signets sont enregistrés au passage actuel et synchronisés avec votre compte. Choisissez **Signets** sous **Votre bibliothèque** dans le widget, ou ouvrez l’onglet **Signets** de la [page Notes](https://vcpeai.aoneahsan.com/notes?tab=bookmarks) pour les rechercher, modifier, supprimer ou exporter. Les signets créés avant la connexion restent dans ce navigateur : une connexion ultérieure ne les envoie pas automatiquement. L’interrupteur **Activer la synchronisation cloud** règle séparément la synchronisation des paramètres.
 

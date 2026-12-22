@@ -22,7 +22,7 @@ En una página larga, el vídeo puede salir de la pantalla mientras lees el text
 1. Abre Configuración y entra en la pestaña Avanzado.
 2. Busca **Funciones de reproducción**.
 3. Comprueba que **Imagen en imagen** esté activada.
-4. Activa **Entrar automáticamente en imagen en imagen al desplazarte**.
+4. Activa **PiP automático al desplazarse**.
 
 ## Atajos relacionados
 

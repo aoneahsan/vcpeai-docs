@@ -47,7 +47,7 @@ En **Audio avanzado**, dentro de la pestaña Audio del widget, hay botones para 
 
 ## Descargar audio
 
-La descarga de audio guarda el sonido de un vídeo en WebM o WAV, no en MP3. El interruptor **Descargar audio** está en Configuración, pestaña Descargas y capturas. El audio se procesa en tu dispositivo.
+La descarga de audio guarda el sonido de un vídeo en WebM o WAV, no en MP3. El interruptor **Descarga de audio** está en Configuración, pestaña Descargas y capturas. El audio se procesa en tu dispositivo.
 
 ## Atajos relacionados
 

@@ -20,21 +20,21 @@ No funcionan con vídeos protegidos, como los de Netflix y Disney+. El widget te
 
 Elige una **Voz**: Ardilla, Grave, Robot, Eco o Teléfono. Cada opción modifica el tono de verdad sin alterar la velocidad del vídeo. El botón Tono de Audio avanzado corresponde a la voz Grave.
 
-Elige un **Ambiente**: Sala pequeña, Salón, Catedral o Cueva. **Mezcla de ambiente** determina cuánto se oye ese efecto.
+Elige un **Sala**: Sala pequeña, Salón, Catedral o Cueva. **Mezcla de sala** determina cuánto se oye ese efecto.
 
 **Desactivado** devuelve cada control a su estado normal.
 
 ## Volumen
 
-**Nivelar volumen** sube las partes suaves y baja las fuertes hasta 12 dB. Úsalo si la voz se oye baja y la música no.
+**Volumen uniforme** sube las partes suaves y baja las fuertes hasta 12 dB. Úsalo si la voz se oye baja y la música no.
 
-**Limitador** impide superar un **Techo** que eliges entre -1 dB y -12 dB, para contener un sonido repentino.
+**Limitador** impide superar un **Tope** que eliges entre -1 dB y -12 dB, para contener un sonido repentino.
 
 **Desactivar herramientas de audio** apaga todas a la vez.
 
 ## Ajustes de las herramientas
 
-En Configuración → Funciones de vídeo → **Herramientas de audio** están los mismos controles: **Balance (izquierda/derecha)**, **Mono**, **Intercambiar izquierda y derecha**, **Voz**, **Ambiente**, **Mezcla de ambiente**, **Nivelar volumen**, **Limitador** y **Techo del limitador**. **Restablecer herramientas de audio** vuelve a los valores iniciales.
+En Configuración → Funciones de vídeo → **Herramientas de audio** están los mismos controles: **Balance (izquierda / derecha)**, **Mono**, **Intercambiar izquierda y derecha**, **Voz**, **Sala**, **Mezcla de sala**, **Volumen uniforme**, **Limitador** y **Tope del limitador**. **Restablecer herramientas de audio** vuelve a los valores iniciales.
 
 ## Si no funcionan
 

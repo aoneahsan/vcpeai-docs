@@ -14,11 +14,11 @@ Ouvrez l’onglet **Filtres** du widget, puis **Styles et superpositions**.
 
 | Réglage | Effet |
 |---|---|
-| **Étalonnage de couleur** | L’un des 20 rendus, notamment Teal & orange, Film noir, Vintage 8mm, Golden hour et Moonlight, avec un curseur d’**intensité** |
+| **Étalonnage** | L’un des 20 rendus, notamment Teal & orange, Film noir, Vintage 8mm, Golden hour et Moonlight, avec un curseur d’**intensité** |
 | **Style artistique** | Peinture à l’huile, dessin au crayon, gravure ou relief coloré |
 | **Netteté** | De 0 % à 100 %, par paliers de 10 %, avant les réglages de couleur |
 | **Vignettage** | Assombrit les coins de l’image |
-| **Grain de pellicule** | Ajoute un grain fixe ou animé |
+| **Grain de film** | Ajoute un grain fixe ou animé |
 | **Texte** | Place votre **texte superposé** dans un coin de l’image |
 | **Flouter une zone** | Dessinez un rectangle sur la vidéo pour flouter cette partie |
 | **Désactiver tous les effets** | Rétablit l’image sans ces effets |
@@ -37,10 +37,10 @@ Ouvrez **Zoom et ajustement** dans l’onglet **Affichage** du widget. Aucun com
 
 1. Appuyez sur **Zoom avant** ou **Zoom arrière**. Le zoom va de 1x à 4x par paliers de 0,25x ; le pincement sur un pavé tactile fonctionne aussi.
 2. Utilisez les quatre flèches pour déplacer l’image à gauche, en haut, en bas ou à droite.
-3. Activez **Loupe : suivre le pointeur** pour déplacer la zone agrandie avec la souris.
+3. Activez **Loupe : suivre le pointeur** pour déplacer la zone agrandie avec la souris.
 4. Choisissez un **ajustement** : original, remplir en coupant les bandes, étirer, 4:3, 16:9 ou 21:9.
 
-**Revenir à l’image d’origine** réinitialise ces réglages. Le zoom fonctionne avec la rotation et les inversions de l’image ; **Réinitialiser la transformation** conserve le zoom. Une nouvelle vidéo démarre en mode Original. Ces réglages ne sont pas enregistrés.
+**Revenir à l’image d’origine** réinitialise ces réglages. Le zoom fonctionne avec la rotation et les inversions de l’image ; **Réinitialiser l’orientation** conserve le zoom. Une nouvelle vidéo démarre en mode Original. Ces réglages ne sont pas enregistrés.
 
 ## Raccourcis {#shortcuts}
 

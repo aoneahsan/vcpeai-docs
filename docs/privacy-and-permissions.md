@@ -61,12 +61,16 @@ Under **Your Data** on the same tab you can export or delete your data, and [Acc
 | Sentry | Crash reports; on Firefox, only after its technical and interaction data permission |
 | ipapi.co | Receives your IP address for the daily location lookup; on Firefox, only after its technical and interaction data permission |
 | Anthropic, OpenAI and Groq | The text of an AI run you start, and the audio or transcripts of a Speak recording. [AI features](/docs/ai-features) says which one gets what. |
+| Native Update | Our own service. From version 16.10.0 it receives a random install id and the extension's version when you open one of the extension's pages, and answers with the oldest version we still support. On Firefox, only after its technical and interaction data permission |
+| aoneahsan.com | What you send through **Request & Report** in Settings, after you approve the connection there. It appears on a public board with your name. |
 
-Five features contact a service of their own, each only while you use the feature: SponsorBlock (`sponsor.ajay.app`), Netflix subtitle translation or dual subtitles (`api.mymemory.translated.net`), Netflix ratings with your own key (`www.omdbapi.com`), an AI summary that has to fetch a video's captions (`video.google.com/timedtext`), and **Look up** in the widget's **Save a word** (`en.wiktionary.org`), which receives only the one word you typed. The policy's section 5.9 lists one more service, for a feature these docs do not cover yet.
+Five features contact a service of their own, each only while you use the feature: SponsorBlock (`sponsor.ajay.app`), Netflix subtitle translation or dual subtitles (`api.mymemory.translated.net`), Netflix ratings with your own key (`www.omdbapi.com`), an AI summary that has to fetch a video's captions (`video.google.com/timedtext`), and **Look up** in the widget's **Save a word** (`en.wiktionary.org`), which receives only the one word you typed.
+
+Dislike Counter is on from the start and contacts Return YouTube Dislike (`returnyoutubedislikeapi.com`) each time you open a YouTube video. It sends the video's id. Turn it off on the **YouTube features** tab and nothing is sent. Sponsor Timeline, off by default, also asks SponsorBlock. If you let the extension read captions aloud with one of your browser's online voices, the lines being read go to your browser's maker. The policy's section 5.9 has the whole list.
 
 ## What is not collected
 
-The policy lists these as not collected: the videos you watch (unless you turn on Watch History), video content or media files apart from a screenshot you choose to upload, your browsing on pages where the extension does nothing, passwords, payment information, and the content of pages you visit apart from text you send to an AI feature yourself and what the five features above send to their own services.
+The policy lists these as not collected: the videos you watch (unless you turn on Watch History), video content or media files apart from a screenshot you choose to upload, your browsing on pages where the extension does nothing, passwords, payment information, and the content of pages you visit apart from text you send to an AI feature yourself and what the features above send to their own services.
 
 Your data is not sold.
 

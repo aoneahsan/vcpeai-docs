@@ -12,16 +12,16 @@ A loja de onde você instalou a extensão envia novas versões, e o navegador as
 
 ## Uma atualização está pronta
 
-Ao lançarmos uma versão necessária, o popup e as Configurações mostram **Uma atualização está pronta.** com o motivo.
+Ao lançarmos uma versão necessária, o popup e as Configurações mostram **Há uma atualização pronta.** com o motivo.
 
-1. Pressione **Abrir loja da extensão** para atualizar agora.
+1. Pressione **Abrir a loja de extensões** para atualizar agora.
 2. Ou pressione **Continuar trabalhando**. A mensagem permanece até você fechar o popup ou as Configurações.
 
 Na próxima abertura, a tela de atualização substitui o popup ou as Configurações até você atualizar.
 
 ## Tela de atualização
 
-**Atualize o Video Controls Plus.** mostra a versão necessária e o motivo. Pressione **Abrir loja da extensão**, atualize no navegador e reabra o popup. As demais funções do popup e das Configurações ficam indisponíveis até lá.
+**Atualize o Video Controls Plus.** mostra a versão necessária e o motivo. Pressione **Abrir a loja de extensões**, atualize no navegador e reabra o popup. As demais funções do popup e das Configurações ficam indisponíveis até lá.
 
 Uma versão urgente mostra essa tela imediatamente, sem aviso prévio.
 

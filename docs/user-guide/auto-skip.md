@@ -30,7 +30,7 @@ It clicks the buttons the site shows. If the site shows no button, there is noth
 
 ## Set the delay
 
-**Skip Delay** is how long the extension waits after the button appears, and 2 seconds is the longest.
+**Skip Delay (ms)** is how long the extension waits after the button appears, and 2 seconds is the longest.
 
 | Option | What it does |
 |---|---|
@@ -44,13 +44,13 @@ Pick a slower delay if you like to see the button before it goes.
 
 ## Skip by hand
 
-Press `Ctrl + Alt + S` to skip the intro yourself, or click **Skip Intro** on the widget's Smart tab; the key works on Netflix and Prime Video only.
+Press `Ctrl + Alt + S` to skip the intro yourself, or click **Skip intro** on the widget's Smart tab; the key works on Netflix and Prime Video only.
 
 ## Other skipping
 
 | Control | What it skips | Where |
 |---|---|---|
-| Silence Skip | The silent parts of a video | Widget, Smart tab, **Silence Skip** |
+| Silence Skip | The silent parts of a video | Widget, Smart tab, **Silence skip** |
 | SponsorBlock | Sponsor segments | Settings, New Features tab, which needs an account |
 
 Silence Skip works without an account.

@@ -11,13 +11,13 @@ Si vous aviez un compte avant la version 16.0.0, associez l’extension avec le 
 ## Associer l’extension à votre compte {#connect-the-extension-to-your-account}
 
 1. Cliquez sur **Connecter à votre compte** dans le panneau de l’extension, à l’étape « Compte » de la page de bienvenue ou dans l’onglet **Compte et synchronisation** des paramètres.
-2. Un onglet s’ouvre sur vcpeai.aoneahsan.com. Si nécessaire, cliquez sur **Continue with Google** pour vous connecter.
-3. Vérifiez que la page et l’extension affichent le même code. Si les codes diffèrent, cliquez sur **Cancel**.
-4. Cliquez sur **Connect this browser**.
+2. Un onglet s’ouvre sur vcpeai.aoneahsan.com. Si nécessaire, cliquez sur **Continuer avec Google** pour vous connecter.
+3. Vérifiez que la page et l’extension affichent le même code. Si les codes diffèrent, cliquez sur **Annuler**.
+4. Cliquez sur **Connecter ce navigateur**.
 
 L’extension affiche la connexion en quelques secondes si son panneau ou ses paramètres restent ouverts. Sinon, comptez environ 30 secondes.
 
-Le code reste valable 10 minutes. Si vous avez fermé l’onglet, cliquez sur **Open the page again** dans l’extension. Consultez le [dépannage](/fr/docs/troubleshooting) si la connexion échoue.
+Le code reste valable 10 minutes. Si vous avez fermé l’onglet, cliquez sur **Rouvrir la page** dans l’extension. Consultez le [dépannage](/fr/docs/troubleshooting) si la connexion échoue.
 
 ## Ce que permet un compte associé {#what-connecting-adds}
 
@@ -64,9 +64,9 @@ Un autre appareil récupère vos raccourcis clavier à la prochaine ouverture de
 
 ## Supprimer mes données {#how-can-i-delete-my-data}
 
-Ouvrez les paramètres, puis l’onglet **Confidentialité et données**. Dans la carte **Your Data**, cliquez sur **Delete All Data**. Cette action supprime définitivement votre compte, les fichiers qu’il contient et toutes les données qui y sont enregistrées. Elle est irréversible. Le navigateur doit être associé au compte à supprimer.
+Ouvrez les paramètres, puis l’onglet **Confidentialité et données**. Dans la carte **Vos données**, cliquez sur **Supprimer toutes les données**. Cette action supprime définitivement votre compte, les fichiers qu’il contient et toutes les données qui y sont enregistrées. Elle est irréversible. Le navigateur doit être associé au compte à supprimer.
 
-Sur la même carte, **Export My Data** télécharge vos données dans un fichier JSON. L’exportation demande elle aussi un compte associé.
+Sur la même carte, **Exporter mes données** télécharge vos données dans un fichier JSON. L’exportation demande elle aussi un compte associé.
 
 Vous pouvez également supprimer votre compte depuis la [page de suppression des données](https://vcpeai.aoneahsan.com/data-deletion) du site, après vous y être connecté.
 
@@ -74,24 +74,24 @@ Vous pouvez également supprimer votre compte depuis la [page de suppression des
 
 Ouvrez l’onglet **Gestion des données** des paramètres.
 
-- **Export Settings** télécharge un fichier JSON de vos réglages. Vous pouvez choisir d’y inclure la mémoire vidéo et les préréglages de filtres.
-- **Import Settings** restaure un fichier précédemment exporté. **Tout remplacer** remplace vos réglages actuels ; **Fusionner** conserve vos valeurs actuelles lorsque le fichier n’en contient pas.
+- **Exporter les paramètres** télécharge un fichier JSON de vos réglages. Vous pouvez choisir d’y inclure la mémoire vidéo et les préréglages de filtres.
+- **Importer les paramètres** restaure un fichier précédemment exporté. **Tout remplacer** remplace vos réglages actuels ; **Fusionner** conserve vos valeurs actuelles lorsque le fichier n’en contient pas.
 
 ## Connexion en deux étapes et autres applications {#two-step-sign-in-and-other-apps}
 
-Sur le site, **Account → Security** permet d’ajouter un code provenant de votre téléphone après la connexion avec Google. Une fois cette protection activée, l’extension associée reste reconnue pendant 7 jours, puis demande une nouvelle association. Retirer un navigateur depuis cette page déconnecte son extension. Consultez [Connexion en deux étapes](/fr/docs/developers/two-step-sign-in).
+Sur le site, **Compte → Security** permet d’ajouter un code provenant de votre téléphone après la connexion avec Google. Une fois cette protection activée, l’extension associée reste reconnue pendant 7 jours, puis demande une nouvelle association. Retirer un navigateur depuis cette page déconnecte son extension. Consultez [Connexion en deux étapes](/fr/docs/developers/two-step-sign-in).
 
-Sur le site, **Account → Other apps** permet à vos propres outils d’accéder à votre bibliothèque : des clés d’accès pour vos scripts, Claude ou ChatGPT, et des webhooks pour votre serveur. Consultez [Video Controls Plus pour les développeurs](/fr/docs/developers).
+Sur le site, **Compte → Other apps** permet à vos propres outils d’accéder à votre bibliothèque : des clés d’accès pour vos scripts, Claude ou ChatGPT, et des webhooks pour votre serveur. Consultez [Video Controls Plus pour les développeurs](/fr/docs/developers).
 
 ## Formules et paiement {#plans-and-payment}
 
 Toutes les fonctions sont disponibles avec Free. Pro augmente le nombre quotidien d’utilisations de l’IA et le niveau d’IA pour une personne ; Team fait de même pour chaque membre. Les tarifs figurent sur la page [Plans](https://vcpeai.aoneahsan.com/plans).
 
-Pour passer à Pro, connectez-vous sur le site, ouvrez la page Plans et cliquez sur **Upgrade to Pro** pour une formule mensuelle ou annuelle. Le paiement se fait sur la page de Polar. Pro est activé sur votre compte dès que Polar confirme le paiement.
+Pour passer à Pro, connectez-vous sur le site, ouvrez la page Plans et cliquez sur **Passer à Pro** pour une formule mensuelle ou annuelle. Le paiement se fait sur la page de Polar. Pro est activé sur votre compte dès que Polar confirme le paiement.
 
 Polar vous envoie un lien vers son portail client. Vous pouvez y résilier votre abonnement, changer de carte et télécharger vos factures. Vous pouvez résilier à tout moment ; votre formule reste active jusqu’à la fin de la période payée.
 
-Pour Team, cliquez sur **Choose Team** dans la page Plans : vous serez dirigé vers le [formulaire de contact](https://vcpeai.aoneahsan.com/contact) pour la mise en place avec notre équipe.
+Pour Team, cliquez sur **Choisir Team** dans la page Plans : vous serez dirigé vers le [formulaire de contact](https://vcpeai.aoneahsan.com/contact) pour la mise en place avec notre équipe.
 
 Les formules s’achètent uniquement sur le site, jamais dans l’extension ni dans l’application Android.
 

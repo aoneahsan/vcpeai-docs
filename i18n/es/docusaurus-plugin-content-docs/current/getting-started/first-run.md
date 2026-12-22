@@ -42,7 +42,7 @@ Velocidad, valores predefinidos, avance fotograma a fotograma, enlaces con marca
 | Notas con marca de tiempo | **Nota** en la pestaña Herramientas del widget |
 | Salto automático | Se activa en Configuración |
 
-No inicias sesión dentro de la extensión. Tu cuenta está en vcpeai.aoneahsan.com; para conectarla, pulsa **Conectar con tu cuenta** en el popup o en la pestaña Cuenta y sincronización de Configuración. Funciona en Chrome, Edge y Firefox. [Cuenta y sincronización](/docs/account-and-sync) explica los pasos, lo que se habilita y lo que se registra.
+No inicias sesión dentro de la extensión. Tu cuenta está en vcpeai.aoneahsan.com; para conectarla, pulsa **Conecta tu cuenta** en el popup o en la pestaña Cuenta y sincronización de Configuración. Funciona en Chrome, Edge y Firefox. [Cuenta y sincronización](/docs/account-and-sync) explica los pasos, lo que se habilita y lo que se registra.
 
 ## Si una tecla no hace nada
 

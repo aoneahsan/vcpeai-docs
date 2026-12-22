@@ -16,7 +16,7 @@ Si pausas y pulsas `,` o `.` para avanzar fotograma a fotograma, podrás captura
 
 ## Elegir el formato y el destino
 
-Abre Configuración, entra en Funciones de vídeo y busca la tarjeta **Captura de pantalla**.
+Abre Configuración, entra en Funciones de vídeo y busca la tarjeta **Captura**.
 
 | Opción | Valores |
 |---|---|

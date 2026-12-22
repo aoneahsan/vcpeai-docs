@@ -26,14 +26,14 @@ A página recarrega. Enquanto o site estiver pausado, o widget não aparece e os
 ## Reativar um site
 
 1. Abra o site pausado.
-2. Abra o popup. Ele mostra **Pausado** e o tempo restante.
-3. Clique em **Reativar**.
+2. Abra o popup. Ele mostra **Em pausa** e o tempo restante.
+3. Clique em **Retomar**.
 
 ## Limites
 
 A lista de sites pausados fica neste dispositivo e não é sincronizada com sua conta. Pausar um site no notebook não o pausa em outro computador.
 
-O botão de pausa só aparece quando a extensão está ativa no site. Se o popup mostrar **Não ativada**, não há o que pausar.
+O botão de pausa só aparece quando a extensão está ativa no site. Se o popup mostrar **Não ativado**, não há o que pausar.
 
 ## Atalhos relacionados
 

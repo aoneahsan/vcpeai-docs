@@ -7,17 +7,17 @@ last_update:
 
 # Webhooks
 
-**Un webhook avertit votre serveur dès qu’un élément de votre bibliothèque change.** Lorsque vous enregistrez une note, nous envoyons un court message signé à l’adresse que vous avez indiquée. Par défaut, il précise l’action, l’élément concerné et l’heure. Le texte que vous avez écrit reste dans votre bibliothèque, sauf si vous activez **Include what was written**.
+**Un webhook avertit votre serveur dès qu’un élément de votre bibliothèque change.** Lorsque vous enregistrez une note, nous envoyons un court message signé à l’adresse que vous avez indiquée. Par défaut, il précise l’action, l’élément concerné et l’heure. Le texte que vous avez écrit reste dans votre bibliothèque, sauf si vous activez **Inclure ce qui a été écrit**.
 
 Les changements effectués dans l’extension, sur le site, avec une clé d’accès ou par un assistant produisent tous des messages.
 
 ## Ajouter une adresse {#adding-an-address}
 
-1. Sur le site, ouvrez **Account → [Other apps](https://vcpeai.aoneahsan.com/account/apps)** et cliquez sur **Add an address**.
+1. Sur le site, ouvrez **Compte → [Autres applications](https://vcpeai.aoneahsan.com/account/apps)** et cliquez sur **Ajouter une adresse**.
 2. Collez une adresse `https://` de votre serveur et, si vous le souhaitez, une description comme « Boîte de réception Obsidian ».
 3. Cochez les événements à envoyer. La case **Every … event** d’une catégorie sélectionne tous ses événements en une fois.
-4. Laissez **Include what was written** désactivé si d’autres personnes ont accès à cette adresse.
-5. Cliquez sur **Add address**, puis copiez le secret de signature. Il commence par `whsec_`.
+4. Laissez **Inclure ce qui a été écrit** désactivé si d’autres personnes ont accès à cette adresse.
+5. Cliquez sur **Ajouter l’adresse**, puis copiez le secret de signature. Il commence par `whsec_`.
 
 Pour ajouter une adresse, vous devez vous être connecté au cours des dix dernières minutes et, si la [connexion en deux étapes](/fr/docs/developers/two-step-sign-in) est activée, saisir son code. Nous vous avertissons par e-mail de l’ajout ; l’e-mail ne contient pas le secret.
 
@@ -32,15 +32,15 @@ Nous envoyons les messages uniquement à des adresses accessibles depuis Interne
 - **Favoris :** `bookmark.saved`, `bookmark.updated`, `bookmark.removed`
 - **Notes :** `note.saved`, `note.updated`, `note.deleted`
 - **Collections :** `collection.created`, `collection.updated`, `collection.deleted`, `collection.video_added`, `collection.video_removed`
-- **Fiches de révision :** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
+- **Cartes mémoire :** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
 - **Parcours d’apprentissage :** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
 - **Historique de visionnage :** `watch_history.added`, `watch_history.removed`
 - **À regarder plus tard :** `watch_later.added`, `watch_later.removed`
 - **Transcriptions :** `transcript.saved`, `transcript.deleted`
 - **Captures d’écran :** `screenshot.saved`, `screenshot.deleted`
-- **Réglages et raccourcis :** `settings.updated`
+- **Paramètres et raccourcis :** `settings.updated`
 - **Appareils :** `device.added`, `device.removed`
-- **Votre adresse :** `webhook.test`, envoyé avec **Send test**
+- **Votre adresse :** `webhook.test`, envoyé avec **Envoyer un test**
 
 Un événement `updated` indique qu’un texte que vous avez écrit a changé. La simple activité n’en produit pas : une révision avance le calendrier d’une fiche et envoie `flashcard.reviewed`, pas `flashcard.updated` ; le temps regardé dans un parcours n’envoie rien. L’historique envoie `added` lors du premier visionnage d’une vidéo et `removed` lors de sa suppression, mais jamais quand votre position dans la vidéo change. Les séances de visionnage, corrections de sites et demandes de fonctions ne produisent aucun événement.
 
@@ -63,7 +63,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 
 `data` contient l’`id` de l’élément, ainsi que `video_id` et `platform` lorsqu’il concerne une vidéo, et `occurred_at`. Pour obtenir les autres données, récupérez l’élément avec [l’API](/fr/docs/developers/api).
 
-Si **Include what was written** est activé, `data` contient aussi une courte liste de champs selon la catégorie :
+Si **Inclure ce qui a été écrit** est activé, `data` contient aussi une courte liste de champs selon la catégorie :
 
 | Catégorie | Champs ajoutés à `data` |
 |---|---|
@@ -126,7 +126,7 @@ Les exemples ci-dessous peuvent être vérifiés avec le message précédent et 
 whsec_dmNwLWRvY3Mtc2FtcGxlLXNlY3JldC0zMi1ieXRlcyE=
 ```
 
-Sa signature correcte est `v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=`. Votre propre secret est visible dans **Other apps**.
+Sa signature correcte est `v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=`. Votre propre secret est visible dans **Autres applications**.
 
 ### Node {#node}
 
@@ -206,20 +206,20 @@ Répondez avec n’importe quel statut `2xx` dans les dix secondes. Nous ne suiv
 
 En cas d’échec, une nouvelle tentative a lieu après 5 secondes, puis après 5 minutes, 30 minutes, 2 heures, 5 heures, 10 heures et encore 10 heures : huit tentatives sur environ 27 heures. Chaque tentative du même message conserve le même `webhook-id`. Enregistrez les identifiants déjà traités pour ignorer les doublons.
 
-Une adresse est désactivée si elle répond `410 Gone` ou si les messages échouent pendant cinq jours consécutifs. Nous vous en informons par e-mail, avec la dernière réponse obtenue. Dans **Other apps**, cliquez sur **Turn back on** quand votre serveur est prêt.
+Une adresse est désactivée si elle répond `410 Gone` ou si les messages échouent pendant cinq jours consécutifs. Nous vous en informons par e-mail, avec la dernière réponse obtenue. Dans **Autres applications**, cliquez sur **Réactiver** quand votre serveur est prêt.
 
 ## Gérer une adresse {#managing-an-address}
 
-Chaque adresse dans **Other apps** affiche les fonctions suivantes à côté des événements qu’elle envoie :
+Chaque adresse dans **Autres applications** affiche les fonctions suivantes à côté des événements qu’elle envoie :
 
-- **Send test** envoie `webhook.test`. Son résultat apparaît dans le journal de livraison lorsque votre serveur répond.
-- **Pause** suspend l’envoi. Aucun message ne s’accumule pour plus tard ; seuls les événements survenus après **Turn back on** seront envoyés.
-- **Delivery log** affiche les derniers messages, du plus récent au plus ancien, avec leur résultat, leur durée et le nombre de tentatives. **Send again** renvoie un message avec le même `webhook-id`.
-- **Remove** arrête tous les envois vers cette adresse.
+- **Envoyer un test** envoie `webhook.test`. Son résultat apparaît dans le journal de livraison lorsque votre serveur répond.
+- **Mettre en pause** suspend l’envoi. Aucun message ne s’accumule pour plus tard ; seuls les événements survenus après **Réactiver** seront envoyés.
+- **Journal des envois** affiche les derniers messages, du plus récent au plus ancien, avec leur résultat, leur durée et le nombre de tentatives. **Renvoyer** renvoie un message avec le même `webhook-id`.
+- **Retirer** arrête tous les envois vers cette adresse.
 
 ### Afficher ou remplacer le secret {#replacing-the-secret}
 
-**Show signing secret** fonctionne dans les dix minutes suivant une nouvelle connexion et demande le code de vérification en deux étapes si celle-ci est activée. **Replace secret** crée un nouveau secret. Pendant 24 heures, chaque message porte les deux signatures, la nouvelle en premier. Remplacez le secret sur votre serveur pendant ce délai pour éviter toute interruption.
+**Afficher le secret de signature** fonctionne dans les dix minutes suivant une nouvelle connexion et demande le code de vérification en deux étapes si celle-ci est activée. **Remplacer le secret** crée un nouveau secret. Pendant 24 heures, chaque message porte les deux signatures, la nouvelle en premier. Remplacez le secret sur votre serveur pendant ce délai pour éviter toute interruption.
 
 ## Nombre d’adresses autorisées {#how-many-you-can-have}
 

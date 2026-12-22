@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus en YouTube
 sidebar_label: YouTube
-description: En YouTube funcionan los controles generales y cada función especial tiene su propio interruptor en Configuración; la mayoría viene activada.
+description: En YouTube funcionan los controles generales y cada función especial tiene su propio interruptor en Configuración; 25 de las 60 vienen activadas.
 ---
 
 En YouTube tienes los mismos controles que en otros sitios y herramientas propias: Buscar comentarios, Contador de «No me gusta», Bloquear canales y descarga de subtítulos y miniaturas vienen activados. Cada una tiene un interruptor en Configuración. Las funciones activadas al instalar funcionan sin cuenta; solo la pestaña Funciones de YouTube, donde las configuras, requiere una cuenta. Consulta [Cuenta y sincronización](/docs/account-and-sync).
@@ -12,7 +12,7 @@ Velocidad, widget y atajos funcionan igual que en otros sitios. Pulsa `]` para a
 
 ## Qué viene activado
 
-La mayoría de las funciones especiales de YouTube están activadas desde el inicio. Algunas esperan a que las enciendas.
+De las 60 funciones especiales de YouTube, 25 están activadas desde el inicio. Las otras 35 esperan a que las enciendas.
 
 | Función | Acción | Estado inicial |
 |---|---|---|
@@ -33,7 +33,7 @@ Saltar anuncios pulsa el botón que muestra YouTube. No elimina anuncios ni act�
 2. Entra en **Funciones de YouTube**.
 3. Conecta una cuenta si la pestaña te lo pide.
 
-Las funciones se agrupan en Comentarios, Descubrimiento y bloqueo, Navegación, Experiencia de visualización, Reproductor, Productividad, Aprendizaje, Estadísticas, Avanzado y Descargas. La [guía de las 62 funciones de YouTube](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) explica qué hace cada una y sus límites.
+Las funciones se agrupan en Comentarios, Descubrimiento y bloqueo, Navegación, Experiencia de visualización, Reproductor, Productividad, Aprendizaje, Estadísticas, Avanzado y Descargas. La [guía de las 60 funciones de YouTube](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) explica qué hace cada una y sus límites.
 
 Cada función tiene dos interruptores.
 

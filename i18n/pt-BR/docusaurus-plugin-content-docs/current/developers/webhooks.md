@@ -13,7 +13,7 @@ Mensagens são enviadas para mudanças feitas na extensão, no site, com chave d
 
 ## Adicionar um endereço {#adding-an-address}
 
-1. No site, abra **Conta → [Outros aplicativos](https://vcpeai.aoneahsan.com/account/apps)** e pressione **Adicionar endereço**.
+1. No site, abra **Conta → [Outros aplicativos](https://vcpeai.aoneahsan.com/account/apps)** e pressione **Adicionar um endereço**.
 2. Cole um endereço `https://` do seu servidor e, se quiser, uma descrição como “Caixa de entrada Obsidian”.
 3. Marque os eventos desejados. Cada parte tem **Todos os eventos de …** para marcar todos de uma vez.
 4. Deixe **Incluir o que foi escrito** desligado se outras pessoas compartilham o endereço.
@@ -29,15 +29,15 @@ Enviamos apenas a endereços acessíveis pela internet e conferimos isso antes d
 
 ## Eventos {#events}
 
-- **Favoritos:** `bookmark.saved`, `bookmark.updated`, `bookmark.removed`
+- **Marcadores:** `bookmark.saved`, `bookmark.updated`, `bookmark.removed`
 - **Notas:** `note.saved`, `note.updated`, `note.deleted`
 - **Coleções:** `collection.created`, `collection.updated`, `collection.deleted`, `collection.video_added`, `collection.video_removed`
 - **Cartões de estudo:** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
-- **Caminhos de aprendizado:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
-- **Histórico de vídeos:** `watch_history.added`, `watch_history.removed`
+- **Trilhas de aprendizado:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
+- **Histórico de exibição:** `watch_history.added`, `watch_history.removed`
 - **Assistir mais tarde:** `watch_later.added`, `watch_later.removed`
 - **Transcrições:** `transcript.saved`, `transcript.deleted`
-- **Capturas:** `screenshot.saved`, `screenshot.deleted`
+- **Capturas de tela:** `screenshot.saved`, `screenshot.deleted`
 - **Configurações e atalhos:** `settings.updated`
 - **Dispositivos:** `device.added`, `device.removed`
 - **Seu endereço:** `webhook.test`, ao usar **Enviar teste**
@@ -214,7 +214,7 @@ Cada endereço em **Outros aplicativos** mostra os eventos e:
 
 - **Enviar teste** envia `webhook.test`; aparece no registro de entregas quando seu servidor responde.
 - **Pausar** interrompe envios. Nada fica enfileirado; os próximos partem depois de **Reativar**.
-- **Registro de entregas** lista mensagens recentes, resultado, duração e tentativas. **Enviar novamente** usa o mesmo `webhook-id`.
+- **Registro de entregas** lista mensagens recentes, resultado, duração e tentativas. **Enviar de novo** usa o mesmo `webhook-id`.
 - **Remover** interrompe tudo para aquele endereço.
 
 ### Revelar e substituir o segredo {#replacing-the-secret}

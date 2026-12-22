@@ -13,27 +13,27 @@ Tus elecciones se guardan junto con los demás ajustes y solo se sincronizan con
 | Lugar | Controles |
 |---|---|
 | Widget → Vista → **Comodidad** | Interruptores rápidos para cuatro herramientas y **Más ajustes de comodidad** |
-| Configuración → Funciones de vídeo → **Comodidad y accesibilidad** | Todas las opciones y **Restablecer ajustes de comodidad** |
+| Configuración → Funciones de vídeo → **Comodidad y accesibilidad** | Todas las opciones y **Restablecer los ajustes de comodidad** |
 | Configuración → Atajos de teclado → **Comodidad** | Cuatro atajos inicialmente sin tecla |
 
 ## Descanso visual
 
-Activa **Descanso visual** y ajusta **Calidez** entre 0 % y 100 % para ver vídeos por la noche. Solo cambia el vídeo, no la página. Marca **Reducir también el brillo** para suavizarlo más.
+Activa **Comodidad visual** y ajusta **Calidez** entre 0 % y 100 % para ver vídeos por la noche. Solo cambia el vídeo, no la página. Marca **Bajar también el brillo** para suavizarlo más.
 
-**Activar automáticamente entre horas establecidas** lo enciende y apaga según las horas **Desde** y **Hasta**. Los valores iniciales son 21:00 y 07:00.
+**Activar por sí solo a ciertas horas** lo enciende y apaga según las horas **Desde** y **Hasta**. Los valores iniciales son 21:00 y 07:00.
 
 ## Visión del color
 
 Elige un **Tipo**: Dificultad con el verde, Dificultad con el rojo, Azul-amarillo o Sin color. Luego elige un **Modo**:
 
-- **Distinguir mejor los colores** cambia los colores para separarlos visualmente.
+- **Aclarar los colores** cambia los colores para separarlos visualmente.
 - **Mostrar cómo se ve** representa el vídeo como lo percibe alguien con ese tipo de visión.
 
 ## Estilo de subtítulos
 
 Cambia el estilo de los subtítulos existentes en YouTube, Netflix, Prime Video, Udemy, Coursera, Vimeo, Khan Academy, reproductores Video.js y vídeos con pistas WebVTT. No crea subtítulos.
 
-Elige un **Estilo de subtítulos** y un **Tamaño de texto**.
+Elige un **Aspecto de los subtítulos** y un **Tamaño del texto**.
 
 | Estilo | Apariencia |
 |---|---|
@@ -47,7 +47,7 @@ Elige un **Estilo de subtítulos** y un **Tamaño de texto**.
 
 ## Guía de lectura
 
-Una franja suave ayuda a seguir una línea de subtítulos o texto en pantalla. Elige la **Forma** (Franja, Línea o Foco), y después **Quedarse fija** para mantenerla a una altura o **Seguir el puntero** para moverla con el ratón. **Altura en el vídeo** determina su posición y **Intensidad** su fuerza.
+Una franja suave ayuda a seguir una línea de subtítulos o texto en pantalla. Elige la **Forma** (Franja, Línea o Foco), y después **Fija** para mantenerla a una altura o **Seguir el puntero** para moverla con el ratón. **Altura sobre el vídeo** determina su posición y **Intensidad** su fuerza.
 
 ## Junto con otros controles
 

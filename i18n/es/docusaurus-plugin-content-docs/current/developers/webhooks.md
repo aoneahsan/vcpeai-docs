@@ -7,7 +7,7 @@ last_update:
 
 # Webhooks
 
-**Un webhook avisa a tu servidor en cuanto cambia algo en tu biblioteca.** Cuando guardas una nota, enviamos un breve mensaje firmado a una dirección tuya. De forma predeterminada indica qué ocurrió, a qué elemento y cuándo. Lo que escribiste permanece en tu biblioteca salvo que marques **Incluir el contenido escrito**.
+**Un webhook avisa a tu servidor en cuanto cambia algo en tu biblioteca.** Cuando guardas una nota, enviamos un breve mensaje firmado a una dirección tuya. De forma predeterminada indica qué ocurrió, a qué elemento y cuándo. Lo que escribiste permanece en tu biblioteca salvo que marques **Incluir lo que se escribió**.
 
 Se envía un mensaje por los cambios hechos en cualquier lugar: la extensión, el sitio web, una clave de acceso o un asistente.
 
@@ -16,7 +16,7 @@ Se envía un mensaje por los cambios hechos en cualquier lugar: la extensión, e
 1. En el sitio web, abre **Cuenta → [Otras aplicaciones](https://vcpeai.aoneahsan.com/account/apps)** y pulsa **Añadir una dirección**.
 2. Pega una dirección `https://` de tu servidor. Si quieres, añade una descripción como «Bandeja de Obsidian».
 3. Marca los eventos que deseas recibir. Cada sección tiene una casilla **Todos los eventos de…** para elegirlos a la vez.
-4. Deja desactivada **Incluir el contenido escrito** si otras personas comparten esa dirección.
+4. Deja desactivada **Incluir lo que se escribió** si otras personas comparten esa dirección.
 5. Pulsa **Añadir dirección** y copia el secreto de firma. Empieza por `whsec_`.
 
 Para añadir una dirección debes haber iniciado sesión durante los últimos diez minutos. Si tienes [activado el inicio de sesión en dos pasos](./two-step-sign-in.md), también necesitas tu código. Te avisamos por correo de la nueva dirección, pero el mensaje no incluye el secreto.
@@ -34,7 +34,7 @@ Solo enviamos mensajes a direcciones accesibles desde Internet y lo comprobamos 
 - **Colecciones:** `collection.created`, `collection.updated`, `collection.deleted`, `collection.video_added`, `collection.video_removed`
 - **Tarjetas de estudio:** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
 - **Rutas de aprendizaje:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
-- **Historial de reproducción:** `watch_history.added`, `watch_history.removed`
+- **Historial de visionado:** `watch_history.added`, `watch_history.removed`
 - **Ver más tarde:** `watch_later.added`, `watch_later.removed`
 - **Transcripciones:** `transcript.saved`, `transcript.deleted`
 - **Capturas de pantalla:** `screenshot.saved`, `screenshot.deleted`
@@ -63,7 +63,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 
 `data` incluye el `id` del elemento, su `video_id` y `platform` si pertenece a un vídeo, y `occurred_at`. En `settings.updated`, `id` es el de tu cuenta. Si necesitas el resto de los datos, consulta el elemento mediante [la API](./api.md).
 
-Al activar **Incluir el contenido escrito**, `data` añade un conjunto breve de campos según la sección:
+Al activar **Incluir lo que se escribió**, `data` añade un conjunto breve de campos según la sección:
 
 | Sección | Campos añadidos a `data` |
 |---|---|
@@ -215,11 +215,11 @@ Cada dirección de **Otras aplicaciones** muestra estas opciones junto con los e
 - **Enviar prueba** envía `webhook.test`. Aparece en el registro de entregas cuando tu servidor responde.
 - **Pausar** detiene los envíos. No se acumulan mensajes para más tarde; se reanudan desde el momento en que pulsas **Volver a activar**.
 - **Registro de entregas** enumera los mensajes recientes, del más nuevo al más antiguo, con el resultado, la duración y el número de intentos. **Enviar de nuevo** reenvía uno con el mismo `webhook-id`.
-- **Eliminar** detiene por completo los envíos a esa dirección.
+- **Quitar** detiene por completo los envíos a esa dirección.
 
 ### Mostrar y reemplazar el secreto {#replacing-the-secret}
 
-**Mostrar secreto de firma** funciona durante los diez minutos posteriores al inicio de sesión y, si tienes activados los dos pasos, requiere el código. **Reemplazar secreto** crea uno nuevo. Durante 24 horas cada mensaje lleva ambas firmas, primero la nueva. Cambia el secreto en tu servidor antes de que termine ese plazo para no perder mensajes.
+**Mostrar secreto de firma** funciona durante los diez minutos posteriores al inicio de sesión y, si tienes activados los dos pasos, requiere el código. **Sustituir secreto** crea uno nuevo. Durante 24 horas cada mensaje lleva ambas firmas, primero la nueva. Cambia el secreto en tu servidor antes de que termine ese plazo para no perder mensajes.
 
 ## Cuántas direcciones puedes tener {#how-many-you-can-have}
 

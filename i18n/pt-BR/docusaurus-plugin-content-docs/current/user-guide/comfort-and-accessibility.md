@@ -18,22 +18,22 @@ Suas escolhas são salvas com as demais configurações e só vão para a conta 
 
 ## Conforto visual
 
-Ative **Conforto visual** e ajuste **Calor** de 0% a 100% para assistir à noite. Apenas o vídeo muda, nunca a página. Marque **Também reduzir brilho** para suavizá-lo mais.
+Ative **Conforto visual** e ajuste **Tom quente** de 0% a 100% para assistir à noite. Apenas o vídeo muda, nunca a página. Marque **Reduzir também o brilho** para suavizá-lo mais.
 
-**Ativar automaticamente entre horários definidos** liga e desliga sozinho. Defina **De** e **Até**; os valores iniciais são 21:00 e 07:00.
+**Ativar sozinho entre estes horários** liga e desliga sozinho. Defina **Das** e **Até**; os valores iniciais são 21:00 e 07:00.
 
 ## Visão de cores
 
 Escolha um **Tipo**: dificuldade com verde, com vermelho, com azul e amarelo ou ausência de cores. Depois escolha um **Modo**:
 
-- **Tornar as cores mais distintas** altera as cores para facilitar a diferenciação.
-- **Mostrar como aparece** simula a visão escolhida no vídeo.
+- **Deixar as cores mais fáceis de diferenciar** altera as cores para facilitar a diferenciação.
+- **Mostrar como a pessoa vê** simula a visão escolhida no vídeo.
 
 ## Estilo das legendas
 
 Esse recurso altera legendas que o site já exibe no YouTube, Netflix, Prime Video, Udemy, Coursera, Vimeo, Khan Academy, players Video.js e vídeos com faixas WebVTT. Ele não cria legendas.
 
-Escolha a **Aparência das legendas** e o **Tamanho do texto**.
+Escolha a **Visual da legenda** e o **Tamanho do texto**.
 
 | Aparência | Resultado |
 |---|---|
@@ -47,7 +47,7 @@ Escolha a **Aparência das legendas** e o **Tamanho do texto**.
 
 ## Guia de leitura
 
-Uma faixa suave ajuda seus olhos a acompanhar uma linha de legenda ou texto na tela. Escolha a **Forma** (Faixa, Linha ou Foco). Use **Manter parado** para fixá-la em uma altura ou **Seguir o cursor** para acompanhá-lo. **Altura no vídeo** define a posição, e **Intensidade**, a força do efeito.
+Uma faixa suave ajuda seus olhos a acompanhar uma linha de legenda ou texto na tela. Escolha a **Formato** (Faixa, Linha ou Foco). Use **Ficar no lugar** para fixá-la em uma altura ou **Seguir o ponteiro** para acompanhá-lo. **Altura no vídeo** define a posição, e **Intensidade**, a força do efeito.
 
 ## Com os outros controles
 

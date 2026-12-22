@@ -14,7 +14,7 @@ Elige una opción en la tarjeta **Proveedor de IA**, en Configuración → **Fun
 
 | Opción | Qué necesitas | Adónde va tu texto |
 |---|---|---|
-| **Cupo compartido** | Una cuenta conectada | Al servidor de Video Controls Plus, que lo envía a Anthropic. Solo en Pro o Team, si esa ruta no está disponible, se envía a OpenAI. |
+| **Asignación compartida** | Una cuenta conectada | Al servidor de Video Controls Plus, que lo envía a Anthropic. Solo en Pro o Team, si esa ruta no está disponible, se envía a OpenAI. |
 | **Tu clave de OpenAI** o **Tu clave de Anthropic** | Tu clave de API, sin cuenta | Directamente desde el navegador al proveedor elegido |
 | **Local (Ollama)** | Ollama en tu equipo | A ninguna parte; permanece en tu dispositivo |
 

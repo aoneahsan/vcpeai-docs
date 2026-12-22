@@ -10,16 +10,16 @@ Todos los efectos cambian solo la imagen en la página, nunca el archivo del ví
 
 ## Estilos y superposiciones
 
-Abre Filtros → **Estilos y superposiciones** en el widget.
+Abre Filtros → **Estilos y capas** en el widget.
 
 | Control | Acción |
 |---|---|
 | **Gradación de color** | Una de 20, como Verde azulado y naranja, Cine negro, 8 mm antiguo, Hora dorada y Luz de luna, con deslizador de **Intensidad** |
 | **Estilo artístico** | Pintura al óleo, Boceto a lápiz, Grabado o Relieve de color |
-| **Nitidez** | De 0 % a 100 %, en pasos de 10, antes de los ajustes de color |
+| **Más nitidez** | De 0 % a 100 %, en pasos de 10, antes de los ajustes de color |
 | **Viñeta** | Oscurece las esquinas |
 | **Grano de película** | Añade grano fijo o en movimiento |
-| **Texto** | Coloca tu **Texto superpuesto** en una esquina |
+| **Texto** | Coloca tu **Texto sobre el vídeo** en una esquina |
 | **Desenfocar una zona** | Arrastra un recuadro para desenfocar esa parte |
 | **Desactivar todos los efectos** | Devuelve la imagen a su estado anterior |
 
@@ -27,7 +27,7 @@ Una zona desenfocada permanece hasta que pulses **Quitar zonas desenfocadas** o 
 
 ## Configuración de efectos
 
-Configuración → Funciones de vídeo → **Efectos** contiene opciones más detalladas: **Intensidad de viñeta**, **Intensidad de grano**, **Grano en movimiento**, **Texto superpuesto** y **Esquina del texto** (arriba a la izquierda, arriba a la derecha, abajo a la izquierda o abajo a la derecha). **Restablecer efectos** devuelve los valores iniciales.
+Configuración → Funciones de vídeo → **Efectos** contiene opciones más detalladas: **Intensidad de la viñeta**, **Intensidad del grano**, **Grano en movimiento**, **Texto sobre el vídeo** y **Esquina del texto** (arriba a la izquierda, arriba a la derecha, abajo a la izquierda o abajo a la derecha). **Restablecer efectos** devuelve los valores iniciales.
 
 Los efectos funcionan al mismo tiempo que [Filtros de vídeo](/docs/user-guide/video-filters) y [Comodidad](/docs/user-guide/comfort-and-accessibility), y acompañan al vídeo en pantalla completa.
 
@@ -38,7 +38,7 @@ Abre Vista → **Zoom y ajuste** en el widget. No necesitas cuenta.
 1. Pulsa **Acercar** o **Alejar**. El zoom va de 1x a 4x en pasos de 0,25x; también puedes hacer un gesto de pellizco en el panel táctil.
 2. Usa las cuatro flechas para mover la vista a izquierda, arriba, abajo o derecha.
 3. Activa **Lupa: seguir el puntero** para que la zona ampliada siga al ratón.
-4. Elige un **Ajuste**: Original, Rellenar (recorta las franjas), Estirar, 4:3, 16:9 o 21:9.
+4. Elige un **Ajustar**: Original, Rellenar (recorta las franjas), Estirar, 4:3, 16:9 o 21:9.
 
 **Volver a la imagen original** restablece estos cambios. El zoom funciona con giro, reflejo y volteo; **Restablecer transformación** deja intacto el zoom. Cada vídeo nuevo empieza en Original y no se guarda ningún ajuste de esta sección.
 

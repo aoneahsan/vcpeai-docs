@@ -10,19 +10,19 @@ Sans connexion, chaque section vous indique comment connecter votre compte.
 
 ## Question sur ce passage {#quiz-at-this-moment}
 
-Sous **Quiz sur ce passage**, saisissez une **question** et sa **réponse**, puis appuyez sur **Enregistrer le quiz**. Il devient une fiche de révision.
+Sous **Quiz à ce moment**, saisissez une **question** et sa **réponse**, puis appuyez sur **Enregistrer le quiz**. Il devient une fiche de révision.
 
-Quand la lecture dépasse ce passage dans la même vidéo, elle s’arrête et la question apparaît. Appuyez sur **Voir la réponse**, puis sur **Je savais** ou **Pas encore** : la fiche est évaluée comme dans la page Fiches. **Pas de quiz sur cette vidéo** les désactive pour cette visite. Chaque passage ne pose sa question qu’une fois par visite ; avancer directement au-delà ne la déclenche pas.
+Quand la lecture dépasse ce passage dans la même vidéo, elle s’arrête et la question apparaît. Appuyez sur **Afficher la réponse**, puis sur **Je le savais** ou **Pas encore** : la fiche est évaluée comme dans la page Fiches. **Aucun quiz sur cette vidéo** les désactive pour cette visite. Chaque passage ne pose sa question qu’une fois par visite ; avancer directement au-delà ne la déclenche pas.
 
 ## Enregistrer un mot {#save-a-word}
 
-Saisissez un **mot** sous **Enregistrer un mot**, puis appuyez sur **Rechercher**. Jusqu’à trois définitions apparaissent. **Enregistrer le mot** crée une fiche avec, en exemple, la ligne de sous-titres affichée à cet instant.
+Saisissez un **mot** sous **Enregistrer un mot**, puis appuyez sur **Chercher**. Jusqu’à trois définitions apparaissent. **Enregistrer le mot** crée une fiche avec, en exemple, la ligne de sous-titres affichée à cet instant.
 
 La recherche se fait sur Wiktionary. Seul le mot est envoyé.
 
 ## Note de journal {#diary-entry}
 
-Choisissez une **humeur** — joyeux, inspiré, calme, pensif, triste ou frustré —, écrivez **Ce que ce passage a représenté pour vous**, puis appuyez sur **Enregistrer dans le journal**. Cette note est un signet du dossier « Journal », étiqueté avec l’humeur. Vous pouvez également la modifier depuis Signets.
+Choisissez une **humeur** — joyeux, inspiré, calme, pensif, triste ou frustré —, écrivez **Ce que ce moment représente pour vous**, puis appuyez sur **Enregistrer dans le journal**. Cette note est un signet du dossier « Journal », étiqueté avec l’humeur. Vous pouvez également la modifier depuis Signets.
 
 ## Parcours d’apprentissage et collection {#learning-path-and-collection}
 

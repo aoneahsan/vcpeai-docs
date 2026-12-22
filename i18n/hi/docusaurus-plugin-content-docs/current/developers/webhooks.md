@@ -7,17 +7,17 @@ last_update:
 
 # वेबहुक
 
-**वेबहुक आपकी लाइब्रेरी में बदलाव होते ही आपके सर्वर को बताता है।** नोट सहेजें और हम आपके पते पर छोटा, हस्ताक्षरित संदेश भेजते हैं। शुरू में वह बताता है क्या हुआ, किस चीज़ पर और कब। आपका लिखा पाठ लाइब्रेरी में ही रहता है, जब तक **Include what was written** न चुनें।
+**वेबहुक आपकी लाइब्रेरी में बदलाव होते ही आपके सर्वर को बताता है।** नोट सहेजें और हम आपके पते पर छोटा, हस्ताक्षरित संदेश भेजते हैं। शुरू में वह बताता है क्या हुआ, किस चीज़ पर और कब। आपका लिखा पाठ लाइब्रेरी में ही रहता है, जब तक **लिखा हुआ शामिल करें** न चुनें।
 
 एक्सटेंशन, वेबसाइट, एक्सेस कुंजी या assistant—कहीं से भी बदलाव हो, संदेश जाता है।
 
 ## पता जोड़ें {#adding-an-address}
 
-1. वेबसाइट पर **Account → [Other apps](https://vcpeai.aoneahsan.com/account/apps)** खोलकर **Add an address** दबाएँ।
+1. वेबसाइट पर **खाता → [दूसरे ऐप](https://vcpeai.aoneahsan.com/account/apps)** खोलकर **पता जोड़ें** दबाएँ।
 2. अपने सर्वर का `https://` पता चिपकाएँ; चाहें तो “Obsidian inbox” जैसा विवरण दें।
 3. भेजे जाने वाले इवेंट चुनें। हर हिस्से का **Every … event** बॉक्स उस हिस्से के सभी इवेंट एक साथ चुनता है।
-4. पता दूसरे लोगों के साथ साझा हो तो **Include what was written** बंद रखें।
-5. **Add address** दबाकर हस्ताक्षर रहस्य कॉपी करें। वह `whsec_` से शुरू होता है।
+4. पता दूसरे लोगों के साथ साझा हो तो **लिखा हुआ शामिल करें** बंद रखें।
+5. **पता जोड़ें** दबाकर हस्ताक्षर रहस्य कॉपी करें। वह `whsec_` से शुरू होता है।
 
 पता जोड़ने के लिए पिछले दस मिनट का साइन-इन और [दो-चरणीय साइन-इन](./two-step-sign-in.md) चालू हो तो उसका कोड चाहिए। पता जुड़ने का ईमेल भेजते हैं; उसमें रहस्य नहीं होता।
 
@@ -29,18 +29,18 @@ last_update:
 
 ## इवेंट {#events}
 
-- **Bookmarks:** `bookmark.saved`, `bookmark.updated`, `bookmark.removed`
-- **Notes:** `note.saved`, `note.updated`, `note.deleted`
-- **Collections:** `collection.created`, `collection.updated`, `collection.deleted`, `collection.video_added`, `collection.video_removed`
-- **Flashcards:** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
-- **Learning paths:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
-- **Watch history:** `watch_history.added`, `watch_history.removed`
-- **Watch later:** `watch_later.added`, `watch_later.removed`
-- **Transcripts:** `transcript.saved`, `transcript.deleted`
-- **Screenshots:** `screenshot.saved`, `screenshot.deleted`
-- **Settings and shortcuts:** `settings.updated`
-- **Devices:** `device.added`, `device.removed`
-- **आपका पता:** **Send test** से `webhook.test`
+- **बुकमार्क:** `bookmark.saved`, `bookmark.updated`, `bookmark.removed`
+- **नोट्स:** `note.saved`, `note.updated`, `note.deleted`
+- **संग्रह:** `collection.created`, `collection.updated`, `collection.deleted`, `collection.video_added`, `collection.video_removed`
+- **फ़्लैशकार्ड:** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
+- **सीखने के क्रम:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
+- **देखने का इतिहास:** `watch_history.added`, `watch_history.removed`
+- **बाद में देखें:** `watch_later.added`, `watch_later.removed`
+- **ट्रांसक्रिप्ट:** `transcript.saved`, `transcript.deleted`
+- **स्क्रीनशॉट:** `screenshot.saved`, `screenshot.deleted`
+- **सेटिंग्स और शॉर्टकट:** `settings.updated`
+- **डिवाइस:** `device.added`, `device.removed`
+- **आपका पता:** **टेस्ट भेजें** से `webhook.test`
 
 `updated` का अर्थ आपके लिखे में बदलाव है, केवल गतिविधि नहीं। समीक्षा से कार्ड का समय बदलता है और `flashcard.reviewed` जाता है, `flashcard.updated` नहीं। Learning path में देखे मिनटों पर कोई संदेश नहीं जाता। Watch History में वीडियो पहली बार देखने पर `added` और हटाने पर `removed` जाता है; हर बार वीडियो में जगह बदलने पर नहीं। Watch parties, site fixes और feature requests कोई इवेंट नहीं भेजते।
 
@@ -63,7 +63,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 
 `data` में चीज़ का `id` होता है। वीडियो से जुड़ी हो तो `video_id` और `platform`; साथ में `occurred_at`। `settings.updated` में `id` आपके अकाउंट का है। बाकी जानकारी चाहिए तो [API](./api.md) से वह चीज़ पढ़ें।
 
-**Include what was written** चालू करने पर हर हिस्से के लिए `data` में ये सीमित फ़ील्ड भी आते हैं:
+**लिखा हुआ शामिल करें** चालू करने पर हर हिस्से के लिए `data` में ये सीमित फ़ील्ड भी आते हैं:
 
 | हिस्सा | `data` में अतिरिक्त |
 |---|---|
@@ -76,7 +76,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 | Watch later | `video_title`, `priority`, `notes` |
 | Transcripts | `language`, `format` |
 | Screenshots | `position_seconds`, `width`, `height` |
-| Settings and shortcuts | `changed`: `["settings"]`, `["shortcuts"]` या दोनों |
+| सेटिंग्स and shortcuts | `changed`: `["settings"]`, `["shortcuts"]` या दोनों |
 | Devices | `device_name`, `browser` |
 
 ट्रांसक्रिप्ट का पूरा पाठ संदेश में कभी नहीं जाता, बॉक्स चुना हो तब भी। उसे कुंजी से `transcript_texts` में पढ़ें।
@@ -126,7 +126,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 whsec_dmNwLWRvY3Mtc2FtcGxlLXNlY3JldC0zMi1ieXRlcyE=
 ```
 
-सही हस्ताक्षर `v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=` है। आपका अपना रहस्य **Other apps** में है।
+सही हस्ताक्षर `v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=` है। आपका अपना रहस्य **दूसरे ऐप** में है।
 
 ### Node {#node}
 
@@ -206,20 +206,20 @@ def is_from_video_controls_plus(secret, headers, raw_body, now_seconds=None):
 
 विफल संदेश 5 सेकंड बाद, फिर 5 मिनट, 30 मिनट, 2 घंटे, 5 घंटे, 10 घंटे और 10 घंटे बाद दोबारा भेजा जाता है: करीब 27 घंटे में आठ प्रयास। एक संदेश के हर प्रयास का `webhook-id` समान रहता है। सँभाले गए ID सहेजकर दोहराव छोड़ें।
 
-पता `410 Gone` लौटाए या लगातार पाँच दिन उसके संदेश विफल हों तो बंद किया जाता है। अंतिम उत्तर सहित ईमेल भेजते हैं। सर्वर तैयार होने पर **Other apps** में **Turn back on** दबाएँ।
+पता `410 Gone` लौटाए या लगातार पाँच दिन उसके संदेश विफल हों तो बंद किया जाता है। अंतिम उत्तर सहित ईमेल भेजते हैं। सर्वर तैयार होने पर **दूसरे ऐप** में **फिर से चालू करें** दबाएँ।
 
 ## पता सँभालें {#managing-an-address}
 
-**Other apps** में हर पते के इवेंट के साथ ये विकल्प हैं:
+**दूसरे ऐप** में हर पते के इवेंट के साथ ये विकल्प हैं:
 
-- **Send test** `webhook.test` भेजता है। सर्वर के उत्तर के बाद delivery log में दिखता है।
-- **Pause** भेजना रोकता है। बाद के लिए संदेश जमा नहीं होते; **Turn back on** दबाने के बाद के संदेश जाते हैं।
-- **Delivery log** नए से पुराने संदेश, परिणाम, लगा समय और प्रयासों की संख्या दिखाता है। **Send again** उसी `webhook-id` से एक संदेश फिर भेजता है।
-- **Remove** उस पते के लिए सब बंद करता है।
+- **टेस्ट भेजें** `webhook.test` भेजता है। सर्वर के उत्तर के बाद delivery log में दिखता है।
+- **रोकें** भेजना रोकता है। बाद के लिए संदेश जमा नहीं होते; **फिर से चालू करें** दबाने के बाद के संदेश जाते हैं।
+- **डिलीवरी लॉग** नए से पुराने संदेश, परिणाम, लगा समय और प्रयासों की संख्या दिखाता है। **फिर से भेजें** उसी `webhook-id` से एक संदेश फिर भेजता है।
+- **हटाएँ** उस पते के लिए सब बंद करता है।
 
 ### रहस्य दिखाएँ और बदलें {#replacing-the-secret}
 
-**Show signing secret** साइन-इन के दस मिनट के भीतर चलता है; दो-चरणीय सुरक्षा चालू हो तो उसका कोड भी चाहिए। **Replace secret** नया रहस्य बनाता है। 24 घंटे तक हर संदेश में दोनों हस्ताक्षर, नया पहले, होते हैं। इससे पहले सर्वर को नए रहस्य पर बदलें ताकि संदेश न छूटे।
+**साइनिंग सीक्रेट दिखाएँ** साइन-इन के दस मिनट के भीतर चलता है; दो-चरणीय सुरक्षा चालू हो तो उसका कोड भी चाहिए। **सीक्रेट बदलें** नया रहस्य बनाता है। 24 घंटे तक हर संदेश में दोनों हस्ताक्षर, नया पहले, होते हैं। इससे पहले सर्वर को नए रहस्य पर बदलें ताकि संदेश न छूटे।
 
 ## कितने पते रख सकते हैं {#how-many-you-can-have}
 

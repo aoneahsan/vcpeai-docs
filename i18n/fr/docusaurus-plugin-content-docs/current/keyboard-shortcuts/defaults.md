@@ -88,7 +88,7 @@ Il n’y a pas de neuvième préréglage par défaut. Ajoutez-en un pour utilise
 
 ## Raccourcis facultatifs sans touche attribuée {#optional-shortcuts-with-no-key}
 
-Ces raccourcis n’ont pas de touche par défaut. Dans l’onglet « Raccourcis clavier » des paramètres, trouvez la catégorie, cliquez sur **Set**, puis appuyez sur les touches souhaitées. Si la combinaison sert déjà à un autre raccourci, les paramètres vous indiquent lequel et vous y conduisent.
+Ces raccourcis n’ont pas de touche par défaut. Dans l’onglet « Raccourcis clavier » des paramètres, trouvez la catégorie, cliquez sur **Définir**, puis appuyez sur les touches souhaitées. Si la combinaison sert déjà à un autre raccourci, les paramètres vous indiquent lequel et vous y conduisent.
 
 | Catégorie | Raccourci | Compte requis |
 |---|---|---|

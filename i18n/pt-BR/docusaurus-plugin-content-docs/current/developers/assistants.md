@@ -64,7 +64,7 @@ Ele lê seus próprios dados e nunca vê entrada na conta, chaves ou bibliotecas
 
 Um assistente nunca exclui sozinho, mesmo com Excluir marcado. Ao pedir a remoção de uma nota, ele recebe um link e a solicitação aguarda no site:
 
-1. O assistente fornece o link; **Outros aplicativos** mostra **Exclusão solicitada, aguardando você**.
+1. O assistente fornece o link; **Outros aplicativos** mostra **Pediu para excluir e espera sua resposta**.
 2. Abra-o. A página mostra o item, vídeo, horário da solicitação e prazo.
 3. Pressione **Excluir nota** (ou favorito, cartão etc.) ou **Manter**.
 

@@ -8,22 +8,22 @@ Dans l’onglet **Outils** du widget, **Partager et regarder ensemble** permet d
 
 ## Partager ce passage {#share-this-moment}
 
-Appuyez sur **Partager ce passage**. Le panneau affiche un lien au minutage actuel, identique à celui copié avec `Ctrl + Alt + X`.
+Appuyez sur **Partager ce moment**. Le panneau affiche un lien au minutage actuel, identique à celui copié avec `Ctrl + Alt + X`.
 
 - **Copier le lien** le place dans le presse-papiers.
-- Le **QR code** est créé sur votre appareil. **Enregistrer le QR code** télécharge un PNG.
+- Le **QR code** est créé sur votre appareil. **Enregistrer le code QR** télécharge un PNG.
 - Les boutons du bas permettent de partager sur X, Facebook, LinkedIn, WhatsApp, Telegram, Reddit ou par courriel.
 
 ## Extrait pour les réseaux sociaux {#clip-for-social}
 
-Choisissez un **format d’extrait** : original, carré 1:1 ou vertical 9:16. Appuyez ensuite sur **Extrait pour les réseaux sociaux**. L’[enregistreur d’extraits](/fr/docs/user-guide/capture-and-export) recadre l’image au centre. **■ Arrêter l’extrait** termine l’enregistrement. Les vidéos protégées ne peuvent pas être enregistrées ainsi.
+Choisissez un **format d’extrait** : original, carré 1:1 ou vertical 9:16. Appuyez ensuite sur **Extrait pour les réseaux**. L’[enregistreur d’extraits](/fr/docs/user-guide/capture-and-export) recadre l’image au centre. **■ Arrêter l’extrait** termine l’enregistrement. Les vidéos protégées ne peuvent pas être enregistrées ainsi.
 
 ## Démarrer une séance à plusieurs {#start-a-watch-party}
 
 1. Ouvrez la vidéo à regarder ensemble.
 2. Appuyez sur **Démarrer une séance à plusieurs**.
 3. Appuyez sur **Copier le lien d’invitation**, ou transmettez le code de séance à 10 caractères.
-4. La personne qui reçoit le lien voit la page « Vous êtes invité à regarder ensemble » et appuie sur **Ouvrir la vidéo et rejoindre**. Avec le code, elle ouvre la même vidéo, le saisit sous **Code de séance**, puis appuie sur **Rejoindre**.
+4. La personne qui reçoit le lien voit la page « Vous êtes invité à regarder ensemble » et appuie sur **Ouvrir la vidéo et rejoindre**. Avec le code, elle ouvre la même vidéo, le saisit sous **Code de la séance**, puis appuie sur **Rejoindre**.
 
 Pendant la séance, le widget affiche les participants et le code. Lecture, pause, déplacements dans la vidéo et vitesse restent synchronisés pour un maximum de 20 personnes.
 

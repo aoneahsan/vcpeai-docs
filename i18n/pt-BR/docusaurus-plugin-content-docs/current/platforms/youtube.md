@@ -12,7 +12,7 @@ Velocidade, widget e atalhos funcionam como nos demais sites. Pressione `]` para
 
 ## O que vem ativado
 
-A maioria dos recursos começa ativa; alguns exigem que você os ligue.
+Dos 60 recursos, 25 começam ativos; os outros 35 ficam desligados até você ligá-los.
 
 | Recurso | O que faz | Padrão |
 |---|---|---|
@@ -33,7 +33,7 @@ Pular anúncio usa o botão do próprio YouTube. Não remove anúncios nem funci
 2. Entre em **Recursos do YouTube**.
 3. Conecte uma conta se a aba pedir.
 
-Os recursos estão agrupados em Comentários, Descoberta e bloqueio, Navegação, Experiência de visualização, Player, Produtividade, Aprendizado, Análise, Avançado e Downloads. O [guia dos 62 recursos](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) explica o que cada um faz e seus limites.
+Os recursos estão agrupados em Comentários, Descoberta e bloqueio, Navegação, Experiência de visualização, Player, Produtividade, Aprendizado, Análise, Avançado e Downloads. O [guia dos 60 recursos](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide) explica o que cada um faz e seus limites.
 
 Cada recurso tem duas opções:
 

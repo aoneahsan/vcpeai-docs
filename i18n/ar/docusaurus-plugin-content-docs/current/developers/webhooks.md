@@ -17,7 +17,7 @@ last_update:
 2. الصق عنوان `https://` على خادمك، وأضف وصفًا إن أردت، مثل «صندوق Obsidian الوارد».
 3. حدد الأحداث التي تريد إرسالها. لكل جزء خانة **كل أحداث …** التي تحدد أحداثه كلها دفعةً واحدة.
 4. اترك **تضمين ما كُتب** متوقفًا إذا كان آخرون يستخدمون العنوان.
-5. اضغط **إضافة عنوان**، ثم انسخ سر التوقيع. يبدأ بـ`whsec_`.
+5. اضغط **إضافة العنوان**، ثم انسخ سر التوقيع. يبدأ بـ`whsec_`.
 
 تتطلب إضافة عنوان تسجيل دخول خلال آخر عشر دقائق، ورمز [تسجيل الدخول بخطوتين](./two-step-sign-in.md) عند تفعيله. نرسل إليك رسالة تفيد بإضافة العنوان، ولا تتضمن السر.
 
@@ -33,14 +33,14 @@ last_update:
 - **الملاحظات:** `note.saved`, `note.updated`, `note.deleted`
 - **المجموعات:** `collection.created`, `collection.updated`, `collection.deleted`, `collection.video_added`, `collection.video_removed`
 - **البطاقات التعليمية:** `flashcard.created`, `flashcard.updated`, `flashcard.reviewed`, `flashcard.deleted`
-- **مسارات التعلم:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
+- **مسارات التعلّم:** `learning_path.created`, `learning_path.updated`, `learning_path.deleted`, `learning_path.video_added`, `learning_path.video_completed`, `learning_path.video_removed`
 - **سجل المشاهدة:** `watch_history.added`, `watch_history.removed`
 - **المشاهدة لاحقًا:** `watch_later.added`, `watch_later.removed`
-- **النصوص المستخرجة:** `transcript.saved`, `transcript.deleted`
+- **نصوص الفيديو:** `transcript.saved`, `transcript.deleted`
 - **لقطات الشاشة:** `screenshot.saved`, `screenshot.deleted`
 - **الإعدادات والاختصارات:** `settings.updated`
 - **الأجهزة:** `device.added`, `device.removed`
-- **عنوانك:** `webhook.test` من **إرسال تجربة**
+- **عنوانك:** `webhook.test` من **إرسال اختبار**
 
 يعني حدث `updated` أن شيئًا كتبته تغيّر. لا تُحتسب الأنشطة: مراجعة بطاقة تغيّر موعدها وترسل `flashcard.reviewed`، لا `flashcard.updated`، ولا ترسل دقائق مشاهدة مسار تعلم شيئًا. يرسل سجل المشاهدة `added` عند مشاهدة الفيديو أول مرة و`removed` عند إزالته، لا عند تغيّر موضعك فيه. ولا تُرسل حفلات المشاهدة أو إصلاحات المواقع أو طلبات الميزات أحداثًا.
 
@@ -126,7 +126,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 whsec_dmNwLWRvY3Mtc2FtcGxlLXNlY3JldC0zMi1ieXRlcyE=
 ```
 
-توقيعها الصحيح هو `v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=`. تجد سرك أنت في **التطبيقات الأخرى**.
+توقيعها الصحيح هو `v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=`. تجد سرك أنت في **تطبيقات أخرى**.
 
 ### Node {#node}
 
@@ -206,15 +206,15 @@ def is_from_video_controls_plus(secret, headers, raw_body, now_seconds=None):
 
 إذا فشلت الرسالة، نعيدها بعد 5 ثوانٍ، ثم بعد 5 دقائق و30 دقيقة وساعتين و5 ساعات و10 ساعات و10 ساعات: ثماني محاولات خلال نحو 27 ساعة. تحتفظ محاولات الرسالة كلها بقيمة `webhook-id` نفسها؛ فاحفظ المعرّفات التي عالجتها وتجاوز التكرار.
 
-يُوقف العنوان إذا رد بـ`410 Gone` أو فشلت رسائله خمسة أيام متتالية. نراسلك عند ذلك مع آخر رد منه. اضغط **تشغيل مجددًا** في **التطبيقات الأخرى** عندما يصبح خادمك جاهزًا.
+يُوقف العنوان إذا رد بـ`410 Gone` أو فشلت رسائله خمسة أيام متتالية. نراسلك عند ذلك مع آخر رد منه. اضغط **إعادة التشغيل** في **تطبيقات أخرى** عندما يصبح خادمك جاهزًا.
 
 ## إدارة العنوان {#managing-an-address}
 
-تظهر هذه الخيارات بجانب أحداث كل عنوان في **التطبيقات الأخرى**:
+تظهر هذه الخيارات بجانب أحداث كل عنوان في **تطبيقات أخرى**:
 
-- **إرسال تجربة** يرسل `webhook.test`. تظهر في سجل التسليم عندما يرد خادمك.
-- **إيقاف مؤقت** يوقف الإرسال. لا تتراكم الرسائل لتُرسل لاحقًا؛ تُرسل الرسائل الجديدة من لحظة الضغط على **تشغيل مجددًا**.
-- **سجل التسليم** يعرض الرسائل الأخيرة من الأحدث، مع النتيجة والوقت المستغرق وعدد المحاولات. يعيد **إرسال مجددًا** الرسالة نفسها بقيمة `webhook-id` نفسها.
+- **إرسال اختبار** يرسل `webhook.test`. تظهر في سجل التسليم عندما يرد خادمك.
+- **إيقاف مؤقت** يوقف الإرسال. لا تتراكم الرسائل لتُرسل لاحقًا؛ تُرسل الرسائل الجديدة من لحظة الضغط على **إعادة التشغيل**.
+- **سجل التسليم** يعرض الرسائل الأخيرة من الأحدث، مع النتيجة والوقت المستغرق وعدد المحاولات. يعيد **إعادة الإرسال** الرسالة نفسها بقيمة `webhook-id` نفسها.
 - **إزالة** توقف كل ما يخص ذلك العنوان.
 
 ### إظهار السر واستبداله {#replacing-the-secret}

@@ -10,9 +10,9 @@ Sem conexão, cada seção mostra como conectar a conta.
 
 ## Pergunta neste momento
 
-Em **Pergunta neste momento**, escreva a **Pergunta** e a **Resposta** e pressione **Salvar pergunta**. Ela vira um cartão de estudo.
+Em **Quiz neste momento**, escreva a **Pergunta** e a **Resposta** e pressione **Salvar quiz**. Ela vira um cartão de estudo.
 
-Ao passar por esse ponto no mesmo vídeo, a reprodução pausa e a pergunta aparece. Pressione **Mostrar resposta** e depois **Eu sabia** ou **Ainda não**, que avaliam o cartão como na página Cartões de estudo. **Sem perguntas neste vídeo** desativa-as nesta visita. Cada pergunta aparece uma vez por visita; pular o ponto manualmente não a mostra.
+Ao passar por esse ponto no mesmo vídeo, a reprodução pausa e a pergunta aparece. Pressione **Mostrar resposta** e depois **Eu sabia** ou **Ainda não**, que avaliam o cartão como na página Cartões de estudo. **Nenhum quiz neste vídeo** desativa-as nesta visita. Cada pergunta aparece uma vez por visita; pular o ponto manualmente não a mostra.
 
 ## Salvar uma palavra
 

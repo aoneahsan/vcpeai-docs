@@ -9,7 +9,7 @@ Pressione `Ctrl + Alt + C` para salvar o quadro atual em PNG ou JPEG. Para isso,
 ## Fazer uma captura
 
 1. Pause no quadro desejado ou deixe o vídeo reproduzindo.
-2. Pressione `Ctrl + Alt + C` ou clique em **Capturar** na aba Ferramentas do widget.
+2. Pressione `Ctrl + Alt + C` ou clique em **Captura** na aba Ferramentas do widget.
 3. O quadro é baixado, copiado ou enviado, conforme a ação escolhida nas Configurações.
 
 Pause e use `,` ou `.` para mover um quadro por vez. Assim você captura o instante em que um slide está completo.
@@ -35,7 +35,7 @@ Uma ação de nuvem envia a imagem. Nas demais, a captura permanece no dispositi
 
 ## Um quadro ou um trecho em movimento
 
-Uma captura guarda um único quadro. Para registrar um trecho em movimento, o gravador de clipes baixa parte do vídeo. Sua opção é **Gravação de clipe**, na aba Downloads e capturas das Configurações.
+Uma captura guarda um único quadro. Para registrar um trecho em movimento, o gravador de clipes baixa parte do vídeo. Sua opção é **Gravação de clipes**, na aba Downloads e capturas das Configurações.
 
 ## Teclas relacionadas
 

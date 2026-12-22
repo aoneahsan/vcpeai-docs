@@ -8,11 +8,11 @@ Los límites regulan cuánto tiempo ves vídeos al día en todos los sitios o en
 
 ## Establecer un límite
 
-1. Abre Configuración → Funciones de vídeo → **Límites de visualización**.
-2. Activa **Límites de visualización**.
-3. Elige un **Límite diario para todos los sitios** de 30 minutos a 4 horas.
-4. Elige **Avisarme antes de llegar al límite**: 5, 10 o 15 minutos.
-5. En **Límites por sitio**, introduce un **Sitio** y sus **Minutos diarios**, y pulsa **Añadir**.
+1. Abre Configuración → Funciones de vídeo → **Límites de visionado**.
+2. Activa **Límites de visionado**.
+3. Elige un **Límite diario, todos los sitios** de 30 minutos a 4 horas.
+4. Elige **Avisarme antes de un límite**: 5, 10 o 15 minutos.
+5. En **Límites por sitio**, introduce un **Sitio** y sus **Minutos al día**, y pulsa **Añadir**.
 6. En **Sitios bloqueados**, añade uno donde no deban reproducirse vídeos.
 
 La tarjeta muestra **Hoy en este dispositivo** y los minutos acumulados.
@@ -25,7 +25,7 @@ En un sitio bloqueado, la capa indica «Los vídeos de este sitio están bloquea
 
 ## Protegerlo con PIN
 
-Elige un **PIN nuevo** de 4 a 8 dígitos y repítelo en **Repetir PIN**. Pulsa **Bloquear**. Para cambiar límites, desbloquear un sitio o pedir cinco minutos más, tendrás que introducirlo. **Quitar PIN** retira la protección.
+Elige un **PIN nuevo** de 4 a 8 dígitos y repítelo en **Repite el PIN**. Pulsa **Bloquear**. Para cambiar límites, desbloquear un sitio o pedir cinco minutos más, tendrás que introducirlo. **Quitar el PIN** retira la protección.
 
 Guarda el PIN en un lugar seguro. Se conserva guardado como hash en este dispositivo y no se sincroniza.
 
@@ -39,13 +39,13 @@ Los límites propios de [YouTube](/docs/platforms/youtube) son independientes y 
 
 ## Modo de enfoque
 
-Actívalo con el botón Enfoque del widget. Después, en Configuración → Funciones de vídeo → **Modo de enfoque**, elige su comportamiento:
+Actívalo con el botón Enfoque del widget. Después, en Configuración → Funciones de vídeo → **Modo de concentración**, elige su comportamiento:
 
 | Ajuste | Acción |
 |---|---|
-| **Oscurecer la página** | Intensidad del oscurecimiento alrededor del vídeo |
+| **Cuánto se oscurece la página** | Intensidad del oscurecimiento alrededor del vídeo |
 | **Ocultar** | Interruptores para Comentarios, Barra lateral, Cabecera, Vídeos recomendados, Pantallas finales y tarjetas, y Chat en vivo |
-| **Iniciar el modo de enfoque con cada vídeo** | Se activa al comenzar cada vídeo |
+| **Iniciar el Modo de concentración con cada vídeo** | Se activa al comenzar cada vídeo |
 
 Los cambios se aplican al instante aunque ya esté activo. Funciona en YouTube, Netflix, Vimeo, Twitch y Udemy; en otros sitios, hasta donde lo permitan sus páginas.
 

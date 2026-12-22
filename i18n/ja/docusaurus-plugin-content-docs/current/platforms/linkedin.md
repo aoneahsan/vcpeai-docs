@@ -8,7 +8,7 @@ LinkedIn では動画操作に加え、プロフィールの採点、応募状�
 
 ## 主な機能
 
-機能は選ぶとパネルを開くか、書き出し・ダウンロードを始めます。48 件それぞれに手順、例、よくある質問が製品サイトの LinkedIn ページにあり、[プロフィール機能](https://vcpeai.aoneahsan.com/features/linkedin-profile)からたどれます。
+機能は選ぶとパネルを開くか、書き出し・ダウンロードを始めます。48 件それぞれにできること、手順、制限の説明が製品サイトの LinkedIn ページにあり、[プロフィール機能](https://vcpeai.aoneahsan.com/features/linkedin-profile)からたどれます。
 
 | 機能 | 動作 | 初期値 |
 |---|---|---|

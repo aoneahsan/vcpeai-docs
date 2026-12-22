@@ -4,14 +4,14 @@ sidebar_label: Compartilhar e assistir em grupo
 description: Compartilhe o horário atual com link e código QR, grave clipe quadrado ou vertical e assista em grupo com até 20 pessoas em reprodução sincronizada.
 ---
 
-**Compartilhar e assistir em grupo**, na aba Ferramentas do widget, cria um link no momento atual e grava clipes para redes sociais. Também inicia uma sessão para assistir em grupo. Compartilhar um momento não exige conta; clipes sociais e sessões exigem [conta conectada](/docs/account-and-sync), inclusive para cada participante.
+**Compartilhar e assistir junto**, na aba Ferramentas do widget, cria um link no momento atual e grava clipes para redes sociais. Também inicia uma sessão para assistir em grupo. Compartilhar um momento não exige conta; clipes sociais e sessões exigem [conta conectada](/docs/account-and-sync), inclusive para cada participante.
 
 ## Compartilhar este momento
 
 Pressione **Compartilhar este momento**. O painel mostra o link no horário atual, igual ao copiado por `Ctrl + Alt + X`.
 
 - **Copiar link** coloca o endereço na área de transferência.
-- O **código QR** é criado no dispositivo. **Salvar código QR** baixa um PNG.
+- O **código QR** é criado no dispositivo. **Salvar QR code** baixa um PNG.
 - Os botões abaixo enviam o link a X, Facebook, LinkedIn, WhatsApp, Telegram, Reddit ou email.
 
 ## Clipe para redes sociais
@@ -21,13 +21,13 @@ Escolha o **Formato do clipe**: Original, Quadrado 1:1 ou Vertical 9:16. Pressio
 ## Iniciar uma sessão para assistir em grupo
 
 1. Abra o vídeo que quer assistir com outras pessoas.
-2. Pressione **Iniciar sessão em grupo**.
-3. Pressione **Copiar link de convite** ou compartilhe o código de dez caracteres.
+2. Pressione **Criar uma sessão em grupo**.
+3. Pressione **Copiar link do convite** ou compartilhe o código de dez caracteres.
 4. Quem recebe o link vê a página “Você foi convidado para assistir em grupo” e pressiona **Abrir o vídeo e entrar**. Com o código, a pessoa abre o mesmo vídeo, digita-o em **Código da sessão** e pressiona **Entrar**.
 
 Durante a sessão, o widget mostra participantes e código. Reprodução, pausa, mudança de ponto e velocidade permanecem sincronizadas para até 20 pessoas.
 
-**Sair** remove você. **Encerrar sessão** fica com quem a criou. A sessão também termina automaticamente após 6 horas. Uma pessoa pode manter até 3 sessões simultâneas.
+**Sair** remove você. **Encerrar a sessão** fica com quem a criou. A sessão também termina automaticamente após 6 horas. Uma pessoa pode manter até 3 sessões simultâneas.
 
 Não há chat. Conversem pelo canal que já usam.
 

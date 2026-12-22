@@ -4,11 +4,11 @@ sidebar_label: LinkedIn
 description: Commandes vidéo et outils LinkedIn lancés depuis le widget ou le menu contextuel, avec interrupteurs dans les paramètres.
 ---
 
-Sur LinkedIn, Video Controls Plus ne se limite pas à la vidéo : il évalue votre profil, suit vos candidatures et exporte vos publications. Chaque outil agit dès que vous le choisissez dans le widget ou le menu contextuel. Les commandes vidéo habituelles fonctionnent comme sur les autres sites. Les outils activés par défaut fonctionnent sans compte ; seul l’onglet LinkedIn Features des paramètres, qui permet de les modifier, demande d’[associer un compte](/fr/docs/account-and-sync).
+Sur LinkedIn, Video Controls Plus ne se limite pas à la vidéo : il évalue votre profil, suit vos candidatures et exporte vos publications. Chaque outil agit dès que vous le choisissez dans le widget ou le menu contextuel. Les commandes vidéo habituelles fonctionnent comme sur les autres sites. Les outils activés par défaut fonctionnent sans compte ; seul l’onglet Fonctions LinkedIn des paramètres, qui permet de les modifier, demande d’[associer un compte](/fr/docs/account-and-sync).
 
 ## Outils LinkedIn {#the-tools}
 
-Un outil ouvre son panneau, exporte ou télécharge immédiatement. Chacun des 48 outils dispose de sa propre page avec étapes, exemple et questions sur le site, à partir des [outils de profil](https://vcpeai.aoneahsan.com/features/linkedin-profile).
+Un outil ouvre son panneau, exporte ou télécharge immédiatement. Chacun des 48 outils a sa propre section sur le site, avec son rôle, les étapes et ses limites, à partir des [outils de profil](https://vcpeai.aoneahsan.com/features/linkedin-profile).
 
 | Outil | Fonction | Réglage initial |
 |---|---|---|
@@ -28,7 +28,7 @@ Un outil qui attend votre action est activé par défaut. Un outil qui ajoute qu
 ## Emplacement des interrupteurs {#where-the-switches-are}
 
 1. Ouvrez les paramètres.
-2. Sélectionnez l’onglet **LinkedIn Features**.
+2. Sélectionnez l’onglet **Fonctions LinkedIn**.
 3. Associez un compte si l’onglet le demande.
 
 Les outils sont répartis entre Profil, Création de contenu, Publications et fil, Relations, Messagerie, Emplois, Analyse, Exportation, Confidentialité et Productivité.

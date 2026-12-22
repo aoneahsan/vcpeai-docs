@@ -18,7 +18,7 @@ Les filtres comprennent luminosité, contraste et saturation de 0 % à 200 %, ai
 | Inversion | Activer ou désactiver | `Ctrl + Alt + I` |
 | Mode nuit | Activer ou désactiver | `Ctrl + Alt + T` |
 
-À 100 %, l’image reste telle que le site l’envoie. En dessous, l’effet diminue ; au-dessus, il augmente. Chaque curseur s’arrête à 200 %. **Reset All Filters** rétablit tous les réglages.
+À 100 %, l’image reste telle que le site l’envoie. En dessous, l’effet diminue ; au-dessus, il augmente. Chaque curseur s’arrête à 200 %. **Réinitialiser tous les filtres** rétablit tous les réglages.
 
 ## Quand utiliser un filtre {#when-each-one-helps}
 
@@ -38,10 +38,10 @@ Deux autres onglets du widget modifient l’image :
 
 | Emplacement | Commande | Effet |
 |---|---|---|
-| View → **Transform** | Rotation, miroir, retournement | Tourne l’image de 90 degrés, la reflète horizontalement ou la retourne verticalement |
-| Tools → **Visual Modes** | Ambient | Lumière ambiante autour du lecteur |
-| Tools → **Visual Modes** | Cinema | Préréglage de couleur cinéma |
-| Tools → **Visual Modes** | Letterbox | Bandes de cinéma au-dessus et au-dessous de l’image |
+| View → **Orientation** | Rotation, miroir, retournement | Tourne l’image de 90 degrés, la reflète horizontalement ou la retourne verticalement |
+| Tools → **Modes visuels** | Ambient | Lumière ambiante autour du lecteur |
+| Tools → **Modes visuels** | Cinema | Préréglage de couleur cinéma |
+| Tools → **Modes visuels** | Letterbox | Bandes de cinéma au-dessus et au-dessous de l’image |
 
 Les filtres modifient l’affichage de la vidéo dans votre navigateur. La capture d’écran et le téléchargement sont des commandes distinctes.
 

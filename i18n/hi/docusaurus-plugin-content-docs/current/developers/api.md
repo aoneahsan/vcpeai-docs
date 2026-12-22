@@ -81,7 +81,7 @@ curl "$VCP_API/bookmarks?limit=50" -H "Authorization: Bearer $VCP_KEY"
 curl "$VCP_API/bookmarks?limit=50&cursor=eyJyIjoi…" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-**Filters** query parameters हैं: `<field>.<operator>`, नीचे हर हिस्से की अनुमत छोटी सूची से। `eq` समान, `lte` उस समय या उससे पहले और `cs` का अर्थ टैगों में comma सूची के हर मान का होना है। **Sort** `sort=<field>` है; शुरू में `-` से नया या बड़ा पहले। हर हिस्से की सूची का पहला क्रम शुरुआती क्रम है।
+**फ़िल्टर** query parameters हैं: `<field>.<operator>`, नीचे हर हिस्से की अनुमत छोटी सूची से। `eq` समान, `lte` उस समय या उससे पहले और `cs` का अर्थ टैगों में comma सूची के हर मान का होना है। **Sort** `sort=<field>` है; शुरू में `-` से नया या बड़ा पहले। हर हिस्से की सूची का पहला क्रम शुरुआती क्रम है।
 
 ## अनुरोध की सीमाएँ {#rate-limits}
 
@@ -267,7 +267,7 @@ curl "$VCP_API/transcript_texts/5e7a9c1b-3d5f-4a2e-9b8c-1f3a5c7e9d0b" \
 curl "$VCP_API/screenshots?limit=10" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### Settings और shortcuts {#settings}
+### सेटिंग्स और shortcuts {#settings}
 
 सिंक की हुई एक्सटेंशन सेटिंग्स और कीबोर्ड शॉर्टकट: एक चीज़, जिसकी ID आपके अकाउंट की है। `settings` और `keyboard_bindings` उसी रूप के objects हैं जिसमें एक्सटेंशन उन्हें रखता है।
 

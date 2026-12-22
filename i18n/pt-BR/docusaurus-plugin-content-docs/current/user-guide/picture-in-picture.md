@@ -21,8 +21,8 @@ Em uma página longa, o vídeo pode sair da tela enquanto você lê o texto. A e
 
 1. Abra a aba Avançado das Configurações.
 2. Encontre **Recursos de reprodução**.
-3. Confira se **Picture-in-Picture** está ativado.
-4. Ative **Entrar em PiP automaticamente ao rolar**.
+3. Confira se **Picture-in-picture** está ativado.
+4. Ative **Abrir PiP ao rolar**.
 
 ## Teclas relacionadas
 

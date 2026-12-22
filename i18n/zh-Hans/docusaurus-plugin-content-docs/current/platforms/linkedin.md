@@ -8,7 +8,7 @@ description: LinkedIn 上可使用基本视频控制，并从浮动控件或右�
 
 ## 工具
 
-工具会立即打开面板，或执行导出与下载。48 项工具各有专页，含步骤、示例和常见问题，从网站的[个人资料工具](https://vcpeai.aoneahsan.com/features/linkedin-profile)开始。
+工具会立即打开面板，或执行导出与下载。48 项工具各有一节说明，写明用途、步骤和限制，从网站的[个人资料工具](https://vcpeai.aoneahsan.com/features/linkedin-profile)开始。
 
 | 工具 | 作用 | 默认状态 |
 |---|---|---|

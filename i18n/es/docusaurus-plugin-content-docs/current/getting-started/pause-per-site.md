@@ -33,7 +33,7 @@ La página se recarga. Mientras el sitio esté en pausa, no aparecerá el widget
 
 La lista de sitios en pausa permanece en este dispositivo; no se sincroniza con tu cuenta. Si pausas un sitio en tu portátil, no quedará en pausa en otra computadora.
 
-El botón de pausa solo aparece en un sitio donde funciona la extensión. Si el popup dice **No habilitado**, no hay nada que pausar.
+El botón de pausa solo aparece en un sitio donde funciona la extensión. Si el popup dice **Sin activar**, no hay nada que pausar.
 
 ## Atajos relacionados
 

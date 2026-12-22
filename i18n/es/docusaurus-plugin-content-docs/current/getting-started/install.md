@@ -20,7 +20,7 @@ Los mismos enlaces están en la [página de instalación](https://vcpeai.aoneahs
 2. Añade la extensión y confirma los permisos cuando el navegador te los muestre.
 3. Desde el botón Extensiones del navegador, fíjala a la barra de herramientas para abrir el popup con un clic.
 
-Dentro de la extensión se abre una página de bienvenida. Puedes seguir sus pasos u omitirlos. Uno ofrece **Conectar con tu cuenta**; también puedes saltarlo y conectar más adelante.
+Dentro de la extensión se abre una página de bienvenida. Puedes seguir sus pasos u omitirlos. Uno ofrece **Conecta tu cuenta**; también puedes saltarlo y conectar más adelante.
 
 ## En Firefox
 

@@ -16,7 +16,7 @@ Pour capturer exactement l’image où une diapositive est complète, mettez la 
 
 ## Choisir le format et la destination {#choose-the-format-and-where-the-image-goes}
 
-Ouvrez l’onglet « Video Features » des paramètres et trouvez la carte **Screenshot**.
+Ouvrez l’onglet « Fonctions vidéo » des paramètres et trouvez la carte **Capture d’écran**.
 
 | Option | Choix |
 |---|---|
@@ -35,7 +35,7 @@ Une action dans le cloud y envoie l’image. Sinon, la capture reste sur votre a
 
 ## Une image ou un passage animé {#one-frame-or-a-moving-part}
 
-Une capture représente une seule image. Pour enregistrer un passage animé, utilisez **Clip Recording** dans l’onglet « Download & Capture » des paramètres : il crée un extrait vidéo à télécharger.
+Une capture représente une seule image. Pour enregistrer un passage animé, utilisez **Enregistrement d’extraits** dans l’onglet « Download & Capture » des paramètres : il crée un extrait vidéo à télécharger.
 
 ## Raccourcis associés {#related-keys}
 

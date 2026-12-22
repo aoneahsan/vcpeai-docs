@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus 在 YouTube 上的功能
 sidebar_label: YouTube
-description: YouTube 上可使用所有基本控制，每项 YouTube 附加功能还在“设置”中有独立开关；多数默认开启。
+description: YouTube 上可使用所有基本控制，每项 YouTube 附加功能还在“设置”中有独立开关；60 项中有 25 项默认开启。
 ---
 
 YouTube 上除了通用控制，还有专门的附加功能：评论搜索、踩数计数、频道屏蔽、字幕和缩略图下载都默认开启，每项在“设置”中都有独立开关。默认开启的功能无需账户即可运行；只有用来切换它们的“YouTube 功能”设置标签页需要连接账户，详见[账户与同步](/docs/account-and-sync)。
@@ -12,7 +12,7 @@ YouTube 上除了通用控制，还有专门的附加功能：评论搜索、踩
 
 ## 默认开启的功能
 
-多数 YouTube 附加功能默认开启，少数需要你自行打开。
+60 项 YouTube 附加功能中，25 项默认开启，其余 35 项需要你自行打开。
 
 | 功能 | 作用 | 默认状态 |
 |---|---|---|
@@ -33,7 +33,7 @@ YouTube 上除了通用控制，还有专门的附加功能：评论搜索、踩
 2. 进入“YouTube 功能”标签页。
 3. 如果标签页要求，请先连接账户。
 
-附加功能按评论、发现与屏蔽、导航、观看体验、播放器、效率、学习、分析、高级和下载分组。网站的[YouTube 全部功能指南](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide)说明 62 项功能分别做什么、有什么限制。
+附加功能按评论、发现与屏蔽、导航、观看体验、播放器、效率、学习、分析、高级和下载分组。网站的[YouTube 全部功能指南](https://vcpeai.aoneahsan.com/blog/youtube-extras-guide)说明 60 项功能分别做什么、有什么限制。
 
 每项功能有两个开关。
 

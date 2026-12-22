@@ -42,7 +42,7 @@ Tout site qui utilise une vidéo HTML5 standard, y compris les vidéos intégré
 
 ## L’extension fonctionne-t-elle sur Firefox ? {#does-it-work-on-firefox}
 
-Oui, à partir de Firefox 140. Pour connecter votre compte, choisissez **Connecter à votre compte** dans l’extension, puis confirmez sur le site, comme sur Chrome et Edge. La connexion ne s’effectue pas à l’intérieur de l’extension. Voir [Compte et synchronisation](/fr/docs/account-and-sync).
+Oui, à partir de Firefox 140. Pour connecter votre compte, choisissez **Connecter votre compte** dans l’extension, puis confirmez sur le site, comme sur Chrome et Edge. La connexion ne s’effectue pas à l’intérieur de l’extension. Voir [Compte et synchronisation](/fr/docs/account-and-sync).
 
 ## Fonctionne-t-elle sur Netflix ? {#does-it-work-on-netflix}
 

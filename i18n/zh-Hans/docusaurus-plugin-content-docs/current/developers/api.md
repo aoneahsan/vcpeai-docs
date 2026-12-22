@@ -66,7 +66,7 @@ curl "$VCP_API/notes" \
 | 401 | `invalid_token` | 密钥缺失、错误、过期或已移除。 |
 | 403 | `scope_required` | 密钥没有对应权限；`details.scope` 指出所需权限。 |
 | 404 | `not_found` | 此密钥下找不到该地址的内容；他人的记录与不存在的记录显示相同结果。 |
-| 405 | `method_not_allowed` | 此资源不接受所用方法，例如修改观看历史。 |
+| 405 | `method_not_allowed` | 此资源不接受所用方法，例如修改观看记录。 |
 | 409 | `conflict` | 内容已存在，或违反产品规则；消息会说明原因。 |
 | 413 | `payload_too_large` | 请求正文超过 65,536 字节。 |
 | 429 | `rate_limited` | 请求过多，需等待重置。 |
@@ -161,9 +161,9 @@ curl -X POST "$VCP_API/collection_videos" \
   -d '{"collection_id":"7d1e4c2a-5b3f-4a6e-8c9d-0e1f2a3b4c5d","platform":"youtube","video_id":"aircAruvnKk","video_url":"https://www.youtube.com/watch?v=aircAruvnKk"}'
 ```
 
-### 闪卡 {#flashcards}
+### 学习卡片 {#flashcards}
 
-从视频保存的闪卡，含正面、背面、标签和下次复习时间。
+从视频保存的学习卡片，含正面、背面、标签和下次复习时间。
 
 | 项目 | 内容 |
 |---|---|
@@ -199,9 +199,9 @@ curl -X PATCH "$VCP_API/path_videos/3c9e1a7b-2d4f-4b8e-a1c6-5f7e9d0b2a4c" \
   -d '{"is_completed":true}'
 ```
 
-### 观看历史 {#watch-history}
+### 观看记录 {#watch-history}
 
-开启观看历史后看过的视频，包含停止位置与观看时长。只有扩展会新增记录，因此 API 只能读取和删除，不能修改。
+开启观看记录后看过的视频，包含停止位置与观看时长。只有扩展会新增记录，因此 API 只能读取和删除，不能修改。
 
 | 项目 | 内容 |
 |---|---|
@@ -233,9 +233,9 @@ curl -X POST "$VCP_API/watch_later" \
   -d '{"platform":"youtube","video_id":"IHZwWFHWa-w","video_url":"https://www.youtube.com/watch?v=IHZwWFHWa-w","priority":"high"}'
 ```
 
-### 文字稿 {#transcripts}
+### 字幕文本 {#transcripts}
 
-`transcripts` 列出你保存的文字稿，含语言与格式，按时间从新到旧排列。列表不返回正文，以保持页面结果精简。`transcript_texts` 可用相同 ID 读取文字与分段时间，或保存新文字稿。
+`transcripts` 列出你保存的字幕文本，含语言与格式，按时间从新到旧排列。列表不返回正文，以保持页面结果精简。`transcript_texts` 可用相同 ID 读取文字与分段时间，或保存新字幕文本。
 
 | 项目 | `transcripts` | `transcript_texts` |
 |---|---|---|
@@ -250,7 +250,7 @@ curl "$VCP_API/transcript_texts/5e7a9c1b-3d5f-4a2e-9b8c-1f3a5c7e9d0b" \
   -H "Authorization: Bearer $VCP_KEY"
 ```
 
-请求正文最多 65,536 字节，因此较长的文字稿无法从外部保存。
+请求正文最多 65,536 字节，因此较长的字幕文本无法从外部保存。
 
 ### 截图 {#screenshots}
 
@@ -267,9 +267,9 @@ curl "$VCP_API/transcript_texts/5e7a9c1b-3d5f-4a2e-9b8c-1f3a5c7e9d0b" \
 curl "$VCP_API/screenshots?limit=10" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### 设置与快捷键 {#settings}
+### 设置和快捷键 {#settings}
 
-你同步到云端的扩展设置和快捷键：一条记录，ID 为账户 ID。`settings` 和 `keyboard_bindings` 是与扩展存储格式相同的对象。
+你同步到云端的扩展设置和快捷键：一条记录，ID 为账号 ID。`settings` 和 `keyboard_bindings` 是与扩展存储格式相同的对象。
 
 | 项目 | 内容 |
 |---|---|
@@ -309,7 +309,7 @@ curl -X PATCH "$VCP_API/devices/2b4d6f8a-1c3e-4a5b-9d7f-0e2a4c6e8b1d" \
 | 资源 | 内容 | 筛选 | 排序 | 权限 |
 |---|---|---|---|---|
 | `watch_parties` | 你主持或加入的房间：视频、`is_host`、开始、到期及结束时间。加入代码不返回，因为它就是邀请。 | | `-created_at` | `parties:read` |
-| `party_members` | 各房间的成员数量及加入时间。`is_you` 标记你自己；不包含他人的姓名、照片或账户；`id` 只是成员记录的标识，不是个人标识。 | `party_id.eq` | `joined_at` | `parties:read` |
+| `party_members` | 各房间的成员数量及加入时间。`is_you` 标记你自己；不包含他人的姓名、照片或账号；`id` 只是成员记录的标识，不是个人标识。 | `party_id.eq` | `joined_at` | `parties:read` |
 | `site_fixes` | 社区分享的网站播放器修复，包括已批准的，以及你自己待审的，带 `is_yours`。不显示贡献者姓名。 | `hostname.eq` | `-created_at` | `fixes:read` |
 | `feature_requests` | 公开看板：标题、说明、分类、状态、票数与 `is_yours`，不显示作者。 | | `-created_at`、`-upvotes` | `requests:read` |
 | `request_votes` | 你自己的投票：`1` 为赞成，`-1` 为反对。投票 `id` 是对应的请求。 | | `-created_at` | `requests:read` |
@@ -328,4 +328,4 @@ curl "$VCP_API/account" -H "Authorization: Bearer $VCP_KEY"
 
 ## API 绝不提供什么 {#what-the-api-never-serves}
 
-字段采用允许列表：本页未列出的数据库字段不会返回。除[绝不会访问的内容](./index.md#what-it-never-reaches)外，扩展自身的同步密钥、截图背后的存储文件记录、上次保存设置的设备，以及观看历史中的单独观看会话都不会返回。没有日历订阅。
+字段采用允许列表：本页未列出的数据库字段不会返回。除[绝不会访问的内容](./index.md#what-it-never-reaches)外，扩展自身的同步密钥、截图背后的存储文件记录、上次保存设置的设备，以及观看记录中的单独观看会话都不会返回。没有日历订阅。

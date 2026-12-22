@@ -25,7 +25,7 @@ Sur un site bloqué, l’écran indique que les vidéos de ce site sont bloquée
 
 ## Protéger les réglages par code PIN {#lock-it-with-a-pin}
 
-Saisissez un **nouveau code PIN** de 4 à 8 chiffres, confirmez-le sous **Confirmer le PIN**, puis appuyez sur **Verrouiller**. Il sera demandé pour changer les limites, débloquer un site ou accorder 5 minutes supplémentaires. **Retirer le PIN** enlève cette protection.
+Saisissez un **nouveau code PIN** de 4 à 8 chiffres, confirmez-le sous **Répéter le code PIN**, puis appuyez sur **Verrouiller**. Il sera demandé pour changer les limites, débloquer un site ou accorder 5 minutes supplémentaires. **Supprimer le code PIN** enlève cette protection.
 
 Conservez votre code : il est stocké sous forme hachée sur cet appareil et n’est jamais synchronisé.
 
@@ -43,9 +43,9 @@ Activez-le avec le bouton **Concentration** du widget, puis réglez-le dans **Pa
 
 | Réglage | Effet |
 |---|---|
-| **Assombrir la page** | Règle l’obscurcissement autour de la vidéo |
+| **Niveau d’assombrissement de la page** | Règle l’obscurcissement autour de la vidéo |
 | **Masquer** | Active ou désactive le masquage des commentaires, de la barre latérale, de l’en-tête du site, des recommandations, des écrans et cartes de fin et du direct |
-| **Activer avec chaque vidéo** | Lance le mode au démarrage de chaque vidéo |
+| **Démarrer le mode concentration avec chaque vidéo** | Lance le mode au démarrage de chaque vidéo |
 
 Les changements s’appliquent immédiatement si le mode est déjà actif. Il fonctionne sur YouTube, Netflix, Vimeo, Twitch et Udemy, ainsi que sur d’autres sites dans la mesure permise par leurs pages.
 

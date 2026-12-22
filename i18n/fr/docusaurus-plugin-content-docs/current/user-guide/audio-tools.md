@@ -20,13 +20,13 @@ Ils ne fonctionnent pas sur les vidéos protégées, notamment sur Netflix et Di
 
 Choisissez une **Voix** : Chipmunk, Deep, Robot, Echo ou Telephone. Chaque effet change réellement la hauteur de la voix, sans toucher à la vitesse de lecture. Le bouton Pitch, dans les réglages audio avancés, correspond à la voix Deep.
 
-Choisissez une **Ambiance** : Small room, Hall, Cathedral ou Cave. Le **mélange d’ambiance** règle l’intensité de cet effet.
+Choisissez une **Pièce** : Small room, Hall, Cathedral ou Cave. Le **mélange d’ambiance** règle l’intensité de cet effet.
 
-Dans chaque liste, **Off** désactive l’effet correspondant.
+Dans chaque liste, **Désactivé** désactive l’effet correspondant.
 
 ## Volume {#loudness}
 
-**Égaliser le volume** relève les passages calmes et atténue les passages forts, dans une limite de 12 dB. C’est utile, par exemple, lorsque la voix est faible mais la musique forte.
+**Volume uniforme** relève les passages calmes et atténue les passages forts, dans une limite de 12 dB. C’est utile, par exemple, lorsque la voix est faible mais la musique forte.
 
 Le **limiteur** empêche le son de dépasser le **plafond** choisi, entre −1 dB et −12 dB. Il aide à contenir les pics soudains.
 

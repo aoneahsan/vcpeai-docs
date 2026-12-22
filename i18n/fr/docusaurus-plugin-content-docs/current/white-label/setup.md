@@ -8,7 +8,7 @@ last_update:
 
 Après votre paiement, vous recevrez par e-mail la clé de licence et les étapes ci-dessous. Chaque boutique fixe ses propres délais de validation ; les dates de publication en dépendent.
 
-1. **Payez depuis la page des tarifs.** Indiquez votre nom, votre adresse e-mail et le domaine que votre site utilisera, puis cliquez sur **Continue to payment**. La page de paiement s’ouvre dans le même onglet. Effectuez un virement bancaire Wise et transmettez-nous sa référence. Votre licence est délivrée après notre confirmation du virement.
+1. **Payez depuis la page des tarifs.** Indiquez votre nom, votre adresse e-mail et le domaine que votre site utilisera, puis cliquez sur **Continuer vers le paiement**. La page de paiement s’ouvre dans le même onglet. Effectuez un virement bancaire Wise et transmettez-nous sa référence. Votre licence est délivrée après notre confirmation du virement.
 2. **Répondez à l’e-mail de licence** avec le nom du produit, votre logo au format SVG ou PNG de grande taille, vos couleurs et votre domaine.
 3. **Nous construisons votre version.** L’extension et son site portent votre nom et vos couleurs. Nous vous soumettons les textes et captures des fiches en boutique pour validation.
 4. **Nous publions l’extension** dans vos comptes développeur sur le Chrome Web Store, Firefox Add-ons et Microsoft Edge Add-ons. Vous nous ajoutez à chaque compte ou nous donnez accès selon les possibilités de la boutique.

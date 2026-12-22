@@ -30,7 +30,7 @@ Solo pulsa botones que el sitio muestra. Si no aparece ninguno, no hace nada.
 
 ## Ajustar el retraso
 
-**Retraso del salto** determina cuánto espera la extensión tras aparecer el botón. El máximo son dos segundos.
+**Espera antes de saltar (ms)** determina cuánto espera la extensión tras aparecer el botón. El máximo son dos segundos.
 
 | Opción | Espera |
 |---|---|

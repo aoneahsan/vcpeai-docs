@@ -8,7 +8,7 @@ No LinkedIn, além de controlar vídeos, você pode avaliar a completude do perf
 
 ## Ferramentas
 
-Uma ferramenta abre painel, exporta ou baixa imediatamente. O site tem uma seção para cada uma das 48, com etapas, exemplo e perguntas frequentes, começando pelas [ferramentas de perfil](https://vcpeai.aoneahsan.com/features/linkedin-profile).
+Uma ferramenta abre painel, exporta ou baixa imediatamente. O site tem uma seção para cada uma das 48, com o que ela faz, as etapas e os limites, começando pelas [ferramentas de perfil](https://vcpeai.aoneahsan.com/features/linkedin-profile).
 
 | Ferramenta | O que faz | Padrão |
 |---|---|---|
