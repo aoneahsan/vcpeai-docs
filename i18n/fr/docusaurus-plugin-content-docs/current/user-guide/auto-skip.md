@@ -23,10 +23,10 @@ L’extension clique sur les boutons affichés par le site. Si aucun bouton n’
 
 | Interrupteur | Réglage initial | Effet |
 |---|---|---|
-| Auto Skip Intro | Désactivé | Clique sur le bouton de saut de l’introduction |
-| Auto Skip Outro/Next Episode | Désactivé | Passe le générique et l’invite « épisode suivant » |
-| Auto Skip Recap | Désactivé | Passe le récapitulatif sur Netflix et Prime Video |
-| Show Skip Notification | Activé | Affiche un court avis à chaque saut |
+| Passer les intros automatiquement | Désactivé | Clique sur le bouton de saut de l’introduction |
+| Passer la fin et lancer l’épisode suivant | Désactivé | Passe le générique et l’invite « épisode suivant » |
+| Passer les résumés automatiquement | Désactivé | Passe le récapitulatif sur Netflix et Prime Video |
+| Afficher la notification de saut | Activé | Affiche un court avis à chaque saut |
 
 ## Régler le délai {#set-the-delay}
 
@@ -36,7 +36,7 @@ L’extension clique sur les boutons affichés par le site. Si aucun bouton n’
 |---|---|
 | Instant (0ms) | Aucun délai |
 | Fast (250ms) | Attend 250 ms |
-| Normal (500ms) | Attend 500 ms ; réglage par défaut |
+| Normale (500 ms) | Attend 500 ms ; réglage par défaut |
 | Slow (1s) | Attend une seconde |
 | Very slow (2s) | Attend deux secondes |
 
@@ -44,14 +44,14 @@ Choisissez un délai plus long si vous voulez apercevoir le bouton avant le saut
 
 ## Passer manuellement {#skip-by-hand}
 
-Appuyez sur `Ctrl + Alt + S` pour passer vous-même l’introduction, ou cliquez sur **Skip Intro** dans l’onglet « Smart » du widget. Le raccourci ne fonctionne que sur Netflix et Prime Video.
+Appuyez sur `Ctrl + Alt + S` pour passer vous-même l’introduction, ou cliquez sur **Skip Intro** dans l’onglet « Intelligent » du widget. Le raccourci ne fonctionne que sur Netflix et Prime Video.
 
 ## Autres types de saut {#other-skipping}
 
 | Commande | Partie passée | Emplacement |
 |---|---|---|
-| Silence Skip | Passages silencieux d’une vidéo | Widget, onglet Smart, **Silence Skip** |
-| SponsorBlock | Segments sponsorisés | Paramètres, onglet New Features, qui demande un compte |
+| Silence Skip | Passages silencieux d’une vidéo | Widget, onglet Intelligent, **Silence Skip** |
+| SponsorBlock | Segments sponsorisés | Paramètres, onglet Nouvelles fonctions, qui demande un compte |
 
 Silence Skip fonctionne sans compte.
 

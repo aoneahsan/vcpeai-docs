@@ -28,9 +28,9 @@ Ouvrez le panneau de l’extension sur le site. Il affiche son nom et l’un de 
 
 | État | Signification |
 |---|---|
-| Supported | Le site figure dans la liste intégrée |
-| Enabled | Vous avez activé l’extension sur ce site |
-| Not enabled | L’extension ne fonctionne pas sur ce site |
+| Pris en charge | Le site figure dans la liste intégrée |
+| Activé | Vous avez activé l’extension sur ce site |
+| Non activé | L’extension ne fonctionne pas sur ce site |
 
 Si l’état indique **Non activé**, cliquez sur **Activer sur ce site**. La liste intégrée se trouve dans Paramètres → Paramètres des sites → **Sites pris en charge**.
 

@@ -24,9 +24,9 @@ Na mesma seção, clique no formato desejado. A exportação inclui as notas da 
 
 | Botão | Arquivo |
 |---|---|
-| Notes MD | Markdown |
-| Notes TXT | Texto |
-| Notes JSON | JSON |
+| Notas em MD | Markdown |
+| Notas em TXT | Texto |
+| Notas em JSON | JSON |
 
 No arquivo Markdown, cada nota ocupa uma linha com seu horário, para ficar ao lado das demais anotações da aula.
 

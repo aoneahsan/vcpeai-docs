@@ -36,13 +36,13 @@ A aba Áudio do widget também oferece **Áudio avançado**, com um botão para 
 
 | Botão | O que faz |
 |---|---|
-| Bass | Reforça os graves |
-| Denoise | Reduz ruído de fundo |
-| Spatial | Aplica áudio espacial |
-| Vocals | Isola a voz |
-| Compress | Comprime o áudio |
-| Karaoke | Ativa o modo karaokê |
-| Pitch | Aplica uma predefinição de tom |
+| Graves | Reforça os graves |
+| Menos ruído | Reduz ruído de fundo |
+| Espacial | Aplica áudio espacial |
+| Vocais | Isola a voz |
+| Comprimir | Comprime o áudio |
+| Karaokê | Ativa o modo karaokê |
+| Tom | Aplica uma predefinição de tom |
 | EQ | Oferece predefinições do equalizador |
 
 ## Baixar áudio

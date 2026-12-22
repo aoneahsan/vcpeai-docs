@@ -4,7 +4,7 @@ sidebar_label: Filtres vidéo
 description: Après association d’un compte, réglez luminosité, contraste et saturation de 0 % à 200 %, ou utilisez les niveaux de gris et le mode nuit.
 ---
 
-Les filtres comprennent luminosité, contraste et saturation de 0 % à 200 %, ainsi que niveaux de gris, inversion et mode nuit. Après avoir [associé un compte](/fr/docs/account-and-sync), appuyez sur `Ctrl + Alt + F` pour ouvrir l’onglet « Filters » du widget.
+Les filtres comprennent luminosité, contraste et saturation de 0 % à 200 %, ainsi que niveaux de gris, inversion et mode nuit. Après avoir [associé un compte](/fr/docs/account-and-sync), appuyez sur `Ctrl + Alt + F` pour ouvrir l’onglet « Filtres » du widget.
 
 ## Commandes {#the-controls}
 
@@ -30,7 +30,7 @@ Un tableau blanc tard le soir peut éblouir dans une pièce sombre : appuyez sur
 
 ## Préréglages {#presets}
 
-Réglez les trois curseurs, puis enregistrez le résultat comme préréglage dans l’onglet Filters. Vous pouvez en conserver jusqu’à 20. Comme ils font partie de vos réglages, ils peuvent être inclus dans une [exportation des réglages](/fr/docs/account-and-sync).
+Réglez les trois curseurs, puis enregistrez le résultat comme préréglage dans l’onglet Filtres. Vous pouvez en conserver jusqu’à 20. Comme ils font partie de vos réglages, ils peuvent être inclus dans une [exportation des réglages](/fr/docs/account-and-sync).
 
 ## Autres réglages de l’image {#more-picture-controls}
 
@@ -38,10 +38,10 @@ Deux autres onglets du widget modifient l’image :
 
 | Emplacement | Commande | Effet |
 |---|---|---|
-| View → **Orientation** | Rotation, miroir, retournement | Tourne l’image de 90 degrés, la reflète horizontalement ou la retourne verticalement |
-| Tools → **Modes visuels** | Ambient | Lumière ambiante autour du lecteur |
-| Tools → **Modes visuels** | Cinema | Préréglage de couleur cinéma |
-| Tools → **Modes visuels** | Letterbox | Bandes de cinéma au-dessus et au-dessous de l’image |
+| Affichage → **Orientation** | Rotation, miroir, retournement | Tourne l’image de 90 degrés, la reflète horizontalement ou la retourne verticalement |
+| Outils → **Modes visuels** | Ambiance | Lumière ambiante autour du lecteur |
+| Outils → **Modes visuels** | Cinéma | Préréglage de couleur cinéma |
+| Outils → **Modes visuels** | Bandes noires | Bandes de cinéma au-dessus et au-dessous de l’image |
 
 Les filtres modifient l’affichage de la vidéo dans votre navigateur. La capture d’écran et le téléchargement sont des commandes distinctes.
 

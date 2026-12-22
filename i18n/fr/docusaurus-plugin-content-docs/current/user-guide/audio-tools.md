@@ -18,9 +18,9 @@ Ils ne fonctionnent pas sur les vidéos protégées, notamment sur Netflix et Di
 
 ## Voix et ambiance {#voice--room}
 
-Choisissez une **Voix** : Chipmunk, Deep, Robot, Echo ou Telephone. Chaque effet change réellement la hauteur de la voix, sans toucher à la vitesse de lecture. Le bouton Pitch, dans les réglages audio avancés, correspond à la voix Deep.
+Choisissez une **Voix** : Écureuil, Grave, Robot, Écho ou Téléphone. Chaque effet change réellement la hauteur de la voix, sans toucher à la vitesse de lecture. Le bouton « Hauteur du son », dans les réglages audio avancés, correspond à la voix Grave.
 
-Choisissez une **Pièce** : Small room, Hall, Cathedral ou Cave. Le **mélange d’ambiance** règle l’intensité de cet effet.
+Choisissez une **Pièce** : Petite pièce, Salle, Cathédrale ou Grotte. Le **mélange d’ambiance** règle l’intensité de cet effet.
 
 Dans chaque liste, **Désactivé** désactive l’effet correspondant.
 

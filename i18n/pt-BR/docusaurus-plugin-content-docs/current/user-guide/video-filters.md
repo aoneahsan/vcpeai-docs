@@ -41,7 +41,7 @@ Duas outras abas do widget alteram a imagem:
 | Aba Visualização, **Transformar** | Girar, espelhar, inverter | Gira 90 graus, espelha horizontalmente ou inverte verticalmente |
 | Aba Ferramentas, **Modos visuais** | Ambiente | Luz ambiente ao redor do player |
 | Aba Ferramentas, **Modos visuais** | Cinema | Predefinição de cores de cinema |
-| Aba Ferramentas, **Modos visuais** | Letterbox | Faixas de cinema acima e abaixo da imagem |
+| Aba Ferramentas, **Modos visuais** | Faixas pretas | Faixas de cinema acima e abaixo da imagem |
 
 Os filtros alteram a exibição do vídeo no navegador. Capturar uma imagem ou baixar um arquivo é uma ação separada.
 

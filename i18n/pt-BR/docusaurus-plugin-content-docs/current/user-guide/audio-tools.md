@@ -18,7 +18,7 @@ Não funcionam em vídeos protegidos, como Netflix e Disney+. O widget informa i
 
 ## Voz e ambiente
 
-Escolha uma **Voz**: Chipmunk, Grave, Robô, Eco ou Telefone. Cada uma muda o tom de verdade sem alterar a velocidade do vídeo. O botão Pitch em Áudio avançado usa a voz Grave.
+Escolha uma **Voz**: Esquilo, Grave, Robô, Eco ou Telefone. Cada uma muda o tom de verdade sem alterar a velocidade do vídeo. O botão Tom em Áudio avançado usa a voz Grave.
 
 Escolha um **Ambiente**: Sala pequena, Salão, Catedral ou Caverna. **Mistura do ambiente** define a intensidade. **Desativar** em qualquer uma das seções restaura o som.
 

@@ -35,7 +35,7 @@ Velocidade, predefinições, avanço quadro a quadro, compartilhamento de horár
 | Controle | Atalho para testar após conectar |
 |---|---|
 | Repetição A-B | `Ctrl + Alt + A`, depois `Ctrl + Alt + B` |
-| Picture-in-Picture | `Ctrl + Alt + P` |
+| Picture-in-picture | `Ctrl + Alt + P` |
 | Amplificação de áudio | `Ctrl + Alt + U` |
 | Filtros de vídeo | `Ctrl + Alt + F` |
 | Capturas de tela | `Ctrl + Alt + C` |

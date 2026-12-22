@@ -24,9 +24,9 @@ description: 从浮动控件的“工具”标签页保存带视频时间戳的�
 
 | 按钮 | 文件 |
 |---|---|
-| Notes MD | Markdown 文件 |
-| Notes TXT | 文本文件 |
-| Notes JSON | JSON 文件 |
+| 笔记 MD | Markdown 文件 |
+| 笔记 TXT | 文本文件 |
+| 笔记 JSON | JSON 文件 |
 
 Markdown 导出会把每条笔记及其时间戳放在单独一行，可以直接与其他讲座笔记放在一起。
 

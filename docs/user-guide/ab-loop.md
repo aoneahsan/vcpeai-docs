@@ -34,9 +34,9 @@ You pick the mode on the widget's Loop tab. Its labels use the extension's selec
 |---|---|
 | Forever | The part repeats until you turn the loop off |
 | Once | The part repeats one time |
-| Times | The part repeats the number of times you set, from 1 to 20 |
+| A number, such as 5× | The part repeats the number of times you set, from 1 to 20 |
 
-With Times, a progress indicator shows how far through the repeats you are, and the count stops at 20, so for more, use Forever and turn it off yourself with `Ctrl + Alt + L`.
+With a number, a progress indicator shows how far through the repeats you are, and the count stops at 20, so for more, use Forever and turn it off yourself with `Ctrl + Alt + L`.
 
 ## Related keys
 

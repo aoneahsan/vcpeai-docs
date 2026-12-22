@@ -30,7 +30,7 @@ Parlez, puis vérifiez la transcription proposée avant qu’une note soit enreg
 - **Sur le site :** Notes, Fiches de révision, Contact et Demandes de fonctions.
 - **Dans l’application Android :** ces mêmes quatre pages.
 
-Un enregistrement peut durer jusqu’à 2 minutes. Lors de la première utilisation, l’extension ouvre une page « Allow the microphone for Speak » pour demander l’accès au microphone une seule fois. Si aucun son n’est détecté ou si l’envoi échoue, aucune utilisation n’est décomptée. Speak fonctionne uniquement avec l’allocation partagée.
+Un enregistrement peut durer jusqu’à 2 minutes. Lors de la première utilisation, l’extension ouvre une page « Autoriser le micro pour Speak » pour demander l’accès au micro une seule fois. Si aucun son n’est détecté ou si l’envoi échoue, aucune utilisation n’est décomptée. Speak fonctionne uniquement avec l’allocation partagée.
 
 ## Données envoyées {#what-is-sent}
 

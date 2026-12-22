@@ -14,7 +14,7 @@ Abra a aba Filtros do widget e encontre **Visuais e textos**.
 
 | Controle | O que faz |
 |---|---|
-| **Tratamento de cor** | Uma de 20, como Teal & orange, Film noir, Vintage 8mm, Golden hour e Moonlight, com controle de **Intensidade** |
+| **Tratamento de cor** | Uma de 20, como Azul-petróleo e laranja, Filme noir, Vintage 8mm, Hora dourada e Luar, com controle de **Intensidade** |
 | **Visual artístico** | Pintura a óleo, desenho a lápis, gravura ou relevo colorido |
 | **Nitidez** | De 0% a 100%, em passos de 10, antes dos ajustes de cor |
 | **Vinheta** | Escurece os cantos |

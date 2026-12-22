@@ -10,7 +10,7 @@ description: "Video Controls Plus की सभी शुरुआती कु�
 
 ## स्पीड
 
-सेटिंग्स के Speed Control भाग में स्पीड और विजेट की कुंजियाँ हैं।
+सेटिंग्स के “गति का कंट्रोल” भाग में स्पीड और विजेट की कुंजियाँ हैं।
 
 | कुंजी | काम | अकाउंट चाहिए |
 |---|---|---|
@@ -18,7 +18,7 @@ description: "Video Controls Plus की सभी शुरुआती कु�
 | `]` | स्पीड 0.1x बढ़ाएँ | नहीं |
 | `=` | डिफ़ॉल्ट स्पीड पर लौटें | नहीं |
 | `\` | मौजूदा स्पीड दिखाएँ | नहीं |
-| `'` | डायनेमिक स्पीड लगाएँ: सेटिंग्स के General टैब में तय Current Dynamic Speed लागू करता है | नहीं |
+| `'` | डायनामिक स्पीड लगाएँ: सेटिंग्स के सामान्य टैब में तय मौजूदा डायनामिक गति लागू करता है | नहीं |
 | `Esc` | विजेट छिपाएँ या दिखाएँ | नहीं |
 | `Ctrl + Alt + H` | विजेट छिपाएँ या दिखाएँ | नहीं |
 
@@ -29,7 +29,7 @@ description: "Video Controls Plus की सभी शुरुआती कु�
 | `Ctrl + Alt + P` | पिक्चर-इन-पिक्चर चालू या बंद | हाँ |
 | `Ctrl + Alt + S` | Netflix और Prime Video पर इंट्रो छोड़ें | हाँ |
 
-## पूर्वनिर्धारित स्पीड
+## प्रीसेट स्पीड
 
 | कुंजी | काम | अकाउंट चाहिए |
 |---|---|---|
@@ -59,16 +59,16 @@ description: "Video Controls Plus की सभी शुरुआती कु�
 |---|---|---|
 | `Ctrl + Alt + U` | बूस्ट 20% बढ़ाएँ | हाँ |
 | `Ctrl + Alt + Y` | बूस्ट 20% घटाएँ | हाँ |
-| `Ctrl + Alt + N` | Normalize चालू या बंद | हाँ |
+| `Ctrl + Alt + N` | “एक जैसी आवाज़” चालू या बंद | हाँ |
 
 ## फ़िल्टर और स्क्रीनशॉट
 
 | कुंजी | काम | अकाउंट चाहिए |
 |---|---|---|
 | `Ctrl + Alt + F` | फ़िल्टर पैनल दिखाएँ या छिपाएँ | हाँ |
-| `Ctrl + Alt + G` | Grayscale चालू या बंद | हाँ |
+| `Ctrl + Alt + G` | ब्लैक एंड व्हाइट चालू या बंद | हाँ |
 | `Ctrl + Alt + I` | रंग उलटना चालू या बंद | हाँ |
-| `Ctrl + Alt + T` | Night mode चालू या बंद | हाँ |
+| `Ctrl + Alt + T` | नाइट मोड चालू या बंद | हाँ |
 | `Ctrl + Alt + C` | मौजूदा फ़्रेम कैप्चर | हाँ |
 
 ## वीडियो में आगे-पीछे
@@ -92,28 +92,28 @@ description: "Video Controls Plus की सभी शुरुआती कु�
 
 | सेटिंग्स का समूह | शॉर्टकट | अकाउंट चाहिए |
 |---|---|---|
-| Comfort | Toggle eye comfort | नहीं |
-| Comfort | Toggle color vision | नहीं |
-| Bookmarks | Toggle Focus Mode | नहीं |
-| Comfort | Toggle caption style | नहीं |
-| Comfort | Toggle reading guide | नहीं |
-| Study | Start or pause the study timer | नहीं |
-| Study | Show or hide the transcript | नहीं |
-| Effects | Turn effects on or off | हाँ |
-| Effects | Blur a region of the video | हाँ |
-| Audio tools | Turn audio tools on or off | हाँ |
-| Audio tools | Swap left and right | हाँ |
-| Capture | Record or stop a clip | हाँ |
-| Capture | Make a GIF | हाँ |
-| Capture | Annotate a screenshot | हाँ |
-| Automation | Block autoplay on this site | नहीं |
-| Automation | Start or stop the speed ramp | नहीं |
+| आराम | आँखों का आराम चालू या बंद करें | नहीं |
+| आराम | रंग दृष्टि चालू या बंद करें | नहीं |
+| बुकमार्क | फ़ोकस मोड चालू या बंद करें | नहीं |
+| आराम | कैप्शन का रूप चालू या बंद करें | नहीं |
+| आराम | पढ़ने की गाइड चालू या बंद करें | नहीं |
+| पढ़ाई | स्टडी टाइमर शुरू करें या रोकें | नहीं |
+| पढ़ाई | ट्रांसक्रिप्ट दिखाएँ या छिपाएँ | नहीं |
+| इफ़ेक्ट | इफ़ेक्ट चालू या बंद करें | हाँ |
+| इफ़ेक्ट | वीडियो का एक हिस्सा धुँधला करें | हाँ |
+| ऑडियो टूल | ऑडियो टूल चालू या बंद करें | हाँ |
+| ऑडियो टूल | बायाँ और दायाँ बदलें | हाँ |
+| कैप्चर | क्लिप रिकॉर्ड करें या रोकें | हाँ |
+| कैप्चर | GIF बनाएँ | हाँ |
+| कैप्चर | स्क्रीनशॉट पर निशान लगाएँ | हाँ |
+| ऑटोमेशन | इस साइट पर ऑटोप्ले ब्लॉक करें | नहीं |
+| ऑटोमेशन | क्रमिक गति शुरू करें या रोकें | नहीं |
 
-हर काम अपने पेज पर समझाया गया है: [Comfort और पहुँच](/docs/user-guide/comfort-and-accessibility), [पढ़ाई के टूल](/docs/user-guide/study-tools), [दृश्य प्रभाव और ज़ूम](/docs/user-guide/visual-effects), [ऑडियो टूल](/docs/user-guide/audio-tools), [कैप्चर और निर्यात](/docs/user-guide/capture-and-export), [प्लेबैक ऑटोमेशन](/docs/user-guide/playback-automation)।
+हर काम अपने पेज पर समझाया गया है: [आराम और पहुँच](/docs/user-guide/comfort-and-accessibility), [पढ़ाई के टूल](/docs/user-guide/study-tools), [दृश्य प्रभाव और ज़ूम](/docs/user-guide/visual-effects), [ऑडियो टूल](/docs/user-guide/audio-tools), [कैप्चर और निर्यात](/docs/user-guide/capture-and-export), [प्लेबैक ऑटोमेशन](/docs/user-guide/playback-automation)।
 
 ## ब्राउज़र के शॉर्टकट
 
-ये चार ब्राउज़र तय करता है। हर कुंजी लगी है या नहीं, यह भी वही तय करता है। ब्राउज़र के अपने extension shortcuts पेज में इन्हें बदलें। एक्सटेंशन में नहीं बदल सकते।
+ये चार ब्राउज़र तय करता है। हर कुंजी लगी है या नहीं, यह भी वही तय करता है। इन्हें ब्राउज़र के अपने एक्सटेंशन शॉर्टकट पेज पर बदलें। एक्सटेंशन में नहीं बदल सकते।
 
 | सुझाई कुंजी | काम |
 |---|---|

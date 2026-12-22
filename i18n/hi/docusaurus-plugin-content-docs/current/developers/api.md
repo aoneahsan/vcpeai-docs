@@ -16,7 +16,7 @@ https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/api/v1
 
 मशीन के लिए OpenAPI 3.1 विवरण <a href="https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/api/v1/openapi.json" target="_blank" rel="nofollow noopener noreferrer">`/openapi.json`</a> पर और Markdown प्रति <a href="https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/api/v1/openapi.md" target="_blank" rel="nofollow noopener noreferrer">`/openapi.md`</a> पर है। इन्हें कुंजी नहीं चाहिए।
 
-नीचे के उदाहरण शुरुआती पता और कुंजी दो shell variables में रखते हैं:
+नीचे के उदाहरण शुरुआती पता और कुंजी shell के दो वेरिएबल में रखते हैं:
 
 ```bash
 export VCP_API="https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/api/v1"
@@ -32,7 +32,7 @@ curl "$VCP_API/notes" \
   -H "Authorization: Bearer $VCP_KEY"
 ```
 
-जुड़े assistant का token भी यहाँ काम करता है। वेबसाइट का साइन-इन नहीं; API `401` लौटाकर एक्सेस कुंजी या assistant token माँगता है।
+जुड़े असिस्टेंट का token भी यहाँ काम करता है। वेबसाइट का साइन-इन नहीं; API `401` लौटाकर एक्सेस कुंजी या असिस्टेंट token माँगता है।
 
 हर अनुरोध आपकी ओर से होता है। डेटाबेस हर पंक्ति पर आपकी ही अनुमति लागू करता है; कुंजी ऐसा डेटा नहीं लौटा सकती जिसे आप वेबसाइट पर खुद न खोल सकें।
 
@@ -66,7 +66,7 @@ curl "$VCP_API/notes" \
 | 401 | `invalid_token` | कुंजी नहीं है, गलत है, समाप्त है या हटाई गई है। |
 | 403 | `scope_required` | कुंजी को यह अनुमति नहीं मिली; `details.scope` उसका नाम बताता है। |
 | 404 | `not_found` | इस कुंजी के लिए इस पते पर कुछ नहीं। दूसरे व्यक्ति की चीज़ भी ग़ायब चीज़ जैसी दिखती है। |
-| 405 | `method_not_allowed` | यह हिस्सा उस method को नहीं लेता; जैसे Watch History बदलना। |
+| 405 | `method_not_allowed` | यह हिस्सा उस method को नहीं लेता; जैसे देखने का इतिहास बदलना। |
 | 409 | `conflict` | चीज़ पहले से है या हमारा कोई नियम उसे रोकता है; संदेश बताता है कौन-सा। |
 | 413 | `payload_too_large` | Body 65,536 bytes से बड़ी है। |
 | 429 | `rate_limited` | बहुत अनुरोध हुए; reset समय तक रुकें। |
@@ -81,17 +81,17 @@ curl "$VCP_API/bookmarks?limit=50" -H "Authorization: Bearer $VCP_KEY"
 curl "$VCP_API/bookmarks?limit=50&cursor=eyJyIjoi…" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-**फ़िल्टर** query parameters हैं: `<field>.<operator>`, नीचे हर हिस्से की अनुमत छोटी सूची से। `eq` समान, `lte` उस समय या उससे पहले और `cs` का अर्थ टैगों में comma सूची के हर मान का होना है। **Sort** `sort=<field>` है; शुरू में `-` से नया या बड़ा पहले। हर हिस्से की सूची का पहला क्रम शुरुआती क्रम है।
+**फ़िल्टर** query parameters हैं: `<field>.<operator>`, नीचे हर हिस्से की अनुमत छोटी सूची से। `eq` समान, `lte` उस समय या उससे पहले और `cs` का अर्थ टैगों में comma सूची के हर मान का होना है। **क्रम** `sort=<field>` से तय होता है; शुरू में `-` से नया या बड़ा पहले। हर हिस्से की सूची का पहला क्रम शुरुआती क्रम है।
 
 ## अनुरोध की सीमाएँ {#rate-limits}
 
-हर कुंजी को प्रति मिनट 120 अनुरोध मिलते हैं। इसके अलावा सभी कुंजियों और assistants की संयुक्त दैनिक सीमा: Free में 5,000, Pro में 50,000 और Team में हर सदस्य को 100,000। आधी रात UTC पर नई गिनती शुरू होती है। हर उत्तर में निकट सीमा के लिए `RateLimit-Limit`, `RateLimit-Remaining` और `RateLimit-Reset` (सेकंड) हैं। `429` में `Retry-After` भी है।
+हर कुंजी को प्रति मिनट 120 अनुरोध मिलते हैं। इसके अलावा सभी कुंजियों और असिस्टेंट की संयुक्त दैनिक सीमा: Free में 5,000, Pro में 50,000 और Team में हर सदस्य को 100,000। आधी रात UTC पर नई गिनती शुरू होती है। हर उत्तर में निकट सीमा के लिए `RateLimit-Limit`, `RateLimit-Remaining` और `RateLimit-Reset` (सेकंड) हैं। `429` में `Retry-After` भी है।
 
 ## हटाना {#removing}
 
-`DELETE` के लिए उस हिस्से की Delete अनुमति चाहिए। एक्सेस कुंजी तुरंत हटाकर बिना body के `204` लौटाती है।
+`DELETE` के लिए उस हिस्से पर **मिटाना** की अनुमति चाहिए। एक्सेस कुंजी तुरंत हटाकर बिना body के `204` लौटाती है।
 
-Assistant token से अभी कुछ नहीं हटता। `202` के साथ वेबसाइट पर व्यक्ति की मंज़ूरी वाला लिंक मिलता है; वह दस मिनट मान्य है:
+असिस्टेंट के token से अभी कुछ नहीं हटता। `202` के साथ वेबसाइट पर व्यक्ति की मंज़ूरी वाला लिंक मिलता है; वह दस मिनट मान्य है:
 
 ```json
 { "data": { "status": "pending_confirmation", "confirm_url": "https://vcpeai.aoneahsan.com/developers/confirm/4e2b…", "expires_at": "2026-11-21T09:24:03.000Z" } }
@@ -101,7 +101,7 @@ Assistant token से अभी कुछ नहीं हटता। `202` �
 
 ## आपकी लाइब्रेरी {#your-library}
 
-नीचे हर हिस्सा, अलग न कहा हो तो, सूची के लिए `GET /<part>` और एक चीज़ के लिए `GET /<part>/{id}` लेता है। `POST /<part>` नई चीज़ बनाता है, `PATCH /<part>/{id}` भेजे फ़ील्ड बदलता है और `DELETE /<part>/{id}` हटाता है। जिन्हें अपना तय करने के लिए नहीं बताया गया, वे फ़ील्ड केवल दिखते हैं, लिखे नहीं जाते।
+नीचे का हर हिस्सा, जहाँ अलग न कहा हो तो, सूची के लिए `GET /<part>` और एक चीज़ के लिए `GET /<part>/{id}` लेता है। `POST /<part>` नई चीज़ बनाता है, `PATCH /<part>/{id}` भेजे फ़ील्ड बदलता है और `DELETE /<part>/{id}` हटाता है। जिन्हें अपना तय करने के लिए नहीं बताया गया, वे फ़ील्ड केवल दिखते हैं, लिखे नहीं जाते।
 
 इन हिस्सों में वीडियो के चार फ़ील्ड हैं: `platform` (जैसे `youtube`, `netflix`, `linkedin`), `video_id` (उस साइट की ID), `video_url` (वीडियो पेज का पता) और `video_title`।
 
@@ -127,7 +127,7 @@ curl -X POST "$VCP_API/bookmarks" \
 
 ### Notes {#notes}
 
-वीडियो के किसी समय पर आपके लिखे नोट्स, category और tags सहित।
+वीडियो के किसी समय पर आपके लिखे नोट्स, श्रेणी और टैग सहित।
 
 | | |
 |---|---|
@@ -141,7 +141,7 @@ curl -X POST "$VCP_API/bookmarks" \
 curl "$VCP_API/notes?video_id.eq=aircAruvnKk" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### Collections और उनके वीडियो {#collections}
+### संग्रह और उनके वीडियो {#collections}
 
 `collections` आपकी वीडियो सूचियाँ हैं, नवीनतम बदलाव पहले। `collection_videos` उनमें रखे वीडियो हैं; वीडियो जोड़ा या हटाया जाता है, बदला नहीं जाता, जैसे एक्सटेंशन में।
 
@@ -153,7 +153,7 @@ curl "$VCP_API/notes?video_id.eq=aircAruvnKk" -H "Authorization: Bearer $VCP_KEY
 | Sort | `-updated_at` | `-added_at` |
 | Permission | `collections` | `collections` |
 
-सार्वजनिक collection को उसके लिंक वाला कोई भी व्यक्ति खोल सकता है। `collection_id` आपकी अपनी collection की होनी चाहिए।
+सार्वजनिक संग्रह को उसके लिंक वाला कोई भी व्यक्ति खोल सकता है। `collection_id` आपके अपने संग्रह की होनी चाहिए।
 
 ```bash
 curl -X POST "$VCP_API/collection_videos" \
@@ -163,7 +163,7 @@ curl -X POST "$VCP_API/collection_videos" \
 
 ### Flashcards {#flashcards}
 
-वीडियो से बने आपके फ्लैशकार्ड: सामने और पीछे का पाठ, tags और समीक्षा की तारीख।
+वीडियो से बने आपके फ़्लैशकार्ड: सामने और पीछे का पाठ, टैग और समीक्षा की तारीख।
 
 | | |
 |---|---|
@@ -180,9 +180,9 @@ curl "$VCP_API/flashcards?next_review_at.lte=2026-11-21T23:59:59Z&sort=next_revi
   -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### Learning paths और उनके वीडियो {#learning-paths}
+### सीखने के क्रम और उनके वीडियो {#learning-paths}
 
-`learning_paths` आपके पाठ मार्ग हैं, नवीनतम बदलाव पहले। `path_videos` हर मार्ग के क्रमबद्ध वीडियो और उनका पूरा होने का हाल हैं।
+`learning_paths` आपके सीखने के क्रम हैं, नवीनतम बदलाव पहले। `path_videos` हर क्रम के वीडियो हैं, अपने क्रम में, और यह भी कि आपने कौन-से पूरे किए।
 
 | | `learning_paths` | `path_videos` |
 |---|---|---|
@@ -201,7 +201,7 @@ curl -X PATCH "$VCP_API/path_videos/3c9e1a7b-2d4f-4b8e-a1c6-5f7e9d0b2a4c" \
 
 ### Watch history {#watch-history}
 
-Watch History चालू होने पर देखे वीडियो, जहाँ रुके और कितनी देर देखा। इसमें केवल एक्सटेंशन नई चीज़ डालता है। API पढ़ता और हटाता है; पंक्ति बदलता नहीं।
+देखने का इतिहास चालू होने पर देखे वीडियो, जहाँ रुके और कितनी देर देखा। इसमें केवल एक्सटेंशन नई चीज़ डालता है। API पढ़ता और हटाता है; पंक्ति बदलता नहीं।
 
 | | |
 |---|---|
@@ -218,7 +218,7 @@ curl -X DELETE "$VCP_API/watch_history/9a2c4e6f-1b3d-4f5a-8c7e-0d2f4a6b8c1e" \
 
 ### Watch later {#watch-later}
 
-प्राथमिकता और नोट्स सहित, आपके तय क्रम की Watch Later सूची।
+प्राथमिकता और नोट्स सहित, आपके तय क्रम की “बाद में देखें” सूची।
 
 | | |
 |---|---|
@@ -267,7 +267,7 @@ curl "$VCP_API/transcript_texts/5e7a9c1b-3d5f-4a2e-9b8c-1f3a5c7e9d0b" \
 curl "$VCP_API/screenshots?limit=10" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### सेटिंग्स और shortcuts {#settings}
+### सेटिंग्स और शॉर्टकट {#settings}
 
 सिंक की हुई एक्सटेंशन सेटिंग्स और कीबोर्ड शॉर्टकट: एक चीज़, जिसकी ID आपके अकाउंट की है। `settings` और `keyboard_bindings` उसी रूप के objects हैं जिसमें एक्सटेंशन उन्हें रखता है।
 
@@ -304,15 +304,15 @@ curl -X PATCH "$VCP_API/devices/2b4d6f8a-1c3e-4a5b-9d7f-0e2a4c6e8b1d" \
 
 ## साझा हिस्से, केवल पढ़ना {#shared-read-only}
 
-ये दूसरे लोगों से भी जुड़े हैं, इसलिए कुंजी पर कुछ भी चुना हो, API इन्हें केवल पढ़ता है। ये वेबहुक इवेंट नहीं भेजते।
+ये दूसरे लोगों से भी जुड़े हैं, इसलिए कुंजी पर कुछ भी चुना हो, API इन्हें केवल पढ़ता है। ये webhook इवेंट नहीं भेजते।
 
 | हिस्सा | क्या रखता है | फ़िल्टर | क्रम | अनुमति |
 |---|---|---|---|---|
-| `watch_parties` | आपकी मेज़बानी वाली या जिनमें आप जुड़े parties: वीडियो, `is_host`, शुरू, समाप्ति और खत्म होने का समय। निमंत्रण वाला join code नहीं आता। | | `-created_at` | `parties:read` |
-| `party_members` | आपकी parties में कितने लोग और कब जुड़े। `is_you` आपको बताता है; किसी का नाम, फ़ोटो या अकाउंट नहीं आता। `id` सदस्यता का संकेत है, व्यक्ति का नहीं। | `party_id.eq` | `joined_at` | `parties:read` |
-| `site_fixes` | वेबसाइटों के साझा किए player fixes, स्वीकृत वाले और प्रतीक्षा में आपके अपने, `is_yours` सहित। योगदान देने वाले का नाम नहीं। | `hostname.eq` | `-created_at` | `fixes:read` |
-| `feature_requests` | सार्वजनिक बोर्ड: शीर्षक, विवरण, category, स्थिति, वोट और `is_yours`। लेखक का नाम नहीं। | | `-created_at`, `-upvotes` | `requests:read` |
-| `request_votes` | आपके अपने वोट: `1` पक्ष में, `-1` विरोध में। वोट का `id` उस request का है। | | `-created_at` | `requests:read` |
+| `watch_parties` | साथ देखने के सत्र, जो आपने शुरू किए या जिनमें आप जुड़े: वीडियो, `is_host`, शुरू, समाप्ति और खत्म होने का समय। निमंत्रण वाला join code नहीं आता। | | `-created_at` | `parties:read` |
+| `party_members` | आपके सत्रों में कितने लोग और कब जुड़े। `is_you` आपको बताता है; किसी का नाम, फ़ोटो या अकाउंट नहीं आता। `id` सदस्यता की पहचान है, व्यक्ति का नहीं। | `party_id.eq` | `joined_at` | `parties:read` |
+| `site_fixes` | वेबसाइटों के साझा किए प्लेयर सुधार, स्वीकृत वाले और प्रतीक्षा में आपके अपने, `is_yours` सहित। योगदान देने वाले का नाम नहीं। | `hostname.eq` | `-created_at` | `fixes:read` |
+| `feature_requests` | सार्वजनिक बोर्ड: शीर्षक, विवरण, श्रेणी, स्थिति, वोट और `is_yours`। लेखक का नाम नहीं। | | `-created_at`, `-upvotes` | `requests:read` |
+| `request_votes` | आपके अपने वोट: `1` पक्ष में, `-1` विरोध में। वोट का `id` उस अनुरोध का है। | | `-created_at` | `requests:read` |
 
 ```bash
 curl "$VCP_API/site_fixes?hostname.eq=www.coursera.org" -H "Authorization: Bearer $VCP_KEY"
@@ -320,7 +320,7 @@ curl "$VCP_API/site_fixes?hostname.eq=www.coursera.org" -H "Authorization: Beare
 
 ## आपका प्लान और उपयोग {#your-plan-and-use}
 
-`GET /account` एक चीज़ लौटाता है: प्लान, दैनिक और आज के AI रन, क्लाउड संग्रहण और उसका उपयोग। `other_apps` में [प्लान तालिका](./index.md#limits-on-each-plan) की चार सीमाएँ और `requestsToday` हैं। हर कुंजी इसे बिना अलग अनुमति पढ़ती है।
+`GET /account` एक चीज़ लौटाता है: प्लान, दैनिक और आज के AI रन, क्लाउड स्टोरेज और उसका उपयोग। `other_apps` में [प्लान तालिका](./index.md#limits-on-each-plan) की चार सीमाएँ और `requestsToday` हैं। हर कुंजी इसे बिना अलग अनुमति पढ़ती है।
 
 ```bash
 curl "$VCP_API/account" -H "Authorization: Bearer $VCP_KEY"
@@ -328,4 +328,4 @@ curl "$VCP_API/account" -H "Authorization: Bearer $VCP_KEY"
 
 ## API कभी क्या नहीं देता {#what-the-api-never-serves}
 
-फ़ील्ड की अनुमति सूची तय है: इस पेज पर नाम न हो तो डेटाबेस का कॉलम बाहर नहीं जाता। [जहाँ पहुँच नहीं है](./index.md#what-it-never-reaches) के अलावा एक्सटेंशन की अपनी सिंक कुंजियाँ, स्क्रीनशॉट के पीछे की संग्रहित फ़ाइल का रिकॉर्ड, आखिरी बार सेटिंग सहेजने वाला डिवाइस और Watch History के भीतर अलग-अलग देखने के सत्र भी बाहर नहीं आते। Calendar feed नहीं है।
+फ़ील्ड की अनुमति सूची तय है: इस पेज पर नाम न हो तो डेटाबेस का कॉलम बाहर नहीं जाता। [जहाँ पहुँच नहीं है](./index.md#what-it-never-reaches) के अलावा एक्सटेंशन की अपनी सिंक कुंजियाँ, स्क्रीनशॉट के पीछे की रखी फ़ाइल का रिकॉर्ड, आखिरी बार सेटिंग सहेजने वाला डिवाइस और देखने के इतिहास के भीतर अलग-अलग देखने के सत्र भी बाहर नहीं आते। कैलेंडर फ़ीड नहीं है।

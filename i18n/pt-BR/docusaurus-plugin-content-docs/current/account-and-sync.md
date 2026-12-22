@@ -24,7 +24,7 @@ O código vale por 10 minutos. Se você fechou a aba, pressione **Abrir a págin
 | Exige uma conta conectada hoje | Página |
 |---|---|
 | Repetição A-B | [Repetição A-B](/docs/user-guide/ab-loop) |
-| Picture-in-Picture | [Picture-in-Picture](/docs/user-guide/picture-in-picture) |
+| Picture-in-picture | [Picture-in-Picture](/docs/user-guide/picture-in-picture) |
 | Amplificação de áudio | [Amplificação de áudio](/docs/user-guide/audio-boost) |
 | Filtros de vídeo | [Filtros de vídeo](/docs/user-guide/video-filters) |
 | Capturas de tela | [Capturas de tela](/docs/user-guide/screenshots) |

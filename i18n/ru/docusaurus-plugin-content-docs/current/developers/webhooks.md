@@ -15,7 +15,7 @@ last_update:
 
 1. На сайте откройте **Аккаунт → [Другие приложения](https://vcpeai.aoneahsan.com/account/apps)** и нажмите **Добавить адрес**.
 2. Вставьте адрес своего сервера с `https://` и при желании описание, например «Входящие Obsidian».
-3. Отметьте события. Поле **Every … event** включает сразу все события раздела.
+3. Отметьте события. Поле **Все события: …** включает сразу все события раздела.
 4. Оставьте **Включать написанное** выключенным, если адресом пользуются другие люди.
 5. Нажмите **Добавить адрес** и скопируйте секрет подписи, начинающийся с `whsec_`.
 
@@ -73,7 +73,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 | Карточки | `front`, `back`, `tags` |
 | Учебные пути | `title`, `description`; у видео также `path_id`, `video_title`, `notes` |
 | История просмотра | `video_title`, `channel_name` |
-| Отложенные видео | `video_title`, `priority`, `notes` |
+| Посмотреть позже | `video_title`, `priority`, `notes` |
 | Расшифровки | `language`, `format` |
 | Снимки | `position_seconds`, `width`, `height` |
 | Настройки и клавиши | `changed`: `["settings"]`, `["shortcuts"]` или оба значения |
@@ -223,4 +223,4 @@ def is_from_video_controls_plus(secret, headers, raw_body, now_seconds=None):
 
 ## Сколько адресов доступно {#how-many-you-can-have}
 
-Free позволяет 3 адреса, Pro — 20, Team — 40 на участника. При достижении лимита удалите адрес или выберите план с большим лимитом на [странице планов](https://vcpeai.aoneahsan.com/plans).
+Free позволяет 3 адреса, Pro — 20, Team — 40 на участника. При достижении лимита удалите адрес или выберите план с большим лимитом на [странице «Тарифы»](https://vcpeai.aoneahsan.com/plans).

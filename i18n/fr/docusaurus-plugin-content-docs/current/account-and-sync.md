@@ -31,7 +31,7 @@ Le code reste valable 10 minutes. Si vous avez fermé l’onglet, cliquez sur **
 | Saut automatique | [Saut automatique](/fr/docs/user-guide/auto-skip) |
 | Notes horodatées du compte et enregistrement des favoris connectés | [Notes et favoris](/fr/docs/user-guide/notes-and-bookmarks) |
 | Synchronisation dans le cloud | Cette page |
-| Onglets « New Features », YouTube, Netflix et LinkedIn des paramètres | [YouTube](/fr/docs/platforms/youtube), [Netflix](/fr/docs/platforms/netflix), [LinkedIn](/fr/docs/platforms/linkedin) |
+| Onglets « Nouvelles fonctions », YouTube, Netflix et LinkedIn des paramètres | [YouTube](/fr/docs/platforms/youtube), [Netflix](/fr/docs/platforms/netflix), [LinkedIn](/fr/docs/platforms/linkedin) |
 | Allocation d’IA partagée | [Fonctions d’IA](/fr/docs/ai-features) |
 
 Sans compte, vous pouvez régler la vitesse, utiliser les vitesses prédéfinies, avancer image par image, partager un horodatage, activer le mode cinéma, conserver des favoris dans ce navigateur et utiliser le widget.

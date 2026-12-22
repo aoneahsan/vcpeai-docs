@@ -23,7 +23,7 @@ last_update:
 
 Отметка становится разрешением ключа. Если ключ запрашивает неразрешённое действие, API возвращает `403 scope_required` с названием нужного разрешения.
 
-| Раздел на сайте | Чтение (Read) | Изменение (Change) | Удаление (Delete) | Ресурсы API |
+| Раздел на сайте | Чтение | Изменение | Удаление | Ресурсы API |
 |---|---|---|---|---|
 | Закладки | `bookmarks:read` | `bookmarks:write` | `bookmarks:delete` | `bookmarks` |
 | Заметки | `notes:read` | `notes:write` | `notes:delete` | `notes` |
@@ -78,4 +78,4 @@ curl https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/api/v1/token \
 
 ## Сколько ключей доступно {#how-many-you-can-have}
 
-Free позволяет 5 ключей, Pro — 25, Team — 50 на участника. Удалённый ключ не считается. При достижении лимита удалите один или выберите план с большим лимитом на [странице планов](https://vcpeai.aoneahsan.com/plans).
+Free позволяет 5 ключей, Pro — 25, Team — 50 на участника. Удалённый ключ не считается. При достижении лимита удалите один или выберите план с большим лимитом на [странице «Тарифы»](https://vcpeai.aoneahsan.com/plans).

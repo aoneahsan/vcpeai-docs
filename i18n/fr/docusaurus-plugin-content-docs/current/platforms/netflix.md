@@ -24,13 +24,13 @@ Chaque outil dispose aussi d’un interrupteur pour l’ajouter au menu contextu
 
 | Outil | Fonction | Réglage initial |
 |---|---|---|
-| Skip Recap | Passe les résumés « précédemment dans… » | Désactivé |
-| Dual Subtitles | Affiche deux langues de sous-titres à la fois | Désactivé |
-| Subtitle Downloader | Télécharge les sous-titres en SRT ou VTT | Désactivé |
-| Sleep Timer | Met en pause après le nombre de minutes choisi | Désactivé |
-| Episode Navigator | Passe d’un épisode à l’autre | Désactivé |
-| Watch Limits | Fixe une limite quotidienne de visionnage | Désactivé |
-| Dialogue Boost | Augmente la voix par rapport à la musique et aux effets | Désactivé |
+| Saut du résumé | Passe les résumés « précédemment dans… » | Désactivé |
+| Sous-titres doubles | Affiche deux langues de sous-titres à la fois | Désactivé |
+| Téléchargement de sous-titres | Télécharge les sous-titres en SRT ou VTT | Désactivé |
+| Minuteur de sommeil | Met en pause après le nombre de minutes choisi | Désactivé |
+| Navigation entre épisodes | Passe d’un épisode à l’autre | Désactivé |
+| Limites de visionnage | Fixe une limite quotidienne de visionnage | Désactivé |
+| Accentuation des dialogues | Augmente la voix par rapport à la musique et aux effets | Désactivé |
 
 Watch Limits ne compte le temps que lorsqu’une vidéo joue dans un onglet visible. Un onglet en arrière-plan n’entame pas la limite quotidienne.
 

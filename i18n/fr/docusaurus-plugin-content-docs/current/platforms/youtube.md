@@ -16,14 +16,14 @@ Sur les 60 outils YouTube, 25 sont activés au départ. Les 35 autres s’active
 
 | Outil | Fonction | Réglage initial |
 |---|---|---|
-| Dislike Counter | Affiche le nombre de pouces vers le bas via l’API Return YouTube Dislike | Activé, aussi dans le menu contextuel |
-| Comment Search | Recherche dans les commentaires d’une vidéo | Activé, aussi dans le menu contextuel |
-| Channel Blocker | Retire une chaîne de vos recommandations | Activé, aussi dans le menu contextuel |
-| Thumbnail Downloader | Télécharge la miniature de la vidéo | Activé |
-| Subtitle Downloader | Télécharge les sous-titres | Activé |
-| Shorts Blocker | Masque les Shorts du fil YouTube | Désactivé |
-| Auto Wide | Utilise toujours le mode cinéma large de YouTube | Désactivé |
-| Ad Skip | Clique sur le bouton « Skip Ad » de YouTube lorsqu’il apparaît | Désactivé |
+| Compteur « Je n’aime pas » | Affiche le nombre de pouces vers le bas via l’API Return YouTube Dislike | Activé, aussi dans le menu contextuel |
+| Recherche de commentaires | Recherche dans les commentaires d’une vidéo | Activé, aussi dans le menu contextuel |
+| Blocage de chaîne | Retire une chaîne de vos recommandations | Activé, aussi dans le menu contextuel |
+| Téléchargement de miniature | Télécharge la miniature de la vidéo | Activé |
+| Téléchargement de sous-titres | Télécharge les sous-titres | Activé |
+| Blocage des Shorts | Masque les Shorts du fil YouTube | Désactivé |
+| Mode large automatique | Utilise toujours le mode cinéma large de YouTube | Désactivé |
+| Saut de publicité | Clique sur le bouton « Skip Ad » de YouTube lorsqu’il apparaît | Désactivé |
 
 Ad Skip clique sur le bouton affiché par YouTube. Il ne retire pas les publicités et n’agit pas avant l’apparition du bouton.
 
@@ -39,7 +39,7 @@ Chaque outil possède deux interrupteurs :
 
 | Interrupteur | Effet |
 |---|---|
-| Enable | Active ou désactive l’outil |
+| Activer | Active ou désactive l’outil |
 | Show in right-click menu | Ajoute l’outil au menu contextuel sur YouTube |
 
 Ces outils ne fonctionnent que sur youtube.com.

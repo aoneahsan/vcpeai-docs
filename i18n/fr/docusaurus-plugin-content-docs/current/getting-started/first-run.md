@@ -35,7 +35,7 @@ La vitesse, les préréglages, l’avance image par image, le partage d’un ins
 | Contrôle | Touche ou action à essayer |
 |---|---|
 | Boucle A-B | `Ctrl + Alt + A`, puis `Ctrl + Alt + B` |
-| Picture-in-Picture | `Ctrl + Alt + P` |
+| Image dans l’image | `Ctrl + Alt + P` |
 | Amplification du son | `Ctrl + Alt + U` |
 | Filtres vidéo | `Ctrl + Alt + F` |
 | Captures d’écran | `Ctrl + Alt + C` |

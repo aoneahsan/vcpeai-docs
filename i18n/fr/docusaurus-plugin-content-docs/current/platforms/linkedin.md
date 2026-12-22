@@ -12,14 +12,14 @@ Un outil ouvre son panneau, exporte ou télécharge immédiatement. Chacun des 4
 
 | Outil | Fonction | Réglage initial |
 |---|---|---|
-| Profile Scorer | Analyse la complétude du profil | Activé |
-| Headline Generator | Génère des titres de profil fondés sur des mots clés | Activé |
-| Job Tracker | Suit vos candidatures | Activé |
-| Post Exporter | Exporte les publications en CSV ou JSON | Activé |
-| Profile Backup | Sauvegarde votre profil | Activé |
-| Message Exporter | Exporte les messages en CSV ou JSON | Activé |
-| Feed Filter | Filtre le contenu du fil | Désactivé |
-| Focus Mode | Masque les distractions sur LinkedIn | Désactivé |
+| Évaluation du profil | Analyse la complétude du profil | Activé |
+| Créateur de titres de profil | Génère des titres de profil fondés sur des mots clés | Activé |
+| Suivi des candidatures | Suit vos candidatures | Activé |
+| Exportation des statistiques de posts | Exporte les publications en CSV ou JSON | Activé |
+| Sauvegarde du profil | Sauvegarde votre profil | Activé |
+| Exportation des messages | Exporte les messages en CSV ou JSON | Activé |
+| Filtre du fil LinkedIn | Filtre le contenu du fil | Désactivé |
+| Mode concentration | Masque les distractions sur LinkedIn | Désactivé |
 
 ## Outils activés ou désactivés au départ {#what-is-on-and-what-is-off}
 

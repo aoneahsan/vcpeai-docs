@@ -36,18 +36,18 @@ Sous **Audio avancé**, dans l’onglet « Audio » du widget, vous trouverez au
 
 | Bouton | Fonction |
 |---|---|
-| Bass | Amplification des basses |
-| Denoise | Réduction des bruits de fond |
+| Basses | Amplification des basses |
+| Débruitage | Réduction des bruits de fond |
 | Spatial | Son spatial |
-| Vocals | Isolation de la voix |
-| Compress | Compression audio |
-| Karaoke | Mode karaoké |
-| Pitch | Préréglage de hauteur tonale |
+| Voix | Isolation de la voix |
+| Compression | Compression audio |
+| Karaoké | Mode karaoké |
+| Hauteur du son | Préréglage de hauteur tonale |
 | EQ | Préréglages d’égalisation |
 
 ## Télécharger l’audio {#audio-download}
 
-Le téléchargement audio enregistre le son d’une vidéo au format WebM ou WAV, jamais MP3. L’option **Téléchargement audio** se trouve dans l’onglet « Download & Capture » des paramètres. Le traitement se fait sur votre appareil.
+Le téléchargement audio enregistre le son d’une vidéo au format WebM ou WAV, jamais MP3. L’option **Téléchargement audio** se trouve dans l’onglet « Téléchargement et capture » des paramètres. Le traitement se fait sur votre appareil.
 
 ## Raccourcis associés {#related-keys}
 

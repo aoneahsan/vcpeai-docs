@@ -24,9 +24,9 @@ description: ウィジェットから動画時刻付きのメモを保存し、M
 
 | ボタン | 出力 |
 |---|---|
-| Notes MD | Markdown ファイル |
-| Notes TXT | テキストファイル |
-| Notes JSON | JSON ファイル |
+| メモ（MD） | Markdown ファイル |
+| メモ（TXT） | テキストファイル |
+| メモ（JSON） | JSON ファイル |
 
 Markdown では各メモが時刻とともに 1 行ずつ並ぶため、講義ノートと一緒に保管できます。
 

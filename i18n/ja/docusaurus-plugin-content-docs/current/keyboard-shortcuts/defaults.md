@@ -92,11 +92,11 @@ description: Video Controls Plus の初期設定キー一覧。英字・数字�
 
 | 設定の分類 | 操作 | 接続 |
 |---|---|---|
-| Comfort | 目に優しい表示を切り替え | 不要 |
-| Comfort | 色の見え方を切り替え | 不要 |
-| ブックマーク | Focus Mode を切り替え | 不要 |
-| Comfort | 字幕スタイルを切り替え | 不要 |
-| Comfort | 読書ガイドを切り替え | 不要 |
+| 快適さ | 目に優しい表示を切り替え | 不要 |
+| 快適さ | 色の見え方を切り替え | 不要 |
+| ブックマーク | 集中モードを切り替え | 不要 |
+| 快適さ | 字幕スタイルを切り替え | 不要 |
+| 快適さ | 読書ガイドを切り替え | 不要 |
 | 学習 | 学習タイマーの開始・一時停止 | 不要 |
 | 学習 | 文字起こしの表示・非表示 | 不要 |
 | 効果 | 効果のオン・オフ | 要 |
@@ -109,7 +109,7 @@ description: Video Controls Plus の初期設定キー一覧。英字・数字�
 | 自動化 | このサイトの自動再生を止める | 不要 |
 | 自動化 | 速度ランプの開始・停止 | 不要 |
 
-操作の説明は[Comfort](/docs/user-guide/comfort-and-accessibility)、[学習ツール](/docs/user-guide/study-tools)、[映像効果](/docs/user-guide/visual-effects)、[音声ツール](/docs/user-guide/audio-tools)、[キャプチャ](/docs/user-guide/capture-and-export)、[再生の自動化](/docs/user-guide/playback-automation)にあります。
+操作の説明は[快適さ](/docs/user-guide/comfort-and-accessibility)、[学習ツール](/docs/user-guide/study-tools)、[映像効果](/docs/user-guide/visual-effects)、[音声ツール](/docs/user-guide/audio-tools)、[キャプチャ](/docs/user-guide/capture-and-export)、[再生の自動化](/docs/user-guide/playback-automation)にあります。
 
 ## ブラウザー側のショートカット
 

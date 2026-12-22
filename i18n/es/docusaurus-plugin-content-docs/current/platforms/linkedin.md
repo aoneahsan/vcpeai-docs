@@ -12,14 +12,14 @@ Una herramienta abre su panel, exporta o descarga al instante. Cada una de las 4
 
 | Herramienta | Acción | Estado inicial |
 |---|---|---|
-| Profile Scorer | Analiza la integridad del perfil | Activada |
-| Headline Generator | Genera titulares con palabras clave | Activada |
-| Job Tracker | Registra solicitudes de empleo | Activada |
-| Post Exporter | Exporta publicaciones a CSV o JSON | Activada |
-| Profile Backup | Crea una copia del perfil | Activada |
-| Message Exporter | Exporta mensajes a CSV o JSON | Activada |
-| Feed Filter | Filtra el contenido del feed | Desactivada |
-| Focus Mode | Bloquea distracciones en LinkedIn | Desactivada |
+| Evaluador del perfil | Analiza la integridad del perfil | Activada |
+| Generador de titulares | Genera titulares con palabras clave | Activada |
+| Seguimiento de candidaturas | Registra solicitudes de empleo | Activada |
+| Exportador de estadísticas de publicaciones | Exporta publicaciones a CSV o JSON | Activada |
+| Copia del perfil | Crea una copia del perfil | Activada |
+| Exportador de mensajes | Exporta mensajes a CSV o JSON | Activada |
+| Filtro de contenido del feed | Filtra el contenido del feed | Desactivada |
+| Modo de concentración | Bloquea distracciones en LinkedIn | Desactivada |
 
 ## Qué está activado y qué no
 

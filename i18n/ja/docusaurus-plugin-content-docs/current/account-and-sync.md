@@ -32,7 +32,7 @@ description: 製品サイトのアカウントへ拡張機能を接続し、同�
 | 時刻付きのアカウントメモと接続中のブックマーク保存 | [メモとブックマーク](/docs/user-guide/notes-and-bookmarks) |
 | クラウド同期 | このページ |
 | 設定の「新機能」「YouTube」「Netflix」「LinkedIn」タブ | [YouTube](/docs/platforms/youtube)、[Netflix](/docs/platforms/netflix)、[LinkedIn](/docs/platforms/linkedin) |
-| Shared allowance | [AI 機能](/docs/ai-features) |
+| 共有枠 | [AI 機能](/docs/ai-features) |
 
 アカウントなしでも、速度、プリセット、フレーム送り、時刻付きリンクの共有、シアターモード、このブラウザーに保存するブックマーク、ウィジェットを使えます。初期状態でオンの YouTube・LinkedIn 専用機能もアカウントなしで動きます。切り替え用の設定タブだけが接続を求めます。
 

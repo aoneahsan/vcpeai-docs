@@ -24,9 +24,9 @@ En la misma sección, pulsa el formato que prefieras. La exportación incluye la
 
 | Botón | Archivo |
 |---|---|
-| Notes MD | Markdown |
-| Notes TXT | Texto |
-| Notes JSON | JSON |
+| Notas MD | Markdown |
+| Notas TXT | Texto |
+| Notas JSON | JSON |
 
 En Markdown, cada nota ocupa una línea con su marca de tiempo; así puedes guardar el archivo junto a tus apuntes de clase.
 

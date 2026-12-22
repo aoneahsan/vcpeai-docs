@@ -14,7 +14,7 @@ Ouvrez l’onglet **Filtres** du widget, puis **Styles et superpositions**.
 
 | Réglage | Effet |
 |---|---|
-| **Étalonnage** | L’un des 20 rendus, notamment Teal & orange, Film noir, Vintage 8mm, Golden hour et Moonlight, avec un curseur d’**intensité** |
+| **Étalonnage** | L’un des 20 rendus, notamment Bleu-vert et orange, Film noir, Vintage 8 mm, Heure dorée et Clair de lune, avec un curseur d’**intensité** |
 | **Style artistique** | Peinture à l’huile, dessin au crayon, gravure ou relief coloré |
 | **Netteté** | De 0 % à 100 %, par paliers de 10 %, avant les réglages de couleur |
 | **Vignettage** | Assombrit les coins de l’image |

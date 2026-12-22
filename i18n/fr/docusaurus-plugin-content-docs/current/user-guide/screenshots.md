@@ -9,7 +9,7 @@ Après avoir [associé un compte](/fr/docs/account-and-sync), appuyez sur `Ctrl 
 ## Prendre une capture {#take-a-screenshot}
 
 1. Mettez la vidéo en pause sur l’image voulue, ou laissez-la jouer.
-2. Appuyez sur `Ctrl + Alt + C` ou cliquez sur **Capture** dans l’onglet « Tools » du widget.
+2. Appuyez sur `Ctrl + Alt + C` ou cliquez sur **Capture** dans l’onglet « Outils » du widget.
 3. Selon l’action choisie dans les paramètres, l’image est téléchargée, copiée ou envoyée dans le cloud.
 
 Pour capturer exactement l’image où une diapositive est complète, mettez la vidéo en pause puis avancez image par image avec `,` ou `.`.
@@ -21,11 +21,11 @@ Ouvrez l’onglet « Fonctions vidéo » des paramètres et trouvez la carte **C
 | Option | Choix |
 |---|---|
 | Format | PNG (qualité supérieure) ou JPEG (fichier plus petit) |
-| Action | Download, Copy to Clipboard, Download + Clipboard, Upload to Cloud ou Cloud + Clipboard |
-| Cloud Visibility | Private ou Public pour les actions dans le cloud |
-| Sync to cloud library | Activé ou désactivé |
-| Include Timestamp | Activé ou désactivé |
-| Timestamp Position | Top Left, Top Right, Bottom Left ou Bottom Right |
+| Action | Télécharger, Copier dans le presse-papiers, Téléchargement + presse-papiers, Envoyer vers le cloud ou Cloud + presse-papiers |
+| Visibilité dans le cloud | Private ou Public pour les actions dans le cloud |
+| Synchroniser avec la bibliothèque cloud | Activé ou désactivé |
+| Inclure l’horodatage | Activé ou désactivé |
+| Position de l’horodatage | Top Left, Top Right, Bottom Left ou Bottom Right |
 
 L’horodatage inscrit sur l’image correspond à l’instant de la vidéo. Activez-le pour retrouver l’origine de chaque diapositive de cours.
 
@@ -35,7 +35,7 @@ Une action dans le cloud y envoie l’image. Sinon, la capture reste sur votre a
 
 ## Une image ou un passage animé {#one-frame-or-a-moving-part}
 
-Une capture représente une seule image. Pour enregistrer un passage animé, utilisez **Enregistrement d’extraits** dans l’onglet « Download & Capture » des paramètres : il crée un extrait vidéo à télécharger.
+Une capture représente une seule image. Pour enregistrer un passage animé, utilisez **Enregistrement d’extraits** dans l’onglet « Téléchargement et capture » des paramètres : il crée un extrait vidéo à télécharger.
 
 ## Raccourcis associés {#related-keys}
 
