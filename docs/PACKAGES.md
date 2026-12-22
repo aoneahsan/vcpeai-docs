@@ -12,6 +12,13 @@ Last checked: 2026-11-28 (added the latest stable self-hosted Noto variable font
 
 TypeScript 7 uses this site's own `tsconfig.json`. The removed `baseUrl` setting from `@docusaurus/tsconfig` is no longer inherited. The build and typecheck both pass. Direct Docusaurus peers are declared for the search plugin.
 
+## Resolutions (2026-12-22)
+
+Docusaurus 3.10 still asks for releases with published vulnerabilities, so `package.json` lifts them: `tinypool` 2, `serialize-javascript` 7, `css-what` 8, `parse5` 8, and `uuid` 11 and `websocket-driver` 0.8 under `sockjs`. The full build (all ten languages, search index, contract checks) passes on them.
+
+- **Re-check when:** Docusaurus or the search plugin is upgraded.
+- **Remove:** delete an entry, install, and keep it out when `yarn npm audit --all --recursive` stays clean.
+
 ## Workaround — `NODE_OPTIONS=--no-experimental-webstorage` in `build`
 
 - **Why:** on Node 26, Docusaurus 3.10's SSG renderer loads through the `eval` package, which copies every global; reading
