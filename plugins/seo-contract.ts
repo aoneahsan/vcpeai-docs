@@ -26,11 +26,23 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { type Redirect, seoRedirects } from './seo-redirects.ts';
 
+/** Tags that name an address. The 404 page answers for addresses that do not exist, so it carries none of them. */
+const ADDRESS_TAGS = /<link\b[^>]*\brel=["']?(?:canonical|alternate)["']?(?=[\s>/])[^>]*\bhref=[^>]*>|<meta\b[^>]*\bproperty=["']?og:url["']?[^>]*>/gi;
+const isAddressTag = (tag: string): boolean => !/type=["']?application\/(?:rss|atom)/i.test(tag);
+
 /** Pages allowed to differ: the real 404 and the search results page (a utility page kept out of the sitemap). */
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 const REQUIRED_TYPES = ['WebSite', 'Organization', 'Person', 'SoftwareApplication'];
 const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'] as const;
 const exceptionFile = (file: string): string => file.replace(/^[^/]+\/(404\.html|search\/index\.html)$/, '$1');
+
+/** Takes the canonical, language alternates and `og:url` Docusaurus writes on every page out of the 404 pages. */
+function cleanNotFoundPages(outDir: string): void {
+  for (const file of htmlFiles(outDir).filter((name) => exceptionFile(name) === '404.html')) {
+    const target = path.join(outDir, file);
+    writeFileSync(target, readFileSync(target, 'utf8').replace(ADDRESS_TAGS, (tag) => (isAddressTag(tag) ? '' : tag)));
+  }
+}
 const ecosystem = JSON.parse(readFileSync(new URL('../src/data/ecosystem.json', import.meta.url), 'utf8')) as {
   products: Array<{ id: string; mainOrder: number | null; liveUrl?: string; docsUrl?: string | null }>;
 };
@@ -250,6 +262,9 @@ export function checkBuild({ outDir, siteUrl, redirects, config }: {
     }
     if (file.startsWith('docs/search-consoles/')) problems.push(`${file}: the search-console fix record was published`);
     problems.push(...pageProblems(html, file, siteUrl), ...linkProblems(html, file));
+    if (exceptionFile(file) === '404.html' && [...html.matchAll(ADDRESS_TAGS)].some(([tag]) => isAddressTag(tag))) {
+      problems.push(`${file}: the 404 page names an address (canonical, alternate or og:url)`);
+    }
     if (isRedirectPage(html) || PAGE_EXCEPTIONS.has(exceptionFile(file))) continue;
     const locale = LOCALES.find((code) => code !== 'en' && file.startsWith(`${code}/`)) ?? 'en';
     const key = `${locale} ${/<title[^>]*>([\s\S]*?)<\/title>/.exec(html)?.[1]}`;
@@ -314,6 +329,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const outDir = path.resolve(siteDir, writeSitemap ? process.argv[3] ?? 'build' : process.argv[2] ?? 'build');
   if (writeSitemap) {
     const result = mergeLocaleSitemaps(outDir, siteUrl);
+    cleanNotFoundPages(outDir);
     process.stdout.write(`seo-contract: merged ${result.urls} URLs across ${result.locales.join(', ')} into sitemap.xml\n`);
     process.exit(0);
   }

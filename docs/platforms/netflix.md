@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus on Netflix
 sidebar_label: Netflix
-description: "Speed and the core controls work on Netflix; the Netflix extras stay off until you switch them on, one by one, in Settings."
+description: "Speed and the core controls work on Netflix as soon as you install the extension. The Netflix extras start off, and you switch each one on in Settings."
 ---
 
 Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You switch them on the Netflix features tab in Settings, which needs an account, and [Account and sync](/docs/account-and-sync) covers that.
