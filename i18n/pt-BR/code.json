@@ -1430,7 +1430,7 @@
     "message": "Histórico de exibição"
   },
   "compare.row.watch-later": {
-    "message": "Assistir depois"
+    "message": "Assistir mais tarde"
   },
   "compare.row.sync": {
     "message": "Sincronização entre dispositivos"
@@ -1695,7 +1695,7 @@
     "message": "Suas configurações, seus atalhos, a velocidade lembrada de cada vídeo, suas predefinições de filtro e seus ajustes de áudio ficam no seu navegador. Eles só vão para a sua conta quando você conecta e liga a sincronização. A lista de sites pausados nunca sai do dispositivo em que você pausou."
   },
   "home.data2": {
-    "message": "Uma conta conectada guarda o que você salva: notas, marcadores, itens de Assistir depois, capturas enviadas e os dados de vídeo que você extrai. O Histórico de exibição fica desligado em cada conta e cada navegador até você ligar, na aba Privacidade e dados."
+    "message": "Uma conta conectada guarda o que você salva: notas, marcadores, itens de Assistir mais tarde, capturas enviadas e os dados de vídeo que você extrai. O Histórico de exibição fica desligado em cada conta e cada navegador até você ligar, na aba Privacidade e dados."
   },
   "home.data3": {
     "message": "Os eventos de uso são contados com ou sem conta, e no Firefox só depois que você permite os dados técnicos e de interação. Uma execução de IA envia as legendas ou o texto que você está escrevendo, nunca o vídeo."

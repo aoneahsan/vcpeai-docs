@@ -4,7 +4,7 @@ sidebar_label: Automação da reprodução
 description: Bloqueie reprodução automática, guarde velocidades por site, aumente a velocidade aos poucos, crie lembretes e pause outras abas sem conta; próximos vídeos e retomada entre dispositivos exigem conta.
 ---
 
-Automação bloqueia a reprodução automática, guarda uma velocidade por site, aumenta a velocidade gradualmente e lembra você de assistir depois. Abra **Automação** na aba Reprodução do widget. Essas funções não exigem conta.
+Automação bloqueia a reprodução automática, guarda uma velocidade por site, aumenta a velocidade gradualmente e lembra você de assistir mais tarde. Abra **Automação** na aba Reprodução do widget. Essas funções não exigem conta.
 
 Configurações → Recursos de vídeo → **Automação da reprodução** lista sites bloqueados e permitidos, velocidades por site e lembretes, cada um com **Remover**.
 
