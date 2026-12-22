@@ -61,7 +61,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 {"type":"note.saved","timestamp":"2026-11-21T09:14:03.512Z","data":{"id":"0b6f3c1e-8a2d-4f5b-9c7e-1d2a3b4c5d6e","video_id":"dQw4w9WgXcQ","platform":"youtube","occurred_at":"2026-11-21T09:14:03.512418+00:00"}}
 ```
 
-`data` में चीज़ का `id` होता है। वीडियो से जुड़ी हो तो `video_id` और `platform`; साथ में `occurred_at`। `settings.updated` में `id` आपके अकाउंट का है। बाकी जानकारी चाहिए तो [API](./api.md) से वह चीज़ पढ़ें।
+`data` में चीज़ का `id` होता है। वीडियो से जुड़ी हो तो `video_id` और `platform`; साथ में `occurred_at`। `settings.updated` में `id` आपके खाते का है। बाकी जानकारी चाहिए तो [API](./api.md) से वह चीज़ पढ़ें।
 
 **लिखा हुआ शामिल करें** चालू करने पर हर हिस्से के लिए `data` में ये सीमित फ़ील्ड भी आते हैं:
 
