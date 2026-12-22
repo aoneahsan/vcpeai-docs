@@ -13,13 +13,13 @@ Abra Atalhos de teclado nas Configurações para atribuir outra tecla a qualquer
 3. Encontre o atalho na seção correspondente.
 4. Defina a nova combinação com `Ctrl`, `Shift` e `Alt` conforme desejar.
 
-As seções são Controle de velocidade, Controles avançados, Velocidades predefinidas, Repetição A-B, Controles de áudio, Filtros e captura, Navegação e Favoritos, seguidas por Controles de recuperação do Netflix.
+As seções são Controle de velocidade, Controles avançados, Velocidades predefinidas, Repetição A-B, Controles de áudio, Filtros e captura e Navegação e Favoritos.
 
 Letras e números vêm com `Ctrl + Alt` para não disputar teclas do player do site. Você pode remover os modificadores; nesse caso, cabe a você evitar conflitos com o player.
 
 ## Uma combinação, um atalho
 
-Cada combinação pertence a apenas um atalho. Se você escolher uma já usada, as Configurações dizem qual atalho a possui e levam até ele. A mensagem informa tecla, atalho e seção e traz um link direto. A regra cobre todos os grupos: uma tecla de recuperação do Netflix não pode repetir um atalho geral.
+Cada combinação pertence a apenas um atalho. Se você escolher uma já usada, as Configurações dizem qual atalho a possui e levam até ele. A mensagem informa tecla, atalho e seção e traz um link direto. A regra cobre todos os grupos.
 
 ## Desativar atalhos
 
@@ -35,8 +35,6 @@ Predefinições e teclas são editadas nessa mesma aba. Veja [Controle de veloci
 ## Restaurar os padrões
 
 Clique em **Redefinir tudo** no topo. O sistema pede confirmação e restaura tanto as teclas quanto as velocidades predefinidas.
-
-A seção Controles de recuperação do Netflix tem um botão **Redefinir** próprio que altera apenas suas teclas.
 
 ## Atalhos em outro dispositivo
 

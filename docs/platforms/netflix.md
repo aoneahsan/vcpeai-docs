@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus on Netflix
 sidebar_label: Netflix
-description: "Speed and the core controls work on Netflix; the Netflix extras stay off until you switch them on, and recovery keys take over after the Household screen."
+description: "Speed and the core controls work on Netflix; the Netflix extras stay off until you switch them on, one by one, in Settings."
 ---
 
 Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You switch them on the Netflix features tab in Settings, which needs an account, and [Account and sync](/docs/account-and-sync) covers that.
@@ -34,37 +34,8 @@ Each extra also has a "show in right-click menu" switch. The extras run only on 
 
 Watch Limits counts only while a video is playing in a visible tab. A background tab does not use up the daily limit.
 
-## Netflix recovery controls
-
-Netflix sometimes shows a "device isn't part of the Netflix Household" screen. When the extension clears that screen, Netflix keeps its own player controls hidden. Only then do the keyboard controls switch on.
-
-A small notice on the player tells you they are on and links to the full list.
-
-| Key | What it does |
-|---|---|
-| `Space` | Play or pause |
-| `←` / `→` | Back or forward 10 seconds |
-| `Shift + ←` / `Shift + →` | Back or forward 1 minute |
-| `Ctrl + ←` / `Ctrl + →` | Back or forward 5 minutes |
-| `Ctrl + 0` | Jump to the start |
-| `Ctrl + 1` to `Ctrl + 9` | Jump to 10% through 90% |
-| `Ctrl + -` | Jump to 1 minute before the end |
-| `↑` / `↓` | Volume up or down |
-| `M` | Mute or unmute |
-| `F` | Fullscreen on or off |
-| `V` | Next subtitle track, including off |
-| `B` | Next audio track |
-
-Each of these keys can be changed in Settings, on the Keyboard Shortcuts tab, under **Netflix Recovery Controls**. A key can belong to only one shortcut, so a recovery key cannot also be one of your general shortcuts.
-
-## Limits
-
-At any other time these keys are Netflix's own.
-
-The extension does not fix every Netflix error. It clears the Household screen and gives you keyboard controls.
-
 ## Related keys
 
-The general keys are in [Default shortcuts](/docs/keyboard-shortcuts/defaults), and any key, recovery or general, is moved in [Change a shortcut](/docs/keyboard-shortcuts/rebinding).
+The general keys are in [Default shortcuts](/docs/keyboard-shortcuts/defaults), and [Change a shortcut](/docs/keyboard-shortcuts/rebinding) shows how to move any of them.
 
 Next site: [LinkedIn](/docs/platforms/linkedin).

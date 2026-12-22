@@ -122,8 +122,4 @@ O navegador decide se estes quatro atalhos são atribuídos. Altere-os na págin
 | `Ctrl + Shift + P` (`Command + Shift + P` no Mac) | Liga ou desliga Picture-in-Picture |
 | `Ctrl + Shift + C` (`Command + Shift + C` no Mac) | Faz uma captura |
 
-## Netflix
-
-Os atalhos próprios do Netflix só entram em ação em uma situação, descrita na [página do Netflix](/docs/platforms/netflix).
-
 Para mudar qualquer atalho, veja [Alterar um atalho](/docs/keyboard-shortcuts/rebinding).

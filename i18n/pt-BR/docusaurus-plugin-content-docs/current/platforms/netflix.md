@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus no Netflix
 sidebar_label: Netflix
-description: Velocidade e controles principais funcionam no Netflix; os recursos específicos começam desligados e atalhos de recuperação entram em uma situação.
+description: "Velocidade e controles principais funcionam no Netflix; os recursos específicos começam desligados e você liga cada um nas Configurações."
 ---
 
 Velocidade e controles principais funcionam no Netflix. Os recursos específicos ficam desligados até você ativá-los na aba Recursos do Netflix das Configurações, que exige uma conta. Veja [Conta e sincronização](/docs/account-and-sync).
@@ -32,31 +32,6 @@ Cada recurso também tem uma opção para aparecer no menu do botão direito. To
 | Destaque dos diálogos | Aumenta a voz em relação a música e efeitos | Desativado |
 
 Limites de tempo contam apenas quando o vídeo toca em uma aba visível; abas em segundo plano não consomem o limite diário.
-
-## Controles de recuperação do Netflix
-
-Às vezes, o Netflix mostra a tela “este dispositivo não faz parte da residência Netflix”. Quando a extensão limpa essa tela, o Netflix deixa os próprios controles do player ocultos. **Só nessa situação** os seguintes atalhos entram em ação. Um pequeno aviso no player informa isso e aponta para a lista.
-
-| Tecla | O que faz |
-|---|---|
-| `Space` | Reproduz ou pausa |
-| `←` / `→` | Recua ou avança 10 segundos |
-| `Shift + ←` / `Shift + →` | Recua ou avança 1 minuto |
-| `Ctrl + ←` / `Ctrl + →` | Recua ou avança 5 minutos |
-| `Ctrl + 0` | Vai ao início |
-| `Ctrl + 1` a `Ctrl + 9` | Vai de 10% a 90% |
-| `Ctrl + -` | Vai a 1 minuto do fim |
-| `↑` / `↓` | Aumenta ou diminui volume |
-| `M` | Liga ou desliga mudo |
-| `F` | Liga ou desliga tela cheia |
-| `V` | Próxima faixa de legendas, inclusive desligar |
-| `B` | Próxima faixa de áudio |
-
-Você pode alterar cada tecla em Configurações → Atalhos de teclado → **Controles de recuperação do Netflix**. Uma combinação só pode pertencer a um atalho, geral ou de recuperação.
-
-## Limites
-
-Fora dessa situação, as teclas pertencem ao Netflix. A extensão não corrige todos os erros do serviço: limpa a tela de residência e oferece controles por teclado.
 
 ## Teclas relacionadas
 

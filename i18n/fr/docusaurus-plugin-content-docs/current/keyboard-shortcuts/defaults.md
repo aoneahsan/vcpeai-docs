@@ -122,8 +122,4 @@ Le navigateur gère ces quatre raccourcis. Il décide s’ils sont attribués, e
 | `Ctrl + Shift + P` (`Command + Shift + P` sur Mac) | Activer ou désactiver l’image dans l’image |
 | `Ctrl + Shift + C` (`Command + Shift + C` sur Mac) | Prendre une capture d’écran |
 
-## Netflix {#netflix}
-
-Netflix possède un jeu de raccourcis qui ne s’active que dans une situation précise. Le tableau figure sur la [page Netflix](/fr/docs/platforms/netflix).
-
 Pour changer une touche, consultez [Modifier un raccourci](/fr/docs/keyboard-shortcuts/rebinding).

@@ -1884,7 +1884,7 @@
     "message": "Cualquier tecla se puede mover. Abre la pestaña Atajos de teclado, busca el atajo en su sección y ponle la tecla nueva, con cualquier mezcla de `Ctrl`, `Shift` y `Alt`. Una tecla pertenece a un solo atajo. Si eliges una ocupada, Ajustes nombra el atajo que la tiene, con un enlace directo."
   },
   "home.keys3": {
-    "message": "Cada atajo tiene su interruptor, y cada sección también. Restablecer todos devuelve todas las teclas y los ajustes de velocidad. El bloque de teclas de recuperación de Netflix tiene su propio restablecer, que solo toca las teclas de Netflix."
+    "message": "Cada atajo tiene su interruptor, y cada sección también. Restablecer todos devuelve todas las teclas y los ajustes de velocidad."
   },
   "home.keys4": {
     "message": "Añade un noveno ajuste y le toca `Ctrl + Alt + 9`. [Atajos por defecto](/docs/keyboard-shortcuts/defaults) lista todas las teclas de partida."

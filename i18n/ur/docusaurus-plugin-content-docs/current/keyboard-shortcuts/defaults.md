@@ -122,8 +122,4 @@ description: "Video Controls Plus کی تمام ابتدائی کنجیاں: ح�
 | `Ctrl + Shift + P` (Mac پر `Command + Shift + P`) | تصویر در تصویر چالو یا بند |
 | `Ctrl + Shift + C` (Mac پر `Command + Shift + C`) | اسکرین شاٹ لیں |
 
-## Netflix
-
-Netflix کی اپنی کنجیاں صرف ایک خاص حالت میں چلتی ہیں۔ ان کی فہرست [Netflix صفحے](/docs/platforms/netflix) پر ہے۔
-
 کنجی بدلنے کے لیے [شارٹ کٹ بدلیں](/docs/keyboard-shortcuts/rebinding) دیکھیں۔

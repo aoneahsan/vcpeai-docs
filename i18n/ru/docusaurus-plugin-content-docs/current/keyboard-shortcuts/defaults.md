@@ -121,7 +121,3 @@ description: Все исходные клавиши Video Controls Plus; бук�
 | `Ctrl + Shift + V` (`Command + Shift + V` на Mac) | Показать или скрыть плавающую панель |
 | `Ctrl + Shift + P` (`Command + Shift + P` на Mac) | Включить или выключить картинку в картинке |
 | `Ctrl + Shift + C` (`Command + Shift + C` на Mac) | Сделать снимок |
-
-## Netflix
-
-Отдельный набор Netflix включается только в одном случае. Таблица — на [странице Netflix](../platforms/netflix.md). Изменение любых клавиш — [здесь](./rebinding.md).

@@ -122,8 +122,4 @@ description: Video Controls Plus 的全部默认按键：字母和数字键需�
 | `Ctrl + Shift + P`（Mac 为 `Command + Shift + P`） | 开启或关闭画中画 |
 | `Ctrl + Shift + C`（Mac 为 `Command + Shift + C`） | 截图 |
 
-## Netflix
-
-Netflix 有一组只在特定情况下启用的按键，详见 [Netflix 页面](/docs/platforms/netflix)。
-
 修改任意按键的方法见[修改快捷键](/docs/keyboard-shortcuts/rebinding)。

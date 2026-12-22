@@ -13,7 +13,7 @@ Abre Configuración → Atajos de teclado para cambiar cualquier combinación de
 3. Busca el atajo dentro de su sección.
 4. Elige la combinación nueva, con `Ctrl`, `Shift` y `Alt` si quieres.
 
-Las secciones aparecen en este orden: Control de velocidad, Controles avanzados, Velocidades predefinidas, Bucle A-B, Controles de audio, Filtros y capturas, Navegación y marcadores; al final hay un bloque propio para los controles de recuperación de Netflix.
+Las secciones aparecen en este orden: Control de velocidad, Controles avanzados, Velocidades predefinidas, Bucle A-B, Controles de audio, Filtros y capturas, Navegación y marcadores.
 
 Las letras y números usan inicialmente `Ctrl + Alt` para no interferir con el reproductor del sitio. Puedes quitar los modificadores, pero tendrás que evitar las teclas que use ese sitio.
 
@@ -21,7 +21,7 @@ Las letras y números usan inicialmente `Ctrl + Alt` para no interferir con el r
 
 Cada combinación pertenece a un solo atajo. Si eliges una ya asignada, Configuración indica cuál la usa y te lleva hasta ella.
 
-El aviso nombra la combinación, la acción y su sección, con un enlace directo para cambiarla. La regla abarca todas las secciones: un atajo de recuperación de Netflix tampoco puede duplicar uno general.
+El aviso nombra la combinación, la acción y su sección, con un enlace directo para cambiarla. La regla abarca todas las secciones.
 
 ## Desactivar atajos
 
@@ -37,8 +37,6 @@ Sus valores y atajos se editan en la misma pestaña. [Velocidad](/docs/user-guid
 ## Volver a los valores iniciales
 
 Pulsa **Restablecer todo** al principio de la pestaña. Primero pide confirmación y luego restablece tanto los atajos como las velocidades predefinidas.
-
-La sección de recuperación de Netflix tiene su propio botón **Restablecer**, que solo modifica sus teclas.
 
 ## Tus atajos en otro dispositivo
 

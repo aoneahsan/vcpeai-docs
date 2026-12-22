@@ -122,8 +122,4 @@ description: "Video Controls Plus की सभी शुरुआती कु�
 | `Ctrl + Shift + P` (Mac पर `Command + Shift + P`) | पिक्चर-इन-पिक्चर चालू या बंद |
 | `Ctrl + Shift + C` (Mac पर `Command + Shift + C`) | स्क्रीनशॉट लें |
 
-## Netflix
-
-Netflix की अपनी कुंजियाँ केवल एक खास स्थिति में चालू होती हैं। तालिका [Netflix पेज](/docs/platforms/netflix) पर है।
-
 कोई कुंजी बदलने के लिए [शॉर्टकट बदलें](/docs/keyboard-shortcuts/rebinding) पढ़ें।

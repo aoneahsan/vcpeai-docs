@@ -216,7 +216,7 @@
   "home.keysTitle": "The keys, in one rule",
   "home.keys1": "Letter and digit keys need `Ctrl + Alt`. That keeps them clear of the keys a site's own player uses. Only `[`, `]`, `=`, `\\`, `'`, `,`, `.` and `Esc` work alone.",
   "home.keys2": "Any key can move. Open the Keyboard Shortcuts tab, find the shortcut in its section and set the new key, with any mix of `Ctrl`, `Shift` and `Alt`. A key belongs to one shortcut only. Pick one that's taken and Settings names the shortcut holding it, with a link straight to it.",
-  "home.keys3": "Each shortcut has its own switch, and so does each section. Reset All puts every key and preset back. The Netflix Recovery Controls block has a separate Reset that touches only the Netflix keys.",
+  "home.keys3": "Each shortcut has its own switch, and so does each section. Reset All puts every key and preset back.",
   "home.keys4": "Add a ninth preset and it gets `Ctrl + Alt + 9`. [Default shortcuts](/docs/keyboard-shortcuts/defaults) lists every starting key.",
   "home.sitesTitle": "The three sites with extras",
   "home.sites1": "YouTube, Netflix and LinkedIn each get tools made for that one site. Every other site gets the core controls, and only those.",

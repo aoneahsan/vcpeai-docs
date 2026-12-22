@@ -122,8 +122,4 @@ El navegador asigna estos cuatro, decide cuáles están disponibles y permite ca
 | `Ctrl + Shift + P` (`Command + Shift + P` en Mac) | Activar o desactivar imagen en imagen |
 | `Ctrl + Shift + C` (`Command + Shift + C` en Mac) | Hacer una captura |
 
-## Netflix
-
-Netflix tiene su propio conjunto, que solo se activa en un caso. La tabla está en la [página de Netflix](/docs/platforms/netflix).
-
 Para reasignar cualquier atajo, consulta [Cambiar un atajo](/docs/keyboard-shortcuts/rebinding).

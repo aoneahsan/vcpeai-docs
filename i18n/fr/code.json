@@ -1884,7 +1884,7 @@
     "message": "Toute touche peut changer. Ouvrez l’onglet Raccourcis clavier, trouvez le raccourci dans sa section et donnez-lui la nouvelle touche, avec n’importe quel mélange de `Ctrl`, `Shift` et `Alt`. Une touche n’appartient qu’à un raccourci. Choisissez-en une déjà prise et les paramètres nomment le raccourci qui la tient, avec un lien direct."
   },
   "home.keys3": {
-    "message": "Chaque raccourci a son interrupteur, chaque section aussi. Tout réinitialiser remet toutes les touches et tous les préréglages. Le bloc des touches de secours Netflix a sa propre réinitialisation, qui ne touche que les touches Netflix."
+    "message": "Chaque raccourci a son interrupteur, chaque section aussi. Tout réinitialiser remet toutes les touches et tous les préréglages."
   },
   "home.keys4": {
     "message": "Ajoutez un neuvième préréglage et il prend `Ctrl + Alt + 9`. [Raccourcis par défaut](/docs/keyboard-shortcuts/defaults) liste toutes les touches de départ."

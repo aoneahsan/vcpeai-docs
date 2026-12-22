@@ -1,7 +1,7 @@
 ---
 title: Video Controls Plus 在 Netflix 上的功能
 sidebar_label: Netflix
-description: Netflix 上可使用速度和基本控制；专属功能由你开启，且仅在特定情况下启用恢复快捷键。
+description: "Netflix 上可使用速度和基本控制；专属功能默认关闭，由你在“设置”中逐项开启。"
 ---
 
 Netflix 上可使用速度和基本控制；专属功能默认关闭，需自行开启。“设置”中的“Netflix 功能”标签页需要连接账户，详见[账户与同步](/docs/account-and-sync)。
@@ -34,37 +34,8 @@ Netflix 上可使用速度和基本控制；专属功能默认关闭，需自行
 
 观看限制只在可见标签页中视频实际播放时计时。后台标签页不会消耗每日限额。
 
-## Netflix 恢复控制
-
-Netflix 有时会显示“此设备不属于 Netflix 家庭”提示。扩展清除该页面后，Netflix 仍会隐藏自己的播放器控制。只有在这种情况下，下列键盘控制才会启用。
-
-播放器上会显示简短提示，并链接到完整列表。
-
-| 按键 | 作用 |
-|---|---|
-| `Space` | 播放或暂停 |
-| `←` / `→` | 后退或前进 10 秒 |
-| `Shift + ←` / `Shift + →` | 后退或前进 1 分钟 |
-| `Ctrl + ←` / `Ctrl + →` | 后退或前进 5 分钟 |
-| `Ctrl + 0` | 跳到开头 |
-| `Ctrl + 1` 至 `Ctrl + 9` | 跳到 10% 至 90% 的位置 |
-| `Ctrl + -` | 跳到结束前 1 分钟 |
-| `↑` / `↓` | 调高或调低音量 |
-| `M` | 静音或取消静音 |
-| `F` | 开启或关闭全屏 |
-| `V` | 切换到下一个字幕轨道，包括关闭字幕 |
-| `B` | 切换到下一个音轨 |
-
-每个按键都可在“设置”→“键盘快捷键”→“Netflix 恢复控制”中修改。一个按键只能属于一项快捷操作，因此恢复按键不能同时分配给通用快捷键。
-
-## 限制
-
-其他情况下，这些按键仍由 Netflix 自己处理。
-
-扩展不会修复 Netflix 的所有错误。它会清除家庭设备提示，并提供键盘控制。
-
 ## 相关按键
 
-通用按键见[默认快捷键](/docs/keyboard-shortcuts/defaults)。恢复按键和通用按键都可按[修改快捷键](/docs/keyboard-shortcuts/rebinding)中的步骤更改。
+通用按键见[默认快捷键](/docs/keyboard-shortcuts/defaults)，更改方法见[修改快捷键](/docs/keyboard-shortcuts/rebinding)。
 
 下一站：[LinkedIn](/docs/platforms/linkedin)。

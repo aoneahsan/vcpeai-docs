@@ -32,7 +32,7 @@ Sí. Se paga una regalía del 7 % de los ingresos brutos que genere Video Contro
 
 ## ¿Mi versión conserva las funciones adicionales de YouTube, Netflix y LinkedIn?
 
-Sí. Tu versión incluye los mismos tres registros que Video Controls Plus: 60 funciones adicionales de YouTube, 52 de Netflix y 48 herramientas de LinkedIn, con las mismas opciones iniciales. Las funciones adicionales de Netflix vienen desactivadas, como en la versión original.
+Sí. Tu versión incluye los mismos tres registros que Video Controls Plus: 60 funciones adicionales de YouTube, 50 de Netflix y 48 herramientas de LinkedIn, con las mismas opciones iniciales. Las funciones adicionales de Netflix vienen desactivadas, como en la versión original.
 
 ## ¿Las tiendas aceptarán mi versión?
 

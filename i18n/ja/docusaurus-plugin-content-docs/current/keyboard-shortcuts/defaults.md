@@ -122,8 +122,4 @@ description: Video Controls Plus の初期設定キー一覧。英字・数字�
 | `Ctrl + Shift + P`（Mac は `Command + Shift + P`） | ピクチャーインピクチャーのオン・オフ |
 | `Ctrl + Shift + C`（Mac は `Command + Shift + C`） | スクリーンショット |
 
-## Netflix 専用キー
-
-Netflix では特定の場合だけ有効になる専用キーがあります。[Netflix のページ](/docs/platforms/netflix)に一覧があります。
-
 どのキーも[ショートカットの変更](/docs/keyboard-shortcuts/rebinding)から変更できます。

@@ -26,7 +26,7 @@ Voici les éléments exploités sous licence et transmis lors d’un rachat. Ils
 | Élément | État actuel |
 |---|---|
 | Extension | Une seule base de code WXT, React et TypeScript : Manifest V3 pour Chrome et Edge, Manifest V2 pour Firefox. Aucun code distant ; toutes les bibliothèques sont comprises dans le paquet, comme l’exige le Chrome Web Store. |
-| Outils propres aux sites | Trois registres de fonctions : 60 outils YouTube, 52 fonctions Netflix (dont 50 avec un interrupteur, toutes désactivées à l’installation) et 48 outils LinkedIn. Chaque entrée pilote l’interrupteur des paramètres, l’onglet du widget et le menu contextuel. |
+| Outils propres aux sites | Trois registres de fonctions : 60 outils YouTube, 50 fonctions Netflix (toutes désactivées à l’installation) et 48 outils LinkedIn. Chaque entrée pilote l’interrupteur des paramètres, l’onglet du widget et le menu contextuel. |
 | Connexion | Aucun mot de passe dans l’extension. L’utilisateur se connecte avec Google sur le site compagnon, puis associe l’extension grâce à un code court affiché sur les deux écrans. Le même processus fonctionne sur Chrome, Edge et Firefox. |
 | Site compagnon | Construit avec Vite et React : pages de compte liées à l’extension, notes, favoris, liste « À regarder plus tard », formules et pages pour développeurs. |
 | Service d’arrière-plan | Postgres avec sécurité au niveau des lignes, schéma écrit avec Drizzle et fonctions serveur pour l’IA, les fichiers, les e-mails, les paiements, l’API, l’adresse de l’assistant MCP et les webhooks. |

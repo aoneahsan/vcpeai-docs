@@ -26,7 +26,7 @@ Estas son las partes que operamos para ti con una licencia y que entregamos con 
 | Parte | Qué es hoy |
 |---|---|
 | La extensión | Un único código base con WXT, React y TypeScript: Manifest V3 para Chrome y Edge, y Manifest V2 para Firefox. No hay código remoto; todas las bibliotecas van dentro del paquete, como exige Chrome Web Store. |
-| Herramientas por sitio | Tres registros de funciones: 60 adicionales de YouTube, 52 de Netflix (50 tienen interruptor y todas están desactivadas al instalar) y 48 herramientas de LinkedIn. Cada entrada del registro controla el interruptor de Configuración, la pestaña del widget y el menú contextual. |
+| Herramientas por sitio | Tres registros de funciones: 60 adicionales de YouTube, 50 de Netflix (todas desactivadas al instalar) y 48 herramientas de LinkedIn. Cada entrada del registro controla el interruptor de Configuración, la pestaña del widget y el menú contextual. |
 | Inicio de sesión | No se introduce una contraseña en la extensión. La persona inicia sesión con Google en el sitio complementario y conecta la extensión con un código breve que aparece en ambas pantallas. El mismo proceso funciona en Chrome, Edge y Firefox. |
 | Sitio complementario | Construido con Vite y React: páginas de cuenta conectadas a la extensión, notas, marcadores, Ver más tarde, planes y páginas para desarrolladores. |
 | Servidor | Postgres con seguridad a nivel de fila, esquema escrito en Drizzle y funciones de servidor para solicitudes de IA, carga de archivos, correo, pagos, API, dirección del asistente (MCP) y webhooks. |

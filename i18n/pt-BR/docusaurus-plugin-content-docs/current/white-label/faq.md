@@ -32,7 +32,7 @@ Sim: royalties de 7% da receita bruta gerada pelo Video Controls Plus, excluído
 
 ## Minha versão inclui recursos do YouTube, Netflix e LinkedIn?
 
-Sim. A versão inclui os mesmos registros: 60 recursos do YouTube, 52 do Netflix e 48 ferramentas do LinkedIn, com os mesmos padrões. Os recursos do Netflix começam desligados.
+Sim. A versão inclui os mesmos registros: 60 recursos do YouTube, 50 do Netflix e 48 ferramentas do LinkedIn, com os mesmos padrões. Os recursos do Netflix começam desligados.
 
 ## As lojas aceitarão minha versão?
 

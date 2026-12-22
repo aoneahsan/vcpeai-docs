@@ -1884,7 +1884,7 @@
     "message": "Qualquer tecla pode mudar. Abra a aba Atalhos de teclado, ache o atalho na seção dele e defina a nova tecla, com qualquer mistura de `Ctrl`, `Shift` e `Alt`. Uma tecla pertence a um atalho só. Escolha uma que já está em uso e as Configurações dizem qual atalho a tem, com um link direto."
   },
   "home.keys3": {
-    "message": "Cada atalho tem seu botão, e cada seção também. Redefinir tudo volta todas as teclas e predefinições. O bloco de teclas de recuperação da Netflix tem um Redefinir próprio, que só mexe nas teclas da Netflix."
+    "message": "Cada atalho tem seu botão, e cada seção também. Redefinir tudo volta todas as teclas e predefinições."
   },
   "home.keys4": {
     "message": "Adicione uma nona predefinição e ela ganha `Ctrl + Alt + 9`. [Atalhos padrão](/docs/keyboard-shortcuts/defaults) lista todas as teclas iniciais."

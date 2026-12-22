@@ -122,8 +122,4 @@ description: "كل المفاتيح الافتراضية في Video Controls Plu
 | `Ctrl + Shift + P` (أو `Command + Shift + P` على Mac) | تشغيل صورة داخل صورة أو إيقافها |
 | `Ctrl + Shift + C` (أو `Command + Shift + C` على Mac) | التقاط لقطة شاشة |
 
-## Netflix
-
-لدى Netflix مفاتيح خاصة لا تعمل إلا في حالة واحدة. تجد جدولها في [صفحة Netflix](/docs/platforms/netflix).
-
 لتغيير أي مفتاح، راجع [تغيير اختصار](/docs/keyboard-shortcuts/rebinding).

@@ -122,8 +122,4 @@ The browser sets these four. It decides whether each one is assigned, and you ch
 | `Ctrl + Shift + P` (`Command + Shift + P` on a Mac) | Picture-in-Picture on or off |
 | `Ctrl + Shift + C` (`Command + Shift + C` on a Mac) | Take a screenshot |
 
-## Netflix
-
-Netflix has its own set, which switches on only in one case, and the table is on the [Netflix page](/docs/platforms/netflix).
-
 To give one of these another key, see [Change a shortcut](/docs/keyboard-shortcuts/rebinding).

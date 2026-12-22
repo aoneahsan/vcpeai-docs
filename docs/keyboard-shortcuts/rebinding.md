@@ -13,7 +13,7 @@ Open Settings, go to the Keyboard Shortcuts tab, and give the shortcut another k
 3. Find the shortcut in its section.
 4. Set the new key, with any mix of `Ctrl`, `Shift` and `Alt`.
 
-The sections, in order, are Speed Control, Advanced Controls, Preset Speeds, A-B Loop, Audio Controls, Filters & Screenshot, Navigation and Bookmarks, and then Netflix Recovery Controls in its own block.
+The sections, in order, are Speed Control, Advanced Controls, Preset Speeds, A-B Loop, Audio Controls, Filters & Screenshot and Navigation and Bookmarks.
 
 Letter and digit keys start on `Ctrl + Alt` so they stay clear of the site's player keys. You can take the modifiers off, and then it is up to you to keep clear of the site's keys.
 
@@ -21,7 +21,7 @@ Letter and digit keys start on `Ctrl + Alt` so they stay clear of the site's pla
 
 A key can belong to only one shortcut. If a key you pick already belongs to another shortcut, Settings tells you which one and takes you to it.
 
-The message names the key, the shortcut that holds it and its section, and links straight to that shortcut so you can move it. The rule covers every set at once, so a Netflix Recovery Controls key cannot double as a general one.
+The message names the key, the shortcut that holds it and its section, and links straight to that shortcut so you can move it. The rule covers every set at once.
 
 ## Switch shortcuts off
 
@@ -37,8 +37,6 @@ Preset speeds and their keys are edited on the same tab. [Speed control](/docs/u
 ## Go back to the defaults
 
 Click **Reset All** at the top of the tab. It asks you first and resets the preset speeds as well as the keys.
-
-The Netflix Recovery Controls section has its own **Reset** button, which resets only the Netflix keys.
 
 ## Your keys on another device
 
