@@ -32,7 +32,7 @@ export default function Home(): React.JSX.Element {
           <Link className={styles.primary} to="/docs/intro"><Translate id="home.readDocs">Read the docs</Translate> ↗</Link>
           <Link className={styles.secondary} href={PRIMARY_PLATFORM.href}><Translate id="home.addToChrome">Add to Chrome</Translate> ↗</Link>
         </div>
-        <p className={styles.also}><span><Translate id="home.alsoOn">Also on</Translate></span>{SECONDARY_PLATFORMS.map((platform) => <Link key={platform.id} href={platform.href}>{platform.shortName} ↗</Link>)}<Link to="/apps"><Translate id="home.allApps">All apps</Translate> →</Link></p>
+        <p className={styles.also}><span><Translate id="home.alsoOn">Also on</Translate></span>{SECONDARY_PLATFORMS.map((platform) => <Link key={platform.id} href={platform.href}>{platform.shortName} ↗</Link>)}<Link to="/apps"><Translate id="home.allApps">All apps</Translate> <span className="vcp-arrow" aria-hidden="true">→</span></Link></p>
       </div>
       <div className={styles.timeline} aria-hidden="true"><span>0:00</span><span className={styles.track}><i /></span><span>10:00</span></div>
     </div></section>

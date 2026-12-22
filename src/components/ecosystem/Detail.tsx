@@ -33,7 +33,7 @@ export default function Detail({ id }: { id: string }): React.JSX.Element {
         })}</p>)}</div><aside>{product.kind === 'product' && <span className="vcp-showcase-number">{translate({ id: 'ecosystem.anotherProduct', message: 'ANOTHER ZAIONS PRODUCT' })}</span>}<h2>{product.name}</h2>
         <p>{product.card}</p><a href={product.liveUrl}>{translate({ id: 'ecosystem.visitNamedProduct', message: 'Visit {name}' }, { name: product.visitName })} ↗</a>
         {product.docsUrl && <p><a href={product.docsUrl}>{translate({ id: 'ecosystem.readDocs', message: 'Read its docs' })} ↗</a></p>}</aside></div>
-      <div className="vcp-ecosystem-back"><Link to="/ecosystem">← {translate({ id: 'ecosystem.backToProducts', message: 'Back to all products' })}</Link></div>
+      <div className="vcp-ecosystem-back"><Link to="/ecosystem"><span className="vcp-arrow" aria-hidden="true">←</span> {translate({ id: 'ecosystem.backToProducts', message: 'Back to all products' })}</Link></div>
     </main>
   </Layout>;
 }

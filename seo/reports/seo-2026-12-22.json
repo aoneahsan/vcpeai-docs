@@ -4,7 +4,7 @@
  "checklist": "1.0.0",
  "runs": {
   "docs-build": {
-   "verdict": "GATE SEO: NOT FINISHED (0 open, 0 waived, 6 not run, 10 waiting on consoles)",
+   "verdict": "GATE SEO: FAIL (1 open, 0 waived, 6 not run, 10 waiting on consoles)",
    "pages": 500,
    "of": 1080,
    "results": [
@@ -101,8 +101,20 @@
     {
      "id": "SEO-16",
      "severity": "major",
-     "status": "pass",
-     "count": 0
+     "status": "fail",
+     "count": 2,
+     "evidence": [
+      {
+       "url": "https://vcpeai-docs.aoneahsan.com/changelog/15-2-0/",
+       "measured": "113: Version 15.2.0: every shortcut can be changed, a key belongs to only one shortcut, and your shortcuts follow you.",
+       "expected": "140-160 characters"
+      },
+      {
+       "url": "https://vcpeai-docs.aoneahsan.com/docs/platforms/netflix/",
+       "measured": "123: Speed and the core controls work on Netflix; the Netflix extras stay off until you switch them on, one by one, in Settings.",
+       "expected": "140-160 characters"
+      }
+     ]
     },
     {
      "id": "SEO-17",

@@ -43,16 +43,16 @@ export default function Showcase(): React.JSX.Element {
     <div className="vcp-showcase-inner">
       <div className="vcp-showcase-heading"><div><p className="vcp-eyebrow">{translate({ id: 'ecosystem.sameTeam', message: 'From the same team' })}</p><h2>{translate({ id: 'ecosystem.moreFromZaions', message: 'More from Zaions' })}</h2></div>
         <Link to="/ecosystem">{translate({ id: 'ecosystem.seeAll', message: 'See all products' })} ↗</Link></div>
-      <div className="vcp-showcase-rail"><button type="button" aria-label={translate({ id: 'ecosystem.previousProduct', message: 'Previous product' })} onClick={() => move(-1)}>←</button>
+      <div className="vcp-showcase-rail"><button type="button" aria-label={translate({ id: 'ecosystem.previousProduct', message: 'Previous product' })} onClick={() => move(-1)}><span className="vcp-arrow" aria-hidden="true">←</span></button>
         <div className="vcp-showcase-track" ref={track} aria-live={playing ? 'off' : 'polite'}>
           {ecosystemProducts.map((product, position) => <article key={product.id} aria-roledescription={translate({ id: 'ecosystem.slide', message: 'slide' })}
             aria-label={translate({ id: 'ecosystem.positionOf', message: '{position} of {total}' }, { position: position + 1, total: ecosystemProducts.length })}>
             <img src={product.logo} alt="" loading={position ? 'lazy' : 'eager'} width="56" height="56" />
             <div><p className="vcp-showcase-number">{String(position + 1).padStart(2, '0')} / ZAIONS</p>
               <h3><Link to={`/ecosystem/${product.id}`}>{product.name}</Link></h3><p>{product.card}</p>
-              <div className="vcp-ecosystem-actions"><a href={product.liveUrl}>{translate({ id: 'ecosystem.visitNamedProduct', message: 'Visit {name}' }, { name: product.visitName })} ↗</a><Link to={`/ecosystem/${product.id}`}>{translate({ id: 'ecosystem.details', message: 'Details' })} →</Link></div></div>
+              <div className="vcp-ecosystem-actions"><a href={product.liveUrl}>{translate({ id: 'ecosystem.visitNamedProduct', message: 'Visit {name}' }, { name: product.visitName })} ↗</a><Link to={`/ecosystem/${product.id}`}>{translate({ id: 'ecosystem.details', message: 'Details' })} <span className="vcp-arrow" aria-hidden="true">→</span></Link></div></div>
           </article>)}</div>
-        <button type="button" aria-label={translate({ id: 'ecosystem.nextProduct', message: 'Next product' })} onClick={() => move(1)}>→</button></div>
+        <button type="button" aria-label={translate({ id: 'ecosystem.nextProduct', message: 'Next product' })} onClick={() => move(1)}><span className="vcp-arrow" aria-hidden="true">→</span></button></div>
       <div className="vcp-showcase-controls"><button type="button" aria-pressed={paused} onClick={() => setPaused((value) => !value)}>
         {paused ? translate({ id: 'ecosystem.play', message: 'Play' }) : translate({ id: 'ecosystem.pause', message: 'Pause' })}</button><span>{translate({ id: 'ecosystem.positionOf', message: '{position} of {total}' }, { position: index + 1, total: ecosystemProducts.length })}</span></div>
     </div>
