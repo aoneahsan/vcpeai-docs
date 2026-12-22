@@ -1,6 +1,7 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import Head from '@docusaurus/Head';
 import Translate, { translate } from '@docusaurus/Translate';
 import { CURRENT_SURFACE, PLATFORMS, type PlatformId } from '../data/platforms';
 import styles from './index.module.css';
@@ -16,9 +17,33 @@ const COPY: Record<PlatformId, { title: string; text: string; cta: string }> = {
   docs: { title: translate({ id: 'apps.docs.title', message: 'These docs' }), text: translate({ id: 'apps.docs.text', message: 'Every control, written down.' }), cta: translate({ id: 'apps.docs.cta', message: 'Read the docs' }) },
 };
 
+const BROWSERS: Partial<Record<PlatformId, string>> = { chrome: 'Chrome, Chromium', firefox: 'Firefox', edge: 'Microsoft Edge' };
+
+/** The same released surfaces for search engines: one app per store, one site per website. */
+const SCHEMA = {
+  '@context': 'https://schema.org',
+  '@graph': PLATFORMS.map((platform) => {
+    const operatingSystem = BROWSERS[platform.id];
+    return operatingSystem
+      ? {
+        '@type': 'SoftwareApplication',
+        name: `Video Controls Plus for ${platform.shortName}`,
+        applicationCategory: 'BrowserApplication',
+        operatingSystem,
+        url: platform.href,
+        installUrl: platform.href,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        publisher: { '@id': 'https://zaions.com/#organization' },
+      }
+      : { '@type': 'WebSite', name: platform.id === 'docs' ? 'Video Controls Plus documentation' : 'Video Controls Plus', url: platform.href };
+  }),
+};
+
 /** `/apps` — "Get Video Controls Plus": every released surface, from `src/data/platforms.ts`. */
 export default function Apps(): React.JSX.Element {
-  return <Layout title={translate({ id: 'apps.title', message: 'Get Video Controls Plus' })} description={LEDE}><main className={styles.page}>
+  return <Layout title={translate({ id: 'apps.title', message: 'Get Video Controls Plus' })} description={LEDE}>
+    <Head><script type="application/ld+json">{JSON.stringify(SCHEMA)}</script></Head>
+    <main className={styles.page}>
     <section className={styles.hero}><div className={styles.wrap}>
       <div><p className={styles.eyebrow}><Translate id="apps.eyebrow">Get Video Controls Plus</Translate></p>
         <h1><Translate id="apps.heading">Your pace, in the browser you watch in.</Translate></h1><p className={styles.lede}>{LEDE}</p>
