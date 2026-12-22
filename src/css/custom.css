@@ -86,7 +86,9 @@
   --ifm-navbar-background-color: var(--vcp-paper);
 }
 .navbar { border-bottom: 1px solid var(--vcp-rule); box-shadow: none; }
-.navbar__brand, .navbar__title { font: 700 1.45rem/1 var(--vcp-display); text-transform: uppercase; letter-spacing: .025em; }
+/* The name is Latin letters in every language, so it keeps the product's own face. */
+.navbar__brand, .navbar__title { font: 700 1.45rem/1 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform: uppercase; letter-spacing: .025em; }
+.navbar__title { direction: ltr; }
 .navbar__brand { flex-shrink: 0; }
 .navbar__items { gap: .15rem; }
 .navbar__item { font-size: .82rem; font-weight: 800; text-transform: uppercase; }
@@ -96,24 +98,40 @@
 .vcp-nav-install { text-transform: none; font-size: .78rem; background: var(--vcp-blue); color: var(--vcp-on-blue) !important; border-radius: .5rem; min-height: 2.8rem; display: inline-flex; align-items: center; }
 .footer__links { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(4, minmax(0, 1fr)); gap: 2rem; }
 .footer__col { max-width: none; }
-.footer__col:first-child .footer__link-item { display: inline-block; max-width: 22rem; color: var(--vcp-stage-muted); }
+.footer__col:first-child .footer__link-item { display: inline-block; max-width: min(22rem, 100%); color: var(--vcp-stage-muted); }
 .navbar__link--active, .menu__link--active, .table-of-contents__link--active { color: var(--vcp-link); }
 .footer { border-top: 1px solid var(--vcp-rule); }
 .footer__title { font: 700 1.35rem/1 var(--vcp-display); }
-.footer__link-item { font-family: var(--vcp-body); }
+.footer__col { min-width: 0; }
+.footer__link-item { font-family: var(--vcp-body); max-width: 100%; overflow-wrap: anywhere; }
 .footer__copyright { border-top: 1px solid var(--vcp-rule); padding-top: 1.5rem; text-align: start; color: var(--vcp-stage-muted); }
 .theme-doc-markdown h1 { font-size: clamp(3.5rem, 6vw, 6rem); line-height: .95; }
 .theme-doc-markdown h2 { font-size: clamp(2.5rem, 4vw, 4rem); line-height: .95; }
 .theme-doc-markdown h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1; }
 .theme-doc-markdown { background: var(--vcp-paper); border: 1px solid var(--vcp-rule); padding: clamp(1.5rem, 3vw, 3rem); }
 .theme-doc-sidebar-menu, .table-of-contents { border-top: .3rem solid var(--vcp-cue); }
-.menu__link { border-bottom: 1px solid var(--vcp-rule); border-radius: 0; min-height: 2.7rem; }
+.menu__link { border-bottom: 1px solid var(--vcp-rule); border-radius: 0; min-height: 2.75rem; }
 .theme-doc-toc-desktop { border: 1px solid var(--vcp-rule); background: var(--vcp-paper); padding: 1rem; }
 .table-of-contents { border-left: 0; }
 .table { display: block; overflow-x: auto; }
 :focus-visible { outline: 3px solid var(--vcp-link); outline-offset: 3px; }
-@media (max-width: 420px) { .navbar__title { font-size: 1.1rem; } }
+@media (max-width: 420px) {
+  .navbar__title { font-size: 1.1rem; }
+  /* The search button floats over the bar's end: the name gives way to it. */
+  .navbar__brand { flex-shrink: 1; min-width: 0; margin-inline-end: 3rem; }
+  .vcp-showcase-heading { flex-wrap: wrap; }
+}
+@media (max-width: 359px) { .navbar__title { font-size: .95rem; letter-spacing: 0; } }
 @media (max-width: 799px) { .footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); } .footer__col:first-child { grid-column: 1 / -1; } }
+/* Every phone and tablet control is at least 44 px, the size a thumb hits. */
+@media (max-width: 996px) {
+  .navbar__toggle, .navbar-sidebar__close, .navbar-sidebar__brand button { min-width: 2.75rem; min-height: 2.75rem; justify-content: center; }
+  .navbar__toggle { display: inline-flex; align-items: center; }
+  .navbar__search-input, .navbar-sidebar__back { min-height: 2.75rem; }
+  .theme-doc-toc-mobile > button { min-height: 2.75rem; }
+  .footer__link-item > svg { flex: none; }
+  .footer__link-item { display: flex; align-items: center; min-height: 2.75rem; line-height: 1.35; }
+}
 /* Between the phone menu and a wide screen, links the footer also carries step out so the bar never overlaps itself.
    Measured in all ten languages on 2026-12-20; Spanish, French, Portuguese and Russian labels are longer. */
 @media (max-width: 1099px) { .navbar > .navbar__inner .vcp-nav-install, .navbar > .navbar__inner .vcp-nav-xxwide { display: none; } }
