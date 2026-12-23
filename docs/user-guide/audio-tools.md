@@ -12,7 +12,7 @@ They do not work on protected video, such as Netflix and Disney+. The widget say
 
 | Control | What it does |
 |---|---|
-| **Left / right** | Moves the sound toward the left or the right speaker; **Centre** is the middle |
+| **Left / right** | Moves the sound toward the left or the right speaker; **Center** is the middle |
 | **Mono** | Plays both channels as one |
 | **Swap L/R** | Swaps the left and right channels |
 

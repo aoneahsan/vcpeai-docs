@@ -72,7 +72,7 @@ The request lasts ten minutes. After that nothing is deleted, and you ask the as
 
 ## Renaming and disconnecting {#renaming-and-disconnecting}
 
-Each connected assistant has a line in **Other apps** with when it was connected and last used. Give it a name you'll recognise, or press **Disconnect**, then again to confirm. Its next request is refused.
+Each connected assistant has a line in **Other apps** with when it was connected and last used. Give it a name you'll recognize, or press **Disconnect**, then again to confirm. Its next request is refused.
 
 ## How many you can connect {#how-many-you-can-connect}
 
