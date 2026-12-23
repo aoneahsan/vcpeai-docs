@@ -2211,7 +2211,7 @@ The request lasts ten minutes. After that nothing is deleted, and you ask the as
 
 ## Renaming and disconnecting
 
-Each connected assistant has a line in Other apps with when it was connected and last used. Give it a name you'll recognise, or press Disconnect , then again to confirm. Its next request is refused.
+Each connected assistant has a line in Other apps with when it was connected and last used. Give it a name you'll recognize, or press Disconnect , then again to confirm. Its next request is refused.
 
 ## How many you can connect
 
@@ -3116,7 +3116,7 @@ On/off switches apply after that reload. Menu actions do not wait for one: openi
 
 Each extra also has a "show in right-click menu" switch. The extras run only on netflix.com. Every one of the 48 is described, with where Netflix's own protection limits it, in the guide to every Netflix extra .
 
-Extra What it does Default Skip Recap Skips "Previously on…" recaps Off Dual Subtitles Shows two subtitle languages at once Off Subtitle Downloader Downloads subtitles as SRT or VTT Off Sleep Timer Pauses after the number of minutes you set Off Episode Navigator Moves between episodes Off Watch Limits Sets a daily viewing limit Off
+Extra What it does Default Skip Recap Skips "Previously on…" recaps Off Dual Subtitles Shows two subtitle languages at once Off Subtitle Downloader Saves the subtitle lines shown so far as an SRT file Off Sleep Timer Pauses after the number of minutes you set Off Episode Navigator Moves between episodes Off Watch Limits Sets a daily viewing limit Off
 
 Watch Limits counts only while a video is playing in a visible tab. A background tab does not use up the daily limit.
 
@@ -3192,9 +3192,9 @@ Speed, the widget and the shortcuts work on YouTube as they do everywhere. Press
 
 25 of the 60 YouTube extras are on from the start. The other 35 are off until you turn them on.
 
-Extra What it does Default Dislike Counter Shows dislike counts, using the Return YouTube Dislike API On, and in the right-click menu Comment Search Searches within a video's comments On, and in the right-click menu Channel Blocker Keeps a channel out of your recommendations On, and in the right-click menu Thumbnail Downloader Downloads the video thumbnail On Subtitle Downloader Downloads the subtitles On Shorts Blocker Hides Shorts from the YouTube feed Off Auto Wide Always plays in YouTube's wide theater layout Off Ad Skip Clicks YouTube's own Skip Ad button when YouTube shows it Off
+Extra What it does Default Dislike Counter Shows dislike counts, using the Return YouTube Dislike API On, and in the right-click menu Comment Search Searches within a video's comments On, and in the right-click menu Channel Blocker Keeps a channel out of your recommendations On, and in the right-click menu Thumbnail Downloader Downloads the video thumbnail On Subtitle Downloader Downloads the subtitles On Shorts Blocker Hides Shorts from the YouTube feed Off Auto Wide Always plays in YouTube's wide theater layout Off Ad Skip Shows a countdown until YouTube lets you skip an ad, and says when you can Off
 
-Ad Skip clicks the button YouTube shows. It does not remove ads, and it does nothing until the button is there.
+Ad Skip tells you when YouTube's Skip button is ready. You press the button yourself, and the tool does not remove ads.
 
 ## Where the switches are
 
@@ -3224,7 +3224,7 @@ Ctrl + Alt + X copies a link to the video with the current timestamp. The rest o
 
 Next: Netflix .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 23, 2026
 
 ---
 
@@ -3609,7 +3609,7 @@ They do not work on protected video, such as Netflix and Disney+. The widget say
 
 ## Balance
 
-Control What it does Left / right Moves the sound toward the left or the right speaker; Centre is the middle Mono Plays both channels as one Swap L/R Swaps the left and right channels
+Control What it does Left / right Moves the sound toward the left or the right speaker; Center is the middle Mono Plays both channels as one Swap L/R Swaps the left and right channels
 
 ## Voice & room
 
@@ -3645,7 +3645,7 @@ Two optional shortcuts start with no key: "Turn audio tools on or off" and "Swap
 
 Next: Capture and export .
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 23, 2026
 
 ---
 
@@ -3653,11 +3653,11 @@ Last updated on Dec 21, 2026
 
 Source: https://vcpeai-docs.aoneahsan.com/docs/user-guide/auto-skip/
 
-Auto-skip clicks the skip button for you when Netflix, Prime Video or YouTube shows one. The skip switches are off until you turn them on, and all of them need an account. Account and sync covers what connecting adds.
+Auto-skip clicks the skip button for you when Netflix or Prime Video shows one. The skip switches are off until you turn them on, and all of them need an account. Account and sync covers what connecting adds.
 
 ## What it clicks
 
-Site What it clicks Netflix and Prime Video The skip button for an intro, the skip button for a recap, and the "Next Episode" prompt over the end credits YouTube The "Skip Ad" button, and the next video on the end screen
+Site What it clicks Netflix and Prime Video The skip button for an intro, the skip button for a recap, and the "Next Episode" prompt over the end credits
 
 It clicks the buttons the site shows. If the site shows no button, there is nothing to click.
 
@@ -3695,7 +3695,7 @@ Ctrl + Alt + S is the only skip key. Its row is in Default shortcuts , and Chang
 
 Next: Display and widget .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 23, 2026
 
 ---
 
