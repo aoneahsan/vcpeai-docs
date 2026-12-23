@@ -25,7 +25,7 @@ Cada recurso também tem uma opção para aparecer no menu do botão direito. To
 |---|---|---|
 | Pular recapitulação | Pula o resumo “Anteriormente…” | Desativado |
 | Legendas duplas | Mostra dois idiomas de legenda | Desativado |
-| Download de legendas | Baixa SRT ou VTT | Desativado |
+| Download de legendas | Salva em um arquivo SRT as linhas de legenda que já apareceram | Desativado |
 | Cronômetro de sono | Pausa após os minutos escolhidos | Desativado |
 | Navegador de episódios | Passa entre episódios | Desativado |
 | Limites de tempo assistido | Define limite diário | Desativado |

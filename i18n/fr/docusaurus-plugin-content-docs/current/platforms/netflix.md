@@ -26,7 +26,7 @@ Chaque outil dispose aussi d’un interrupteur pour l’ajouter au menu contextu
 |---|---|---|
 | Saut du résumé | Passe les résumés « précédemment dans… » | Désactivé |
 | Sous-titres doubles | Affiche deux langues de sous-titres à la fois | Désactivé |
-| Téléchargement de sous-titres | Télécharge les sous-titres en SRT ou VTT | Désactivé |
+| Téléchargement de sous-titres | Enregistre dans un fichier SRT les lignes de sous-titres déjà affichées | Désactivé |
 | Minuteur de sommeil | Met en pause après le nombre de minutes choisi | Désactivé |
 | Navigation entre épisodes | Passe d’un épisode à l’autre | Désactivé |
 | Limites de visionnage | Fixe une limite quotidienne de visionnage | Désactivé |

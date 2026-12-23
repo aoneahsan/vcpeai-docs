@@ -26,7 +26,7 @@ Cada función también tiene un interruptor para mostrarla en el menú contextua
 |---|---|---|
 | Saltar recapitulación | Salta el resumen «Anteriormente…» | Desactivada |
 | Subtítulos dobles | Muestra dos idiomas a la vez | Desactivada |
-| Descargar subtítulos | Los guarda en SRT o VTT | Desactivada |
+| Descargar subtítulos | Guarda como archivo SRT las líneas de subtítulos que ya aparecieron | Desactivada |
 | Temporizador de sueño | Pausa después de los minutos elegidos | Desactivada |
 | Navegador de episodios | Cambia de episodio | Desactivada |
 | Límites de visualización | Establece un límite diario | Desactivada |

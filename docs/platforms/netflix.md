@@ -26,7 +26,7 @@ Each extra also has a "show in right-click menu" switch. The extras run only on 
 |---|---|---|
 | Skip Recap | Skips "Previously on…" recaps | Off |
 | Dual Subtitles | Shows two subtitle languages at once | Off |
-| Subtitle Downloader | Downloads subtitles as SRT or VTT | Off |
+| Subtitle Downloader | Saves the subtitle lines shown so far as an SRT file | Off |
 | Sleep Timer | Pauses after the number of minutes you set | Off |
 | Episode Navigator | Moves between episodes | Off |
 | Watch Limits | Sets a daily viewing limit | Off |
