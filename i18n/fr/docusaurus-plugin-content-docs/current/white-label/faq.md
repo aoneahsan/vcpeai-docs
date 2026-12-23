@@ -32,7 +32,7 @@ Oui. Une redevance de 7 % du chiffre d’affaires brut généré par Video Contr
 
 ## Ma version conserve-t-elle les outils YouTube, Netflix et LinkedIn ? {#does-my-copy-keep-the-youtube-netflix-and-linkedin-extras}
 
-Oui. Elle comprend les mêmes trois registres que Video Controls Plus : 60 outils YouTube, 50 fonctions Netflix et 48 outils LinkedIn, avec les mêmes réglages initiaux. Les fonctions Netflix sont désactivées au départ, comme ici.
+Oui. Elle comprend les mêmes trois registres que Video Controls Plus : 60 outils YouTube, 48 fonctions Netflix et 48 outils LinkedIn, avec les mêmes réglages initiaux. Les fonctions Netflix sont désactivées au départ, comme ici.
 
 ## Les boutiques accepteront-elles ma version ? {#will-the-stores-accept-my-copy}
 

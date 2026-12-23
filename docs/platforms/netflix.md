@@ -20,7 +20,7 @@ Press `]` to go 0.1x faster and `[` to go 0.1x slower, with or without an accoun
 
 On/off switches apply after that reload. Menu actions do not wait for one: opening a panel, starting a timer, exporting or downloading from the widget or the right-click menu happens at once.
 
-Each extra also has a "show in right-click menu" switch. The extras run only on netflix.com. Every one of the 50 is described, with where Netflix's own protection limits it, in [the guide to every Netflix extra](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide).
+Each extra also has a "show in right-click menu" switch. The extras run only on netflix.com. Every one of the 48 is described, with where Netflix's own protection limits it, in [the guide to every Netflix extra](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide).
 
 | Extra | What it does | Default |
 |---|---|---|
@@ -30,7 +30,6 @@ Each extra also has a "show in right-click menu" switch. The extras run only on 
 | Sleep Timer | Pauses after the number of minutes you set | Off |
 | Episode Navigator | Moves between episodes | Off |
 | Watch Limits | Sets a daily viewing limit | Off |
-| Dialogue Boost | Raises voices relative to music and effects | Off |
 
 Watch Limits counts only while a video is playing in a visible tab. A background tab does not use up the daily limit.
 

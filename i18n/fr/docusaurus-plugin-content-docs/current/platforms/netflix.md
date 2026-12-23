@@ -20,7 +20,7 @@ Appuyez sur `]` pour accélérer de 0.1x et sur `[` pour ralentir de 0.1x, avec 
 
 Les interrupteurs marche/arrêt prennent effet après ce rechargement. Les actions de menu sont immédiates : ouvrir un panneau, lancer un minuteur, exporter ou télécharger depuis le widget ou le menu contextuel n’attend pas de rechargement.
 
-Chaque outil dispose aussi d’un interrupteur pour l’ajouter au menu contextuel. Ces outils ne fonctionnent que sur netflix.com. Le [guide des 50 outils Netflix](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide) détaille chacun, y compris les limites imposées par les protections de Netflix.
+Chaque outil dispose aussi d’un interrupteur pour l’ajouter au menu contextuel. Ces outils ne fonctionnent que sur netflix.com. Le [guide des 48 outils Netflix](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide) détaille chacun, y compris les limites imposées par les protections de Netflix.
 
 | Outil | Fonction | Réglage initial |
 |---|---|---|
@@ -30,7 +30,6 @@ Chaque outil dispose aussi d’un interrupteur pour l’ajouter au menu contextu
 | Minuteur de sommeil | Met en pause après le nombre de minutes choisi | Désactivé |
 | Navigation entre épisodes | Passe d’un épisode à l’autre | Désactivé |
 | Limites de visionnage | Fixe une limite quotidienne de visionnage | Désactivé |
-| Accentuation des dialogues | Augmente la voix par rapport à la musique et aux effets | Désactivé |
 
 Watch Limits ne compte le temps que lorsqu’une vidéo joue dans un onglet visible. Un onglet en arrière-plan n’entame pas la limite quotidienne.
 

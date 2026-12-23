@@ -19,7 +19,7 @@ Pressione `]` para aumentar e `[` para diminuir 0,1x, com ou sem conta.
 
 As opções de ligar e desligar valem depois dessa recarga. Ações do menu são imediatas: abrir painel, iniciar cronômetro, exportar ou baixar pelo widget ou menu de contexto não exige recarga.
 
-Cada recurso também tem uma opção para aparecer no menu do botão direito. Todos funcionam somente em netflix.com. O [guia dos 50 recursos](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide) explica cada um e onde as proteções do Netflix limitam seu funcionamento.
+Cada recurso também tem uma opção para aparecer no menu do botão direito. Todos funcionam somente em netflix.com. O [guia dos 48 recursos](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide) explica cada um e onde as proteções do Netflix limitam seu funcionamento.
 
 | Recurso | O que faz | Padrão |
 |---|---|---|
@@ -29,7 +29,6 @@ Cada recurso também tem uma opção para aparecer no menu do botão direito. To
 | Cronômetro de sono | Pausa após os minutos escolhidos | Desativado |
 | Navegador de episódios | Passa entre episódios | Desativado |
 | Limites de tempo assistido | Define limite diário | Desativado |
-| Destaque dos diálogos | Aumenta a voz em relação a música e efeitos | Desativado |
 
 Limites de tempo contam apenas quando o vídeo toca em uma aba visível; abas em segundo plano não consomem o limite diário.
 

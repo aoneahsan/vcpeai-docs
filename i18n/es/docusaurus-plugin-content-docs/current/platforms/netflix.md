@@ -20,7 +20,7 @@ Pulsa `]` para acelerar 0,1x o `[` para ralentizar 0,1x, con o sin cuenta.
 
 Los interruptores se aplican después de recargar. Las acciones del menú no esperan: abrir un panel, iniciar un temporizador, exportar o descargar desde el widget o el menú contextual ocurre al instante.
 
-Cada función también tiene un interruptor para mostrarla en el menú contextual. Solo funcionan en netflix.com. La [guía de las 50 funciones de Netflix](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide) describe cada una y los límites impuestos por la protección de Netflix.
+Cada función también tiene un interruptor para mostrarla en el menú contextual. Solo funcionan en netflix.com. La [guía de las 48 funciones de Netflix](https://vcpeai.aoneahsan.com/blog/netflix-extras-guide) describe cada una y los límites impuestos por la protección de Netflix.
 
 | Función | Acción | Estado inicial |
 |---|---|---|
@@ -30,7 +30,6 @@ Cada función también tiene un interruptor para mostrarla en el menú contextua
 | Temporizador de sueño | Pausa después de los minutos elegidos | Desactivada |
 | Navegador de episodios | Cambia de episodio | Desactivada |
 | Límites de visualización | Establece un límite diario | Desactivada |
-| Realzar diálogos | Aumenta las voces frente a la música y los efectos | Desactivada |
 
 El límite de visualización solo cuenta mientras un vídeo se reproduce en una pestaña visible. Una pestaña en segundo plano no consume el cupo diario.
 

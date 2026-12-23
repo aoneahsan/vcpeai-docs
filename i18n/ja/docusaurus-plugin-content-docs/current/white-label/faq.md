@@ -32,7 +32,7 @@ Chrome、Firefox、Edge です。一つのプラットフォーム群として�
 
 ## YouTube、Netflix、LinkedIn の追加機能は残りますか？
 
-はい。Video Controls Plus と同じ三つの機能一覧が含まれます。YouTube の追加機能は 60 件、Netflix は 50 件、LinkedIn のツールは 48 件です。初期設定も同じで、Netflix の追加機能はオフから始まります。
+はい。Video Controls Plus と同じ三つの機能一覧が含まれます。YouTube の追加機能は 60 件、Netflix は 48 件、LinkedIn のツールは 48 件です。初期設定も同じで、Netflix の追加機能はオフから始まります。
 
 ## ストアで公開できますか？
 
