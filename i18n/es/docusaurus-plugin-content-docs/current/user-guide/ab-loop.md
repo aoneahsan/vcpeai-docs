@@ -8,12 +8,12 @@ El bucle A-B repite el fragmento comprendido entre dos puntos que eliges. Requie
 
 ## Marcar un bucle
 
-1. Reproduce el vídeo hasta el comienzo del fragmento.
+1. Reproduce el video hasta el comienzo del fragmento.
 2. Pulsa `Ctrl + Alt + A` para marcar el punto A.
 3. Deja que avance hasta el final del fragmento.
 4. Pulsa `Ctrl + Alt + B` para marcar el punto B.
 
-Al llegar a B, el vídeo vuelve a A y repite ese tramo hasta que lo borres. También puedes marcar A y B con un clic para cada uno en la pestaña Bucle del widget.
+Al llegar a B, el video vuelve a A y repite ese tramo hasta que lo borres. También puedes marcar A y B con un clic para cada uno en la pestaña Bucle del widget.
 
 Sirve para practicar un compás rápido de guitarra, revisar una demostración de 40 segundos en una clase o escuchar una frase difícil en otro idioma: rodea el fragmento con A y B, baja la velocidad con `[` y repítelo hasta entenderlo.
 

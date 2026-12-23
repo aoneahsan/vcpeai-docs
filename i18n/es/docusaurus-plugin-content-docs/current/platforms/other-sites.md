@@ -1,10 +1,10 @@
 ---
 title: Sitios compatibles con Video Controls Plus
 sidebar_label: Otros sitios
-description: Video Controls Plus funciona con vídeos HTML5 estándar, incluidos los reproductores incrustados; tiene herramientas especiales para YouTube, Netflix y LinkedIn.
+description: Video Controls Plus funciona con videos HTML5 estándar, incluidos los reproductores incrustados; tiene herramientas especiales para YouTube, Netflix y LinkedIn.
 ---
 
-Video Controls Plus funciona en cualquier sitio que reproduzca vídeo HTML5 estándar, con herramientas adicionales para YouTube, Netflix y LinkedIn. Entre ellos están Udemy, Vimeo, Twitch, Coursera, Khan Academy y Prime Video.
+Video Controls Plus funciona en cualquier sitio que reproduzca video HTML5 estándar, con herramientas adicionales para YouTube, Netflix y LinkedIn. Entre ellos están Udemy, Vimeo, Twitch, Coursera, Khan Academy y Prime Video.
 
 ## Qué recibes en cualquier sitio
 
@@ -18,9 +18,9 @@ Las herramientas propias de cada sitio solo aparecen en tres:
 | Netflix | Funciones especiales desactivadas hasta que las enciendas | [Netflix](/docs/platforms/netflix) |
 | LinkedIn | Herramientas que se ejecutan desde el menú | [LinkedIn](/docs/platforms/linkedin) |
 
-## Vídeos incrustados
+## Videos incrustados
 
-Un reproductor de YouTube o Vimeo dentro de un artículo o curso también recibe controles flotantes, atajos y acciones del menú contextual. La extensión solo entra en un marco incrustado si contiene un vídeo.
+Un reproductor de YouTube o Vimeo dentro de un artículo o curso también recibe controles flotantes, atajos y acciones del menú contextual. La extensión solo entra en un marco incrustado si contiene un video.
 
 ## Comprobar un sitio en el popup
 
@@ -38,7 +38,7 @@ Si aparece **Sin activar**, pulsa **Activar en este sitio**. La lista integrada 
 
 - El sitio está en pausa. Abre el popup y pulsa **Reanudar**. Consulta [Pausa por sitio](/docs/getting-started/pause-per-site).
 - El popup dice **Sin activar**. Pulsa **Activar en este sitio**.
-- La página no contiene un vídeo HTML5 estándar, así que no hay nada que controlar.
+- La página no contiene un video HTML5 estándar, así que no hay nada que controlar.
 - El widget está oculto. Pulsa `Esc` o `Ctrl + Alt + H`.
 
 ## Atajos relacionados

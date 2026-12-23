@@ -19,9 +19,9 @@ En un teléfono, cada paso aparece en un panel desde la parte inferior. Si el el
 
 ## Conoce Video Controls Plus paso a paso
 
-La [página Cómo funciona](https://vcpeai.aoneahsan.com/how-it-works) presenta seis pasos, desde tu primer vídeo hasta conectar tu cuenta:
+La [página Cómo funciona](https://vcpeai.aoneahsan.com/how-it-works) presenta seis pasos, desde tu primer video hasta conectar tu cuenta:
 
-1. Controla cualquier vídeo
+1. Controla cualquier video
 2. El widget y tus teclas
 3. Herramientas adicionales en YouTube, Netflix y LinkedIn
 4. Notas, capturas y tu biblioteca
@@ -30,4 +30,4 @@ La [página Cómo funciona](https://vcpeai.aoneahsan.com/how-it-works) presenta 
 
 Avanza con **Atrás** y **Siguiente**, las flechas del teclado o un gesto de deslizamiento. Cada paso tiene una dirección propia: `/how-it-works?step=3` abre el tercero. En el pie de página encontrarás el enlace **Ver cómo funciona**.
 
-Siguiente: en [Primeros pasos](/docs/getting-started/first-run) pruebas los mismos controles en un vídeo real, y [Pausar la extensión en un sitio](/docs/getting-started/pause-per-site) los quita donde no los quieres.
+Siguiente: en [Primeros pasos](/docs/getting-started/first-run) pruebas los mismos controles en un video real, y [Pausar la extensión en un sitio](/docs/getting-started/pause-per-site) los quita donde no los quieres.

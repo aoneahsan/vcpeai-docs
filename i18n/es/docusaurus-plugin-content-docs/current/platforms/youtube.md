@@ -8,7 +8,7 @@ En YouTube tienes los mismos controles que en otros sitios y herramientas propia
 
 ## Controles generales
 
-Velocidad, widget y atajos funcionan igual que en otros sitios. Pulsa `]` para acelerar 0,1x. La memoria de velocidad conserva un valor por vídeo.
+Velocidad, widget y atajos funcionan igual que en otros sitios. Pulsa `]` para acelerar 0,1x. La memoria de velocidad conserva un valor por video.
 
 ## Qué viene activado
 
@@ -17,9 +17,9 @@ De las 60 funciones especiales de YouTube, 25 están activadas desde el inicio. 
 | Función | Acción | Estado inicial |
 |---|---|---|
 | Contador de «No me gusta» | Muestra recuentos con la API Return YouTube Dislike | Activada y en el menú contextual |
-| Buscar comentarios | Busca dentro de los comentarios de un vídeo | Activada y en el menú contextual |
+| Buscar comentarios | Busca dentro de los comentarios de un video | Activada y en el menú contextual |
 | Bloquear canales | Quita un canal de tus recomendaciones | Activada y en el menú contextual |
-| Descargar miniatura | Descarga la miniatura del vídeo | Activada |
+| Descargar miniatura | Descarga la miniatura del video | Activada |
 | Descargar subtítulos | Descarga los subtítulos | Activada |
 | Bloquear Shorts | Oculta Shorts del feed de YouTube | Desactivada |
 | Ancho automático | Usa siempre el modo cine ancho de YouTube | Desactivada |
@@ -52,6 +52,6 @@ El menú contextual solo muestra las funciones que hayas marcado para él, de mo
 
 ## Atajos relacionados
 
-`Ctrl + Alt + X` copia un enlace al vídeo con el momento actual. Los demás atajos están en [Atajos predeterminados](/docs/keyboard-shortcuts/defaults); puedes cambiarlos en [Cambiar un atajo](/docs/keyboard-shortcuts/rebinding).
+`Ctrl + Alt + X` copia un enlace al video con el momento actual. Los demás atajos están en [Atajos predeterminados](/docs/keyboard-shortcuts/defaults); puedes cambiarlos en [Cambiar un atajo](/docs/keyboard-shortcuts/rebinding).
 
 Siguiente: [Netflix](/docs/platforms/netflix).

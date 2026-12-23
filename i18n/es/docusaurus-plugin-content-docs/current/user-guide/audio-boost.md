@@ -20,7 +20,7 @@ Los mismos controles están en la pestaña Audio del widget.
 
 Una grabación suave, como una clase registrada desde el fondo del aula, sigue oyéndose baja cuando el reproductor marca 100 %. La amplificación supera ese límite, de 100 % a 400 %.
 
-Cada pulsación cambia el valor un 20 %. Al 400 %, un vídeo fuerte puede sonar muy alto; aumenta el nivel poco a poco.
+Cada pulsación cambia el valor un 20 %. Al 400 %, un video fuerte puede sonar muy alto; aumenta el nivel poco a poco.
 
 ## Normalización
 
@@ -28,7 +28,7 @@ La normalización reduce el rango dinámico: acerca las partes más fuertes a la
 
 ## Memoria de volumen
 
-La extensión recuerda el volumen y el estado de silencio por sitio. Puedes dejar YouTube a un volumen bajo y un sitio de cursos a otro más alto; cada uno recupera su ajuste. La tarjeta **Recordar volumen** está en la pestaña Funciones de vídeo de Configuración.
+La extensión recuerda el volumen y el estado de silencio por sitio. Puedes dejar YouTube a un volumen bajo y un sitio de cursos a otro más alto; cada uno recupera su ajuste. La tarjeta **Recordar volumen** está en la pestaña Funciones de video de Configuración.
 
 ## Más controles de audio
 
@@ -47,10 +47,10 @@ En **Audio avanzado**, dentro de la pestaña Audio del widget, hay botones para 
 
 ## Descargar audio
 
-La descarga de audio guarda el sonido de un vídeo en WebM o WAV, no en MP3. El interruptor **Descarga de audio** está en Configuración, pestaña Descargas y capturas. El audio se procesa en tu dispositivo.
+La descarga de audio guarda el sonido de un video en WebM o WAV, no en MP3. El interruptor **Descarga de audio** está en Configuración, pestaña Descargas y capturas. El audio se procesa en tu dispositivo.
 
 ## Atajos relacionados
 
 Los tres atajos de audio figuran en [Atajos predeterminados](/docs/keyboard-shortcuts/defaults) y puedes cambiarlos con [Cambiar un atajo](/docs/keyboard-shortcuts/rebinding).
 
-Siguiente: [Filtros de vídeo](/docs/user-guide/video-filters).
+Siguiente: [Filtros de video](/docs/user-guide/video-filters).

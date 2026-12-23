@@ -1,5 +1,5 @@
 ---
-title: Compartir un momento y ver vídeos juntos
+title: Compartir un momento y ver videos juntos
 sidebar_label: Compartir y ver juntos
 description: Comparte un enlace al momento actual con QR, graba un clip cuadrado o vertical y organiza una sesión sincronizada para hasta 20 personas.
 ---
@@ -16,14 +16,14 @@ Pulsa **Compartir este momento**. El panel muestra un enlace al tiempo actual, i
 
 ## Clip para redes sociales
 
-Elige una **Forma del clip**: Original, Cuadrado 1:1 o Vertical 9:16. Pulsa **Clip para redes sociales**. Se graba con el [grabador de clips](/docs/user-guide/capture-and-export), recortando el centro de la imagen. **■ Detener clip** finaliza. No funciona en vídeo protegido.
+Elige una **Forma del clip**: Original, Cuadrado 1:1 o Vertical 9:16. Pulsa **Clip para redes sociales**. Se graba con el [grabador de clips](/docs/user-guide/capture-and-export), recortando el centro de la imagen. **■ Detener clip** finaliza. No funciona en video protegido.
 
 ## Iniciar una sesión compartida
 
-1. Abre el vídeo que quieres ver con otras personas.
+1. Abre el video que quieres ver con otras personas.
 2. Pulsa **Abrir una sala para ver juntos**.
 3. Pulsa **Copiar enlace de invitación** o comparte el código de diez caracteres.
-4. Quien reciba el enlace verá una página llamada «Te invitaron a ver juntos» y pulsará **Abrir el vídeo y unirse**. Con el código, abre el mismo vídeo, lo escribe en **Código de la sala** y pulsa **Unirse**.
+4. Quien reciba el enlace verá una página llamada «Te invitaron a ver juntos» y pulsará **Abrir el video y unirse**. Con el código, abre el mismo video, lo escribe en **Código de la sala** y pulsa **Unirse**.
 
 Durante la sesión, el widget muestra quién está y el código. La reproducción, la pausa, los saltos y la velocidad se sincronizan para hasta 20 personas.
 
@@ -35,7 +35,7 @@ No hay chat; pueden usar el medio por el que ya hablan.
 
 La sincronización en vivo usa Supabase Realtime y solo la reciben los participantes. Los mensajes de reproducción, pausa, salto y velocidad no se almacenan.
 
-La sesión conserva la dirección y el título del vídeo y el código. También registra quién se unió y cuándo. Consulta [Privacidad y permisos](/docs/privacy-and-permissions).
+La sesión conserva la dirección y el título del video y el código. También registra quién se unió y cuándo. Consulta [Privacidad y permisos](/docs/privacy-and-permissions).
 
 ## Mensajes que puedes ver
 

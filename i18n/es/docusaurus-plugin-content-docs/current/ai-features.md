@@ -4,9 +4,9 @@ sidebar_label: Funciones de IA
 description: "Resúmenes, ayuda para escribir en LinkedIn y Speak: usa el cupo compartido, tu clave de OpenAI o Anthropic, o un modelo local; conoce qué envía cada opción."
 ---
 
-Video Controls Plus tiene tres funciones de IA: resumir un vídeo de YouTube a partir de sus subtítulos, ayudar a escribir en LinkedIn y convertir lo que dictas con Speak en una nota. Solo se ejecutan cuando las inicias. Tu propia clave o un modelo local no requieren cuenta; el cupo compartido y Speak necesitan una [cuenta conectada](/docs/account-and-sync).
+Video Controls Plus tiene tres funciones de IA: resumir un video de YouTube a partir de sus subtítulos, ayudar a escribir en LinkedIn y convertir lo que dictas con Speak en una nota. Solo se ejecutan cuando las inicias. Tu propia clave o un modelo local no requieren cuenta; el cupo compartido y Speak necesitan una [cuenta conectada](/docs/account-and-sync).
 
-Abre el popup mientras ves un vídeo de YouTube y pulsa **Resumir este vídeo**. La ayuda para escribir se inicia en LinkedIn ([página de LinkedIn](/docs/platforms/linkedin)). Los controles de reproducción funcionan sin IA.
+Abre el popup mientras ves un video de YouTube y pulsa **Resumir este video**. La ayuda para escribir se inicia en LinkedIn ([página de LinkedIn](/docs/platforms/linkedin)). Los controles de reproducción funcionan sin IA.
 
 ## Tres formas de usarla {#three-ways-to-run-it}
 
@@ -26,7 +26,7 @@ En Free, la IA a veces se pausa. La tarjeta indica «La IA descansa hasta…», 
 
 Dicta y revisa lo escrito antes de guardar nada. Speak aparece en tres lugares:
 
-- **Extensión:** **Dictar una nota** en Herramientas del widget, sobre cualquier vídeo. La nota queda vinculada a ese momento.
+- **Extensión:** **Dictar una nota** en Herramientas del widget, sobre cualquier video. La nota queda vinculada a ese momento.
 - **Sitio web:** Notas, Tarjetas de estudio, Contacto y Solicitudes de funciones.
 - **Aplicación de Android:** las mismas cuatro páginas.
 
@@ -36,11 +36,11 @@ Puedes grabar hasta dos minutos. La primera vez, la extensión abre «Permitir e
 
 | Función | Datos enviados |
 |---|---|
-| Resumen de vídeo | Texto de subtítulos o transcripción del vídeo |
+| Resumen de video | Texto de subtítulos o transcripción del video |
 | Ayuda de escritura en LinkedIn | El texto que estás redactando |
 | Speak | La grabación a nuestro servidor, que envía el audio para transcribirlo y después solo la transcripción a la IA (consulta [Tres formas de usarla](#three-ways-to-run-it)) |
 
-Mientras grabas, el reconocimiento de voz de tu navegador puede enviar la voz al fabricante del navegador. Nunca se envía el vídeo en sí.
+Mientras grabas, el reconocimiento de voz de tu navegador puede enviar la voz al fabricante del navegador. Nunca se envía el video en sí.
 
 ## Qué se conserva
 

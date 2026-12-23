@@ -6,17 +6,17 @@ description: Qué guarda y registra Video Controls Plus con o sin cuenta, dónde
 
 Video Controls Plus guarda tus ajustes en el navegador. Se envían eventos de uso al servidor del equipo, tengas o no cuenta, y tu dirección IP se envía a ipapi.co para consultar tu ubicación como máximo una vez al día. En Firefox, los datos técnicos y de interacción solo se envían después de que concedas el permiso del navegador. Una cuenta conectada también guarda tus datos y, si activas la sincronización, tus ajustes.
 
-La extensión no registra los vídeos que ves, sus títulos ni sus direcciones salvo que actives el Historial de reproducción, que empieza desactivado. La otra excepción son los elementos que decides guardar. Una cuenta conectada conserva el título y la dirección del vídeo solo junto con algo que guardas o inicias desde él: nota, marcador o entrada de diario, elemento de Ver más tarde, captura subida, detalles extraídos, transcripción, tarjeta creada a partir del vídeo, vídeo de ruta de aprendizaje, elemento de colección o sesión compartida.
+La extensión no registra los videos que ves, sus títulos ni sus direcciones salvo que actives el Historial de reproducción, que empieza desactivado. La otra excepción son los elementos que decides guardar. Una cuenta conectada conserva el título y la dirección del video solo junto con algo que guardas o inicias desde él: nota, marcador o entrada de diario, elemento de Ver más tarde, captura subida, detalles extraídos, transcripción, tarjeta creada a partir del video, video de ruta de aprendizaje, elemento de colección o sesión compartida.
 
 Esta página explica en términos sencillos la [Política de privacidad](https://vcpeai.aoneahsan.com/privacy). La política es el texto legal; si difieren, prevalece la política.
 
 ## Qué permanece en tu navegador
 
-Tus ajustes, atajos, velocidad recordada por vídeo, posición de reproducción, filtros predefinidos y ajustes de audio se guardan en el navegador. Solo llegan a tu cuenta cuando conectas la extensión y activas la sincronización.
+Tus ajustes, atajos, velocidad recordada por video, posición de reproducción, filtros predefinidos y ajustes de audio se guardan en el navegador. Solo llegan a tu cuenta cuando conectas la extensión y activas la sincronización.
 
 Las descargas de audio se procesan en tu dispositivo. Las capturas permanecen allí salvo que elijas subirlas a la nube.
 
-Los límites de visualización cuentan minutos solo en este dispositivo. Su PIN se conserva guardado como hash y nunca se sincroniza. Los contadores del temporizador de estudio y los capítulos creados desde subtítulos permanecen en este navegador. GIF, clips, vídeos acelerados y hojas de contactos se crean en tu dispositivo y se descargan.
+Los límites de visualización cuentan minutos solo en este dispositivo. Su PIN se conserva guardado como hash y nunca se sincroniza. Los contadores del temporizador de estudio y los capítulos creados desde subtítulos permanecen en este navegador. GIF, clips, videos acelerados y hojas de contactos se crean en tu dispositivo y se descargan.
 
 ## Qué se registra
 
@@ -28,11 +28,11 @@ Los límites de visualización cuentan minutos solo en este dispositivo. Su PIN 
 | Cuenta | Con cuenta conectada | Correo, nombre visible, foto de perfil e ID de tu cuenta de Google |
 | Este navegador | Con cuenta conectada | Nombre del dispositivo, navegador, sistema operativo, versión de extensión y última actividad |
 | Ajustes | Con cuenta conectada y sincronización activada | Tus ajustes sincronizados con la cuenta |
-| Elementos guardados | Con cuenta conectada, solo cuando guardas cada elemento | Notas, marcadores, Ver más tarde, capturas subidas, detalles extraídos mediante el menú contextual y transcripciones guardadas, con título y dirección del vídeo. Los marcadores incluyen la marca de tiempo; una entrada de diario añade ánimo y tus palabras. Las tarjetas creadas desde un vídeo, los vídeos de rutas y los elementos de colecciones se guardan del mismo modo. |
-| Historial de reproducción | Solo después de activar **Historial de reproducción** en Configuración → **Privacidad y datos** y reproducir un vídeo con la cuenta conectada. Empieza desactivado por cuenta y navegador. | Por cada sesión de al menos 15 segundos: título y dirección del vídeo, tiempo visto, última posición, fragmentos reproducidos, fecha, velocidad y funciones usadas. Al apagarlo no se registran sesiones nuevas. Las anteriores siguen en tu cuenta hasta que las elimines en el sitio web o borres la cuenta. |
-| Sesiones compartidas | Al iniciar una sesión o unirte | Dirección y título del vídeo, código de sesión, participantes y hora de entrada. Durante la sesión, reproducción, pausa, saltos y velocidad se envían a los miembros mediante Supabase Realtime y no se almacenan. |
+| Elementos guardados | Con cuenta conectada, solo cuando guardas cada elemento | Notas, marcadores, Ver más tarde, capturas subidas, detalles extraídos mediante el menú contextual y transcripciones guardadas, con título y dirección del video. Los marcadores incluyen la marca de tiempo; una entrada de diario añade ánimo y tus palabras. Las tarjetas creadas desde un video, los videos de rutas y los elementos de colecciones se guardan del mismo modo. |
+| Historial de reproducción | Solo después de activar **Historial de reproducción** en Configuración → **Privacidad y datos** y reproducir un video con la cuenta conectada. Empieza desactivado por cuenta y navegador. | Por cada sesión de al menos 15 segundos: título y dirección del video, tiempo visto, última posición, fragmentos reproducidos, fecha, velocidad y funciones usadas. Al apagarlo no se registran sesiones nuevas. Las anteriores siguen en tu cuenta hasta que las elimines en el sitio web o borres la cuenta. |
+| Sesiones compartidas | Al iniciar una sesión o unirte | Dirección y título del video, código de sesión, participantes y hora de entrada. Durante la sesión, reproducción, pausa, saltos y velocidad se envían a los miembros mediante Supabase Realtime y no se almacenan. |
 | Informes de errores | En Chrome y Edge de forma predeterminada; en Firefox, después de conceder el permiso para datos técnicos y de interacción | Informes de fallos enviados a Sentry |
-| Texto de IA | Solo al iniciar una función de IA | Subtítulos del vídeo o texto que redactas. Por cada ejecución del cupo compartido se guarda durante 13 meses un registro de uso sin el texto. Consulta [Funciones de IA](/docs/ai-features). |
+| Texto de IA | Solo al iniciar una función de IA | Subtítulos del video o texto que redactas. Por cada ejecución del cupo compartido se guarda durante 13 meses un registro de uso sin el texto. Consulta [Funciones de IA](/docs/ai-features). |
 | Grabaciones de Speak | Solo al grabar con Speak | Tu voz, hasta dos minutos, sus transcripciones y la nota propuesta. Los tres se eliminan en un máximo de 24 horas o al pulsar **Descartar** ([Política de privacidad](https://vcpeai.aoneahsan.com/privacy), 1.8). |
 
 En los eventos de uso, el sitio es su dominio, por ejemplo youtube.com. No se incluyen direcciones completas, rutas ni títulos de página.
@@ -66,11 +66,11 @@ En **Tus datos**, dentro de la misma pestaña, puedes exportar o eliminar la inf
 
 Cinco funciones contactan con servicios propios solo al usarlas: SponsorBlock (`sponsor.ajay.app`), traducción o subtítulos dobles de Netflix (`api.mymemory.translated.net`), valoraciones de Netflix con tu clave (`www.omdbapi.com`), resúmenes de IA que necesitan obtener subtítulos (`video.google.com/timedtext`) y **Buscar significado** en **Guardar una palabra** del widget (`en.wiktionary.org`), que recibe únicamente la palabra escrita.
 
-Contador de «No me gusta» viene activado y contacta con Return YouTube Dislike (`returnyoutubedislikeapi.com`) cada vez que abres un vídeo de YouTube. Envía el identificador del vídeo. Si lo desactivas en la pestaña **Funciones de YouTube**, no se envía nada. Cronología de patrocinio, desactivada de inicio, también consulta SponsorBlock. Si haces que la extensión lea los subtítulos con una voz en línea del navegador, las líneas leídas llegan al fabricante del navegador. La sección 5.9 de la política tiene la lista completa.
+Contador de «No me gusta» viene activado y contacta con Return YouTube Dislike (`returnyoutubedislikeapi.com`) cada vez que abres un video de YouTube. Envía el identificador del video. Si lo desactivas en la pestaña **Funciones de YouTube**, no se envía nada. Cronología de patrocinio, desactivada de inicio, también consulta SponsorBlock. Si haces que la extensión lea los subtítulos con una voz en línea del navegador, las líneas leídas llegan al fabricante del navegador. La sección 5.9 de la política tiene la lista completa.
 
 ## Qué no se recopila
 
-Según la política, no se recopilan los vídeos que ves (salvo que actives Historial), contenido de vídeo o archivos multimedia excepto capturas que decidas subir, tu navegación en páginas donde la extensión no actúa, contraseñas, datos de pago ni contenido de las páginas visitadas, excepto el texto que envíes tú mismo a una función de IA y los datos que las funciones anteriores envían a sus servicios.
+Según la política, no se recopilan los videos que ves (salvo que actives Historial), contenido de video o archivos multimedia excepto capturas que decidas subir, tu navegación en páginas donde la extensión no actúa, contraseñas, datos de pago ni contenido de las páginas visitadas, excepto el texto que envíes tú mismo a una función de IA y los datos que las funciones anteriores envían a sus servicios.
 
 Tus datos no se venden.
 
@@ -93,16 +93,16 @@ La extensión solicita siete permisos y acceso a sitios; en Chrome y Edge pide u
 | Permiso | Motivo |
 |---|---|
 | `storage` | Guardar ajustes, atajos, memoria de velocidad, filtros y tema en el navegador |
-| `activeTab` | Permitir al popup leer y modificar el vídeo de la pestaña actual al abrirlo |
+| `activeTab` | Permitir al popup leer y modificar el video de la pestaña actual al abrirlo |
 | `contextMenus` | Añadir acciones al menú contextual |
 | `alarms` | Temporizadores de sueño, envío de lotes pendientes de sincronización y uso, comprobación de conexión de cuenta, actualización de interruptores remotos, fin de pausas por sitio y revisión diaria de avisos |
 | `notifications` | Mostrar cambios de velocidad, estado del bucle y avisos del temporizador cuando el widget está oculto o el modo es Solo avisos |
 | `clipboardWrite` | Copiar enlaces desde «Copiar URL de la página» y «Copiar URL con marca de tiempo»; nunca leer el portapapeles |
-| `scripting` | Llevar los controles a un vídeo incrustado, solo si el marco contiene un vídeo |
+| `scripting` | Llevar los controles a un video incrustado, solo si el marco contiene un video |
 | `offscreen` (Chrome y Edge) | Permitir que Speak grabe en una página oculta de la extensión y envíe el audio desde allí mientras continúa la carga. Firefox usa su página de fondo. |
-| Acceso a todos los sitios | Encontrar y controlar vídeos en cualquier sitio que abras |
+| Acceso a todos los sitios | Encontrar y controlar videos en cualquier sitio que abras |
 
-El acceso a todos los sitios es el permiso más amplio. Hace falta porque un vídeo puede aparecer en cualquier sitio. Mientras un sitio está [en pausa](/docs/getting-started/pause-per-site), la extensión no actúa allí.
+El acceso a todos los sitios es el permiso más amplio. Hace falta porque un video puede aparecer en cualquier sitio. Mientras un sitio está [en pausa](/docs/getting-started/pause-per-site), la extensión no actúa allí.
 
 ## En Firefox
 
@@ -116,7 +116,7 @@ Firefox pide tres permisos opcionales de datos; cada uno controla qué se puede 
 
 ## Claves, asistentes y webhooks que conectas
 
-Nada externo accede a tu biblioteca salvo que tú lo configures en **Cuenta → Otras aplicaciones** del sitio web. Una clave de acceso, un asistente como Claude o ChatGPT, o un webhook solo llega a las secciones que autorizas; nunca a tu inicio de sesión, pagos, notas de voz, historial de IA ni estadísticas de uso. Un mensaje de webhook incluye ID, vídeo y hora; el contenido escrito solo se añade si marcas **Incluir el contenido escrito** para esa dirección. El texto de una transcripción nunca sale en un webhook. Consulta permisos y revocación en [Video Controls Plus para desarrolladores](/docs/developers).
+Nada externo accede a tu biblioteca salvo que tú lo configures en **Cuenta → Otras aplicaciones** del sitio web. Una clave de acceso, un asistente como Claude o ChatGPT, o un webhook solo llega a las secciones que autorizas; nunca a tu inicio de sesión, pagos, notas de voz, historial de IA ni estadísticas de uso. Un mensaje de webhook incluye ID, video y hora; el contenido escrito solo se añade si marcas **Incluir el contenido escrito** para esa dirección. El texto de una transcripción nunca sale en un webhook. Consulta permisos y revocación en [Video Controls Plus para desarrolladores](/docs/developers).
 
 ## Otras aplicaciones del equipo
 

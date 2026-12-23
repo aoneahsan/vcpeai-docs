@@ -1,5 +1,5 @@
 ---
-title: Capturar un fotograma de vídeo
+title: Capturar un fotograma de video
 sidebar_label: Capturas de pantalla
 description: Pulsa Ctrl + Alt + C para guardar el fotograma actual como PNG o JPEG, descargarlo o copiarlo, con marca de tiempo opcional; requiere cuenta.
 ---
@@ -8,7 +8,7 @@ Pulsa `Ctrl + Alt + C` para guardar el fotograma actual como PNG o JPEG. Necesit
 
 ## Hacer una captura
 
-1. Pausa el vídeo en el fotograma deseado o déjalo reproduciéndose.
+1. Pausa el video en el fotograma deseado o déjalo reproduciéndose.
 2. Pulsa `Ctrl + Alt + C` o **Capturar** en la pestaña Herramientas del widget.
 3. Según el ajuste de Configuración, el fotograma se descarga, copia o sube a la nube.
 
@@ -16,7 +16,7 @@ Si pausas y pulsas `,` o `.` para avanzar fotograma a fotograma, podrás captura
 
 ## Elegir el formato y el destino
 
-Abre Configuración, entra en Funciones de vídeo y busca la tarjeta **Captura**.
+Abre Configuración, entra en Funciones de video y busca la tarjeta **Captura**.
 
 | Opción | Valores |
 |---|---|
@@ -27,7 +27,7 @@ Abre Configuración, entra en Funciones de vídeo y busca la tarjeta **Captura**
 | Incluir marca de tiempo | Activado o desactivado |
 | Posición de la marca de tiempo | Arriba a la izquierda, arriba a la derecha, abajo a la izquierda o abajo a la derecha |
 
-La marca de tiempo indica sobre la imagen el momento del vídeo. Actívala para saber de qué parte de una clase procede cada diapositiva.
+La marca de tiempo indica sobre la imagen el momento del video. Actívala para saber de qué parte de una clase procede cada diapositiva.
 
 ## Dónde queda la imagen
 
@@ -35,7 +35,7 @@ Si eliges una acción de nube, la imagen se sube. En caso contrario, la captura 
 
 ## Un fotograma o un fragmento en movimiento
 
-Una captura contiene un solo fotograma. Para guardar un fragmento en movimiento, el grabador de clips registra una parte del vídeo y la descarga. Su interruptor **Grabación de clips** está en Descargas y capturas de Configuración.
+Una captura contiene un solo fotograma. Para guardar un fragmento en movimiento, el grabador de clips registra una parte del video y la descarga. Su interruptor **Grabación de clips** está en Descargas y capturas de Configuración.
 
 ## Atajos relacionados
 

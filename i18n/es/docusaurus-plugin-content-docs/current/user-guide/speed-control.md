@@ -36,10 +36,10 @@ Abre Configuración y entra en la pestaña General.
 
 | Ajuste | Qué significa | Atajo |
 |---|---|---|
-| Velocidad de reproducción predeterminada | Se usa al restablecer y al cargar un vídeo nuevo | `=` |
+| Velocidad de reproducción predeterminada | Se usa al restablecer y al cargar un video nuevo | `=` |
 | Velocidad dinámica actual | Una segunda velocidad que configuras aquí y aplicas con un atajo | `'` |
 
-La tecla `'` aplica la velocidad dinámica actual, no la velocidad guardada para ese vídeo.
+La tecla `'` aplica la velocidad dinámica actual, no la velocidad guardada para ese video.
 
 ## Velocidades predefinidas
 
@@ -49,16 +49,16 @@ Añade un noveno valor para usar `Ctrl + Alt + 9`.
 
 ## Memoria de velocidad
 
-La extensión recuerda la velocidad que elegiste para un vídeo y la aplica la próxima vez que lo abras. Esta función está activada de forma predeterminada.
+La extensión recuerda la velocidad que elegiste para un video y la aplica la próxima vez que lo abras. Esta función está activada de forma predeterminada.
 
 También puede recordar una velocidad para toda una lista de reproducción o curso. Esa opción empieza desactivada y se activa en la pestaña Avanzado de Configuración.
 
-Si un vídeo tiene varias velocidades guardadas, **Prioridad de velocidad** decide cuál se aplica:
+Si un video tiene varias velocidades guardadas, **Prioridad de velocidad** decide cuál se aplica:
 
 | Ajuste | Velocidad que se aplica |
 |---|---|
 | Lista de reproducción/curso primero | La guardada para la lista o el curso |
-| Vídeo primero | La guardada para el vídeo |
+| Video primero | La guardada para el video |
 | Solo global (ignorar guardadas) | La predeterminada; se ignoran las guardadas |
 
 ## Atajos relacionados

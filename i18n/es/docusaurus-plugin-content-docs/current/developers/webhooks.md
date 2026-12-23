@@ -42,7 +42,7 @@ Solo enviamos mensajes a direcciones accesibles desde Internet y lo comprobamos 
 - **Dispositivos:** `device.added`, `device.removed`
 - **Tu dirección:** `webhook.test`, desde **Enviar prueba**
 
-Un evento `updated` indica que cambió algo que escribiste. La actividad por sí sola no cuenta: un repaso cambia el calendario de una tarjeta y envía `flashcard.reviewed`, no `flashcard.updated`. Los minutos vistos de una ruta no envían nada. El historial envía `added` al ver un vídeo por primera vez y `removed` cuando lo eliminas, pero no cuando cambia tu posición. Las sesiones compartidas, correcciones de sitios y solicitudes de funciones no generan eventos.
+Un evento `updated` indica que cambió algo que escribiste. La actividad por sí sola no cuenta: un repaso cambia el calendario de una tarjeta y envía `flashcard.reviewed`, no `flashcard.updated`. Los minutos vistos de una ruta no envían nada. El historial envía `added` al ver un video por primera vez y `removed` cuando lo eliminas, pero no cuando cambia tu posición. Las sesiones compartidas, correcciones de sitios y solicitudes de funciones no generan eventos.
 
 ## Contenido de un mensaje {#what-a-message-carries}
 
@@ -61,7 +61,7 @@ webhook-signature: v1,Sf2fD3s8K3tN/GbULA6VRokN3DtARXbma24DDern6WY=
 {"type":"note.saved","timestamp":"2026-11-21T09:14:03.512Z","data":{"id":"0b6f3c1e-8a2d-4f5b-9c7e-1d2a3b4c5d6e","video_id":"dQw4w9WgXcQ","platform":"youtube","occurred_at":"2026-11-21T09:14:03.512418+00:00"}}
 ```
 
-`data` incluye el `id` del elemento, su `video_id` y `platform` si pertenece a un vídeo, y `occurred_at`. En `settings.updated`, `id` es el de tu cuenta. Si necesitas el resto de los datos, consulta el elemento mediante [la API](./api.md).
+`data` incluye el `id` del elemento, su `video_id` y `platform` si pertenece a un video, y `occurred_at`. En `settings.updated`, `id` es el de tu cuenta. Si necesitas el resto de los datos, consulta el elemento mediante [la API](./api.md).
 
 Al activar **Incluir lo que se escribió**, `data` añade un conjunto breve de campos según la sección:
 
@@ -69,9 +69,9 @@ Al activar **Incluir lo que se escribió**, `data` añade un conjunto breve de c
 |---|---|
 | Marcadores | `label`, `note`, `color`, `position_seconds` |
 | Notas | `content`, `category`, `tags` |
-| Colecciones | `name`, `description`; en vídeos, `collection_id` y `video_title` |
+| Colecciones | `name`, `description`; en videos, `collection_id` y `video_title` |
 | Tarjetas de estudio | `front`, `back`, `tags` |
-| Rutas de aprendizaje | `title`, `description`; en vídeos, `path_id`, `video_title`, `notes` |
+| Rutas de aprendizaje | `title`, `description`; en videos, `path_id`, `video_title`, `notes` |
 | Historial de reproducción | `video_title`, `channel_name` |
 | Ver más tarde | `video_title`, `priority`, `notes` |
 | Transcripciones | `language`, `format` |

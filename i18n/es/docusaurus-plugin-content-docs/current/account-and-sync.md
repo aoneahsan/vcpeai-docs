@@ -26,7 +26,7 @@ El código dura diez minutos. Si cerraste la pestaña, pulsa **Abrir la página 
 | Bucle A-B | [Bucle A-B](/docs/user-guide/ab-loop) |
 | Imagen en imagen | [Imagen en imagen](/docs/user-guide/picture-in-picture) |
 | Amplificación de audio | [Amplificación de audio](/docs/user-guide/audio-boost) |
-| Filtros de vídeo | [Filtros de vídeo](/docs/user-guide/video-filters) |
+| Filtros de video | [Filtros de video](/docs/user-guide/video-filters) |
 | Capturas de pantalla | [Capturas](/docs/user-guide/screenshots) |
 | Salto automático | [Salto automático](/docs/user-guide/auto-skip) |
 | Notas con marca de tiempo y marcadores sincronizados | [Notas y marcadores](/docs/user-guide/notes-and-bookmarks) |
@@ -74,7 +74,7 @@ También puedes eliminar la cuenta desde la [página de eliminación de datos](h
 
 Abre **Gestión de datos** en Configuración.
 
-- **Exportar ajustes** descarga un JSON. Puedes incluir o excluir la memoria de vídeos y los filtros predefinidos.
+- **Exportar ajustes** descarga un JSON. Puedes incluir o excluir la memoria de videos y los filtros predefinidos.
 - **Importar ajustes** restaura un archivo exportado: **Reemplazar todo** sustituye tus ajustes actuales; **Combinar** conserva los valores actuales cuando el archivo no incluye uno.
 
 ## Inicio de sesión en dos pasos y otras aplicaciones

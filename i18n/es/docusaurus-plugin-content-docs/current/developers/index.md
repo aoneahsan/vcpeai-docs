@@ -24,7 +24,7 @@ Cada clave, asistente o webhook solo accede a las partes que autorizas y actúa 
 
 Solo a lo que autorizas y solo dentro de tu cuenta:
 
-- **Leer y modificar** tus marcadores, notas, colecciones y los vídeos que contienen, tarjetas de estudio, rutas de aprendizaje y sus vídeos, Ver más tarde, transcripciones, configuración y navegadores conectados a la extensión.
+- **Leer y modificar** tus marcadores, notas, colecciones y los videos que contienen, tarjetas de estudio, rutas de aprendizaje y sus videos, Ver más tarde, transcripciones, configuración y navegadores conectados a la extensión.
 - **Leer y borrar** tu historial de reproducción. Solo la extensión añade entradas mientras el historial esté activado.
 - **Leer** tus capturas de pantalla. Para borrar una, usa la extensión.
 - **Eliminar** elementos de cada sección para la que marques Eliminar. Una clave elimina directamente. Si un asistente lo solicita, la acción espera tu confirmación en el sitio web.

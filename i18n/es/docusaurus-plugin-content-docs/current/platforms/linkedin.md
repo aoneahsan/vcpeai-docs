@@ -1,10 +1,10 @@
 ---
 title: Video Controls Plus en LinkedIn
 sidebar_label: LinkedIn
-description: Los controles de vídeo funcionan en LinkedIn y sus herramientas se ejecutan desde el widget o el menú contextual; sus interruptores están en Configuración.
+description: Los controles de video funcionan en LinkedIn y sus herramientas se ejecutan desde el widget o el menú contextual; sus interruptores están en Configuración.
 ---
 
-En LinkedIn hace más que controlar vídeos: evalúa la integridad de tu perfil, registra solicitudes de empleo y exporta publicaciones. Cada herramienta se ejecuta en cuanto la eliges en el widget o el menú contextual. Los controles de vídeo generales funcionan igual que en cualquier sitio. Las herramientas activadas al instalar funcionan sin cuenta; para cambiar su estado necesitas la pestaña Funciones de LinkedIn de Configuración, que sí requiere [una cuenta conectada](/docs/account-and-sync).
+En LinkedIn hace más que controlar videos: evalúa la integridad de tu perfil, registra solicitudes de empleo y exporta publicaciones. Cada herramienta se ejecuta en cuanto la eliges en el widget o el menú contextual. Los controles de video generales funcionan igual que en cualquier sitio. Las herramientas activadas al instalar funcionan sin cuenta; para cambiar su estado necesitas la pestaña Funciones de LinkedIn de Configuración, que sí requiere [una cuenta conectada](/docs/account-and-sync).
 
 ## Herramientas
 
@@ -47,6 +47,6 @@ La ayuda para escribir en LinkedIn forma parte de las funciones de IA y tiene tr
 
 ## Atajos relacionados
 
-Las herramientas de LinkedIn no tienen atajos predeterminados. Para los controles generales de vídeo, consulta [Atajos predeterminados](/docs/keyboard-shortcuts/defaults) y [Cambiar un atajo](/docs/keyboard-shortcuts/rebinding).
+Las herramientas de LinkedIn no tienen atajos predeterminados. Para los controles generales de video, consulta [Atajos predeterminados](/docs/keyboard-shortcuts/defaults) y [Cambiar un atajo](/docs/keyboard-shortcuts/rebinding).
 
 Para el resto de sitios, consulta [Otros sitios](/docs/platforms/other-sites).

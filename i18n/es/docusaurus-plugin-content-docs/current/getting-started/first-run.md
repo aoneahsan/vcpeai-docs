@@ -1,14 +1,14 @@
 ---
-title: Tu primer vídeo con Video Controls Plus
+title: Tu primer video con Video Controls Plus
 sidebar_label: Primeros pasos
-description: Abre un vídeo, cambia la velocidad con los corchetes, encuentra el widget y el popup y conoce qué controles requieren una cuenta conectada.
+description: Abre un video, cambia la velocidad con los corchetes, encuentra el widget y el popup y conoce qué controles requieren una cuenta conectada.
 ---
 
-Abre cualquier página con un vídeo y pulsa `]`. El vídeo se acelera 0,1x: ya estás usando la extensión.
+Abre cualquier página con un video y pulsa `]`. El video se acelera 0,1x: ya estás usando la extensión.
 
 ## Prueba los primeros controles
 
-1. Abre un vídeo en YouTube, Udemy, Vimeo u otro sitio con vídeo estándar.
+1. Abre un video en YouTube, Udemy, Vimeo u otro sitio con video estándar.
 2. Pulsa `]` para acelerar 0,1x; sigue pulsando hasta llegar a 4x.
 3. Pulsa `[` para reducir la velocidad 0,1x.
 4. Pulsa `=` para volver a tu velocidad predeterminada.
@@ -37,7 +37,7 @@ Velocidad, valores predefinidos, avance fotograma a fotograma, enlaces con marca
 | Bucle A-B | `Ctrl + Alt + A` y luego `Ctrl + Alt + B` |
 | Imagen en imagen | `Ctrl + Alt + P` |
 | Amplificación de audio | `Ctrl + Alt + U` |
-| Filtros de vídeo | `Ctrl + Alt + F` |
+| Filtros de video | `Ctrl + Alt + F` |
 | Capturas de pantalla | `Ctrl + Alt + C` |
 | Notas con marca de tiempo | **Nota** en la pestaña Herramientas del widget |
 | Salto automático | Se activa en Configuración |

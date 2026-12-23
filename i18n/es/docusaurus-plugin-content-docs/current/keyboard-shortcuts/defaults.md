@@ -100,7 +100,7 @@ Abre Configuración → Atajos de teclado, busca la sección, pulsa **Asignar** 
 | Estudio | Iniciar o pausar temporizador de estudio | No |
 | Estudio | Mostrar u ocultar transcripción | No |
 | Efectos | Activar o desactivar efectos | Sí |
-| Efectos | Desenfocar una zona del vídeo | Sí |
+| Efectos | Desenfocar una zona del video | Sí |
 | Herramientas de audio | Activar o desactivar herramientas de audio | Sí |
 | Herramientas de audio | Intercambiar izquierda y derecha | Sí |
 | Captura | Grabar o detener un clip | Sí |

@@ -1,10 +1,10 @@
 ---
-title: Guardar cuestionarios, palabras, entradas de diario y vídeos
-sidebar_label: Biblioteca desde el vídeo
-description: Con una cuenta conectada, guarda una pregunta, palabra, entrada de diario, vídeo de ruta o colección desde el widget y busca tu biblioteca.
+title: Guardar cuestionarios, palabras, entradas de diario y videos
+sidebar_label: Biblioteca desde el video
+description: Con una cuenta conectada, guarda una pregunta, palabra, entrada de diario, video de ruta o colección desde el widget y busca tu biblioteca.
 ---
 
-Desde Herramientas del widget puedes guardar una pregunta en el momento actual, una palabra con su línea de subtítulos, una entrada de diario y el propio vídeo en una ruta de aprendizaje o colección. Cada acción requiere [una cuenta conectada](/docs/account-and-sync) y se guarda con el título y la dirección del vídeo.
+Desde Herramientas del widget puedes guardar una pregunta en el momento actual, una palabra con su línea de subtítulos, una entrada de diario y el propio video en una ruta de aprendizaje o colección. Cada acción requiere [una cuenta conectada](/docs/account-and-sync) y se guarda con el título y la dirección del video.
 
 Si no has iniciado sesión, cada sección te explica cómo conectarte.
 
@@ -12,7 +12,7 @@ Si no has iniciado sesión, cada sección te explica cómo conectarte.
 
 Escribe una **Pregunta** y su **Respuesta** en **Pregunta en este momento** y pulsa **Guardar pregunta**. Se guarda como tarjeta de estudio.
 
-Al volver a pasar por ese momento del vídeo, la reproducción se pausa y aparece la pregunta. Pulsa **Mostrar respuesta** y después **La sabía** o **Todavía no** para calificarla como en la página Tarjetas de estudio. **No hay preguntas en este vídeo** las desactiva durante esta visita. Cada momento pregunta una vez por visita; saltar más allá de él no activa la pregunta.
+Al volver a pasar por ese momento del video, la reproducción se pausa y aparece la pregunta. Pulsa **Mostrar respuesta** y después **La sabía** o **Todavía no** para calificarla como en la página Tarjetas de estudio. **No hay preguntas en este video** las desactiva durante esta visita. Cada momento pregunta una vez por visita; saltar más allá de él no activa la pregunta.
 
 ## Guardar una palabra
 
@@ -26,9 +26,9 @@ Elige un **Ánimo** (Feliz, Inspirado, Tranquilo, Reflexivo, Triste o Frustrado)
 
 ## Ruta de aprendizaje y colección
 
-En **Ruta de aprendizaje** o **Colección**, elige una tuya y pulsa **Añadir este vídeo**. Si ya está incluido, la extensión rechaza el duplicado. Primero crea rutas y colecciones en el sitio web; hasta entonces, el widget indica que aún no tienes ninguna.
+En **Ruta de aprendizaje** o **Colección**, elige una tuya y pulsa **Añadir este video**. Si ya está incluido, la extensión rechaza el duplicado. Primero crea rutas y colecciones en el sitio web; hasta entonces, el widget indica que aún no tienes ninguna.
 
-Un vídeo de una ruta se marca automáticamente como terminado cuando el Historial de reproducción muestra que lo viste: debes pasar del 90 % y reproducir al menos la mitad. Saltar directamente al final no cuenta. El historial está desactivado hasta que lo enciendas en Configuración → **Privacidad y datos**.
+Un video de una ruta se marca automáticamente como terminado cuando el Historial de reproducción muestra que lo viste: debes pasar del 90 % y reproducir al menos la mitad. Saltar directamente al final no cuenta. El historial está desactivado hasta que lo enciendas en Configuración → **Privacidad y datos**.
 
 ## Buscar en tu biblioteca
 
@@ -39,9 +39,9 @@ Un vídeo de una ruta se marca automáticamente como terminado cuando el Histori
 | Página | Qué muestra |
 |---|---|
 | Tarjetas de estudio | Tus preguntas y palabras guardadas para repasarlas |
-| Vocabulario | Palabras guardadas con enlace al momento del vídeo |
+| Vocabulario | Palabras guardadas con enlace al momento del video |
 | Diario de clips | Entradas por día, de la más reciente a la más antigua, con filtro por ánimo |
-| Progreso de cursos | Vídeos terminados y totales de cada ruta, y cuál sigue |
+| Progreso de cursos | Videos terminados y totales de cada ruta, y cuál sigue |
 | Colecciones | Tus colecciones, descargables como JSON, CSV, Markdown o lista M3U |
 
 Siguiente: [Compartir y ver juntos](/docs/user-guide/share-and-watch-together).

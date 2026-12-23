@@ -16,7 +16,7 @@ Comprueba primero en el popup que el sitio no esté en pausa y recarga la págin
 4. Recarga la página.
 5. Pulsa `Esc` o `Ctrl + Alt + H` por si el widget estaba oculto.
 
-Si la página no contiene un vídeo HTML5 estándar, la extensión no tiene nada que controlar. [Otros sitios](/docs/platforms/other-sites) explica dónde funciona.
+Si la página no contiene un video HTML5 estándar, la extensión no tiene nada que controlar. [Otros sitios](/docs/platforms/other-sites) explica dónde funciona.
 
 ## Una letra o un número no hace nada {#a-letter-or-digit-key-does-nothing}
 
@@ -104,9 +104,9 @@ En Netflix todas las funciones especiales empiezan desactivadas. Consulta [Netfl
 
 ## El widget todavía muestra el idioma anterior {#the-widget-still-shows-the-previous-language}
 
-**Causa:** la página del vídeo ya estaba abierta cuando cambiaste el idioma de la extensión.
+**Causa:** la página del video ya estaba abierta cuando cambiaste el idioma de la extensión.
 
-Recarga la página del vídeo. El widget leerá entonces el idioma guardado en Configuración. [Cambiar el idioma](/docs/user-guide/display-and-widget) enumera los idiomas disponibles.
+Recarga la página del video. El widget leerá entonces el idioma guardado en Configuración. [Cambiar el idioma](/docs/user-guide/display-and-widget) enumera los idiomas disponibles.
 
 ## Se rechaza un atajo nuevo {#a-new-key-is-refused}
 

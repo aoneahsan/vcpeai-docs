@@ -15,7 +15,7 @@ En Configuración → General → **Modo de visualización** eliges cómo aparec
 
 Herramientas → **Modo de visualización** del widget ofrece la misma elección como **Flotante** y **Avisos**.
 
-Solo avisos es útil si controlas todo con el teclado, conoces tus atajos y no quieres un panel encima del vídeo.
+Solo avisos es útil si controlas todo con el teclado, conoces tus atajos y no quieres un panel encima del video.
 
 ## Ajustes del widget
 
@@ -52,7 +52,7 @@ También hay modo compacto y una opción para reducir el movimiento. Las once fu
 
 Configuración, el popup y el widget están disponibles en inglés, español, francés, alemán y urdu. **Detectar idioma automáticamente** usa el idioma del navegador si está disponible; **Idioma** te permite elegir uno para las tres superficies de la extensión.
 
-Si el idioma del navegador no es uno de esos cinco, la extensión usa inglés hasta que elijas otro en Configuración. Tras cambiarlo, recarga las páginas de vídeo que ya estaban abiertas para que el widget adopte la nueva elección.
+Si el idioma del navegador no es uno de esos cinco, la extensión usa inglés hasta que elijas otro en Configuración. Tras cambiarlo, recarga las páginas de video que ya estaban abiertas para que el widget adopte la nueva elección.
 
 ## Atajos relacionados
 

@@ -1,14 +1,14 @@
 ---
 title: Acerca de Video Controls Plus
 sidebar_label: Acerca del producto
-description: Video Controls Plus es una extensión para vídeos HTML5 construida y mantenida por su equipo, disponible para Chrome, Edge y Firefox.
+description: Video Controls Plus es una extensión para videos HTML5 construida y mantenida por su equipo, disponible para Chrome, Edge y Firefox.
 ---
 
 Video Controls Plus comenzó como «Udemy Video Playback Speed Controls», un control de velocidad para un solo sitio. Hoy el equipo de Video Controls Plus la construye y mantiene para Chrome, Edge y Firefox.
 
 ## Qué es
 
-Es una extensión de navegador. Con el teclado o el widget puedes ajustar la velocidad, repetir un fragmento y cambiar el sonido y la imagen del vídeo que estás viendo. Funciona en YouTube, Netflix, LinkedIn, Udemy, Vimeo y otros sitios con vídeo estándar. También tiene herramientas adicionales para YouTube, Netflix y LinkedIn.
+Es una extensión de navegador. Con el teclado o el widget puedes ajustar la velocidad, repetir un fragmento y cambiar el sonido y la imagen del video que estás viendo. Funciona en YouTube, Netflix, LinkedIn, Udemy, Vimeo y otros sitios con video estándar. También tiene herramientas adicionales para YouTube, Netflix y LinkedIn.
 
 ## Quién la mantiene
 

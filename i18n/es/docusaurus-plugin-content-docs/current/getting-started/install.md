@@ -32,6 +32,6 @@ La conexión con tu cuenta funciona igual en Firefox que en Chrome y Edge. En [C
 
 ## Qué permisos pide el navegador
 
-La extensión solicita acceso a todos los sitios porque debe encontrar el vídeo en cualquier página que abras. [Privacidad y permisos](/docs/privacy-and-permissions) explica cada permiso y su motivo.
+La extensión solicita acceso a todos los sitios porque debe encontrar el video en cualquier página que abras. [Privacidad y permisos](/docs/privacy-and-permissions) explica cada permiso y su motivo.
 
 Siguiente: [Primeros pasos](/docs/getting-started/first-run).

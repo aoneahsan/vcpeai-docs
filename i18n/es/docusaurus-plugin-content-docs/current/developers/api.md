@@ -103,11 +103,11 @@ La extensión lo elimina en cada navegador la próxima vez que se sincroniza, co
 
 Cada sección siguiente admite `GET /<part>` para una lista y `GET /<part>/{id}` para un elemento, salvo que se indique otra cosa. `POST /<part>` crea uno; `PATCH /<part>/{id}` modifica los campos enviados; `DELETE /<part>/{id}` lo elimina. Los campos no enumerados como modificables aparecen en la respuesta, pero no pueden escribirse.
 
-Cuatro campos identifican un vídeo: `platform` (el sitio, por ejemplo `youtube`, `netflix` o `linkedin`), `video_id` (su ID en ese sitio), `video_url` (la dirección de su página) y `video_title`.
+Cuatro campos identifican un video: `platform` (el sitio, por ejemplo `youtube`, `netflix` o `linkedin`), `video_id` (su ID en ese sitio), `video_url` (la dirección de su página) y `video_title`.
 
 ### Marcadores {#bookmarks}
 
-Momentos guardados dentro de un vídeo, con tiempo, etiqueta, nota y color.
+Momentos guardados dentro de un video, con tiempo, etiqueta, nota y color.
 
 | | |
 |---|---|
@@ -123,11 +123,11 @@ curl -X POST "$VCP_API/bookmarks" \
   -d '{"platform":"youtube","video_id":"aircAruvnKk","video_url":"https://www.youtube.com/watch?v=aircAruvnKk","position_seconds":754,"label":"Where gradient descent starts","tags":["ml","week-3"]}'
 ```
 
-La posición en el vídeo se establece al guardar el marcador, igual que en la extensión.
+La posición en el video se establece al guardar el marcador, igual que en la extensión.
 
 ### Notas {#notes}
 
-Notas escritas en un momento del vídeo, con categoría y etiquetas.
+Notas escritas en un momento del video, con categoría y etiquetas.
 
 | | |
 |---|---|
@@ -141,9 +141,9 @@ Notas escritas en un momento del vídeo, con categoría y etiquetas.
 curl "$VCP_API/notes?video_id.eq=aircAruvnKk" -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### Colecciones y sus vídeos {#collections}
+### Colecciones y sus videos {#collections}
 
-`collections` son tus colecciones de vídeos, ordenadas por el cambio más reciente. `collection_videos` son los vídeos incluidos; puedes añadir o quitar uno, pero no modificarlo, como en la extensión.
+`collections` son tus colecciones de videos, ordenadas por el cambio más reciente. `collection_videos` son los videos incluidos; puedes añadir o quitar uno, pero no modificarlo, como en la extensión.
 
 | | `collections` | `collection_videos` |
 |---|---|---|
@@ -163,7 +163,7 @@ curl -X POST "$VCP_API/collection_videos" \
 
 ### Tarjetas de estudio {#flashcards}
 
-Tus tarjetas creadas a partir de vídeos: anverso, reverso, etiquetas y fecha prevista de repaso.
+Tus tarjetas creadas a partir de videos: anverso, reverso, etiquetas y fecha prevista de repaso.
 
 | | |
 |---|---|
@@ -180,9 +180,9 @@ curl "$VCP_API/flashcards?next_review_at.lte=2026-11-21T23:59:59Z&sort=next_revi
   -H "Authorization: Bearer $VCP_KEY"
 ```
 
-### Rutas de aprendizaje y sus vídeos {#learning-paths}
+### Rutas de aprendizaje y sus videos {#learning-paths}
 
-`learning_paths` son tus rutas, ordenadas por el cambio más reciente. `path_videos` contiene sus vídeos en orden e indica cuáles terminaste.
+`learning_paths` son tus rutas, ordenadas por el cambio más reciente. `path_videos` contiene sus videos en orden e indica cuáles terminaste.
 
 | | `learning_paths` | `path_videos` |
 |---|---|---|
@@ -201,12 +201,12 @@ curl -X PATCH "$VCP_API/path_videos/3c9e1a7b-2d4f-4b8e-a1c6-5f7e9d0b2a4c" \
 
 ### Historial de reproducción {#watch-history}
 
-Vídeos que viste mientras el historial estaba activado: dónde te detuviste y cuánto tiempo miraste. Solo la extensión añade entradas. La API permite leerlas y eliminarlas, pero nunca modificar una fila.
+Videos que viste mientras el historial estaba activado: dónde te detuviste y cuánto tiempo miraste. Solo la extensión añade entradas. La API permite leerlas y eliminarlas, pero nunca modificar una fila.
 
 | | |
 |---|---|
 | Métodos | listar, consultar, eliminar |
-| Se muestran | los campos del vídeo, `video_thumbnail`, `video_duration_seconds`, `channel_name`, `last_position_seconds`, `watch_count`, `total_watch_seconds`, `first_watched_at`, `last_watched_at` |
+| Se muestran | los campos del video, `video_thumbnail`, `video_duration_seconds`, `channel_name`, `last_position_seconds`, `watch_count`, `total_watch_seconds`, `first_watched_at`, `last_watched_at` |
 | Filtros | `platform.eq`, `video_id.eq` |
 | Orden | `-last_watched_at` |
 | Permiso | `history` (lectura y eliminación) |
@@ -218,7 +218,7 @@ curl -X DELETE "$VCP_API/watch_history/9a2c4e6f-1b3d-4f5a-8c7e-0d2f4a6b8c1e" \
 
 ### Ver más tarde {#watch-later}
 
-Tu lista de vídeos para ver más tarde, en el orden que elegiste, con prioridad y notas.
+Tu lista de videos para ver más tarde, en el orden que elegiste, con prioridad y notas.
 
 | | |
 |---|---|
@@ -241,7 +241,7 @@ curl -X POST "$VCP_API/watch_later" \
 |---|---|---|
 | Métodos | listar, consultar, eliminar | consultar, crear |
 | Puedes establecer | | `video_id`, `video_url` y `content` (obligatorios), `platform`, `video_title`, `language`, `language_code`, `is_auto_generated`, `format` (`srt`, `vtt`, `txt` o `json`), `segments` |
-| Se muestran | los campos del vídeo, `language`, `language_code`, `is_auto_generated`, `format`, `file_size`, `downloaded_at` | los mismos, más `content` y `segments` |
+| Se muestran | los campos del video, `language`, `language_code`, `is_auto_generated`, `format`, `file_size`, `downloaded_at` | los mismos, más `content` y `segments` |
 | Orden | `-downloaded_at` | |
 | Permiso | `transcripts` | `transcripts` |
 
@@ -254,12 +254,12 @@ El cuerpo de una solicitud puede tener como máximo 65.536 bytes, así que una t
 
 ### Capturas de pantalla {#screenshots}
 
-Fotogramas guardados de vídeos, con su posición temporal y el tamaño de la imagen. Solo lectura: las capturas se eliminan desde la extensión.
+Fotogramas guardados de videos, con su posición temporal y el tamaño de la imagen. Solo lectura: las capturas se eliminan desde la extensión.
 
 | | |
 |---|---|
 | Métodos | listar, consultar |
-| Se muestran | los campos del vídeo, `position_seconds`, `image_url`, `format` (`png`, `jpeg` o `webp`), `width`, `height`, `created_at` |
+| Se muestran | los campos del video, `position_seconds`, `image_url`, `format` (`png`, `jpeg` o `webp`), `width`, `height`, `created_at` |
 | Orden | `-created_at` |
 | Permiso | `screenshots` (lectura) |
 
@@ -308,7 +308,7 @@ Estas secciones incluyen a otras personas. La API permite leerlas, pero nunca es
 
 | Sección | Qué contiene | Filtro | Orden | Permiso |
 |---|---|---|---|---|
-| `watch_parties` | Sesiones compartidas que organizaste o a las que te uniste: vídeo, `is_host`, inicio, vencimiento y finalización. Se omite el código de acceso porque es la invitación. | | `-created_at` | `parties:read` |
+| `watch_parties` | Sesiones compartidas que organizaste o a las que te uniste: video, `is_host`, inicio, vencimiento y finalización. Se omite el código de acceso porque es la invitación. | | `-created_at` | `parties:read` |
 | `party_members` | Cuántas personas hay en cada sesión y cuándo se unieron. `is_you` te identifica; no se incluye el nombre, la foto ni la cuenta de nadie. `id` identifica una participación, no una persona. | `party_id.eq` | `joined_at` | `parties:read` |
 | `site_fixes` | Correcciones del reproductor compartidas por la comunidad: las aprobadas y las tuyas mientras esperan, marcadas con `is_yours`. No se identifica al colaborador. | `hostname.eq` | `-created_at` | `fixes:read` |
 | `feature_requests` | Tablón público con título, descripción, categoría, estado, votos e `is_yours`. No se identifica al autor. | | `-created_at`, `-upvotes` | `requests:read` |

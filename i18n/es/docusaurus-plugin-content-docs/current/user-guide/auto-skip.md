@@ -11,7 +11,7 @@ El salto automático pulsa por ti los botones de Netflix, Prime Video o YouTube 
 | Sitio | Botones |
 |---|---|
 | Netflix y Prime Video | Saltar introducción, saltar recapitulación y el aviso «Siguiente episodio» sobre los créditos |
-| YouTube | «Saltar anuncio» y el siguiente vídeo de la pantalla final |
+| YouTube | «Saltar anuncio» y el siguiente video de la pantalla final |
 
 Solo pulsa botones que el sitio muestra. Si no aparece ninguno, no hace nada.
 

@@ -1,5 +1,5 @@
 ---
-title: Hacer los vídeos más cómodos para la vista
+title: Hacer los videos más cómodos para la vista
 sidebar_label: Comodidad y accesibilidad
 description: Calienta la imagen, diferencia mejor los colores, cambia el estilo de subtítulos existentes y añade una guía de lectura; sin cuenta ni envíos.
 ---
@@ -13,12 +13,12 @@ Tus elecciones se guardan junto con los demás ajustes y solo se sincronizan con
 | Lugar | Controles |
 |---|---|
 | Widget → Vista → **Comodidad** | Interruptores rápidos para cuatro herramientas y **Más ajustes de comodidad** |
-| Configuración → Funciones de vídeo → **Comodidad y accesibilidad** | Todas las opciones y **Restablecer los ajustes de comodidad** |
+| Configuración → Funciones de video → **Comodidad y accesibilidad** | Todas las opciones y **Restablecer los ajustes de comodidad** |
 | Configuración → Atajos de teclado → **Comodidad** | Cuatro atajos inicialmente sin tecla |
 
 ## Descanso visual
 
-Activa **Comodidad visual** y ajusta **Calidez** entre 0 % y 100 % para ver vídeos por la noche. Solo cambia el vídeo, no la página. Marca **Bajar también el brillo** para suavizarlo más.
+Activa **Comodidad visual** y ajusta **Calidez** entre 0 % y 100 % para ver videos por la noche. Solo cambia el video, no la página. Marca **Bajar también el brillo** para suavizarlo más.
 
 **Activar por sí solo a ciertas horas** lo enciende y apaga según las horas **Desde** y **Hasta**. Los valores iniciales son 21:00 y 07:00.
 
@@ -27,11 +27,11 @@ Activa **Comodidad visual** y ajusta **Calidez** entre 0 % y 100 % para ver víd
 Elige un **Tipo**: Dificultad con el verde, Dificultad con el rojo, Azul-amarillo o Sin color. Luego elige un **Modo**:
 
 - **Aclarar los colores** cambia los colores para separarlos visualmente.
-- **Mostrar cómo se ve** representa el vídeo como lo percibe alguien con ese tipo de visión.
+- **Mostrar cómo se ve** representa el video como lo percibe alguien con ese tipo de visión.
 
 ## Estilo de subtítulos
 
-Cambia el estilo de los subtítulos existentes en YouTube, Netflix, Prime Video, Udemy, Coursera, Vimeo, Khan Academy, reproductores Video.js y vídeos con pistas WebVTT. No crea subtítulos.
+Cambia el estilo de los subtítulos existentes en YouTube, Netflix, Prime Video, Udemy, Coursera, Vimeo, Khan Academy, reproductores Video.js y videos con pistas WebVTT. No crea subtítulos.
 
 Elige un **Aspecto de los subtítulos** y un **Tamaño del texto**.
 
@@ -47,11 +47,11 @@ Elige un **Aspecto de los subtítulos** y un **Tamaño del texto**.
 
 ## Guía de lectura
 
-Una franja suave ayuda a seguir una línea de subtítulos o texto en pantalla. Elige la **Forma** (Franja, Línea o Foco), y después **Fija** para mantenerla a una altura o **Seguir el puntero** para moverla con el ratón. **Altura sobre el vídeo** determina su posición y **Intensidad** su fuerza.
+Una franja suave ayuda a seguir una línea de subtítulos o texto en pantalla. Elige la **Forma** (Franja, Línea o Foco), y después **Fija** para mantenerla a una altura o **Seguir el puntero** para moverla con el ratón. **Altura sobre el video** determina su posición y **Intensidad** su fuerza.
 
 ## Junto con otros controles
 
-Comodidad funciona al mismo tiempo que [Filtros de vídeo](/docs/user-guide/video-filters) y los colores de cine. Los efectos se acumulan y la extensión los combina en un solo filtro, de modo que activar uno no desactiva los demás.
+Comodidad funciona al mismo tiempo que [Filtros de video](/docs/user-guide/video-filters) y los colores de cine. Los efectos se acumulan y la extensión los combina en un solo filtro, de modo que activar uno no desactiva los demás.
 
 ## Atajos
 

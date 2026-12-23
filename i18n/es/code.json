@@ -374,7 +374,7 @@
     "message": "Primeros pasos"
   },
   "home.gettingStarted.text": {
-    "message": "Instala la extensión, prueba tu primer atajo y úsalo en un vídeo."
+    "message": "Instala la extensión, prueba tu primer atajo y úsalo en un video."
   },
   "home.userGuide.title": {
     "message": "Guía de usuario"
@@ -398,7 +398,7 @@
     "message": "Funciones de IA"
   },
   "home.ai.text": {
-    "message": "Resúmenes de vídeos y ayuda para escribir en LinkedIn, con detalle de los datos que se envían."
+    "message": "Resúmenes de videos y ayuda para escribir en LinkedIn, con detalle de los datos que se envían."
   },
   "home.account.title": {
     "message": "Cuenta y sincronización"
@@ -731,7 +731,7 @@
     "message": "LifeWell reúne en un solo lugar a las personas y los momentos de tu vida. Cada persona importante tiene una página con lo que te contó y lo que le gusta, y el árbol familiar crece de generación en generación. Las fotos y las notas quedan con sus personas y sus días."
   },
   "ecosystem.product.lifewell.paragraph.2": {
-    "message": "También están las etapas del día a día, la salud, la mente y la vida, si las quieres. LifeWell funciona en la web y en Android con su propia cuenta: una nota que tomas sobre un vídeo en Video Controls Plus se queda allí, y un recuerdo que escribes en LifeWell se queda en LifeWell."
+    "message": "También están las etapas del día a día, la salud, la mente y la vida, si las quieres. LifeWell funciona en la web y en Android con su propia cuenta: una nota que tomas sobre un video en Video Controls Plus se queda allí, y un recuerdo que escribes en LifeWell se queda en LifeWell."
   },
   "ecosystem.product.lifewell.paragraph.3": {
     "message": "Abre [LifeWell](https://lifewell.aoneahsan.com) para explorar su propia página."
@@ -956,7 +956,7 @@
     "message": "Aplicación de escritorio para Windows y herramienta de línea de comandos"
   },
   "ecosystem.product.ztools.card": {
-    "message": "Una caja de herramientas para lo que no hace una extensión de vídeo: formatear código, codificar un texto o sacar un nombre al azar de una lista."
+    "message": "Una caja de herramientas para lo que no hace una extensión de video: formatear código, codificar un texto o sacar un nombre al azar de una lista."
   },
   "ecosystem.product.ztools.heading": {
     "message": "¿Qué hace ZTools?"
@@ -965,7 +965,7 @@
     "message": "ZTools reúne formateadores, conversores, codificadores y generadores en un solo lugar: en la web, en Google Play y en Chrome Web Store. Muchas herramientas funcionan en tu navegador. Otras envían tu archivo o tu texto a un servidor, y cada una lo indica."
   },
   "ecosystem.product.ztools.paragraph.2": {
-    "message": "Dos herramientas que antes estaban en el sitio de Video Controls Plus ahora viven allí: el descargador de miniaturas y la conversión de vídeo a GIF. Si quieres convertir un clip en vez de controlar su reproducción, empieza por ahí."
+    "message": "Dos herramientas que antes estaban en el sitio de Video Controls Plus ahora viven allí: el descargador de miniaturas y la conversión de video a GIF. Si quieres convertir un clip en vez de controlar su reproducción, empieza por ahí."
   },
   "ecosystem.product.ztools.paragraph.3": {
     "message": "Abre [ZTools](https://ztools.zaions.com) para conocer su página."
@@ -1214,7 +1214,7 @@
     "message": "Abre la página de la tienda de Chrome, Edge o Firefox, añade la extensión y fíjala en la barra de herramientas."
   },
   "home.step2Title": {
-    "message": "Pulsa ] en cualquier vídeo"
+    "message": "Pulsa ] en cualquier video"
   },
   "home.step2Text": {
     "message": "Irá 0,1x más rápido. Con `[` vuelve a ir más lento y con `=` recuperas tu velocidad predeterminada."
@@ -1235,7 +1235,7 @@
     "message": "Guías para tareas habituales"
   },
   "home.guide1Title": {
-    "message": "Repite una parte del vídeo"
+    "message": "Repite una parte del video"
   },
   "home.guide1Text": {
     "message": "Marca un inicio y un final, y ese tramo se repetirá hasta que lo borres."
@@ -1265,7 +1265,7 @@
     "message": "Brillo, contraste y saturación, con sitio para 20 ajustes tuyos."
   },
   "home.guide6Title": {
-    "message": "Evita que los vídeos empiecen solos"
+    "message": "Evita que los videos empiecen solos"
   },
   "home.guide6Text": {
     "message": "Bloquea la reproducción automática, conserva la velocidad de un sitio o pide un recordatorio."
@@ -1307,7 +1307,7 @@
     "message": "¿En qué sitios funciona?"
   },
   "home.a2": {
-    "message": "En cualquier sitio que reproduzca un vídeo HTML5 estándar y en los vídeos insertados en otras páginas. YouTube, Netflix y LinkedIn tienen además herramientas propias."
+    "message": "En cualquier sitio que reproduzca un video HTML5 estándar y en los videos insertados en otras páginas. YouTube, Netflix y LinkedIn tienen además herramientas propias."
   },
   "home.q3": {
     "message": "¿Por qué una tecla de letra no hace nada?"
@@ -1319,7 +1319,7 @@
     "message": "¿Registra lo que veo?"
   },
   "home.a4": {
-    "message": "El historial de visualización está desactivado hasta que tú lo actives. Lo que guardas, como una nota o un vídeo para ver más tarde, conserva el título y la dirección del vídeo. Los eventos de uso se envían con o sin cuenta; en Firefox, solo si lo permites. La lista completa está en [Privacidad y permisos](/docs/privacy-and-permissions)."
+    "message": "El historial de visualización está desactivado hasta que tú lo actives. Lo que guardas, como una nota o un video para ver más tarde, conserva el título y la dirección del video. Los eventos de uso se envían con o sin cuenta; en Firefox, solo si lo permites. La lista completa está en [Privacidad y permisos](/docs/privacy-and-permissions)."
   },
   "home.q5": {
     "message": "¿Dónde compro Pro?"
@@ -1376,7 +1376,7 @@
     "message": "en el sitio web, se abre desde la extensión"
   },
   "compare.limit.facebook": {
-    "message": "allí solo detectamos el vídeo"
+    "message": "allí solo detectamos el video"
   },
   "compare.period.forever": {
     "message": "{amount} para siempre"
@@ -1415,7 +1415,7 @@
     "message": "Bucle A-B"
   },
   "compare.row.filters": {
-    "message": "Filtros de vídeo"
+    "message": "Filtros de video"
   },
   "compare.row.notes": {
     "message": "Notas"
@@ -1461,7 +1461,7 @@
     "message": "Al añadirla se abre una página de bienvenida dentro de la extensión. Recórrela o sáltala. Uno de sus pasos ofrece conectar tu cuenta, y puedes dejarlo para después, porque el control de velocidad funciona sin ella."
   },
   "home.setup3": {
-    "message": "La extensión pide leer todos los sitios. Lo necesita para encontrar el vídeo en cualquier página que abras, y [Privacidad y permisos](/docs/privacy-and-permissions) lista cada permiso con su motivo."
+    "message": "La extensión pide leer todos los sitios. Lo necesita para encontrar el video en cualquier página que abras, y [Privacidad y permisos](/docs/privacy-and-permissions) lista cada permiso con su motivo."
   },
   "home.setup4": {
     "message": "En Firefox, el complemento necesita Firefox 140 o posterior. Firefox también pide dos permisos de datos opcionales. Los eventos de uso solo salen si permites «datos técnicos y de interacción». El contenido de la página, como una captura que subes o los subtítulos de una ejecución de IA, solo sale después de «contenido del sitio web», que el complemento pide la primera vez que lo necesita."
@@ -1476,13 +1476,13 @@
     "message": "Salta a un ajuste"
   },
   "home.first1Text": {
-    "message": "`Ctrl + Alt + 4` pone el vídeo directamente a 2x. Los ocho ajustes van de `Ctrl + Alt + 1` a 0,5x hasta `Ctrl + Alt + 8` a 4x, y los editas o quitas en la pestaña Atajos de teclado."
+    "message": "`Ctrl + Alt + 4` pone el video directamente a 2x. Los ocho ajustes van de `Ctrl + Alt + 1` a 0,5x hasta `Ctrl + Alt + 8` a 4x, y los editas o quitas en la pestaña Atajos de teclado."
   },
   "home.first2Title": {
     "message": "Pasa de 4x"
   },
   "home.first2Text": {
-    "message": "El control deslizante y las teclas de corchete paran en 4x. Escribe una velocidad en el campo personalizado de la pestaña Velocidad del widget, o en las casillas Velocidad personalizada de la pestaña General de Ajustes, y el vídeo llega hasta 16x."
+    "message": "El control deslizante y las teclas de corchete paran en 4x. Escribe una velocidad en el campo personalizado de la pestaña Velocidad del widget, o en las casillas Velocidad personalizada de la pestaña General de Ajustes, y el video llega hasta 16x."
   },
   "home.first3Title": {
     "message": "Mira un solo fotograma"
@@ -1512,7 +1512,7 @@
     "message": "Vuelve mañana"
   },
   "home.first7Text": {
-    "message": "Abre el mismo vídeo y empieza a la velocidad en que lo dejaste. La memoria de velocidad viene activada, y una sola velocidad para toda una lista o un curso es un interruptor de la pestaña Avanzado."
+    "message": "Abre el mismo video y empieza a la velocidad en que lo dejaste. La memoria de velocidad viene activada, y una sola velocidad para toda una lista o un curso es un interruptor de la pestaña Avanzado."
   },
   "home.conceptsTitle": {
     "message": "Cinco cosas que vas a encontrar"
@@ -1521,13 +1521,13 @@
     "message": "El widget"
   },
   "home.concept1Text": {
-    "message": "El panel flotante en una página con vídeo. Haz clic para abrirlo y arrástralo a donde quieras. En la pestaña General eliges su esquina, su tamaño (Normal, Compacto o Mínimo) y si se abre con un clic o al pasar el ratón."
+    "message": "El panel flotante en una página con video. Haz clic para abrirlo y arrástralo a donde quieras. En la pestaña General eliges su esquina, su tamaño (Normal, Compacto o Mínimo) y si se abre con un clic o al pasar el ratón."
   },
   "home.concept2Title": {
     "message": "La ventana emergente"
   },
   "home.concept2Text": {
-    "message": "Lo que se abre desde el icono de la barra de herramientas. Nombra el sitio en el que estás, dice si la extensión funciona ahí y tiene Pausar en este sitio y el botón para conectar. En una página de reproducción de YouTube ofrece también un resumen del vídeo."
+    "message": "Lo que se abre desde el icono de la barra de herramientas. Nombra el sitio en el que estás, dice si la extensión funciona ahí y tiene Pausar en este sitio y el botón para conectar. En una página de reproducción de YouTube ofrece también un resumen del video."
   },
   "home.concept3Title": {
     "message": "Ajustes"
@@ -1572,7 +1572,7 @@
     "message": "20 combinaciones de color, 11 fuentes incluidas con la extensión, 6 estilos de esquina, 5 tamaños de texto, modo compacto y movimiento reducido."
   },
   "home.tab4Title": {
-    "message": "Funciones de vídeo"
+    "message": "Funciones de video"
   },
   "home.tab4Text": {
     "message": "Recordar volumen, la tarjeta Captura, las herramientas de audio, comodidad y accesibilidad, el temporizador de estudio y la automatización de la reproducción."
@@ -1638,7 +1638,7 @@
     "message": "Se abre al conectar"
   },
   "home.account2Text": {
-    "message": "El bucle A-B, imagen en imagen, el refuerzo de audio, los filtros de vídeo, las capturas, el salto automático, las notas con la hora, la sincronización, las pestañas de sitios en Ajustes y el cupo de IA compartido."
+    "message": "El bucle A-B, imagen en imagen, el refuerzo de audio, los filtros de video, las capturas, el salto automático, las notas con la hora, la sincronización, las pestañas de sitios en Ajustes y el cupo de IA compartido."
   },
   "home.account3Title": {
     "message": "Cómo se conecta"
@@ -1662,7 +1662,7 @@
     "message": "Tres formas de usar las funciones de IA"
   },
   "home.aiLede": {
-    "message": "Hay tres funciones de IA: un resumen de un vídeo de YouTube a partir de sus subtítulos, ayuda para escribir en LinkedIn, y Speak. Cada una funciona solo cuando la inicias, y eliges cómo en la tarjeta del proveedor de IA. Todos los controles de reproducción funcionan sin IA."
+    "message": "Hay tres funciones de IA: un resumen de un video de YouTube a partir de sus subtítulos, ayuda para escribir en LinkedIn, y Speak. Cada una funciona solo cuando la inicias, y eliges cómo en la tarjeta del proveedor de IA. Todos los controles de reproducción funcionan sin IA."
   },
   "home.ai1Title": {
     "message": "Cupo compartido"
@@ -1692,13 +1692,13 @@
     "message": "Tus datos, en breve"
   },
   "home.data1": {
-    "message": "Tus ajustes, tus atajos, la velocidad recordada para cada vídeo, tus ajustes de filtros y tus ajustes de audio se guardan en tu navegador. Solo llegan a tu cuenta cuando conectas y activas la sincronización. La lista de sitios en pausa nunca sale del dispositivo donde los pausaste."
+    "message": "Tus ajustes, tus atajos, la velocidad recordada para cada video, tus ajustes de filtros y tus ajustes de audio se guardan en tu navegador. Solo llegan a tu cuenta cuando conectas y activas la sincronización. La lista de sitios en pausa nunca sale del dispositivo donde los pausaste."
   },
   "home.data2": {
-    "message": "Una cuenta conectada guarda lo que guardas tú: notas, marcadores, elementos para ver más tarde, capturas subidas y los datos de vídeo que extraes. El historial de reproducción está desactivado en cada cuenta y navegador hasta que lo activas, en la pestaña Privacidad y datos."
+    "message": "Una cuenta conectada guarda lo que guardas tú: notas, marcadores, elementos para ver más tarde, capturas subidas y los datos de video que extraes. El historial de reproducción está desactivado en cada cuenta y navegador hasta que lo activas, en la pestaña Privacidad y datos."
   },
   "home.data3": {
-    "message": "Los eventos de uso se cuentan con o sin cuenta, y en Firefox solo después de permitir los datos técnicos y de interacción. Una ejecución de IA envía los subtítulos o el texto que redactas, nunca el vídeo."
+    "message": "Los eventos de uso se cuentan con o sin cuenta, y en Firefox solo después de permitir los datos técnicos y de interacción. Una ejecución de IA envía los subtítulos o el texto que redactas, nunca el video."
   },
   "home.data4": {
     "message": "Exportar mis datos descarga todo en un archivo JSON. Borrar todos los datos elimina la cuenta y todo lo guardado en ella, y no se puede deshacer. [Privacidad y permisos](/docs/privacy-and-permissions) tiene la tabla completa, servicio por servicio."
@@ -1785,7 +1785,7 @@
     "message": "El widget muestra el idioma anterior"
   },
   "home.trouble11Text": {
-    "message": "Recarga la página del vídeo que estaba abierta cuando lo cambiaste."
+    "message": "Recarga la página del video que estaba abierta cuando lo cambiaste."
   },
   "home.trouble12Title": {
     "message": "Se rechaza una tecla nueva"
@@ -1803,10 +1803,10 @@
     "message": "Palabras de esta documentación"
   },
   "home.term1Title": {
-    "message": "Vídeo estándar"
+    "message": "Video estándar"
   },
   "home.term1Text": {
-    "message": "Un vídeo HTML5 normal en una página, incluido uno incrustado desde YouTube o Vimeo. Una página sin él no deja nada que controlar."
+    "message": "Un video HTML5 normal en una página, incluido uno incrustado desde YouTube o Vimeo. Una página sin él no deja nada que controlar."
   },
   "home.term2Title": {
     "message": "Velocidad personalizada"
@@ -1818,19 +1818,19 @@
     "message": "Velocidad de reproducción predeterminada"
   },
   "home.term3Text": {
-    "message": "La velocidad con la que carga un vídeo nuevo y a la que vuelve `=`."
+    "message": "La velocidad con la que carga un video nuevo y a la que vuelve `=`."
   },
   "home.term4Title": {
     "message": "Velocidad dinámica actual"
   },
   "home.term4Text": {
-    "message": "Una segunda velocidad que fijas en la pestaña General y aplicas con `'`. No es la velocidad guardada para el vídeo."
+    "message": "Una segunda velocidad que fijas en la pestaña General y aplicas con `'`. No es la velocidad guardada para el video."
   },
   "home.term5Title": {
     "message": "Memoria de velocidad"
   },
   "home.term5Text": {
-    "message": "La velocidad que la extensión guarda para cada vídeo y aplica la próxima vez que lo abres."
+    "message": "La velocidad que la extensión guarda para cada video y aplica la próxima vez que lo abres."
   },
   "home.term6Title": {
     "message": "Solo notificaciones"

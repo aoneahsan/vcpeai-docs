@@ -31,7 +31,7 @@ Cada función también tiene un interruptor para mostrarla en el menú contextua
 | Navegador de episodios | Cambia de episodio | Desactivada |
 | Límites de visualización | Establece un límite diario | Desactivada |
 
-El límite de visualización solo cuenta mientras un vídeo se reproduce en una pestaña visible. Una pestaña en segundo plano no consume el cupo diario.
+El límite de visualización solo cuenta mientras un video se reproduce en una pestaña visible. Una pestaña en segundo plano no consume el cupo diario.
 
 ## Atajos relacionados
 

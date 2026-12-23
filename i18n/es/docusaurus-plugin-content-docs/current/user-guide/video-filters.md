@@ -1,6 +1,6 @@
 ---
-title: Ajustar la imagen con filtros de vídeo
-sidebar_label: Filtros de vídeo
+title: Ajustar la imagen con filtros de video
+sidebar_label: Filtros de video
 description: Con una cuenta conectada, ajusta brillo, contraste y saturación de 0 % a 200 %, usa escala de grises, inversión o modo nocturno y guarda hasta 20 ajustes.
 ---
 
@@ -24,7 +24,7 @@ El 100 % muestra la imagen tal como la entrega el sitio. Un valor menor reduce e
 
 Si una grabación de pantalla tiene texto gris claro sobre fondo blanco, aumenta el contraste.
 
-Si un vídeo oscuro se ve mal en una tarde luminosa, aumenta el brillo.
+Si un video oscuro se ve mal en una tarde luminosa, aumenta el brillo.
 
 Si una clase con pizarra blanca ilumina demasiado una habitación oscura, pulsa `Ctrl + Alt + I` para invertir la imagen o `Ctrl + Alt + T` para activar el modo nocturno.
 
@@ -43,7 +43,7 @@ Otras dos pestañas del widget cambian la imagen sin usar Filtros.
 | Pestaña Herramientas, **Modos visuales** | Cine | Ajuste de color con aspecto de cine |
 | Pestaña Herramientas, **Modos visuales** | Formato panorámico | Franjas de cine encima y debajo de la imagen |
 
-Los filtros modifican cómo dibuja el navegador el vídeo. Una captura o una descarga es una función distinta.
+Los filtros modifican cómo dibuja el navegador el video. Una captura o una descarga es una función distinta.
 
 ## Atajos relacionados
 

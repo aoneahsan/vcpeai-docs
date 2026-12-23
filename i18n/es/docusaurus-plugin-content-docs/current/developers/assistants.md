@@ -8,7 +8,7 @@ last_update:
 
 # Asistentes
 
-**Conecta un asistente para preguntarle por tu propia biblioteca:** «¿Qué tarjetas de las clases de la semana pasada me toca repasar?», «Resume mis notas sobre este vídeo» o «Añade esta charla a Ver más tarde». Claude, ChatGPT, Claude Code y Cursor se conectan a una misma dirección:
+**Conecta un asistente para preguntarle por tu propia biblioteca:** «¿Qué tarjetas de las clases de la semana pasada me toca repasar?», «Resume mis notas sobre este video» o «Añade esta charla a Ver más tarde». Claude, ChatGPT, Claude Code y Cursor se conectan a una misma dirección:
 
 ```text
 https://gjajgvsjhdbtrpvfiuwl.supabase.co/functions/v1/mcp
@@ -65,7 +65,7 @@ El contenido que lee son tus propios datos. Nunca ve tu inicio de sesión, tus c
 Un asistente nunca elimina nada por sí solo, incluso si marcaste Eliminar. Si le pides que borre una nota, recibe un enlace y la solicitud espera en el sitio web:
 
 1. El asistente te da el enlace; **Otras aplicaciones** muestra la solicitud bajo **Pidió eliminar y espera tu respuesta**.
-2. Abre la solicitud. La página indica qué se borraría, el vídeo al que pertenece, cuándo se pidió y hasta cuándo puedes responder.
+2. Abre la solicitud. La página indica qué se borraría, el video al que pertenece, cuándo se pidió y hasta cuándo puedes responder.
 3. Pulsa **Eliminar la nota** (o el marcador, la tarjeta, etc.) o **Conservarlo**.
 
 La solicitud dura diez minutos. Pasado ese tiempo no se elimina nada; si aún quieres borrarlo, vuelve a pedírselo al asistente. En su próxima consulta, el asistente recibe la respuesta «eliminado».
