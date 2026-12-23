@@ -23,9 +23,9 @@ De las 60 funciones especiales de YouTube, 25 están activadas desde el inicio. 
 | Descargar subtítulos | Descarga los subtítulos | Activada |
 | Bloquear Shorts | Oculta Shorts del feed de YouTube | Desactivada |
 | Ancho automático | Usa siempre el modo cine ancho de YouTube | Desactivada |
-| Saltar anuncios | Pulsa el botón Saltar anuncio de YouTube cuando aparece | Desactivada |
+| Saltar anuncios | Muestra cuánto falta para que YouTube te deje saltar un anuncio y avisa cuando ya puedes | Desactivada |
 
-Saltar anuncios pulsa el botón que muestra YouTube. No elimina anuncios ni actúa antes de que aparezca el botón.
+Saltar anuncios te avisa cuando el botón de YouTube está listo. El botón lo pulsas tú, y la herramienta no elimina anuncios.
 
 ## Dónde están los interruptores
 

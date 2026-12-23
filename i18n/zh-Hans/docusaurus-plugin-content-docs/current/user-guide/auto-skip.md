@@ -1,17 +1,16 @@
 ---
 title: 自动跳过片头、回顾和片尾
 sidebar_label: 自动跳过
-description: 自动跳过会按下 Netflix、Prime Video 和 YouTube 显示的跳过按钮；默认关闭，需要连接账户。
+description: 自动跳过会按下 Netflix 和 Prime Video 显示的跳过按钮；默认关闭，需要连接账户。
 ---
 
-Netflix、Prime Video 或 YouTube 显示跳过按钮时，自动跳过可以替你按下。各开关默认关闭，且都需要连接账户。[账户与同步](/docs/account-and-sync)说明连接后的功能。
+Netflix 或 Prime Video 显示跳过按钮时，自动跳过可以替你按下。各开关默认关闭，且都需要连接账户。[账户与同步](/docs/account-and-sync)说明连接后的功能。
 
 ## 它会按哪些按钮
 
 | 网站 | 按钮 |
 |---|---|
 | Netflix 和 Prime Video | 片头跳过、回顾跳过，以及片尾字幕期间出现的“下一集”提示 |
-| YouTube | “跳过广告”按钮和片尾画面中的下一条视频 |
 
 它只会按网站实际显示的按钮。网站没有显示按钮时，就不会执行跳过。
 

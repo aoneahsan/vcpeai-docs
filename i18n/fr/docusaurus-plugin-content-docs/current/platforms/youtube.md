@@ -23,9 +23,9 @@ Sur les 60 outils YouTube, 25 sont activés au départ. Les 35 autres s’active
 | Téléchargement de sous-titres | Télécharge les sous-titres | Activé |
 | Blocage des Shorts | Masque les Shorts du fil YouTube | Désactivé |
 | Mode large automatique | Utilise toujours le mode cinéma large de YouTube | Désactivé |
-| Saut de publicité | Clique sur le bouton « Skip Ad » de YouTube lorsqu’il apparaît | Désactivé |
+| Saut de publicité | Affiche le temps restant avant de pouvoir ignorer une publicité YouTube, puis vous le signale | Désactivé |
 
-Ad Skip clique sur le bouton affiché par YouTube. Il ne retire pas les publicités et n’agit pas avant l’apparition du bouton.
+Saut de publicité vous prévient quand le bouton de YouTube est prêt. C’est vous qui cliquez, et l’outil ne retire pas les publicités.
 
 ## Emplacement des interrupteurs {#where-the-switches-are}
 

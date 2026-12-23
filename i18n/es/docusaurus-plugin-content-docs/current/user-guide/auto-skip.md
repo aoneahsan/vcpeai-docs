@@ -1,17 +1,16 @@
 ---
 title: Saltar introducciones, recapitulaciones y créditos automáticamente
 sidebar_label: Salto automático
-description: El salto automático pulsa los botones que muestran Netflix, Prime Video y YouTube; empieza desactivado y requiere una cuenta.
+description: El salto automático pulsa los botones que muestran Netflix y Prime Video; empieza desactivado y requiere una cuenta.
 ---
 
-El salto automático pulsa por ti los botones de Netflix, Prime Video o YouTube cuando aparecen. Sus interruptores empiezan desactivados y todos requieren una cuenta. [Cuenta y sincronización](/docs/account-and-sync) explica qué se habilita al conectarla.
+El salto automático pulsa por ti los botones de Netflix o Prime Video cuando aparecen. Sus interruptores empiezan desactivados y todos requieren una cuenta. [Cuenta y sincronización](/docs/account-and-sync) explica qué se habilita al conectarla.
 
 ## Qué botones pulsa
 
 | Sitio | Botones |
 |---|---|
 | Netflix y Prime Video | Saltar introducción, saltar recapitulación y el aviso «Siguiente episodio» sobre los créditos |
-| YouTube | «Saltar anuncio» y el siguiente video de la pantalla final |
 
 Solo pulsa botones que el sitio muestra. Si no aparece ninguno, no hace nada.
 

@@ -23,9 +23,9 @@ Speed, the widget and the shortcuts work on YouTube as they do everywhere. Press
 | Subtitle Downloader | Downloads the subtitles | On |
 | Shorts Blocker | Hides Shorts from the YouTube feed | Off |
 | Auto Wide | Always plays in YouTube's wide theater layout | Off |
-| Ad Skip | Clicks YouTube's own Skip Ad button when YouTube shows it | Off |
+| Ad Skip | Shows a countdown until YouTube lets you skip an ad, and says when you can | Off |
 
-Ad Skip clicks the button YouTube shows. It does not remove ads, and it does nothing until the button is there.
+Ad Skip tells you when YouTube's Skip button is ready. You press the button yourself, and the tool does not remove ads.
 
 ## Where the switches are
 

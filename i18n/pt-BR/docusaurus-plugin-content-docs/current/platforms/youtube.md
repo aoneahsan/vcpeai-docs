@@ -23,9 +23,9 @@ Dos 60 recursos, 25 começam ativos; os outros 35 ficam desligados até você li
 | Download de legendas | Baixa as legendas | Ativado |
 | Bloqueio de Shorts | Oculta Shorts no feed | Desativado |
 | Modo amplo automático | Usa sempre o modo cinema amplo do YouTube | Desativado |
-| Pular anúncio | Clica no botão Pular anúncio quando o YouTube o mostra | Desativado |
+| Pular anúncio | Mostra quanto falta para o YouTube deixar você pular um anúncio e avisa quando já dá | Desativado |
 
-Pular anúncio usa o botão do próprio YouTube. Não remove anúncios nem funciona antes de o botão aparecer.
+Pular anúncio avisa quando o botão do YouTube está pronto. Quem clica é você, e a ferramenta não remove anúncios.
 
 ## Onde ficam as opções
 

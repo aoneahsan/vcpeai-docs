@@ -1,17 +1,16 @@
 ---
 title: Pular aberturas, recapitulações e créditos automaticamente
 sidebar_label: Avanço automático
-description: O avanço automático clica nos botões de pular do Netflix, Prime Video e YouTube; começa desativado e exige uma conta conectada.
+description: O avanço automático clica nos botões de pular do Netflix e do Prime Video; começa desativado e exige uma conta conectada.
 ---
 
-O avanço automático clica no botão de pular quando Netflix, Prime Video ou YouTube o mostram. As opções começam desativadas e exigem uma conta conectada. Veja [Conta e sincronização](/docs/account-and-sync).
+O avanço automático clica no botão de pular quando Netflix ou Prime Video o mostram. As opções começam desativadas e exigem uma conta conectada. Veja [Conta e sincronização](/docs/account-and-sync).
 
 ## O que ele clica
 
 | Site | Botão |
 |---|---|
 | Netflix e Prime Video | Pular abertura, pular recapitulação e “Próximo episódio” sobre os créditos finais |
-| YouTube | “Pular anúncio” e o próximo vídeo na tela final |
 
 Ele usa os botões exibidos pelo site. Se não houver botão, não há o que clicar.
 

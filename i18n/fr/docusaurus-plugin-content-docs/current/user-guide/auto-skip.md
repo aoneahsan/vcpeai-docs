@@ -1,17 +1,16 @@
 ---
 title: Passer automatiquement les introductions et récapitulatifs
 sidebar_label: Saut automatique
-description: Le saut automatique clique sur les boutons de Netflix, Prime Video et YouTube. Il est désactivé par défaut et demande un compte.
+description: Le saut automatique clique sur les boutons de Netflix et Prime Video. Il est désactivé par défaut et demande un compte.
 ---
 
-Le saut automatique clique à votre place lorsqu’un bouton de saut apparaît sur Netflix, Prime Video ou YouTube. Ses interrupteurs sont désactivés au départ, et la fonction demande un [compte associé](/fr/docs/account-and-sync).
+Le saut automatique clique à votre place lorsqu’un bouton de saut apparaît sur Netflix ou Prime Video. Ses interrupteurs sont désactivés au départ, et la fonction demande un [compte associé](/fr/docs/account-and-sync).
 
 ## Boutons utilisés {#what-it-clicks}
 
 | Site | Bouton utilisé |
 |---|---|
 | Netflix et Prime Video | Sauter l’introduction, passer le récapitulatif ou aller à l’épisode suivant pendant le générique |
-| YouTube | « Skip Ad » et vidéo suivante sur l’écran de fin |
 
 L’extension clique sur les boutons affichés par le site. Si aucun bouton n’apparaît, elle n’a rien à utiliser.
 

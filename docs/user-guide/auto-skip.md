@@ -1,17 +1,16 @@
 ---
 title: Skip intros, recaps and credits automatically
 sidebar_label: Auto-skip
-description: "Auto-skip clicks the intro, recap and ad skip buttons that Netflix, Prime Video and YouTube show. Each switch starts off, and all of them need an account."
+description: "Auto-skip clicks the intro, recap and next-episode buttons that Netflix and Prime Video show. Each switch starts off, and all of them need an account."
 ---
 
-Auto-skip clicks the skip button for you when Netflix, Prime Video or YouTube shows one. The skip switches are off until you turn them on, and all of them need an account. [Account and sync](/docs/account-and-sync) covers what connecting adds.
+Auto-skip clicks the skip button for you when Netflix or Prime Video shows one. The skip switches are off until you turn them on, and all of them need an account. [Account and sync](/docs/account-and-sync) covers what connecting adds.
 
 ## What it clicks
 
 | Site | What it clicks |
 |---|---|
 | Netflix and Prime Video | The skip button for an intro, the skip button for a recap, and the "Next Episode" prompt over the end credits |
-| YouTube | The "Skip Ad" button, and the next video on the end screen |
 
 It clicks the buttons the site shows. If the site shows no button, there is nothing to click.
 

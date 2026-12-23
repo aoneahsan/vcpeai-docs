@@ -19,6 +19,15 @@ Docusaurus 3.10 still asks for releases with published vulnerabilities, so `pack
 - **Re-check when:** Docusaurus or the search plugin is upgraded.
 - **Remove:** delete an entry, install, and keep it out when `yarn npm audit --all --recursive` stays clean.
 
+## Open advisories, no compatible fix (2026-12-23)
+
+`yarn npm audit --all --recursive` reports `domutils` up to 4.0.2 (2.8.0 through `css-select` 4, 3.2.2 through `cheerio` 1.2.0) and the
+deprecated `whatwg-encoding`. The advisories are about very large or deeply nested documents. These packages run only while the
+site is built, on our own pages, and nothing of them reaches a visitor.
+
+- **Re-check when:** `cheerio`, `css-select` or Docusaurus is upgraded.
+- **Remove:** take the version that asks for a fixed `domutils`, run the build and the audit, then delete this section.
+
 ## Workaround — `NODE_OPTIONS=--no-experimental-webstorage` in `build`
 
 - **Why:** on Node 26, Docusaurus 3.10's SSG renderer loads through the `eval` package, which copies every global; reading
