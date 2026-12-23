@@ -9,9 +9,12 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import { CURRENT_SURFACE, PLATFORMS } from './src/data/platforms';
 import { seoRedirects } from './plugins/seo-redirects';
+import { teachSearchEveryScript } from './plugins/search-words';
 import ecosystem from './src/data/ecosystem.json';
 import { updated as homeUpdated } from './src/data/home-updated.json';
 import { siteJsonLd } from './plugins/site-json-ld';
+
+teachSearchEveryScript();
 
 const SITE_URL = 'https://vcpeai-docs.aoneahsan.com';
 const PRODUCT_URL = 'https://vcpeai.aoneahsan.com';
