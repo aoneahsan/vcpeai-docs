@@ -117,15 +117,14 @@
             <link>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-2-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/ja/changelog/15-2-0/</guid>
             <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Netflix の世帯確認画面を閉じた後のキーボード操作を追加。すべてのショートカットを変更でき、ログイン中は端末間で同期できます。]]></description>
-            <content:encoded><![CDATA[<p>拡張機能が Netflix の「このデバイスは Netflix ご利用世帯に含まれていません」画面を閉じると、Netflix 側のプレーヤー操作が非表示になります。その場合に使えるキーボード操作を追加しました。すべてのショートカットを変更でき、一つのキーの組み合わせを複数の操作に割り当てることはできません。ログイン中は設定を同期できます。</p>
+            <description><![CDATA[すべてのショートカットを変更できます。一つのキーの組み合わせに割り当てられる操作は一つで、ログイン中は端末間で同期できます。]]></description>
+            <content:encoded><![CDATA[<p>すべてのショートカットを変更でき、一つのキーの組み合わせを複数の操作に割り当てることはできません。ログイン中は設定を同期できます。</p>
 <ul>
-<li class=""><strong>追加：Netflix の復旧用操作。</strong> 世帯確認画面を閉じた後、Netflix の操作が非表示になった場合に限り、キーボード操作が有効になります。<code>Space</code> で再生・一時停止、<code>←</code> / <code>→</code> で 10 秒移動、<code>Shift + ←</code> / <code>Shift + →</code> で 1 分移動、<code>Ctrl + ←</code> / <code>Ctrl + →</code> で 5 分移動、<code>Ctrl + 0</code>～<code>Ctrl + 9</code> で冒頭または 10～90% の位置へ移動、<code>Ctrl + -</code> で終了 1 分前へ移動、<code>V</code> で字幕、<code>B</code> で音声トラックを操作できます。音量、ミュート、全画面表示にも対応します。プレーヤー上の小さな案内から全操作一覧を開けます。</li>
-<li class=""><strong>追加：すべてのショートカットを変更可能に。</strong> Netflix の新しい操作を含め、「設定」の「キーボードショートカット」タブで割り当てを変更できます。選んだキーが別の操作に使われている場合は、その操作名と移動用リンクを表示します。</li>
+<li class=""><strong>追加：すべてのショートカットを変更可能に。</strong> 「設定」の「キーボードショートカット」タブで割り当てを変更できます。選んだキーが別の操作に使われている場合は、その操作名と移動用リンクを表示します。</li>
 <li class=""><strong>追加：ログイン中のショートカット同期。</strong> キーの割り当てはこのブラウザーに保存されます。ログイン中はアカウントにも保存され、別の端末で次に「設定」を開いたときに反映されます。</li>
 <li class=""><strong>修正：表示されなかったお知らせ。</strong> チームからのお知らせを表示する「設定」のバナー、ポップアップのカード、一度だけ表示するカード、任意で有効にする通知が動作していませんでした。修正後は、それぞれ最大 20 件を読み込みます。</li>
 </ul>
-<p>関連ガイド：<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/platforms/netflix/">Netflix で使う Video Controls Plus</a>、<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/keyboard-shortcuts/rebinding/">キーボードショートカットを変更する</a>。</p>]]></content:encoded>
+<p>関連ガイド：<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/keyboard-shortcuts/rebinding/">キーボードショートカットを変更する</a>。</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[バージョン 15.1.0]]></title>

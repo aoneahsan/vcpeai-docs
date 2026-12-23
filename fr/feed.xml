@@ -118,15 +118,14 @@
             <link>https://vcpeai-docs.aoneahsan.com/fr/changelog/15-2-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/fr/changelog/15-2-0/</guid>
             <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Commandes clavier lorsque Netflix masque son lecteur après l’écran du foyer, raccourcis modifiables et synchronisés.]]></description>
-            <content:encoded><![CDATA[<p>Après la disparition de l’écran Netflix indiquant qu’un appareil ne fait pas partie du foyer, Netflix masque ses propres commandes de lecture. Dans ce cas précis, des raccourcis clavier prennent le relais. Tous les raccourcis sont modifiables, une combinaison ne peut servir qu’à une action, et vos touches vous suivent lorsque vous êtes connecté.</p>
+            <description><![CDATA[Tous les raccourcis sont modifiables, une combinaison ne sert qu’à une action, et vos touches vous suivent une fois connecté.]]></description>
+            <content:encoded><![CDATA[<p>Tous les raccourcis sont modifiables, une combinaison ne peut servir qu’à une action, et vos touches vous suivent lorsque vous êtes connecté.</p>
 <ul>
-<li class=""><strong>Nouveau : commandes de récupération Netflix.</strong> Une fois l’écran du foyer écarté, Netflix garde ses commandes masquées. Les raccourcis s’activent alors, et uniquement dans ce cas : <code>Space</code> pour lire ou mettre en pause ; <code>←</code> / <code>→</code> pour 10 secondes ; <code>Shift + ←</code> / <code>Shift + →</code> pour 1 minute ; <code>Ctrl + ←</code> / <code>Ctrl + →</code> pour 5 minutes ; <code>Ctrl + 0</code> à <code>Ctrl + 9</code> pour aller au début ou à 10 % jusqu’à 90 % ; <code>Ctrl + -</code> pour aller une minute avant la fin ; <code>V</code> pour les sous-titres ; <code>B</code> pour la piste audio ; ainsi que le volume, le mode muet et le plein écran. Un petit avis sur le lecteur indique leur activation et donne accès à la liste complète.</li>
-<li class=""><strong>Nouveau : chaque raccourci est modifiable, une combinaison par action.</strong> Même les nouvelles touches Netflix peuvent être changées dans l’onglet Keyboard Shortcuts des paramètres. Si une combinaison appartient déjà à un autre raccourci, un message le nomme et propose un lien pour le retrouver.</li>
+<li class=""><strong>Nouveau : chaque raccourci est modifiable, une combinaison par action.</strong> Toutes les touches peuvent être changées dans l’onglet Keyboard Shortcuts des paramètres. Si une combinaison appartient déjà à un autre raccourci, un message le nomme et propose un lien pour le retrouver.</li>
 <li class=""><strong>Nouveau : vos raccourcis vous suivent.</strong> Ils sont enregistrés dans ce navigateur et, lorsque vous êtes connecté, dans votre compte. Un autre appareil les récupère à la prochaine ouverture de ses paramètres.</li>
 <li class=""><strong>Correction : annonces invisibles.</strong> Quatre emplacements où l’équipe Video Controls Plus peut publier une annonce — bannière des paramètres, carte du panneau, carte ponctuelle et notification facultative — n’affichaient rien. Ils fonctionnent maintenant et lisent au plus 20 entrées chacun.</li>
 </ul>
-<p>Les guides de ces changements : <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/platforms/netflix/">Video Controls Plus sur Netflix</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/keyboard-shortcuts/rebinding/">Modifier un raccourci clavier</a>.</p>]]></content:encoded>
+<p>Les guides de ces changements : <a class="" href="https://vcpeai-docs.aoneahsan.com/fr/docs/keyboard-shortcuts/rebinding/">Modifier un raccourci clavier</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Version 15.1.0]]></title>

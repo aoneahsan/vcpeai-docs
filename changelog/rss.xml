@@ -117,15 +117,14 @@
             <link>https://vcpeai-docs.aoneahsan.com/changelog/15-2-0/</link>
             <guid>https://vcpeai-docs.aoneahsan.com/changelog/15-2-0/</guid>
             <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Version 15.2.0: keyboard controls take over on Netflix after the extension clears the Household screen, and every shortcut can be changed and follows you.]]></description>
-            <content:encoded><![CDATA[<p>When the extension clears Netflix's "device isn't part of the Netflix Household" screen, Netflix hides its own player controls, so keyboard controls now take over in that case. Every keyboard shortcut can be changed. A key can belong to only one shortcut, and your shortcuts follow you when you are signed in.</p>
+            <description><![CDATA[Version 15.2.0 lets you change every keyboard shortcut, keeps each key to a single shortcut, and brings your shortcuts along wherever you are signed in.]]></description>
+            <content:encoded><![CDATA[<p>Every keyboard shortcut can be changed. A key can belong to only one shortcut, and your shortcuts follow you when you are signed in.</p>
 <ul>
-<li class=""><strong>New: Netflix recovery controls.</strong> After the extension clears the Household screen, Netflix keeps its player controls hidden. Only then, keyboard controls switch on: <code>Space</code> to play or pause, <code>←</code> / <code>→</code> for 10 seconds, <code>Shift + ←</code> / <code>Shift + →</code> for 1 minute, <code>Ctrl + ←</code> / <code>Ctrl + →</code> for 5 minutes, <code>Ctrl + 0</code> to <code>Ctrl + 9</code> to jump to the start or 10% to 90%, <code>Ctrl + -</code> to jump to 1 minute before the end, <code>V</code> for subtitles, <code>B</code> for the audio track, plus volume, mute and fullscreen. A small notice on the player tells you they are on and links to the full list.</li>
-<li class=""><strong>New: change any shortcut, one key per action.</strong> Every shortcut, including the new Netflix ones, can be given another key in Settings, on the Keyboard Shortcuts tab. If the key you pick already belongs to another shortcut, you are told which one, with a link that takes you to it.</li>
+<li class=""><strong>New: change any shortcut, one key per action.</strong> Every shortcut can be given another key in Settings, on the Keyboard Shortcuts tab. If the key you pick already belongs to another shortcut, you are told which one, with a link that takes you to it.</li>
 <li class=""><strong>New: shortcuts follow you when signed in.</strong> Your key bindings are saved in this browser and, while you are signed in, to your account, so another device picks them up the next time you open Settings on it.</li>
 <li class=""><strong>Fixed: announcements that never appeared.</strong> Four places where the Video Controls Plus team can post announcements (the Settings banner, the popup card, the one-time card and the opt-in notification) were showing nothing. They work now. Each one reads at most 20 entries.</li>
 </ul>
-<p>The guides for these changes: <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/platforms/netflix/">Video Controls Plus on Netflix</a>, <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/keyboard-shortcuts/rebinding/">Change a keyboard shortcut</a>.</p>]]></content:encoded>
+<p>The guides for these changes: <a class="" href="https://vcpeai-docs.aoneahsan.com/docs/keyboard-shortcuts/rebinding/">Change a keyboard shortcut</a>.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Version 15.1.0]]></title>

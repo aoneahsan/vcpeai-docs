@@ -6,11 +6,288 @@
 
 Source: https://vcpeai-docs.aoneahsan.com/
 
-01 / ZAIONS
+What each control does, the key that runs it, and what to check when it doesn't. Read the docs ↗ Add to Chrome ↗
+Also on Firefox ↗ Edge ↗ Website ↗ All apps →
+0:00 10:00
 
-### Rent Party
+## What's in here
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Last updated December 22, 2026
+Control your online video player the way you want it, on any site that plays a standard video. Get extra tools for YouTube, Netflix and LinkedIn. Video Controls Plus is a browser extension for Chrome, Edge and Firefox. These docs are the manual for it: a page for each group of controls, with the keys, the limits and the setting that changes them. A control that needs an account says so on its page. Speed, preset speeds, frame step and bookmarks kept in your browser don't need one. The A-B loop, audio boost, filters, screenshots and notes open after you connect one. Connecting takes a short code that you compare on the website, so you never type a password into the extension. The site pages list what is added on YouTube , Netflix and LinkedIn , and which of those extras are on from the start. If you'd rather reach your account from another app, Developers covers access keys, the API, webhooks, Claude and ChatGPT. For a first look at the product, what it costs or where to get it, go to the Video Controls Plus website , its plans and its install page .
+
+## Start here
+
+-
+
+### Add it to your browser
+
+Open the store page for Chrome, Edge or Firefox, add the extension and pin it to the toolbar.
+-
+
+### Press ] on any video
+
+It goes 0.1x faster. [ slows it down again, and = takes you back to your default speed.
+-
+
+### Find the widget
+
+It's the floating panel on the page. Drag it where you want it, and press Esc to hide it.
+-
+
+### Connect your account
+
+Do this when you want the loop, audio boost, filters, screenshots or notes.
+
+## Guides for common jobs
+
+- Repeat one part of a video Set a start and an end, and that stretch plays until you clear it.
+- Make quiet audio louder Raise the boost in steps, up to 400%.
+- Save a frame as a picture PNG or JPEG, as a download, on the clipboard, or both.
+- Keep notes with the time Note a moment, then export your notes as Markdown, text or JSON.
+- Change how the picture looks Brightness, contrast and saturation, with room for 20 presets of your own.
+- Stop videos starting by themselves Block autoplay, keep a speed for one site, or ask for a reminder.
+- Give a shortcut another key How to move a key, and why a new one is sometimes refused.
+- Switch on the Netflix extras They start off. This page shows where the switches are.
+- Pause it on one site For 1 hour, 4 hours, 1 day, 1 week, or until you turn it back on.
+- Move over from another extension Steps for each one, with its prices and features as its own pages state them.
+
+## Setting it up
+
+Video Controls Plus comes from three stores: the Chrome Web Store , Microsoft Edge Add-ons and Firefox Add-ons . Add it, confirm the permissions your browser shows, then pin it from the browser's Extensions button so the popup is one click away. A welcome page opens inside the extension once it's added. Walk through it or skip it. One of its steps offers to connect your account, and you can leave that for later, because speed control works without one. The extension asks to read all sites. It needs that to find the video on whatever page you open, and Privacy and permissions lists every permission with the reason it's there. On Firefox, the add-on needs Firefox 140 or newer. Firefox also asks for two optional data permissions. Usage events go out only if you allow "technical and interaction data". Page content, such as a screenshot you upload or the captions for an AI run, goes out only after you allow "website content", and the add-on asks for that one the first time it's needed.
+
+## Your first ten minutes
+
+One long lecture, start to finish. None of these steps needs an account.
+
+-
+
+### Jump to a preset
+
+Ctrl + Alt + 4 takes the video straight to 2x. The eight presets run from Ctrl + Alt + 1 at 0.5x to Ctrl + Alt + 8 at 4x, and you can edit or remove them on the Keyboard Shortcuts tab.
+-
+
+### Go past 4x
+
+The slider and the bracket keys stop at 4x. Type a speed into the custom input on the widget's Speed tab, or into the Custom Speed boxes on the General tab in Settings, and the video plays at up to 16x.
+-
+
+### Look at one frame
+
+Pause, then press , to step back one frame and . to step forward. It's the quickest way to read a slide that flashed past.
+-
+
+### Check the speed
+
+\ shows the current speed. ' applies the Current Dynamic Speed, a second speed you keep on the General tab for when you want one key to switch between two paces.
+-
+
+### Get the panel out of the way
+
+Esc or Ctrl + Alt + H hides the widget, and the same key brings it back. If you'd rather have no panel at all, set Display Mode to Notification Only on the General tab.
+-
+
+### Mark the moment
+
+Ctrl + Alt + O adds a bookmark at the current time. Without an account it stays in this browser. Once you connect, new bookmarks sync to your account.
+-
+
+### Come back tomorrow
+
+Open the same video and it starts at the speed you left it on. Speed memory is on from the start, and a single speed for a whole playlist or course is one switch on the Advanced tab.
+
+## Five things you'll meet
+
+### The widget
+
+The floating panel on a video page. Click it to open it and drag it anywhere. On the General tab you choose its corner, its size (Normal, Compact or Minimal) and whether it opens on a click or on hover.
+
+### The popup
+
+What opens from the toolbar icon. It names the site you're on, says whether the extension runs there, and holds Pause on this site and the connect button. On a YouTube watch page it also offers a summary of the video.
+
+### Settings
+
+A full page in its own tab, split into tabs by topic. Most pages in these docs name the tab a setting is on, and the map below lists the tabs.
+
+### Display Mode
+
+Floating Widget is the default. Notification Only drops the panel and shows a small speed indicator whenever the speed changes, which suits you if you run everything from the keyboard.
+
+### The site's state
+
+The popup shows one of three words. Supported means the site is on the built-in list, Enabled means you switched it on there, and Not enabled means the extension isn't running. Enable on this site fixes the last one.
+
+## The keys, in one rule
+
+Letter and digit keys need Ctrl + Alt . That keeps them clear of the keys a site's own player uses. Only [ , ] , = , \ , ' , , , . and Esc work alone. Any key can move. Open the Keyboard Shortcuts tab, find the shortcut in its section and set the new key, with any mix of Ctrl , Shift and Alt . A key belongs to one shortcut only. Pick one that's taken and Settings names the shortcut holding it, with a link straight to it. Each shortcut has its own switch, and so does each section. Reset All puts every key and preset back. Add a ninth preset and it gets Ctrl + Alt + 9 . Default shortcuts lists every starting key.
+
+## Where each setting lives
+
+Settings opens in its own browser tab. These are its tabs and the page that explains each one.
+
+- General Display Mode, the widget's position, size and how it opens, your default speed and the Custom Speed boxes.
+- Keyboard Shortcuts Every key, a switch for each section, and your presets. A clash is refused with a message that names the other shortcut.
+- Appearance 20 colour schemes, 11 fonts that ship with the extension, 6 corner styles, 5 text sizes, compact mode and reduced motion.
+- Video Features Remember Volume, the Screenshot card, audio tools, comfort and accessibility, the study timer and playback automation.
+- Advanced One speed for a whole playlist or course, which starts off, and the Picture-in-Picture options.
+- Download & Capture Clip Recording, and Audio Download, which saves the sound as WebM or WAV but not MP3.
+- Site Settings The built-in Supported Sites list, for when the popup says a site isn't enabled.
+- Account & Sync The connect button, Enable Cloud Sync, and the Upload to Cloud and Load from Cloud buttons.
+- Privacy & Data Watch History, an explanation of the usage counters, Export My Data and Delete All Data.
+- Data Management Export Settings and Import Settings, where you pick Replace All or Merge.
+- AI Features The AI provider card, where you choose how each AI run is made.
+- YouTube, Netflix and LinkedIn One switch for each site extra. These tabs ask you to connect an account before they open.
+
+## With an account and without
+
+### Works the moment it's installed
+
+Speed, the presets, frame step, share timestamp, theater mode, bookmarks kept in this browser and the widget. The YouTube and LinkedIn extras that start on also run without an account.
+
+### Opens after you connect
+
+The A-B loop, Picture-in-Picture, audio boost, video filters, screenshots, auto-skip, notes with the time, cloud sync, the site tabs in Settings and the shared AI allowance.
+
+### How connecting works
+
+You never type a password into the extension. Press the connect button, sign in with Google on vcpeai.aoneahsan.com , check that both screens show the same code, and confirm. The code lasts 10 minutes.
+
+### Signing out
+
+Sign out disconnects this browser only. Your account stays, and so does every other browser you connected. With two-step sign-in on, a connected extension is trusted for 7 days, then asks you to connect again.
+
+### Plans
+
+Every feature works on Free. Pro and Team raise your daily AI runs and your AI level, and you buy them on the website's Plans page , never inside the extension.
+
+## The three sites with extras
+
+YouTube, Netflix and LinkedIn each get tools made for that one site. Every other site gets the core controls, and only those. On YouTube, each extra has its own switch, and most start on. On Netflix, every extra starts off. On LinkedIn, a tool that waits until you pick it is on, and a tool that changes the page or the feed stays off until you turn it on. Changed a switch? Reload the page on that site. The YouTube , Netflix and LinkedIn pages list each extra and where its switch sits. Embedded players count too. A YouTube or Vimeo player inside an article or a course page gets the floating controls, the keys and the right-click actions.
+
+## Three ways to run the AI features
+
+There are three AI features: a summary of a YouTube video from its captions, writing help on LinkedIn, and Speak. Each runs only when you start it, and you pick how on the AI provider card. Every playback control works without AI.
+
+### Shared allowance
+
+Needs a connected account. Your text goes to the Video Controls Plus server, which sends it to Anthropic, and each run uses one of your plan's daily runs. On Free the AI sometimes rests, and the card says so without touching your runs. On Pro and Team a second provider takes over instead.
+
+### Your own OpenAI or Anthropic key
+
+No account needed. The text goes straight from your browser to that provider, and there's no limit from the team.
+
+### Local (Ollama)
+
+Ollama on your own machine. The text stays on your device.
+
+### Speak
+
+Say a note instead of typing it, for up to 2 minutes, and read what was written before anything is saved. Speak runs on the shared allowance only, and the recording, its transcripts and the proposal are deleted within 24 hours.
+
+## Your data, briefly
+
+Your settings, shortcuts, the speed remembered for each video, your filter presets and your audio settings are stored in your browser. They reach your account only when you connect and turn sync on. The list of sites you paused never leaves the device you paused them on. A connected account keeps what you save: notes, bookmarks, watch-later items, uploaded screenshots and the video details you extract. Watch History is off for each account on each browser until you turn it on, on the Privacy & Data tab. Usage events are counted with or without an account, and on Firefox only after you allow technical and interaction data. An AI run sends the captions or the text you're drafting, never the video itself. Export My Data downloads everything as a JSON file. Delete All Data removes the account and everything stored under it, and it can't be undone. Privacy and permissions has the full table, service by service.
+
+## How updates reach you
+
+The store your browser installed it from sends new versions, and the browser installs them in the background. The extension also asks for an update when it starts, when you open the popup or Settings, and every 6 hours, then reloads once those are closed. You see a message only when your copy is older than a version marked as required. First comes a notice with the reason, a button for the store and a way to keep working. The next time you open the popup or Settings, the update screen stays until you update. An urgent release goes straight to that screen. The website moves to a new build on its own the next time you change page or come back to its tab. Updates and versions has the details.
+
+## When something goes wrong
+
+Each line opens the matching part of Troubleshooting . The first thing to try is always the same: check the site isn't paused in the popup, then reload the page.
+
+- The controls don't appear on a site Usually a paused site, a site that isn't enabled, or a hidden widget.
+- A letter or digit key does nothing Those keys need Ctrl + Alt . Only the brackets, the punctuation keys and Esc work alone.
+- The loop, boost, filters or screenshots are unavailable They open after you connect an account.
+- The connect tab didn't open Go back to the extension and open the page again from there.
+- The code on the website is different Cancel on the website and start again from the extension.
+- The connect request ran out of time The code lasts 10 minutes. Try again and confirm sooner.
+- You're connected, but your lists are empty Check which Google account is signed in on the website.
+- Firefox says it needs your permission Allow "website content" when Firefox asks, or in the add-on's permissions.
+- The speed stops at 4x Type the speed into the custom input instead. It goes up to 16x.
+- A Netflix or LinkedIn switch changed nothing Switches apply after you reload the page on that site.
+- The widget shows the old language Reload the video page that was open when you changed it.
+- A new key is refused The message names the shortcut that already holds the key.
+- Your shortcuts differ on another device Connect there, then open Settings once.
+
+## Words these docs use
+
+### Standard video
+
+A plain HTML5 video on a page, including one embedded from YouTube or Vimeo. A page without one gives the extension nothing to control.
+
+### Custom Speed
+
+Any speed from 0.1x to 16x, typed in. The step is always 0.1x.
+
+### Default Playback Speed
+
+The speed a new video loads at and the one = returns to.
+
+### Current Dynamic Speed
+
+A second speed you set on the General tab and apply with ' . It isn't the speed saved for the video.
+
+### Speed memory
+
+The speed the extension keeps for each video and applies the next time you open it.
+
+### Notification Only
+
+The display mode with no panel, just a small speed indicator when the speed changes.
+
+### Supported, Enabled, Not enabled
+
+The three states the popup shows for a site.
+
+### Cloud Sync
+
+Keeps your speeds, key bindings and site settings with your account. Upload to Cloud saves this device's copy, and Load from Cloud replaces it with the account's.
+
+### Replace All and Merge
+
+The two ways Import Settings restores a file: replace everything, or keep your current values where the file has none.
+
+### Shared allowance
+
+AI runs that go through our server and count against your plan's daily runs.
+
+### Required version
+
+A release you need. An older copy shows a notice first, then the update screen.
+
+### Connect code
+
+The short code the extension and the website both show while you connect. If the two differ, cancel.
+
+## Pick the next page.
+
+Getting started Install it, press your first key, and pause it on one site. Open article ↗ User guide Speed, A-B loop, audio boost, filters, screenshots and notes, one page each. Open article ↗ Keyboard shortcuts Every default key, and how to give a shortcut another key. Open article ↗ Platforms The extras on YouTube, Netflix and LinkedIn, and how other sites work. Open article ↗ AI features Video summaries and LinkedIn writing help, and what each one sends. Open article ↗ Account and sync How to connect your account, how sync works, how to delete your data. Open article ↗ Developers Access keys, the API, Claude and ChatGPT, webhooks and two-step sign-in. Open article ↗ Privacy and permissions What is recorded, and what each permission is for. Open article ↗ White-label and licensing Run Video Controls Plus under your own brand, or buy the source outright. Open article ↗ Troubleshooting What you see, why it happens, and the step that fixes it. Open article ↗ FAQ Short answers to the questions people ask first. Open article ↗ Changelog What changed in the last four releases. Open article ↗
+
+## Before you install
+
+### Do I need an account to change the speed?
+
+No. Speed, the preset speeds and frame step work as soon as the extension is installed.
+
+### Which sites does it work on?
+
+Any site that plays a standard HTML5 video, and videos embedded in other pages. YouTube, Netflix and LinkedIn also get tools of their own.
+
+### Why does a letter key do nothing?
+
+Letter and digit keys need Ctrl + Alt , so they don't fight the keys a site already uses. Only the bracket and punctuation keys and Esc work alone.
+
+### Does it record what I watch?
+
+Watch History is off until you turn it on. Things you save, such as a note or a watch-later item, keep the video's title and address. Usage events are sent with or without an account; on Firefox, only after you allow it. Privacy and permissions has the full list.
+
+### Where do I buy Pro?
+
+On the website's Plans page . Nothing is sold inside the extension or the Android app.
+
+Written by the Video Controls Plus team at Zaions , the products company of developer Ahsan Mahmood . Step-by-step guides for each platform live on the Video Controls Plus blog .
+Search the docs sitemap ↗
 
 ---
 
@@ -48,11 +325,38 @@ Visit Ahsan’s portfolio · Browse the other Zaions products
 
 Source: https://vcpeai-docs.aoneahsan.com/apps/
 
-01 / ZAIONS
+Get Video Controls Plus Video Controls Plus lives in your browser. Add it from the Chrome, Edge or Firefox store, open the website, and keep these guides a tab away.
 
-### Rent Party
+01 / Where it runs
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+## Pick your place.
+
+Chrome Web Store
+
+### Chrome, and other Chromium browsers
+
+The listing most people install from.
+Add to Chrome ↗ Firefox Add-ons
+
+### Firefox on your computer
+
+The same widget and speed keys, from Mozilla's add-on store.
+Add to Firefox ↗ Microsoft Edge Add-ons
+
+### Edge, at home or at work
+
+Including managed Windows machines that only allow the Edge store.
+Get it for Edge ↗ Website
+
+### The website
+
+Your account, plans and library. Connect the extension there to keep loops and notes.
+Open the website ↗ Documentation
+
+### These docs
+
+Every control, written down.
+You're reading it
 
 ---
 
@@ -74,6 +378,148 @@ Your account on the website has two new pages: Other apps , for tools you connec
 - New: two-step sign-in. A six-digit code from your phone after Google, ten recovery codes, and Remember this browser for 7 days if you tick it. With it on, the extension stays connected for 7 days at a time, then asks you to connect again. Two-step sign-in .
 
 Keys, assistants and webhooks are on every plan, Free included. Everything for developers is in Video Controls Plus for developers .
+
+## Website: page tours and How it works
+
+October 26, 2026
+Seven website pages now have a short tour you start from the header, and a new How it works page walks through Video Controls Plus in six steps. The extension itself is unchanged.
+
+- New: page tours. Home, Features, Plans, Install, Dashboard, Notes and Settings have a tour button in the header. Skip, close or jump to any step at any time. On a phone, each step opens as a bottom sheet.
+
+- New: How it works. Six steps with real screens, from your first video to connecting your account, at vcpeai.aoneahsan.com/how-it-works .
+
+- Changed: product news by email. The Privacy Policy (7.8.0) now lets the team email account holders about new features and updates. Every one of those emails has a one-click unsubscribe link.
+
+More in Website tours .
+
+## Version 16.3.0
+
+October 24, 2026
+The widget does a lot more now: comfort for your eyes and captions, study tools, your library, looks and zoom, voices and rooms, GIFs and clips, automatic playback, and watch parties. It also carries 16.1.0 and 16.2.0.
+
+- New: comfort for your eyes and captions. Comfort (View tab) warms the picture, makes colors clearer, restyles a site's own captions and adds a reading guide. It needs no account and sends nothing.
+
+- New: study tools beside the video. A Study timer runs focus rounds and breaks. On videos with captions, "Show transcript" lists them beside it and "Make chapters with AI" turns them into chapters for 1 AI run.
+
+- New: your library from the video. Connected, the Tools tab adds "Quiz at this moment", "Save a word", "Diary entry", "Learning path", "Collection" and "Search your library". Wiktionary looks up a saved word. It gets only the word.
+
+- New: looks, effects and zoom. Filters → "Looks & overlays" adds 20 color grades, four art looks, "Sharpen" and "Blur a region". "Zoom & fit" (View tab) needs no account. Some sites block filters on protected video.
+
+- New: voices and rooms that keep the speed. The Audio tab adds balance, five voices, four rooms, "Even loudness" and a limiter. They skip protected video.
+
+- New: GIFs and clips made on your device. Tools → "Capture & export" makes GIFs, clips, time-lapses, screenshot bursts and contact sheets, and "Annotate" marks screenshots. They skip protected video.
+
+- New: playback that runs on its own. Playback → "Automation" blocks autoplay, keeps a per-site speed, ramps speed and sets reminders, and Settings adds "Watch limits" and "One video at a time".
+
+- New: share & watch together. "Share this moment" gives a link and QR code. Watch together keeps play, pause, seeking and speed in step for up to 20 people. Everyone needs a connected account.
+
+- Fixed: auto-skip presses the skip buttons. The Settings auto-skip switches did nothing; now they press Netflix's and Prime Video's own Skip Intro, Skip Recap and next-episode buttons after your 0–2 s delay. They need a connected account.
+
+- Fixed: Netflix runs its own controls. Before, Netflix pages ran the ones for X.
+
+- Improved: a Docs link. Settings and the popup link the docs site.
+
+- Fixed: your language at once. Spanish, French and German screens show their language from the start.
+
+The guides for these changes: Make videos easier on your eyes with Comfort , Study with a timer, a transcript and chapters , Make GIFs, clips, time-lapses and contact sheets , Let playback run on its own with Automation .
+
+## Version 16.1.0
+
+October 20, 2026
+You can now say a note instead of typing it: on a video in the extension, and on the website and in the Android app, where Speak also fills flashcards, a report or a feature request. Every AI run now has a level, Spark, Pulse or Surge, and a new Plans page shows what each plan gives.
+
+- New: Speak a note on a video. On the widget's Tools tab, press "Speak a note", record up to 2 minutes, then check the note and save it. It's pinned where the video was when you started. The first time, a tab opens so you can allow the microphone once. You can switch Speak off in Settings → AI Features.
+
+- New: Speak on the website and in the Android app. Press Speak on Notes, Flashcards, Contact or Feature requests and say it instead of typing. You see what was heard and what it became. You decide what is kept. The Android app asks for the microphone only when you first press record.
+
+- New: AI levels: Spark, Pulse and Surge. Every AI run now has a level. It sets how much reasoning goes into the run, and your plan decides the level you get. The Plans page lists the level each plan gets, and the popup's AI Video Summary card and Settings on the website show your level and today's runs.
+
+- New: a Plans page. The new Plans page lists Free, Pro and Team, paid monthly or yearly. Every feature is on every plan, and Pro and Team raise the daily AI runs and the AI level. Choosing a plan opens the Contact page, and the Video Controls Plus team sets it up.
+
+- Improved: an AI pause says until when. On Free, when AI rests for a while, the card says "AI is resting until …" with the time. Your runs are untouched. Everything else works as usual. On Pro and Team, AI keeps working all day.
+
+- Improved: recordings are deleted within 24 hours. A Speak recording, its transcripts and the proposal are deleted within 24 hours, or at once when you press Discard. A recording that becomes a proposal uses 1 AI run, and a silent recording or a failed upload uses none. The Privacy Policy has the details.
+
+## Version 16.0.0
+
+October 3, 2026
+Your account now lives on our website, and the extension connects to it on Chrome, Edge and Firefox. Everyone connects once after this update. An account that existed before 16.0.0 opens empty until we finish moving the old cloud data, which follows this release. Nothing saved in your browser is affected.
+
+Update, 4 October 2026: The old cloud data migration completed. Connect with the same Google account to reach your migrated data. Anything saved only in your browser stays there.
+
+- New: connect the extension to your account. There is no sign-in inside the extension any more. Press Connect to your account , and a tab opens on vcpeai.aoneahsan.com. Sign in there with Google, check that the page and the extension show the same short code, and press Connect this browser . The code lasts 10 minutes. You do this once in each browser, and Sign out in the extension disconnects that browser only.
+
+- New: accounts on Firefox. The same steps work on Firefox, where there was no working sign-in before.
+
+- New: one switch for usage analytics. Settings → Privacy & Data has a Usage analytics switch. It is on by default, and it works with or without an account. Switch it off and the extension stops sending usage events, stops counting which sites, features and speeds you use, and stops the location lookup. Crash reports to Sentry have their own switch beside it, Third-Party Error Tracking .
+
+- Improved: Delete All Data deletes the account. In 15.3.0 the button removed your stored files, your profile, your synced settings and your usage data, and it left your notes, your watch-later items and the account itself. It now deletes the account, the files stored under it and everything saved under it.
+
+- Improved: the shared AI allowance is counted on our server. A connected account gets 3 runs a day on our key. With your own OpenAI or Anthropic key, or a local model, there is no limit from us and you do not need an account. The extension also no longer asks your browser for the identity permission.
+
+- Fixed: removing a synced watch-later item. In 15.3.0, removing a video from watch later did not remove it from your account once it had synced. Removing a video, or moving it up or down the list, now works on synced items.
+
+The guides for these changes: Account, sync, export and delete , Privacy and permissions .
+
+## Version 15.3.0
+
+October 3, 2026
+Netflix and LinkedIn menu actions now run at once, and Settings shows only the switches and shortcuts that do something. The website and the store descriptions were corrected to list only what the extension does today.
+
+- Improved: Netflix and LinkedIn actions run straight away. Opening a panel, starting a timer, exporting or downloading from the widget or the right-click menu now happens immediately. Before, most of these only switched the feature on and asked you to reload the page. On/off switches still apply after a reload.
+
+- Fixed: four LinkedIn tools that did nothing. Profile Backup, Message Export, Job Tracker and Job Alerts had a switch and a menu item and never ran. Each now performs its action from the menu. Response Tracker and Message Scheduler had no working part and were removed.
+
+- Improved: Settings that only show what works. The New Features page listed 127 switches, and only five of them changed anything. It now shows those five (gesture controls, VR / 360 mode, SponsorBlock, ad accelerator, scroll-wheel volume) with the scroll-wheel options. The Netflix switches are in the Netflix section, as before.
+
+- Improved: keyboard shortcuts that all do something. 64 shortcut entries that had no effect were removed from Settings. That frees their keys. The mini-mode key and the Player Overlay display option also did nothing and are gone, and the shortcut group that was titled "v10 Features" is now called Bookmarks. Ctrl + Alt + F now opens and closes the filters tab, and Ctrl + Alt + O adds a bookmark at the current moment.
+
+- New: info button on two more LinkedIn panels. The post performance overlay and the quick preview card now carry the same info button as the other panels, and it explains what the panel is and how to use it.
+
+- Improved: descriptions that match the extension. The website, its license catalog and the store listings named tools that are not in the extension yet. They now list only what you can use today, with the real shortcut keys and the features that need a sign-in.
+
+The guides for these changes: Video Controls Plus on LinkedIn , Default keyboard shortcuts .
+
+## Version 15.2.0
+
+September 27, 2026
+Every keyboard shortcut can be changed. A key can belong to only one shortcut, and your shortcuts follow you when you are signed in.
+
+- New: change any shortcut, one key per action. Every shortcut can be given another key in Settings, on the Keyboard Shortcuts tab. If the key you pick already belongs to another shortcut, you are told which one, with a link that takes you to it.
+
+- New: shortcuts follow you when signed in. Your key bindings are saved in this browser and, while you are signed in, to your account, so another device picks them up the next time you open Settings on it.
+
+- Fixed: announcements that never appeared. Four places where the Video Controls Plus team can post announcements (the Settings banner, the popup card, the one-time card and the opt-in notification) were showing nothing. They work now. Each one reads at most 20 entries.
+
+The guides for these changes: Change a keyboard shortcut .
+
+## Version 15.1.0
+
+August 7, 2026
+The team's other apps get a permanent home in Settings, and the promotional panel comes off the top of every Settings page, so only one banner can sit above your settings.
+
+- New: "More from the developer" tab. Settings has a new tab that collects the team's other apps in one place, with a logo, a short description and a link for each. Until now the list appeared only as one step of the welcome page, so skipping setup meant losing it. The list is bundled with the extension, and nothing is fetched to show it. Opening a product is not tracked.
+
+- New: "More apps" in the popup. A link at the bottom of the popup opens that tab directly.
+
+- Improved: a calmer Settings page. The promotional panel that sat above every Settings page moved into the new tab, so Settings opens to your settings. A banner that does appear there stands down while the "finish your setup" reminder is showing, so two are never stacked.
+
+- Improved: clearer store listings. The Chrome, Edge and Firefox listings now describe which parts of the extension link to the team's other apps, and the Chrome "contains ads" question is answered: self-promotion only, with no ad network, ad SDK or tracking involved.
+
+## Version 15.0.0
+
+July 13, 2026
+AI features arrive (video summaries and LinkedIn writing help), playback controls reach videos embedded on other sites, and every Netflix extra becomes opt-in.
+
+- New: AI features. A new AI Features tab lets you summarize videos and get LinkedIn writing help. Use a small daily allowance after you sign in, bring your own OpenAI or Anthropic key, or run a local model. Every AI feature falls back to the built-in generators when AI is not available.
+
+- New: controls for embedded videos. Floating controls, keyboard shortcuts and right-click actions now work on videos embedded in other websites, like YouTube or Vimeo players inside articles and courses. The extension loads into an embedded frame only when it contains a video.
+
+- Improved: Netflix features are opt-in. Netflix extras are off by default, and you turn on the ones you want in Settings, on the Netflix Features tab. Existing setups were reset once. That way everyone starts from the same place.
+
+- Improved: accurate Netflix watch-time and limits. Watch-time tracking and viewing limits now count only while a video is playing in a visible tab, so a background tab does not use up your daily limit.
+
+- Fixed: per-site pause stays on this device. The list of sites you paused the extension on no longer syncs across devices.
 
 ---
 
@@ -118,17 +564,15 @@ The team's other apps get a permanent home in Settings, and the promotional pane
 Source: https://vcpeai-docs.aoneahsan.com/changelog/15-2-0/
 
 September 27, 2026
-When the extension clears Netflix's "device isn't part of the Netflix Household" screen, Netflix hides its own player controls, so keyboard controls now take over in that case. Every keyboard shortcut can be changed. A key can belong to only one shortcut, and your shortcuts follow you when you are signed in.
+Every keyboard shortcut can be changed. A key can belong to only one shortcut, and your shortcuts follow you when you are signed in.
 
-- New: Netflix recovery controls. After the extension clears the Household screen, Netflix keeps its player controls hidden. Only then, keyboard controls switch on: Space to play or pause, ← / → for 10 seconds, Shift + ← / Shift + → for 1 minute, Ctrl + ← / Ctrl + → for 5 minutes, Ctrl + 0 to Ctrl + 9 to jump to the start or 10% to 90%, Ctrl + - to jump to 1 minute before the end, V for subtitles, B for the audio track, plus volume, mute and fullscreen. A small notice on the player tells you they are on and links to the full list.
-
-- New: change any shortcut, one key per action. Every shortcut, including the new Netflix ones, can be given another key in Settings, on the Keyboard Shortcuts tab. If the key you pick already belongs to another shortcut, you are told which one, with a link that takes you to it.
+- New: change any shortcut, one key per action. Every shortcut can be given another key in Settings, on the Keyboard Shortcuts tab. If the key you pick already belongs to another shortcut, you are told which one, with a link that takes you to it.
 
 - New: shortcuts follow you when signed in. Your key bindings are saved in this browser and, while you are signed in, to your account, so another device picks them up the next time you open Settings on it.
 
 - Fixed: announcements that never appeared. Four places where the Video Controls Plus team can post announcements (the Settings banner, the popup card, the one-time card and the opt-in notification) were showing nothing. They work now. Each one reads at most 20 entries.
 
-The guides for these changes: Video Controls Plus on Netflix , Change a keyboard shortcut .
+The guides for these changes: Change a keyboard shortcut .
 
 ---
 
@@ -240,11 +684,17 @@ The guides for these changes: Make videos easier on your eyes with Comfort , Stu
 
 Source: https://vcpeai-docs.aoneahsan.com/changelog/archive/
 
-01 / ZAIONS
+### 2026
 
-### Rent Party
-
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+- July 13 - Version 15.0.0
+- August 7 - Version 15.1.0
+- September 27 - Version 15.2.0
+- October 3 - Version 15.3.0
+- October 3 - Version 16.0.0
+- October 20 - Version 16.1.0
+- October 24 - Version 16.3.0
+- October 26 - Website: page tours and How it works
+- November 21 - Website: Other apps and two-step sign-in
 
 ---
 
@@ -2224,7 +2674,7 @@ Yes. The add-on needs Firefox 140 or newer, and connecting to your account works
 
 ## Does it work on Netflix?
 
-Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You turn them on in Settings, on the Netflix Features tab. See Netflix .
+Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You turn them on in Settings, on the Netflix features tab. See Netflix .
 
 ## Does Video Controls Plus collect my personal data?
 
@@ -2234,7 +2684,7 @@ Yes, some. Usage events are sent with or without an account, and your IP address
 
 Open Settings, go to the Privacy & Data tab, and click Delete All Data under Your Data . It deletes the account itself, the files stored under it and everything saved under it, so the extension has to be connected to your account. See Account and sync .
 Edit this page
-Last updated on Nov 30, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2530,13 +2980,9 @@ The browser sets these four. It decides whether each one is assigned, and you ch
 
 Suggested key What it does Alt + V Open the popup Ctrl + Shift + V ( Command + Shift + V on a Mac) Show or hide the floating controls Ctrl + Shift + P ( Command + Shift + P on a Mac) Picture-in-Picture on or off Ctrl + Shift + C ( Command + Shift + C on a Mac) Take a screenshot
 
-## Netflix
-
-Netflix has its own set, which switches on only in one case, and the table is on the Netflix page .
-
 To give one of these another key, see Change a shortcut .
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2556,7 +3002,7 @@ Open Settings, go to the Keyboard Shortcuts tab, and give the shortcut another k
 
 - Set the new key, with any mix of Ctrl , Shift and Alt .
 
-The sections, in order, are Speed Control, Advanced Controls, Preset Speeds, A-B Loop, Audio Controls, Filters & Screenshot, Navigation and Bookmarks, and then Netflix Recovery Controls in its own block.
+The sections, in order, are Speed Control, Advanced Controls, Preset Speeds, A-B Loop, Audio Controls, Filters & Screenshot and Navigation and Bookmarks.
 
 Letter and digit keys start on Ctrl + Alt so they stay clear of the site's player keys. You can take the modifiers off, and then it is up to you to keep clear of the site's keys.
 
@@ -2564,7 +3010,7 @@ Letter and digit keys start on Ctrl + Alt so they stay clear of the site's playe
 
 A key can belong to only one shortcut. If a key you pick already belongs to another shortcut, Settings tells you which one and takes you to it.
 
-The message names the key, the shortcut that holds it and its section, and links straight to that shortcut so you can move it. The rule covers every set at once, so a Netflix Recovery Controls key cannot double as a general one.
+The message names the key, the shortcut that holds it and its section, and links straight to that shortcut so you can move it. The rule covers every set at once.
 
 ## Switch shortcuts off
 
@@ -2577,8 +3023,6 @@ Preset speeds and their keys are edited on the same tab. Speed control covers th
 ## Go back to the defaults
 
 Click Reset All at the top of the tab. It asks you first and resets the preset speeds as well as the keys.
-
-The Netflix Recovery Controls section has its own Reset button, which resets only the Netflix keys.
 
 ## Your keys on another device
 
@@ -2594,7 +3038,7 @@ Every starting key is in Default shortcuts .
 
 The site pages start with YouTube .
 Edit this page
-Last updated on Oct 3, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2602,11 +3046,11 @@ Last updated on Oct 3, 2026
 
 Source: https://vcpeai-docs.aoneahsan.com/docs/platforms/linkedin/
 
-On LinkedIn it does a lot more than control a video: it scores your profile, tracks your job applications and exports your posts, and each tool runs the moment you pick it from the widget or the right-click menu. The core video controls work as on any site. The tools that are on by default run without an account. To switch one on or off you need the LinkedIn Features tab in Settings, and that tab needs an account ( what connecting adds ).
+On LinkedIn it does a lot more than control a video: it scores your profile, tracks your job applications and exports your posts, and each tool runs the moment you pick it from the widget or the right-click menu. The core video controls work as on any site. The tools that are on by default run without an account. To switch one on or off you need the LinkedIn features tab in Settings, and that tab needs an account ( what connecting adds ).
 
 ## The tools
 
-A tool opens its panel, or it exports or downloads, at once. Each of the 48 has its own section, with steps, an example and an FAQ, on the website's LinkedIn pages, starting with profile tools .
+A tool opens its panel, or it exports or downloads, at once. Each of the 48 has its own section, with what it does, the steps and its limits, on the website's LinkedIn pages, starting with profile tools .
 
 Tool What it does Default Profile Scorer Analyzes how complete your profile is On Headline Generator Generates headlines built around keywords On Job Tracker Tracks your job applications On Post Exporter Exports posts to CSV or JSON On Profile Backup Backs up your profile On Message Exporter Exports messages to CSV or JSON On Feed Filter Filters feed content Off Focus Mode Blocks distractions on LinkedIn Off
 
@@ -2618,7 +3062,7 @@ A tool that waits until you pick it is on by default. A tool that puts something
 
 - Open Settings.
 
-- Go to the LinkedIn Features tab.
+- Go to the LinkedIn features tab.
 
 - Connect an account if the tab asks you to.
 
@@ -2642,7 +3086,7 @@ The LinkedIn tools have no default keys. For the core video keys, Default shortc
 
 For the rest, see Other sites .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2650,7 +3094,7 @@ Last updated on Nov 27, 2026
 
 Source: https://vcpeai-docs.aoneahsan.com/docs/platforms/netflix/
 
-Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You switch them on the Netflix Features tab in Settings, which needs an account, and Account and sync covers that.
+Speed and the core controls work on Netflix; the Netflix extras are off until you switch them on. You switch them on the Netflix features tab in Settings, which needs an account, and Account and sync covers that.
 
 ## The core controls
 
@@ -2660,7 +3104,7 @@ Press ] to go 0.1x faster and [ to go 0.1x slower, with or without an account.
 
 - Open Settings.
 
-- Go to the Netflix Features tab.
+- Go to the Netflix features tab.
 
 - Connect an account if the tab asks you to.
 
@@ -2670,35 +3114,19 @@ Press ] to go 0.1x faster and [ to go 0.1x slower, with or without an account.
 
 On/off switches apply after that reload. Menu actions do not wait for one: opening a panel, starting a timer, exporting or downloading from the widget or the right-click menu happens at once.
 
-Each extra also has a "show in right-click menu" switch. The extras run only on netflix.com. Every one of the 50 is described, with where Netflix's own protection limits it, in the guide to every Netflix extra .
+Each extra also has a "show in right-click menu" switch. The extras run only on netflix.com. Every one of the 48 is described, with where Netflix's own protection limits it, in the guide to every Netflix extra .
 
-Extra What it does Default Skip Recap Skips "Previously on…" recaps Off Dual Subtitles Shows two subtitle languages at once Off Subtitle Downloader Downloads subtitles as SRT or VTT Off Sleep Timer Pauses after the number of minutes you set Off Episode Navigator Moves between episodes Off Watch Limits Sets a daily viewing limit Off Dialogue Boost Raises voices relative to music and effects Off
+Extra What it does Default Skip Recap Skips "Previously on…" recaps Off Dual Subtitles Shows two subtitle languages at once Off Subtitle Downloader Downloads subtitles as SRT or VTT Off Sleep Timer Pauses after the number of minutes you set Off Episode Navigator Moves between episodes Off Watch Limits Sets a daily viewing limit Off
 
 Watch Limits counts only while a video is playing in a visible tab. A background tab does not use up the daily limit.
 
-## Netflix recovery controls
-
-Netflix sometimes shows a "device isn't part of the Netflix Household" screen. When the extension clears that screen, Netflix keeps its own player controls hidden. Only then do the keyboard controls switch on.
-
-A small notice on the player tells you they are on and links to the full list.
-
-Key What it does Space Play or pause ← / → Back or forward 10 seconds Shift + ← / Shift + → Back or forward 1 minute Ctrl + ← / Ctrl + → Back or forward 5 minutes Ctrl + 0 Jump to the start Ctrl + 1 to Ctrl + 9 Jump to 10% through 90% Ctrl + - Jump to 1 minute before the end ↑ / ↓ Volume up or down M Mute or unmute F Fullscreen on or off V Next subtitle track, including off B Next audio track
-
-Each of these keys can be changed in Settings, on the Keyboard Shortcuts tab, under Netflix Recovery Controls . A key can belong to only one shortcut, so a recovery key cannot also be one of your general shortcuts.
-
-## Limits
-
-At any other time these keys are Netflix's own.
-
-The extension does not fix every Netflix error. It clears the Household screen and gives you keyboard controls.
-
 ## Related keys
 
-The general keys are in Default shortcuts , and any key, recovery or general, is moved in Change a shortcut .
+The general keys are in Default shortcuts , and Change a shortcut shows how to move any of them.
 
 Next site: LinkedIn .
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 23, 2026
 
 ---
 
@@ -2754,7 +3182,7 @@ Last updated on Oct 3, 2026
 
 Source: https://vcpeai-docs.aoneahsan.com/docs/platforms/youtube/
 
-On YouTube you get the same controls as everywhere and a set of extras made for YouTube: Comment Search, a Dislike Counter, a Channel Blocker and subtitle and thumbnail downloads are on from the start, and each one has its own switch in Settings. The extras that are on by default run without an account. Only the YouTube Features tab in Settings, where you switch them, needs an account, and Account and sync covers that.
+On YouTube you get the same controls as everywhere and a set of extras made for YouTube: Comment Search, a Dislike Counter, a Channel Blocker and subtitle and thumbnail downloads are on from the start, and each one has its own switch in Settings. The extras that are on by default run without an account. Only the YouTube features tab in Settings, where you switch them, needs an account, and Account and sync covers that.
 
 ## The core controls
 
@@ -2762,7 +3190,7 @@ Speed, the widget and the shortcuts work on YouTube as they do everywhere. Press
 
 ## What is on by default
 
-Most YouTube extras are on from the start. A few are off until you turn them on.
+25 of the 60 YouTube extras are on from the start. The other 35 are off until you turn them on.
 
 Extra What it does Default Dislike Counter Shows dislike counts, using the Return YouTube Dislike API On, and in the right-click menu Comment Search Searches within a video's comments On, and in the right-click menu Channel Blocker Keeps a channel out of your recommendations On, and in the right-click menu Thumbnail Downloader Downloads the video thumbnail On Subtitle Downloader Downloads the subtitles On Shorts Blocker Hides Shorts from the YouTube feed Off Auto Wide Always plays in YouTube's wide theater layout Off Ad Skip Clicks YouTube's own Skip Ad button when YouTube shows it Off
 
@@ -2772,11 +3200,11 @@ Ad Skip clicks the button YouTube shows. It does not remove ads, and it does not
 
 - Open Settings.
 
-- Go to the YouTube Features tab.
+- Go to the YouTube features tab.
 
 - Connect an account if the tab asks you to.
 
-The extras are grouped: Comments, Discovery & Blocking, Navigation, Viewing Experience, Player, Productivity, Learning, Analytics, Advanced and Downloads. What each of the 62 does, and where it stops, is in the guide to every YouTube extra .
+The extras are grouped: Comments, Discovery & Blocking, Navigation, Viewing Experience, Player, Productivity, Learning, Analytics, Advanced and Downloads. What each of the 60 does, and where it stops, is in the guide to every YouTube extra .
 
 Each extra has two switches.
 
@@ -2796,7 +3224,7 @@ Ctrl + Alt + X copies a link to the video with the current timestamp. The rest o
 
 Next: Netflix .
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2838,13 +3266,15 @@ Under Your Data on the same tab you can export or delete your data, and Account 
 
 ## Where your data lives
 
-Service What it holds Supabase The database and the sign-in for your account, and the live sync of a watch party FilesHub Stored screenshots, Speak recordings for up to 24 hours, and the email the team sends Sentry Crash reports; on Firefox, only after its technical and interaction data permission ipapi.co Receives your IP address for the daily location lookup; on Firefox, only after its technical and interaction data permission Anthropic, OpenAI and Groq The text of an AI run you start, and the audio or transcripts of a Speak recording. AI features says which one gets what.
+Service What it holds Supabase The database and the sign-in for your account, and the live sync of a watch party FilesHub Stored screenshots, Speak recordings for up to 24 hours, and the email the team sends Sentry Crash reports; on Firefox, only after its technical and interaction data permission ipapi.co Receives your IP address for the daily location lookup; on Firefox, only after its technical and interaction data permission Anthropic, OpenAI and Groq The text of an AI run you start, and the audio or transcripts of a Speak recording. AI features says which one gets what. Native Update Our own service. From version 16.10.0 it receives a random install id and the extension's version when you open one of the extension's pages, and answers with the oldest version we still support. On Firefox, only after its technical and interaction data permission aoneahsan.com What you send through Request & Report in Settings, after you approve the connection there. It appears on a public board with your name.
 
-Five features contact a service of their own, each only while you use the feature: SponsorBlock ( sponsor.ajay.app ), Netflix subtitle translation or dual subtitles ( api.mymemory.translated.net ), Netflix ratings with your own key ( www.omdbapi.com ), an AI summary that has to fetch a video's captions ( video.google.com/timedtext ), and Look up in the widget's Save a word ( en.wiktionary.org ), which receives only the one word you typed. The policy's section 5.9 lists one more service, for a feature these docs do not cover yet.
+Five features contact a service of their own, each only while you use the feature: SponsorBlock ( sponsor.ajay.app ), Netflix subtitle translation or dual subtitles ( api.mymemory.translated.net ), Netflix ratings with your own key ( www.omdbapi.com ), an AI summary that has to fetch a video's captions ( video.google.com/timedtext ), and Look up in the widget's Save a word ( en.wiktionary.org ), which receives only the one word you typed.
+
+Dislike Counter is on from the start and contacts Return YouTube Dislike ( returnyoutubedislikeapi.com ) each time you open a YouTube video. It sends the video's id. Turn it off on the YouTube features tab and nothing is sent. Sponsor Timeline, off by default, also asks SponsorBlock. If you let the extension read captions aloud with one of your browser's online voices, the lines being read go to your browser's maker. The policy's section 5.9 has the whole list.
 
 ## What is not collected
 
-The policy lists these as not collected: the videos you watch (unless you turn on Watch History), video content or media files apart from a screenshot you choose to upload, your browsing on pages where the extension does nothing, passwords, payment information, and the content of pages you visit apart from text you send to an AI feature yourself and what the five features above send to their own services.
+The policy lists these as not collected: the videos you watch (unless you turn on Watch History), video content or media files apart from a screenshot you choose to upload, your browsing on pages where the extension does nothing, passwords, payment information, and the content of pages you visit apart from text you send to an AI feature yourself and what the features above send to their own services.
 
 Your data is not sold.
 
@@ -2889,7 +3319,7 @@ Settings has a tab that lists other apps from the same team. The list comes with
 - Contact the team
 
 Edit this page
-Last updated on Nov 30, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3109,9 +3539,9 @@ Key What it does Ctrl + Alt + A Set the start point (A) Ctrl + Alt + B Set the e
 
 You pick the mode on the widget's Loop tab. Its labels use the extension's selected language ( change the language ).
 
-Mode What happens at B Forever The part repeats until you turn the loop off Once The part repeats one time Times The part repeats the number of times you set, from 1 to 20
+Mode What happens at B Forever The part repeats until you turn the loop off Once The part repeats one time A number, such as 5× The part repeats the number of times you set, from 1 to 20
 
-With Times, a progress indicator shows how far through the repeats you are, and the count stops at 20, so for more, use Forever and turn it off yourself with Ctrl + Alt + L .
+With a number, a progress indicator shows how far through the repeats you are, and the count stops at 20, so for more, use Forever and turn it off yourself with Ctrl + Alt + L .
 
 ## Related keys
 
@@ -3119,7 +3549,7 @@ With Times, a progress indicator shows how far through the repeats you are, and 
 
 Next: Audio boost .
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3243,7 +3673,7 @@ Switch Default What it does Auto Skip Intro Off Clicks the intro skip button Aut
 
 ## Set the delay
 
-Skip Delay is how long the extension waits after the button appears, and 2 seconds is the longest.
+Skip Delay (ms) is how long the extension waits after the button appears, and 2 seconds is the longest.
 
 Option What it does Instant (0ms) Skips with no wait Fast (250ms) Waits 250ms Normal (500ms) Waits 500ms. This is the default. Slow (1s) Waits 1 second Very slow (2s) Waits 2 seconds
 
@@ -3251,11 +3681,11 @@ Pick a slower delay if you like to see the button before it goes.
 
 ## Skip by hand
 
-Press Ctrl + Alt + S to skip the intro yourself, or click Skip Intro on the widget's Smart tab; the key works on Netflix and Prime Video only.
+Press Ctrl + Alt + S to skip the intro yourself, or click Skip intro on the widget's Smart tab; the key works on Netflix and Prime Video only.
 
 ## Other skipping
 
-Control What it skips Where Silence Skip The silent parts of a video Widget, Smart tab, Silence Skip SponsorBlock Sponsor segments Settings, New Features tab, which needs an account
+Control What it skips Where Silence Skip The silent parts of a video Widget, Smart tab, Silence skip SponsorBlock Sponsor segments Settings, New Features tab, which needs an account
 
 Silence Skip works without an account.
 
@@ -3265,7 +3695,7 @@ Ctrl + Alt + S is the only skip key. Its row is in Default shortcuts , and Chang
 
 Next: Display and widget .
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3381,7 +3811,7 @@ You choose how the controls appear on the page in Settings, on the General tab u
 
 Mode What you see on the page Floating Widget The widget, a control panel you can drag anywhere on the page. This is the default. Notification Only A small speed indicator when the speed changes, and no panel
 
-The widget's Tools tab has the same choice under Display & Theme , where the two modes are labeled Floating and Notify .
+The widget's Tools tab has the same choice under Display Mode , where the two modes are labeled Floating and Notify .
 
 Notification Only suits you when you drive everything from the keyboard, you already know your keys, and you want nothing sitting on top of the page while the video plays.
 
@@ -3419,7 +3849,7 @@ Key What it does Esc Hide or show the widget Ctrl + Alt + H Hide or show the wid
 
 The starting keys are listed in Default shortcuts , and Change a shortcut shows how to move them.
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4023,7 +4453,7 @@ Yes, a royalty of 7% of the gross revenue Video Controls Plus earns, not countin
 
 ## Does my copy keep the YouTube, Netflix and LinkedIn extras?
 
-Yes. Your copy carries the same three registries as Video Controls Plus: 62 YouTube extras, 52 Netflix extras and 48 LinkedIn tools, with the same defaults. Netflix extras start off, as they do here.
+Yes. Your copy carries the same three registries as Video Controls Plus: 60 YouTube extras, 48 Netflix extras and 48 LinkedIn tools, with the same defaults. Netflix extras start off, as they do here.
 
 ## Will the stores accept my copy?
 
@@ -4167,7 +4597,7 @@ A license does not include the source code, and it is not exclusive: we may lice
 
 These are the parts a license runs for you, and the parts a buyout hands over. They are specific to this product, so you can judge the work before you ask.
 
-Part What it is today The extension One codebase built with WXT, React and TypeScript: Manifest V3 for Chrome and Edge, Manifest V2 for Firefox. No remote code; every library ships inside the package, which is what the Chrome Web Store requires. Site tools Three feature registries: 62 YouTube extras, 52 Netflix extras (50 with a switch, all off at install) and 48 LinkedIn tools. Each registry entry drives the switch in Settings, the widget tab and the right-click menu. Sign-in No password in the extension. A person signs in with Google on the companion website, and the extension connects with a short code shown on both screens. The same flow works on Chrome, Edge and Firefox. The companion website Built with Vite and React: the account pages the extension connects to, notes, bookmarks, watch later, plans and the developer pages. The backend Postgres with row-level security, a schema written in Drizzle, and server functions for AI runs, file uploads, email, payments, the API, the assistant (MCP) address and webhooks.
+Part What it is today The extension One codebase built with WXT, React and TypeScript: Manifest V3 for Chrome and Edge, Manifest V2 for Firefox. No remote code; every library ships inside the package, which is what the Chrome Web Store requires. Site tools Three feature registries: 60 YouTube extras, 48 Netflix extras (all off at install) and 48 LinkedIn tools. Each registry entry drives the switch in Settings, the widget tab and the right-click menu. Sign-in No password in the extension. A person signs in with Google on the companion website, and the extension connects with a short code shown on both screens. The same flow works on Chrome, Edge and Firefox. The companion website Built with Vite and React: the account pages the extension connects to, notes, bookmarks, watch later, plans and the developer pages. The backend Postgres with row-level security, a schema written in Drizzle, and server functions for AI runs, file uploads, email, payments, the API, the assistant (MCP) address and webhooks.
 
 The Android app is not part of the browser-extension group.
 
@@ -4193,11 +4623,130 @@ Last updated on Nov 27, 2026
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/
 
+Beyond the player / Zaions Zaions makes products for jobs beyond online video. Look around. This page shows the other products from the same team, from a messaging app and a property game to developer packages and cleanup tools. Open a card to see what that product does, where it runs and the limit that matters before you visit it, then follow the link to the product's own site. These products have their own accounts and workflows; seeing them here does not mean they connect to Video Controls Plus. Choose a grid to browse, a list to read each product in order, or a table to compare names, categories and platforms. All three views show the same products. You can change the view without losing your place.
+
+## 24 other products
+
 01 / ZAIONS
 
 ### Rent Party
 
 Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+02 / ZAIONS
+
+### LifeWell
+
+Each person you care about gets a page, and a family tree joins them up. On the web and Android. Visit LifeWell ↗ Details →
+03 / ZAIONS
+
+### Native Update
+
+If you ship a Capacitor app, this sends the new bundle to phones without waiting on a store review. Visit Native Update ↗ Details →
+04 / ZAIONS
+
+### Ahsan Mahmood
+
+He makes the extension these pages explain. His own site shows what else he has shipped since January 2018. Visit aoneahsan.com ↗ Details →
+05 / ZAIONS
+
+### LabFlow
+
+Register the patient, log the order, test the sample, release the result: a diagnostic lab's day in one system. Visit LabFlow ↗ Details →
+06 / ZAIONS
+
+### ZTools
+
+A toolbox for jobs a video extension doesn't do: format some code, encode a string, pick a random name from a list. Visit ZTools ↗ Details →
+07 / ZAIONS
+
+### windowsweep
+
+Run npx windowsweep and read through 33 sections of Windows leftovers; the dry run removes nothing. Visit windowsweep ↗ Details →
+08 / ZAIONS
+
+### AchatAI
+
+Chat on the web or Android with people you choose. An anonymous room needs no account at all. Visit AchatAI ↗ Details →
+09 / ZAIONS
+
+### ClearHire
+
+A past employer can confirm your job title and dates here, and the resume builder exports PDF and DOCX. Visit ClearHire ↗ Details →
+10 / ZAIONS
+
+### NetCage
+
+Say one Android app should stay offline on weekday mornings: set that rule here, and the rest of the phone stays connected. Visit NetCage ↗ Details →
+11 / ZAIONS
+
+### HabitForge
+
+Stop checking in and the rope frays; keep going and it thickens. The leaderboard is yours to leave. Visit HabitForge ↗ Details →
+12 / ZAIONS
+
+### Empora
+
+For WooCommerce stores: one WordPress plugin, the modules you choose, and a web dashboard for the licences. Visit Empora ↗ Details →
+13 / ZAIONS
+
+### Trizlink
+
+Pick your own slug, get a QR code with it, and point the same link somewhere else later. Visit Trizlink ↗ Details →
+14 / ZAIONS
+
+### CallVault
+
+Records Android calls where the phone allows it, and keeps them on the phone unless you turn on cloud backup. Visit CallVault ↗ Details →
+15 / ZAIONS
+
+### PregnancyPal
+
+Blood pressure, kicks, symptoms and visits, logged week by week through a pregnancy. Visit PregnancyPal ↗ Details →
+16 / ZAIONS
+
+### Tilawah
+
+Learn Tajweed from recorded lessons, or book a live session and recite one to one, in your own timezone. Visit Tilawah ↗ Details →
+17 / ZAIONS
+
+### macleanup
+
+28 numbered sections of Mac clutter. Look through them, try the dry run, then decide. Visit macleanup ↗ Details →
+18 / ZAIONS
+
+### linux-cleanup
+
+An AppImage, a .deb or one npx command: whichever you use, a scan or a dry run never deletes. Visit linux-cleanup ↗ Details →
+19 / ZAIONS
+
+### Waylock
+
+Not public yet: an Android planner that orders your stops and opens the route in Google Maps. Visit Waylock ↗ Details →
+20 / ZAIONS
+
+### Capacitor Auth Manager
+
+One npm package for Google sign-in in a Capacitor app. Google is the only provider in version 4. Visit Capacitor Auth Manager ↗ Details →
+21 / ZAIONS
+
+### Eat This
+
+Ask it for iron, or for something at breakfast. It shows what one serving gives, and a cheap pick. Visit Eat This ↗ Details →
+22 / ZAIONS
+
+### SlackVault
+
+Read-only on the Slack side: it copies your team's messages out and can't post, edit or delete any. Visit SlackVault ↗ Details →
+23 / ZAIONS
+
+### SMS App
+
+Load numbers from a CSV, write the message once, release the job. Your Android phone does the sending. Visit SMS App ↗ Details →
+24 / ZAIONS
+
+### Strata Storage
+
+One npm package, no dependencies: localStorage, IndexedDB, cookies and native storage behind the same API. Visit Strata Storage ↗ Details →
 
 ---
 
@@ -4205,11 +4754,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/achat/
 
-01 / ZAIONS
+More from Zaions / web-app
+Chat on the web or Android with people you choose. An anonymous room needs no account at all.
+Open AchatAI ↗ AchatAI lets you message the people you choose on the web and Android. No number needed. You can find someone by username, an invite link or a QR code, so exchanging phone numbers is not the first step. If you want to start a room before setting up an account, anonymous rooms are available too. That makes it a different kind of control from the one Video Controls Plus gives you: here you choose who you talk to and how they find you, while the extension lets you choose how a video plays. The products sit together because the Zaions team makes both, and each has its own place to start. Open AchatAI to see its messaging flow. A conversation starts there, not inside the video player.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## AchatAI
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Chat on the web or Android with people you choose. An anonymous room needs no account at all.
+Visit AchatAI ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4217,11 +4771,15 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
 
-01 / ZAIONS
+More from Zaions / developer
+He makes the extension these pages explain. His own site shows what else he has shipped since January 2018.
+Open aoneahsan.com ↗ Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, who works with clients worldwide. He has 29 products live on the web, Google Play and the Chrome, Firefox and Edge stores, and he designed, built and shipped each one. Video Controls Plus is one of them. He offers nine engineering services. Each job is scoped on a call before he quotes it, and small, well-defined features start at $800. You get the repository with its full history, a README a second developer can start from and thirty days of bug fixes at no charge. Visit aoneahsan.com to see his work and get in touch.
 
-### Rent Party
+## Ahsan Mahmood
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+He makes the extension these pages explain. His own site shows what else he has shipped since January 2018.
+Visit aoneahsan.com ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4229,11 +4787,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/callvault/
 
-01 / ZAIONS
+More from Zaions / mobile-app
+Records Android calls where the phone allows it, and keeps them on the phone unless you turn on cloud backup.
+Open CallVault ↗ CallVault keeps a phone-call library on Android. Play one back. It records through the audio source your phone makes available, then gives you playback, search, notes and export for the calls that were captured. The available audio source matters: the app cannot promise the same recording result on every phone. You can leave recordings on the phone, and private cloud backup is a separate switch you enable if you want it. That is a useful distinction when a call contains details you need to find later, but you also want to decide where its recording lives. Video Controls Plus keeps controls and learning notes around online video; CallVault deals with calls on an Android device. They are separate products from the same team. Open CallVault to inspect its phone library and backup choice.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## CallVault
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Records Android calls where the phone allows it, and keeps them on the phone unless you turn on cloud backup.
+Visit CallVault ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4241,11 +4804,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
 
-01 / ZAIONS
+More from Zaions / package
+One npm package for Google sign-in in a Capacitor app. Google is the only provider in version 4.
+Open Capacitor Auth Manager ↗ Capacitor Auth Manager gives an app one call for Google sign-in across web, Android and iOS. One call, three platforms. It is a package for people building Capacitor apps, and it does not require Firebase as a dependency. The same interface is the point: you can keep the sign-in call in one place while the platform underneath changes, without maintaining three different calls in your application code. Google only. Version 3.x enables Google as its provider. That limit is useful to know before choosing it for an app that also needs another identity provider. Video Controls Plus has its own account connection; this package is a separate developer product and does not add a sign-in method to the extension. Read the Capacitor Auth Manager package for its installation and platform instructions.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Capacitor Auth Manager
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+One npm package for Google sign-in in a Capacitor app. Google is the only provider in version 4.
+Visit Capacitor Auth Manager ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4253,11 +4821,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/clearhire/
 
-01 / ZAIONS
+More from Zaions / web-app
+A past employer can confirm your job title and dates here, and the resume builder exports PDF and DOCX.
+Open ClearHire ↗ ClearHire helps you turn structured work history into an ATS-friendly resume. Keep the evidence. You enter the roles and evidence behind your experience, then use its builder and checks to shape the document an employer will read, with career tools for tasks such as writing a stronger bullet and checking an existing resume. That is a different sort of study record from notes attached to a video. If you watched a course with Video Controls Plus and need to describe a real skill you gained, ClearHire gives you a place to work on the resume itself. The products do not transfer notes or claim to verify a course for you. ClearHire also lists verified-employment workflows that add trust to a profile. Open ClearHire to build or check a resume.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## ClearHire
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+A past employer can confirm your job title and dates here, and the resume builder exports PDF and DOCX.
+Visit ClearHire ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4265,11 +4838,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/eatthis/
 
-01 / ZAIONS
+More from Zaions / mobile-app
+Ask it for iron, or for something at breakfast. It shows what one serving gives, and a cheap pick.
+Open Eat This ↗ Eat This helps you look for food by nutrient, feeling or time of day. Start with one serving. Instead of starting with a long food list, you can begin with what you are trying to understand and see how much of a nutrient one serving provides, then compare that with a cheaper pick among the choices it presents. This is a food information product, separate from the playback controls in Video Controls Plus. The common thread is a direct answer to the task in front of you: set the speed when you are watching, or inspect the serving when you are choosing food. A food question that calls for medical judgment belongs with a doctor; the product names that boundary. Open Eat This to search its food information.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Eat This
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Ask it for iron, or for something at breakfast. It shows what one serving gives, and a cheap pick.
+Visit Eat This ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4277,11 +4855,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/empora/
 
-01 / ZAIONS
+More from Zaions / wordpress-plugin-saas
+For WooCommerce stores: one WordPress plugin, the modules you choose, and a web dashboard for the licences.
+Open Empora ↗ Empora puts WooCommerce modules inside one WordPress plugin, and you choose which parts belong in your store instead of treating every module as an all-or-nothing install. Pick a module. Start with the job your store needs done. Then switch on that module and leave the others out. Its web dashboard handles licences and optional store connections. That dashboard serves store administration; it is not a video account or a Video Controls Plus feature. If you manage a WooCommerce shop, inspect the available modules and decide which store connection you actually want before enabling one. A store owner can examine the modules one at a time, which is more useful than switching on a feature whose effect they have not checked. Open Empora to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Empora
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+For WooCommerce stores: one WordPress plugin, the modules you choose, and a web dashboard for the licences.
+Visit Empora ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4289,11 +4872,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/habitforge/
 
-01 / ZAIONS
+More from Zaions / web-app
+Stop checking in and the rope frays; keep going and it thickens. The leaderboard is yours to leave.
+Open HabitForge ↗ HabitForge makes a habit visible as a rope, and each check-in thickens it; a missed stretch leaves a frayed part you can see when you look back over the days. The shape gives you a record of consistency without asking you to calculate a streak yourself. Keep going from there. Friends, challenges and a leaderboard are available, and you can leave the leaderboard. The same account works on web and Android. Video Controls Plus can hold notes about a lesson you watched; HabitForge is where you record whether you did the recurring thing afterward. The products keep those records separately. A frayed section still tells you where the routine broke; it does not erase the earlier check-ins that made the rope. Open HabitForge to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## HabitForge
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Stop checking in and the rope frays; keep going and it thickens. The leaderboard is yours to leave.
+Visit HabitForge ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4301,11 +4889,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/labflow/
 
-01 / ZAIONS
+More from Zaions / web-app
+Register the patient, log the order, test the sample, release the result: a diagnostic lab's day in one system.
+Open LabFlow ↗ LabFlow follows diagnostic lab work from the patient and order through the sample, result and validation, where a draft result has a different place from one released to a patient. That distinction matters when several people handle the same sample. Follow the handoff. Billing, inventory and quality control sit in the same system. LabFlow is for the people operating a diagnostic laboratory; it is not a personal health tracker and it does not interpret a video lesson. Visit it to inspect how an order moves to a released result and which staff actions belong in that path. That release step is for laboratory staff to verify, so a patient-facing result has a clear status in the workflow. Open LabFlow to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## LabFlow
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Register the patient, log the order, test the sample, release the result: a diagnostic lab's day in one system.
+Visit LabFlow ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4313,11 +4906,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/lifewell/
 
-01 / ZAIONS
+More from Zaions / web-app
+Each person you care about gets a page, and a family tree joins them up. On the web and Android.
+Open LifeWell ↗ LifeWell keeps the people and moments of your life in one place. Each person who matters gets a page with what they told you and what they like, and a family tree grows across the generations. Photos and notes stay with their people and days. The everyday, health, mind and life stages are there too, if you want them. LifeWell runs on the web and Android with an account of its own, so a note you take on a video in Video Controls Plus stays there, and a memory you write in LifeWell stays in LifeWell. Open LifeWell to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## LifeWell
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Each person you care about gets a page, and a family tree joins them up. On the web and Android.
+Visit LifeWell ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4325,11 +4923,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/linux-cleanup/
 
-01 / ZAIONS
+More from Zaions / desktop-app-cli
+An AppImage, a .deb or one npx command: whichever you use, a scan or a dry run never deletes.
+Open linux-cleanup ↗ linux-cleanup shows the Linux cache paths it can remove before a real run, and you can inspect its limits, scan and run a dry run first. Those first two steps never delete. Read the paths before pressing on. The desktop app is available for x86_64 Linux as AppImage and .deb, with a receipt after a real run. The MIT-licensed command line runs with npx. This is maintenance for your computer, separate from the browser controls in Video Controls Plus. If you want to understand exactly what a cleanup would touch, begin with the preview rather than a removal. A receipt gives you a record of what happened after the run, which a bare promise to clean the machine would not. Open linux-cleanup to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## linux-cleanup
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+An AppImage, a .deb or one npx command: whichever you use, a scan or a dry run never deletes.
+Visit linux-cleanup ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4337,11 +4940,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/macleanup/
 
-01 / ZAIONS
+More from Zaions / desktop-app-cli
+28 numbered sections of Mac clutter. Look through them, try the dry run, then decide.
+Open macleanup ↗ macleanup is a macOS cleanup tool with a real dry run before removal, and it shows its cleanup sections so you can inspect the intended work, and it refuses personal folders unconditionally. That boundary is part of the product, not a setting you have to remember to turn on. Check first. The project is for maintaining a Mac, not managing browser video. If you want to free space, read the section list and dry-run result before deciding whether to carry out a real cleanup. Video Controls Plus and macleanup come from the same maker but do not share settings or a workflow. The dry run gives you a concrete list to consider; the refusal of personal folders remains in place for the real run. Open macleanup to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## macleanup
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+28 numbered sections of Mac clutter. Look through them, try the dry run, then decide.
+Visit macleanup ↗
+← Back to all products
 
 ---
 
@@ -4349,11 +4957,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/native-update/
 
-01 / ZAIONS
+More from Zaions / saas-package
+If you ship a Capacitor app, this sends the new bundle to phones without waiting on a store review.
+Open Native Update ↗ Native Update sends Capacitor app bundles between store releases, so app builders can publish a bundle for an installed app rather than waiting for a store listing to carry every web-layer change. The project also covers in-app store-update and review prompts. Start with the release path. It has a self-hostable backend and is open source. That makes it a developer product with a release process to configure, not an update button for Video Controls Plus users. If you build Capacitor apps, read its platform and backend instructions before choosing how your own app will receive an update. The store still has its own release path, so the package describes both bundle delivery and the prompts around that store update. Open Native Update to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Native Update
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+If you ship a Capacitor app, this sends the new bundle to phones without waiting on a store review.
+Visit Native Update ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4361,11 +4974,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/netcage/
 
-01 / ZAIONS
+More from Zaions / mobile-app
+Say one Android app should stay offline on weekday mornings: set that rule here, and the rest of the phone stays connected.
+Open NetCage ↗ NetCage lets you choose which Android apps may use Wi-Fi, mobile data or both, and a rule can stop one selected app from connecting while the rest of the phone stays online. You can group apps into profiles and apply rules on chosen days and times. Pick the app first. The control lives at the Android app-connection level. It does not change a website player or the way Video Controls Plus connects to your account. If your concern is when a phone app should reach the network, inspect the rule targets and schedule before you switch a profile on. A scheduled profile is useful when the same connection rule should apply at some times of day and not at others. Open NetCage to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## NetCage
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Say one Android app should stay offline on weekday mornings: set that rule here, and the rest of the phone stays connected.
+Visit NetCage ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4373,11 +4991,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/pregnancypal/
 
-01 / ZAIONS
+More from Zaions / web-app
+Blood pressure, kicks, symptoms and visits, logged week by week through a pregnancy.
+Open PregnancyPal ↗ PregnancyPal gives you a place to follow pregnancy week by week, where you can record symptoms, mood, vitals and appointments, and keep nutrition and exercise information beside the week you are in. The entries can become a doctor-friendly PDF when you need to bring your record to an appointment. Keep the dates together. This is a personal tracking product, not medical advice or a replacement for a clinician. It has its own record and workflow; nothing from a Video Controls Plus video or note is added automatically. Visit PregnancyPal to see the week view and the information you can record. The PDF is a way to carry your own observations into a conversation, where a clinician can ask about their context. Open PregnancyPal to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## PregnancyPal
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Blood pressure, kicks, symptoms and visits, logged week by week through a pregnancy.
+Visit PregnancyPal ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4385,11 +5008,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/rentparty/
 
-01 / ZAIONS
+More from Zaions / web-app
+Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait.
+Open Rent Party ↗ Rent Party is a property-trading game you can pause and return to another day, whether you pass one phone around, play against CPU characters or open an online room. When play stops, the game keeps the bank and deeds in place for the next session. Return to the same game. That pause-and-resume detail matters more than a long list of game modes if everyone needs to put the phone down. Rent Party is a game from the Zaions team; Video Controls Plus is an extension for online video. They have separate sessions and controls. Open Rent Party to choose how the players will join. The next player can take a turn without having to rebuild the last session from memory or reassign every property. Open Rent Party to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Rent Party
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait.
+Visit Rent Party ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4397,11 +5025,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/slackvault/
 
-01 / ZAIONS
+More from Zaions / browser-extension
+Read-only on the Slack side: it copies your team's messages out and can't post, edit or delete any.
+Open SlackVault ↗ SlackVault copies the messages, threads and reactions your Slack plan still returns into a Firebase project your team owns. It syncs every 15 minutes while the browser is open, and picks up what it missed on the next run. Every permission it asks Slack for is read-only, so it cannot post, edit or delete anything. You can export one channel or the whole archive as JSON, CSV, HTML or Markdown, and import an official Slack export. It costs $0, on one plan. Open SlackVault to see how to set it up.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## SlackVault
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Read-only on the Slack side: it copies your team's messages out and can't post, edit or delete any.
+Visit SlackVault ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4409,11 +5042,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/smsapp/
 
-01 / ZAIONS
+More from Zaions / mobile-app
+Load numbers from a CSV, write the message once, release the job. Your Android phone does the sending.
+Open SMS App ↗ SMS App sends one text to many ordinary Pakistani mobile numbers from your own Android phone. You build a job from your contacts, a CSV file or numbers you type, and nothing sends until you release it. While a job runs, the phone leaves gaps between the messages, and you can pause, resume or cancel. It is an Android app with a web dashboard. It has nothing to do with your Video Controls Plus account, which cannot send a text. Open SMS App to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## SMS App
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Load numbers from a CSV, write the message once, release the job. Your Android phone does the sending.
+Visit SMS App ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4421,11 +5059,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/strata-storage/
 
-01 / ZAIONS
+More from Zaions / package
+One npm package, no dependencies: localStorage, IndexedDB, cookies and native storage behind the same API.
+Open Strata Storage ↗ Strata Storage gives developers one interface over browser storage and native device storage, and the package covers localStorage, IndexedDB and cookies on the web, with Keychain and Keystore on native platforms. It has zero dependencies. Choose the layer that fits the data. A shared API can make storage calls consistent across web, iOS and Android while those layers keep their different properties. This is a package for app builders, not a new Video Controls Plus setting. Read the package instructions to decide which layer and persistence behavior your app needs. The native secure stores and web stores are different places; one interface does not make their security properties identical. Open Strata Storage to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Strata Storage
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+One npm package, no dependencies: localStorage, IndexedDB, cookies and native storage behind the same API.
+Visit Strata Storage ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4433,11 +5076,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/tilawah/
 
-01 / ZAIONS
+More from Zaions / web-app
+Learn Tajweed from recorded lessons, or book a live session and recite one to one, in your own timezone.
+Open Tilawah ↗ Tilawah offers recorded Tajweed and Tafseer lessons you can follow at your own pace, and progress tracking shows which lessons you have worked through without needing a scheduled live session. If you want a person to listen to your recitation, live one-on-one sessions can be booked in your timezone. Pick the lesson or session. Those are two different ways to learn: replay a recording when it suits you, or set a time with a teacher. Tilawah keeps that learning flow in its own product, while Video Controls Plus can adjust playback on standard online video, but it does not enroll you in a Tilawah lesson or connect the accounts. Check the time. The booked session uses the learner’s timezone, so the time shown for a live lesson needs to be checked before booking. Open Tilawah to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Tilawah
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Learn Tajweed from recorded lessons, or book a live session and recite one to one, in your own timezone.
+Visit Tilawah ↗
+← Back to all products
 
 ---
 
@@ -4445,11 +5093,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/trizlink/
 
-01 / ZAIONS
+More from Zaions / web-app
+Pick your own slug, get a QR code with it, and point the same link somewhere else later.
+Open Trizlink ↗ Trizlink keeps short links, a link-in-bio page and click analytics in one product. You can make a branded short link with a custom slug or put several destinations on one page. When a link is used, its click record helps you see what happened. Choose the destination. Custom domains and built-in utilities are also listed. A Trizlink URL is a link you manage there; it is not a video control, and Video Controls Plus does not create or report its clicks. Visit Trizlink if you need a shorter address or one page for several links. A branded slug can make the destination easier to recognize, while the analytics tell you whether people used that address. Open Trizlink to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Trizlink
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Pick your own slug, get a QR code with it, and point the same link somewhere else later.
+Visit Trizlink ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4457,11 +5110,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/waylock/
 
-01 / ZAIONS
+More from Zaions / mobile-app
+Not public yet: an Android planner that orders your stops and opens the route in Google Maps.
+Open Waylock ↗ Waylock is an Android route planner that puts your stops in order and opens them in Google Maps. It is in internal testing, so there is no public install yet. Two controls are planned. One holds a stop you choose in place while the others are reordered around it. The other keeps your chosen route on the map after a wrong turn, beside the option to return to it or take a new one. Open Waylock to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## Waylock
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Not public yet: an Android planner that orders your stops and opens the route in Google Maps.
+Visit Waylock ↗ Read its docs ↗
+← Back to all products
 
 ---
 
@@ -4469,11 +5127,16 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/windowsweep/
 
-01 / ZAIONS
+More from Zaions / desktop-app-cli
+Run npx windowsweep and read through 33 sections of Windows leftovers; the dry run removes nothing.
+Open windowsweep ↗ windowsweep names every Windows cleanup path before touching one, and its 33 sections include a real dry run, and personal files are chosen row by row rather than silently included. It makes no network calls. Read the planned changes first. You can run it with npx or use a Windows desktop app. A cleanup session belongs on the computer whose paths you want to inspect; it is separate from Video Controls Plus in the browser. Begin with the dry run, look at each section and only then decide whether a real cleanup is right for that machine. The row-by-row choice for personal files makes the real run a decision you can inspect, rather than an invisible default. Open windowsweep to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## windowsweep
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+Run npx windowsweep and read through 33 sections of Windows leftovers; the dry run removes nothing.
+Visit windowsweep ↗
+← Back to all products
 
 ---
 
@@ -4481,8 +5144,13 @@ Three ways in: pass one phone around, play the CPU or open a room online. Stop a
 
 Source: https://vcpeai-docs.aoneahsan.com/ecosystem/ztools/
 
-01 / ZAIONS
+More from Zaions / web-app
+A toolbox for jobs a video extension doesn't do: format some code, encode a string, pick a random name from a list.
+Open ZTools ↗ ZTools keeps formatters, converters, encoders and generators in one place: on the web, on Google Play and in the Chrome Web Store. Many of the tools run in your browser. Others send your file or text to a server, and each tool says which. Two tools that used to be on the Video Controls Plus website live there now: the thumbnail downloader and video to GIF. If you want to convert a clip rather than control how it plays, start there. Open ZTools to explore its own product page.
+ANOTHER ZAIONS PRODUCT
 
-### Rent Party
+## ZTools
 
-Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait. Visit Rent Party ↗ Details →
+A toolbox for jobs a video extension doesn't do: format some code, encode a string, pick a random name from a list.
+Visit ZTools ↗ Read its docs ↗
+← Back to all products
