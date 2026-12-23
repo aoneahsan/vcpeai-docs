@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import Translate, { translate } from '@docusaurus/Translate';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import { usePluginData } from '@docusaurus/useGlobalData';
 import { PRIMARY_PLATFORM, SECONDARY_PLATFORMS } from '../data/platforms';
 import { GUIDES, homeText, INTRO, QUESTIONS, SECTIONS, STEPS } from '../data/home';
 import { updated } from '../data/home-updated.json';
@@ -19,8 +19,7 @@ const DESCRIPTION = translate({
 
 /** The docs front page: what is covered, four first steps, guides by job, the manual blocks, every section, and questions before installing. */
 export default function Home(): React.JSX.Element {
-  const { i18n } = useDocusaurusContext();
-  const date = new Intl.DateTimeFormat(i18n.localeConfigs[i18n.currentLocale]?.htmlLang ?? i18n.currentLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updated));
+  const { homeDate: date } = usePluginData('vcpeai-discovery') as { homeDate: string };
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: QUESTIONS.map((id) => ({
     '@type': 'Question', name: homeText(`q${id}`), acceptedAnswer: { '@type': 'Answer', text: plain(homeText(`a${id}`)) } })) };
   return <Layout title={translate({ id: 'home.pageTitle', message: 'A manual for every control and key', description: 'The docs home page title, before the site name' })} description={DESCRIPTION}>

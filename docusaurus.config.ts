@@ -234,7 +234,7 @@ function assertNoLocalPaths(outDir: string, siteDir: string): void {
   }
 }
 
-function discoveryPlugin({ siteDir }: LoadContext): Plugin {
+function discoveryPlugin({ siteDir, i18n }: LoadContext): Plugin {
   let hasListedBlogPosts = false;
   return {
     name: 'vcpeai-discovery',
@@ -279,7 +279,10 @@ function discoveryPlugin({ siteDir }: LoadContext): Plugin {
       const posts = listedEntries(postsContent);
       hasListedBlogPosts = updates.length > 0;
 
-      actions.setGlobalData({ docGroups, updates, posts });
+      // Written here, so the home page does not load the browser's date data to print one date.
+      const homeDate = new Intl.DateTimeFormat(i18n.localeConfigs[i18n.currentLocale]?.htmlLang ?? i18n.currentLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(homeUpdated));
+
+      actions.setGlobalData({ docGroups, updates, posts, homeDate });
     },
     async postBuild({ outDir }) {
       assertNoLocalPaths(outDir, siteDir);
@@ -302,6 +305,19 @@ function discoveryPlugin({ siteDir }: LoadContext): Plugin {
         .replace('<channel>', `<channel>\n        <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>`);
       await fs.writeFile(path.join(outDir, 'feed.xml'), feed);
     },
+  };
+}
+
+/**
+ * The classic theme loads its code colouring with every page, whether the page shows code or not. This leaves that start-up
+ * module out; `src/theme/CodeBlock` loads the languages with the first code block instead.
+ */
+function codeColoursWithCodePlugin(): Plugin {
+  return {
+    name: 'vcpeai-code-colours-with-code',
+    configureWebpack: () => ({
+      resolve: { alias: { [path.join(path.dirname(require.resolve('@docusaurus/theme-classic')), 'prism-include-languages.js')]: false } },
+    }),
   };
 }
 
@@ -338,6 +354,7 @@ const config: Config = {
   // The redirects keep every address search engines still ask for answering (tag pages, SA-P31/P32).
   plugins: [
     discoveryPlugin,
+    codeColoursWithCodePlugin,
     ...(HAS_POSTS ? [POSTS_BLOG] : []),
     ['@docusaurus/plugin-client-redirects', { redirects: seoRedirects() }],
   ],
