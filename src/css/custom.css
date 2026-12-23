@@ -127,7 +127,7 @@
 @media (max-width: 996px) {
   .navbar__toggle, .navbar-sidebar__close, .navbar-sidebar__brand button { min-width: 2.75rem; min-height: 2.75rem; justify-content: center; }
   .navbar__toggle { display: inline-flex; align-items: center; }
-  .navbar__search-input, .navbar-sidebar__back, main input[name='q'] { min-height: 2.75rem; }
+  .navbar__search-input, .navbar-sidebar__back, main input[type='search'] { min-height: 2.75rem; }
   .theme-doc-toc-mobile > button { min-height: 2.75rem; }
   .footer__link-item > svg { flex: none; }
   .footer__link-item { display: flex; align-items: center; min-height: 2.75rem; line-height: 1.35; }
