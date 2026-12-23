@@ -26,6 +26,7 @@ deprecated `whatwg-encoding`. The advisories are about very large or deeply nest
 site is built, on our own pages, and nothing of them reaches a visitor.
 
 - **Re-check when:** `cheerio`, `css-select` or Docusaurus is upgraded.
+- **Tried 2026-12-24:** forcing `domutils` 4.1.2 stops the build, `cheerio` 1.2.0 in the search plugin can't use it.
 - **Remove:** take the version that asks for a fixed `domutils`, run the build and the audit, then delete this section.
 
 ## Workaround — `NODE_OPTIONS=--no-experimental-webstorage` in `build`
