@@ -57,9 +57,14 @@
 :root:lang(ar) .navbar__brand, :root:lang(ur) .navbar__brand { text-transform: none; letter-spacing: normal; }
 :root:lang(ar) .theme-doc-markdown, :root:lang(ur) .theme-doc-markdown { line-height: 1.8; }
 :root:lang(ur) .theme-doc-markdown { line-height: 2.25; }
-:root:lang(ar) .theme-doc-markdown h1, :root:lang(ar) .theme-doc-markdown h2,
-:root:lang(ar) .theme-doc-markdown h3, :root:lang(ur) .theme-doc-markdown h1,
-:root:lang(ur) .theme-doc-markdown h2, :root:lang(ur) .theme-doc-markdown h3 { line-height: 1.5; }
+/* Headings are set tight for Latin letters; taller scripts would run into the next line. */
+:root:lang(ar) main :is(h1, h2, h3, a > strong) { line-height: 1.5; letter-spacing: normal; }
+:root:lang(hi) main :is(h1, h2, h3, a > strong) { line-height: 1.35; letter-spacing: normal; }
+:root:lang(ur) main :is(h1, h2, h3, a > strong) { line-height: 2; letter-spacing: normal; }
+:root:lang(ur) main :is(p, li, td, small) { line-height: 2.2; }
+:root:lang(ar) .vcp-eyebrow, :root:lang(ur) .vcp-eyebrow { letter-spacing: normal; }
+/* The sidebar cuts long labels off, and with them the feet of Nastaliq letters. */
+:root:lang(ur) .menu__link, :root:lang(ur) .menu__link * { line-height: 2.2; }
 :root:lang(ar) .theme-doc-markdown code, :root:lang(ur) .theme-doc-markdown code,
 :root:lang(ar) .theme-doc-markdown pre, :root:lang(ur) .theme-doc-markdown pre { direction: ltr; unicode-bidi: isolate; }
 [data-theme='dark'] {
