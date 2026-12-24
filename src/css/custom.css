@@ -63,6 +63,12 @@
 :root:lang(ur) main :is(h1, h2, h3, a > strong) { line-height: 2; letter-spacing: normal; }
 :root:lang(ur) main :is(p, li, td, small) { line-height: 2.2; }
 :root:lang(ar) .vcp-eyebrow, :root:lang(ur) .vcp-eyebrow { letter-spacing: normal; }
+/* The headline face has no Cyrillic, and its stand-in is a third wider. */
+:root:lang(ru) .theme-doc-markdown h1 { font-size: clamp(2.2rem, 4.6vw, 4.6rem); }
+:root:lang(ru) .theme-doc-markdown h2 { font-size: clamp(1.75rem, 3.2vw, 3.2rem); }
+@media (max-width: 479px) {
+  :root:not(:lang(en)) main :is(h1, h2, h3) { hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+}
 /* The sidebar cuts long labels off, and with them the feet of Nastaliq letters. */
 :root:lang(ur) .menu__link, :root:lang(ur) .menu__link * { line-height: 2.2; }
 :root:lang(ar) .theme-doc-markdown code, :root:lang(ur) .theme-doc-markdown code,
@@ -111,6 +117,7 @@
 .footer__link-item { font-family: var(--vcp-body); max-width: 100%; overflow-wrap: anywhere; }
 .footer__copyright { border-top: 1px solid var(--vcp-rule); padding-top: 1.5rem; text-align: start; color: var(--vcp-stage-muted); }
 .theme-doc-markdown h1 { font-size: clamp(3.5rem, 6vw, 6rem); line-height: .95; }
+@media (max-width: 374px) { .theme-doc-markdown h1 { font-size: 2.6rem; } }
 .theme-doc-markdown h2 { font-size: clamp(2.5rem, 4vw, 4rem); line-height: .95; }
 .theme-doc-markdown h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1; }
 .theme-doc-markdown { background: var(--vcp-paper); border: 1px solid var(--vcp-rule); padding: clamp(1.5rem, 3vw, 3rem); }
@@ -159,7 +166,9 @@
 .vcp-showcase-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .vcp-showcase-track > article { box-sizing: border-box; flex: 0 0 100%; min-width: 0; display: flex; gap: clamp(1rem, 4vw, 3rem); align-items: start; padding: clamp(1rem, 3vw, 3rem); background: var(--vcp-paper); color: var(--vcp-ink); scroll-snap-align: start; }
 .vcp-showcase-track img { flex: none; object-fit: contain; }
-.vcp-showcase-track h3 { font: 700 clamp(2rem, 4vw, 3rem)/1 var(--vcp-display); margin: .4rem 0 1rem; }
+/* Product names are always in Latin letters, so they keep the Latin headline face in every language. */
+.vcp-showcase-track h3 { font: 700 clamp(2rem, 4vw, 3rem)/1 'Barlow Condensed', 'Arial Narrow', sans-serif; margin: .4rem 0 1rem; }
+@media (max-width: 479px) { .vcp-showcase-track h3 { font-size: 1.6rem; } }
 .vcp-showcase-track h3 a, .vcp-showcase-track article a { color: var(--vcp-link); }
 .vcp-showcase-track p { max-width: 60ch; }
 .vcp-showcase-number { font: 700 .75rem/1.4 var(--vcp-code); letter-spacing: .08em; text-transform: uppercase; color: var(--vcp-link); }
