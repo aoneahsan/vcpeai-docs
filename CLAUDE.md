@@ -1,6 +1,11 @@
 # Video Controls Plus Documentation Site Guide
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-24
+
+| Context | Value |
+|---|---|
+| Last optimized | 2026-12-24 |
+| Next routine optimization eligible | 2027-01-23 |
 
 This public repository builds the Video Controls Plus Docusaurus site, served at
 `https://vcpeai-docs.aoneahsan.com` from GitHub Pages. `CLAUDE.md` and `AGENTS.md` are mirrors; read
