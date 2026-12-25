@@ -50,15 +50,15 @@
       "mainOrder": 3,
       "visitName": "Native Update",
       "category": "saas-package",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "liveUrl": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "logo": "/ecosystem/native-update.svg",
       "card": "If you ship a Capacitor app, this sends the new bundle to phones without waiting on a store review.",
       "heading": "What does Native Update do?",
       "paragraphs": [
         "Native Update sends Capacitor app bundles between store releases, so app builders can publish a bundle for an installed app rather than waiting for a store listing to carry every web-layer change. The project also covers in-app store-update and review prompts. Start with the release path.",
         "It has a self-hostable backend and is open source. That makes it a developer product with a release process to configure, not an update button for Video Controls Plus users. If you build Capacitor apps, read its platform and backend instructions before choosing how your own app will receive an update. The store still has its own release path, so the package describes both bundle delivery and the prompts around that store update.",
-        "Open [Native Update](https://nativeupdate.aoneahsan.com) to explore its own product page."
+        "Open [Native Update](https://nativeupdate.com) to explore its own product page."
       ],
       "platformLabel": "Web and npm",
       "updated": "2026-12-20"
@@ -230,15 +230,15 @@
       "mainOrder": 13,
       "visitName": "Empora",
       "category": "wordpress-plugin-saas",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "liveUrl": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "logo": "/ecosystem/empora.svg",
       "card": "For WooCommerce stores: one WordPress plugin, the modules you choose, and a web dashboard for the licences.",
       "heading": "What does Empora do?",
       "paragraphs": [
         "Empora puts WooCommerce modules inside one WordPress plugin, and you choose which parts belong in your store instead of treating every module as an all-or-nothing install. Pick a module. Start with the job your store needs done. Then switch on that module and leave the others out.",
         "Its web dashboard handles licences and optional store connections. That dashboard serves store administration; it is not a video account or a Video Controls Plus feature. If you manage a WooCommerce shop, inspect the available modules and decide which store connection you actually want before enabling one. A store owner can examine the modules one at a time, which is more useful than switching on a feature whose effect they have not checked.",
-        "Open [Empora](https://empora.aoneahsan.com) to explore its own product page."
+        "Open [Empora](https://emporacommerce.com) to explore its own product page."
       ],
       "platformLabel": "WordPress / WooCommerce",
       "updated": "2026-12-20"

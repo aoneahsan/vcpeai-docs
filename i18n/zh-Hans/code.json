@@ -569,7 +569,7 @@
     "message": "它的网页控制台管理授权和可选的商店连接。这个控制台用于商店管理，不是视频账户，也不是 Video Controls Plus 的功能。如果你经营 WooCommerce 商店，启用连接前先查看可用模块，决定哪些连接确实需要。逐项检查模块，比在不了解效果时全部开启更有用。"
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "打开 [Empora](https://empora.aoneahsan.com) 了解它的产品页面。"
+    "message": "打开 [Empora](https://emporacommerce.com) 了解它的产品页面。"
   },
   "ecosystem.product.habitforge.card": {
     "message": "停止打卡，绳子就会磨散；坚持下去，它会越来越粗。排行榜可以随时退出。"
@@ -677,7 +677,7 @@
     "message": "它的后端可以自行托管，项目也开源。这意味着它是一款需要配置发布流程的开发者产品，不是给 Video Controls Plus 用户使用的更新按钮。如果你开发 Capacitor 应用，请先阅读平台和后端说明，再决定自己的应用如何接收更新。商店仍有独立的发布流程，因此软件包同时说明资源包交付和商店更新周围的提示。"
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "打开 [Native Update](https://nativeupdate.aoneahsan.com) 了解它的产品页面。"
+    "message": "打开 [Native Update](https://nativeupdate.com) 了解它的产品页面。"
   },
   "ecosystem.product.netcage.card": {
     "message": "想让某个 Android 应用在工作日早上断网？在这里设好规则，手机其他部分照常联网。"

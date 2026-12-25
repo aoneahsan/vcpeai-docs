@@ -566,7 +566,7 @@
     "message": "اس کا ویب ڈیش بورڈ لائسنس اور اختیاری اسٹور کنکشن سنبھالتا ہے۔ یہ اسٹور کے انتظام کے لیے ہے؛ نہ ویڈیو اکاؤنٹ ہے نہ Video Controls Plus کی سہولت۔ WooCommerce اسٹور چلاتے ہیں تو دستیاب ماڈیول دیکھیں اور کسی کنکشن کو فعال کرنے سے پہلے طے کریں کہ واقعی کس کی ضرورت ہے۔ اسٹور کا مالک ہر ماڈیول الگ جانچ سکتا ہے؛ یہ بغیر اثر سمجھے کوئی سہولت آن کرنے سے بہتر ہے۔"
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "اس پروڈکٹ کا صفحہ دیکھنے کے لیے [Empora](https://empora.aoneahsan.com) کھولیں۔"
+    "message": "اس پروڈکٹ کا صفحہ دیکھنے کے لیے [Empora](https://emporacommerce.com) کھولیں۔"
   },
   "ecosystem.product.empora.platformLabel": {
     "message": "WordPress / WooCommerce"
@@ -674,7 +674,7 @@
     "message": "اس کا backend خود host کیا جا سکتا ہے اور یہ open source ہے۔ یوں یہ ڈویلپرز کی پروڈکٹ ہے جس کی ریلیز ترتیب دینی پڑتی ہے، Video Controls Plus کے صارفین کے لیے اپ ڈیٹ بٹن نہیں۔ Capacitor ایپ بناتے ہیں تو اپنی ایپ کو اپ ڈیٹ پہنچانے کا طریقہ چننے سے پہلے اس کے پلیٹ فارم اور backend کی ہدایات پڑھیں۔ اسٹور کی اپنی ریلیز راہ بھی برقرار رہتی ہے؛ اس لیے پیکیج بنڈل کی فراہمی اور اسٹور اپ ڈیٹ سے متعلق درخواستیں، دونوں بیان کرتا ہے۔"
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "اس پروڈکٹ کا صفحہ دیکھنے کے لیے [Native Update](https://nativeupdate.aoneahsan.com) کھولیں۔"
+    "message": "اس پروڈکٹ کا صفحہ دیکھنے کے لیے [Native Update](https://nativeupdate.com) کھولیں۔"
   },
   "ecosystem.product.native-update.platformLabel": {
     "message": "ویب اور npm"

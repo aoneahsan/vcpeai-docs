@@ -680,7 +680,7 @@
     "message": "इसका वेब डैशबोर्ड लाइसेंस और दुकान के वैकल्पिक कनेक्शन सँभालता है। यह दुकान के प्रबंधन के लिए है; न यह वीडियो खाता है, न Video Controls Plus की सुविधा। WooCommerce दुकान चलाने पर उपलब्ध मॉड्यूल देखें और किसी कनेक्शन को चालू करने से पहले तय करें कि उसकी सचमुच ज़रूरत है या नहीं। एक-एक मॉड्यूल जाँचना, बिना असर समझे सब चालू कर देने से बेहतर है।"
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "इसके बारे में जानने के लिए [Empora](https://empora.aoneahsan.com) का पेज खोलें।"
+    "message": "इसके बारे में जानने के लिए [Empora](https://emporacommerce.com) का पेज खोलें।"
   },
   "ecosystem.product.empora.platformLabel": {
     "message": "WordPress / WooCommerce"
@@ -788,7 +788,7 @@
     "message": "इसका बैकएंड अपने सर्वर पर चलाया जा सकता है और यह ओपन सोर्स है। यह डेवलपर उत्पाद है जिसकी रिलीज़ प्रक्रिया सेट करनी पड़ती है; Video Controls Plus इस्तेमाल करने वालों के लिए अपडेट बटन नहीं। Capacitor ऐप बनाने पर पहले प्लेटफ़ॉर्म और बैकएंड के निर्देश पढ़ें, फिर तय करें कि आपका ऐप अपडेट कैसे लेगा। स्टोर का अपना रिलीज़ रास्ता बना रहता है, इसलिए पैकेज बंडल पहुँचाने और स्टोर अपडेट के संकेत, दोनों को समझाता है।"
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "इसके बारे में जानने के लिए [Native Update](https://nativeupdate.aoneahsan.com) का पेज खोलें।"
+    "message": "इसके बारे में जानने के लिए [Native Update](https://nativeupdate.com) का पेज खोलें।"
   },
   "ecosystem.product.native-update.platformLabel": {
     "message": "वेब और npm"

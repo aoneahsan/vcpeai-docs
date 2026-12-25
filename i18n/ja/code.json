@@ -740,7 +740,7 @@
     "message": "ウェブの管理画面ではライセンスと任意のストア連携を扱います。ストア管理用の画面であり、Video Controls Plus のアカウントや機能ではありません。WooCommerce ショップを管理するなら、各モジュールの効果を確かめ、必要な接続だけを選んでください。一つずつ確認してから有効にできます。"
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "製品の内容は [Empora](https://empora.aoneahsan.com) で確認できます。"
+    "message": "製品の内容は [Empora](https://emporacommerce.com) で確認できます。"
   },
   "ecosystem.product.habitforge.card": {
     "message": "記録をやめるとロープはほつれ、続けると太くなります。ランキングはいつでも抜けられます。"
@@ -830,7 +830,7 @@
     "message": "自分でホストできるバックエンドを備えるオープンソース製品です。設定が必要な開発者向けの公開手順であり、Video Controls Plus 利用者の更新ボタンではありません。Capacitor アプリを作る場合は、アプリへの更新の届け方を決める前に、各プラットフォームとバックエンドの説明を読んでください。ストアにも独自の公開手順があるため、バンドル配信とストア更新に伴う案内の両方を説明しています。"
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "製品の案内は [Native Update](https://nativeupdate.aoneahsan.com) で確認できます。"
+    "message": "製品の案内は [Native Update](https://nativeupdate.com) で確認できます。"
   },
   "ecosystem.product.netcage.card": {
     "message": "平日の朝だけ、ある Android アプリをオフラインにしたい。そんなルールをここで作れます。ほかの通信はそのままです。"

@@ -683,7 +683,7 @@
     "message": "تدير لوحة الويب التراخيص واتصالات المتاجر الاختيارية. وهي مخصصة لإدارة المتجر، وليست حسابًا للفيديو أو ميزة في Video Controls Plus. إذا كنت تدير متجر WooCommerce، فافحص الوحدات المتاحة وحدد الاتصال الذي تحتاجه قبل تفعيله. يمكنك تقييم كل وحدة على حدة بدل تشغيل وظيفة لم تتحقق من أثرها."
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "افتح [Empora](https://empora.aoneahsan.com) لاستكشاف صفحة المنتج."
+    "message": "افتح [Empora](https://emporacommerce.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.habitforge.card": {
     "message": "إن توقفت عن التسجيل تنسّل الحبل، وإن واصلت ازداد سماكة. ويمكنك مغادرة لوحة المتصدرين متى شئت."
@@ -791,7 +791,7 @@
     "message": "للمشروع خلفية يمكن استضافتها ذاتيًا، وهو مفتوح المصدر. لذلك فهو منتج للمطوّرين له مسار إصدار يجب إعداده، وليس زر تحديث لمستخدمي Video Controls Plus. إذا كنت تبني تطبيقات Capacitor، فاقرأ تعليمات المنصات والخلفية قبل أن تقرر كيف سيتلقى تطبيقك التحديثات. يبقى لإصدار المتجر مساره المستقل."
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "افتح [Native Update](https://nativeupdate.aoneahsan.com) لاستكشاف صفحة المنتج."
+    "message": "افتح [Native Update](https://nativeupdate.com) لاستكشاف صفحة المنتج."
   },
   "ecosystem.product.netcage.card": {
     "message": "تريد أن يبقى تطبيق Android بلا إنترنت صباح أيام العمل؟ ضع القاعدة هنا، ويبقى باقي الهاتف متصلًا."

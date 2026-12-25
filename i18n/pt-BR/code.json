@@ -680,7 +680,7 @@
     "message": "O painel web gerencia licenças e conexões opcionais com a loja. Ele serve à administração da loja; não é uma conta de vídeo nem um recurso do Video Controls Plus. Se você administra uma loja WooCommerce, examine os módulos disponíveis e decida qual conexão quer usar antes de ativá-la. Avaliar um módulo de cada vez ajuda mais do que ligar um recurso sem conferir seu efeito."
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "Abra o [Empora](https://empora.aoneahsan.com) para conhecer a página do produto."
+    "message": "Abra o [Empora](https://emporacommerce.com) para conhecer a página do produto."
   },
   "ecosystem.product.empora.platformLabel": {
     "message": "WordPress / WooCommerce"
@@ -788,7 +788,7 @@
     "message": "Ele tem um backend que você pode hospedar por conta própria e é de código aberto. É um produto para desenvolvedores com um processo de lançamento a configurar, não um botão de atualização para usuários do Video Controls Plus. Se você desenvolve aplicativos Capacitor, leia as instruções de plataforma e backend antes de escolher como seu aplicativo receberá atualizações. A loja ainda tem seu próprio caminho de lançamento; por isso, o pacote descreve tanto a entrega dos arquivos quanto os avisos ligados à atualização pela loja."
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "Abra o [Native Update](https://nativeupdate.aoneahsan.com) para conhecer a página do produto."
+    "message": "Abra o [Native Update](https://nativeupdate.com) para conhecer a página do produto."
   },
   "ecosystem.product.native-update.platformLabel": {
     "message": "Web e npm"

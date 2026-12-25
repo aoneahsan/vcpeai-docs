@@ -680,7 +680,7 @@
     "message": "Son tableau de bord web gère les licences et les connexions facultatives à la boutique. Il sert à administrer un commerce ; ce n’est ni un compte vidéo ni une fonction de Video Controls Plus. Si vous gérez une boutique WooCommerce, examinez les modules disponibles et la connexion dont vous avez réellement besoin avant de l’activer. Vous pouvez les évaluer un par un, plutôt que d’activer une fonction sans en avoir vérifié l’effet."
   },
   "ecosystem.product.empora.paragraph.3": {
-    "message": "Ouvrez [Empora](https://empora.aoneahsan.com) pour découvrir sa page."
+    "message": "Ouvrez [Empora](https://emporacommerce.com) pour découvrir sa page."
   },
   "ecosystem.product.empora.platformLabel": {
     "message": "WordPress / WooCommerce"
@@ -788,7 +788,7 @@
     "message": "Le serveur peut être hébergé par vos soins et le projet est open source. C’est un produit pour les développeurs, dont le processus de publication doit être configuré ; ce n’est pas un bouton de mise à jour destiné aux utilisateurs de Video Controls Plus. Si vous créez des applications Capacitor, lisez les instructions sur les plateformes et le serveur avant de choisir comment votre application recevra les mises à jour. La boutique suit toujours son propre parcours de publication : le produit explique la livraison des paquets et les invitations liées aux mises à jour en boutique."
   },
   "ecosystem.product.native-update.paragraph.3": {
-    "message": "Ouvrez [Native Update](https://nativeupdate.aoneahsan.com) pour découvrir sa page."
+    "message": "Ouvrez [Native Update](https://nativeupdate.com) pour découvrir sa page."
   },
   "ecosystem.product.native-update.platformLabel": {
     "message": "Web et npm"
