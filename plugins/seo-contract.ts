@@ -106,6 +106,9 @@ function textFiles(dir: string, base = dir): string[] {
   });
 }
 
+/** Domains wholly ours: the name itself and every host under it. */
+const OWN_DOMAINS = ['aoneahsan.com', 'zaions.com', 'lifewellapp.com', 'playrentparty.com', 'nativeupdate.com', 'emporacommerce.com'];
+
 /** Audit the rendered anchor, including links written in Markdown or supplied by the theme. */
 function linkProblems(html: string, file: string): string[] {
   const problems: string[] = [];
@@ -120,8 +123,7 @@ function linkProblems(html: string, file: string): string[] {
     const host = url.hostname.toLowerCase();
     const rel = /\brel=(?:"([^"]*)"|'([^']*)'|([^\s>]+))/.exec(anchor);
     const tokens = new Set((rel?.[1] ?? rel?.[2] ?? rel?.[3] ?? '').toLowerCase().split(/\s+/));
-    const own = host === 'aoneahsan.com' || host.endsWith('.aoneahsan.com') ||
-      host === 'zaions.com' || host.endsWith('.zaions.com') ||
+    const own = OWN_DOMAINS.some((domain) => host === domain || host.endsWith(`.${domain}`)) ||
       (host === 'github.com' && url.pathname.startsWith('/aoneahsan/')) ||
       (host === 'linkedin.com' && url.pathname.startsWith('/in/aoneahsan')) ||
       ownLinks.some((link) => {

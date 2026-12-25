@@ -10,15 +10,15 @@
       "mainOrder": 1,
       "visitName": "Rent Party",
       "category": "web-app",
-      "liveUrl": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "liveUrl": "https://playrentparty.com",
+      "docsUrl": "https://docs.playrentparty.com",
       "logo": "/ecosystem/rentparty.svg",
       "card": "Three ways in: pass one phone around, play the CPU or open a room online. Stop any time; the deeds wait.",
       "heading": "What does Rent Party do?",
       "paragraphs": [
         "Rent Party is a property-trading game you can pause and return to another day, whether you pass one phone around, play against CPU characters or open an online room. When play stops, the game keeps the bank and deeds in place for the next session. Return to the same game.",
         "That pause-and-resume detail matters more than a long list of game modes if everyone needs to put the phone down. Rent Party is a game from the Zaions team; Video Controls Plus is an extension for online video. They have separate sessions and controls. Open Rent Party to choose how the players will join. The next player can take a turn without having to rebuild the last session from memory or reassign every property.",
-        "Open [Rent Party](https://rentparty.aoneahsan.com) to explore its own product page."
+        "Open [Rent Party](https://playrentparty.com) to explore its own product page."
       ],
       "platformLabel": "Web and Android",
       "updated": "2026-12-20"
@@ -30,15 +30,15 @@
       "mainOrder": 2,
       "visitName": "LifeWell",
       "category": "web-app",
-      "liveUrl": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "liveUrl": "https://lifewellapp.com",
+      "docsUrl": "https://docs.lifewellapp.com",
       "logo": "/ecosystem/lifewell.svg",
       "card": "Each person you care about gets a page, and a family tree joins them up. On the web and Android.",
       "heading": "What does LifeWell do?",
       "paragraphs": [
         "LifeWell keeps the people and moments of your life in one place. Each person who matters gets a page with what they told you and what they like, and a family tree grows across the generations. Photos and notes stay with their people and days.",
         "The everyday, health, mind and life stages are there too, if you want them. LifeWell runs on the web and Android with an account of its own, so a note you take on a video in Video Controls Plus stays there, and a memory you write in LifeWell stays in LifeWell.",
-        "Open [LifeWell](https://lifewell.aoneahsan.com) to explore its own product page."
+        "Open [LifeWell](https://lifewellapp.com) to explore its own product page."
       ],
       "platformLabel": "Web and Android",
       "updated": "2026-12-20"

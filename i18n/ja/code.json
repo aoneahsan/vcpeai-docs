@@ -785,7 +785,7 @@
     "message": "必要であれば、日常、健康、心、人生の節目の記録も使えます。LifeWell はウェブと Android で動き、専用のアカウントがあります。Video Controls Plus で動画に付けたメモはそこに残り、LifeWell に書いた思い出は LifeWell に残ります。"
   },
   "ecosystem.product.lifewell.paragraph.3": {
-    "message": "製品の内容は [LifeWell](https://lifewell.aoneahsan.com) で確認できます。"
+    "message": "製品の内容は [LifeWell](https://lifewellapp.com) で確認できます。"
   },
   "ecosystem.product.linux-cleanup.card": {
     "message": "AppImage、.deb、npx コマンドのどれを使っても、スキャンとドライランで削除されるものはありません。"
@@ -875,7 +875,7 @@
     "message": "全員がスマートフォンを置く必要があるなら、モードの数より中断と再開が役立ちます。Zaions チームのゲームであり、オンライン動画向けの Video Controls Plus とはセッションも操作も別です。参加方法を選んでください。次のプレーヤーは前回の状態を思い出して各物件を割り当て直さずに、手番を進められます。"
   },
   "ecosystem.product.rentparty.paragraph.3": {
-    "message": "遊び方は [Rent Party](https://rentparty.aoneahsan.com) で確認できます。"
+    "message": "遊び方は [Rent Party](https://playrentparty.com) で確認できます。"
   },
   "ecosystem.product.smsapp.card": {
     "message": "CSV から番号を読み込み、本文を一度書いてジョブを開始。送信は自分の Android スマートフォンが行います。"

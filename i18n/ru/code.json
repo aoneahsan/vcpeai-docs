@@ -737,7 +737,7 @@
     "message": "Есть и разделы о повседневном, здоровье, душевном состоянии и этапах жизни, если они вам нужны. LifeWell работает в вебе и на Android со своей учётной записью: заметка к видео в Video Controls Plus остаётся там, а воспоминание, записанное в LifeWell, остаётся в LifeWell."
   },
   "ecosystem.product.lifewell.paragraph.3": {
-    "message": "Откройте [LifeWell](https://lifewell.aoneahsan.com), чтобы изучить продукт на его собственном сайте."
+    "message": "Откройте [LifeWell](https://lifewellapp.com), чтобы изучить продукт на его собственном сайте."
   },
   "ecosystem.product.linux-cleanup.card": {
     "message": "AppImage, .deb или одна команда npx: в любом варианте сканирование и пробный запуск ничего не удаляют."
@@ -845,7 +845,7 @@
     "message": "Возможность продолжить игру важна, когда всем нужно отложить телефон. Rent Party — игра команды Zaions; Video Controls Plus — расширение для онлайн-видео. Их сеансы и элементы управления отдельны. Откройте Rent Party и выберите, как присоединятся игроки. Следующему игроку не придётся восстанавливать прошлую партию по памяти и заново распределять имущество."
   },
   "ecosystem.product.rentparty.paragraph.3": {
-    "message": "Откройте [Rent Party](https://rentparty.aoneahsan.com), чтобы изучить продукт на его собственном сайте."
+    "message": "Откройте [Rent Party](https://playrentparty.com), чтобы изучить продукт на его собственном сайте."
   },
   "ecosystem.product.smsapp.card": {
     "message": "Загрузите номера из CSV, напишите сообщение один раз, запустите рассылку. Отправит ваш телефон Android."
