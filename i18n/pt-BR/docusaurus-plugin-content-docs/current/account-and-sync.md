@@ -79,7 +79,7 @@ Abra a aba **Gerenciamento de dados** nas Configurações.
 
 ## Verificação em duas etapas e outros aplicativos
 
-No site, **Conta → Segurança** acrescenta um código do seu celular após o Google. Com essa opção ativa, uma extensão conectada é confiável por 7 dias; depois, pede uma nova conexão. Remover um navegador nessa página desconecta a extensão nele. Veja [Verificação em duas etapas](/docs/developers/two-step-sign-in).
+No site, **Conta → Segurança** acrescenta um código do seu celular após o Google. Com essa opção ativa, uma extensão conectada é confiável por 30 dias; depois, pede uma nova conexão. Remover um navegador nessa página desconecta a extensão nele. Veja [Verificação em duas etapas](/docs/developers/two-step-sign-in).
 
 **Conta → Outros aplicativos** permite que suas ferramentas acessem a biblioteca: chaves de acesso para scripts, Claude ou ChatGPT e webhooks para seu servidor. Veja [Video Controls Plus para desenvolvedores](/docs/developers).
 

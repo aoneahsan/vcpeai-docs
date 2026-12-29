@@ -1,8 +1,8 @@
 ---
 title: Inicio de sesión en dos pasos
-description: Añade un código de seis dígitos después de Google, guarda diez códigos de recuperación, recuerda un navegador durante 7 días y conecta la extensión.
+description: Añade un código de seis dígitos después de Google, guarda diez códigos de recuperación, recuerda un navegador durante 30 días y conecta la extensión.
 last_update:
-  date: 2026-11-21
+  date: 2026-12-29
 ---
 
 # Inicio de sesión en dos pasos
@@ -30,7 +30,7 @@ Entra con Google como siempre y luego escribe el código de tu autenticador. Tra
 
 ### Recordar un navegador {#remembering-a-browser}
 
-Después de introducir el código puedes marcar **Recordar este navegador durante 7 días**. La casilla empieza desmarcada; márcala solo en un navegador tuyo. Así podrás iniciar sesión sin código hasta que transcurran los siete días. Las visitas posteriores no prolongan ese plazo.
+Después de introducir el código puedes marcar **Recordar este navegador durante 30 días**. La casilla empieza desmarcada; márcala solo en un navegador tuyo. Así podrás iniciar sesión sin código hasta que transcurran los 30 días. Las visitas posteriores no prolongan ese plazo.
 
 Un navegador recordado sigue pidiendo un código antes de mostrar una clave de acceso o un secreto de firma de webhook; las páginas del personal lo piden siempre. **Seguridad** enumera los navegadores recordados y cuándo volverán a pedir el código. Pulsa **Olvidar** en uno o **Olvidar todos los navegadores**. Cerrar sesión en un navegador también hace que se olvide.
 
@@ -57,7 +57,7 @@ Los dos pasos permanecen activados en las cuentas del personal.
 
 La extensión no tiene contraseña ni inicio de sesión propio. Se conecta a tu cuenta del sitio web: abre el sitio, inicia sesión, compara el código breve y pulsa **Conectar este navegador** ([cómo funciona la conexión](/docs/account-and-sync#connect-the-extension-to-your-account)). Si tienes activados los dos pasos, introduces el código o usas un navegador recordado antes de aprobarla.
 
-- **Siete días.** Con los dos pasos activados, una extensión conectada es de confianza durante 7 días desde la conexión, nunca más. Luego muestra **Volver a conectar**; repites el proceso para seguir sincronizando. Mientras tanto, el control de velocidad y las funciones que no necesitan cuenta siguen funcionando.
+- **30 días.** Con los dos pasos activados, una extensión conectada es de confianza durante 30 días desde la conexión, nunca más. Luego muestra **Volver a conectar**; repites el proceso para seguir sincronizando. Mientras tanto, el control de velocidad y las funciones que no necesitan cuenta siguen funcionando.
 - **Activación posterior.** Si activas los dos pasos después de conectar la extensión, esa conexión deja de ser de confianza. Vuelve a conectarla.
 - **Quitar un navegador.** Elimina un navegador en **La extensión** dentro de **Seguridad**, o mediante [la API](./api.md#devices). La extensión de ese navegador cierra sesión y muestra **Volver a conectar**.
 

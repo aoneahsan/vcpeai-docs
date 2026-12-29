@@ -1650,7 +1650,7 @@
     "message": "Se déconnecter"
   },
   "home.account4Text": {
-    "message": "Se déconnecter ne déconnecte que ce navigateur. Votre compte reste, comme chaque autre navigateur connecté. Avec la connexion en deux étapes, une extension connectée est reconnue 7 jours, puis vous demande de vous reconnecter."
+    "message": "Se déconnecter ne déconnecte que ce navigateur. Votre compte reste, comme chaque autre navigateur connecté. Avec la connexion en deux étapes, une extension connectée est reconnue 30 jours, puis vous demande de vous reconnecter."
   },
   "home.account5Title": {
     "message": "Les formules"

@@ -79,7 +79,7 @@ Abre **Gestión de datos** en Configuración.
 
 ## Inicio de sesión en dos pasos y otras aplicaciones
 
-En el sitio web, **Cuenta → Seguridad** añade un código del teléfono después de Google. Con esta opción activada, una extensión conectada se considera de confianza durante siete días y luego pide reconectarse. Si eliminas allí un navegador, se cierra su sesión de extensión. Consulta [Inicio de sesión en dos pasos](/docs/developers/two-step-sign-in).
+En el sitio web, **Cuenta → Seguridad** añade un código del teléfono después de Google. Con esta opción activada, una extensión conectada se considera de confianza durante 30 días y luego pide reconectarse. Si eliminas allí un navegador, se cierra su sesión de extensión. Consulta [Inicio de sesión en dos pasos](/docs/developers/two-step-sign-in).
 
 **Cuenta → Otras aplicaciones** permite conectar herramientas propias a tu biblioteca: claves de acceso para scripts, Claude o ChatGPT y webhooks para tu servidor. Consulta [Video Controls Plus para desarrolladores](/docs/developers).
 

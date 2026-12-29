@@ -79,7 +79,7 @@ Open the **Data Management** tab in Settings.
 
 ## Two-step sign-in and other apps
 
-On the website, **Account → Security** adds a code from your phone after Google. With it on, a connected extension is trusted for 7 days, then asks you to connect again. Removing a browser there signs the extension out on it. Details: [Two-step sign-in](/docs/developers/two-step-sign-in).
+On the website, **Account → Security** adds a code from your phone after Google. With it on, a connected extension is trusted for 30 days, then asks you to connect again. Removing a browser there signs the extension out on it. Details: [Two-step sign-in](/docs/developers/two-step-sign-in).
 
 **Account → Other apps** gives your own tools a way into your library: access keys for scripts, Claude or ChatGPT, and webhooks for your server. See [Video Controls Plus for developers](/docs/developers).
 

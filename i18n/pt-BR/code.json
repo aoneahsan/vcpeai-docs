@@ -1650,7 +1650,7 @@
     "message": "Sair"
   },
   "home.account4Text": {
-    "message": "Sair desconecta só este navegador. Sua conta continua, e cada outro navegador conectado também. Com o login em duas etapas ligado, uma extensão conectada fica confiável por 7 dias e depois pede para conectar de novo."
+    "message": "Sair desconecta só este navegador. Sua conta continua, e cada outro navegador conectado também. Com o login em duas etapas ligado, uma extensão conectada fica confiável por 30 dias e depois pede para conectar de novo."
   },
   "home.account5Title": {
     "message": "Planos"

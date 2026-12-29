@@ -138,7 +138,7 @@
   "home.account3Title": "How connecting works",
   "home.account3Text": "You never type a password into the extension. Press the connect button, sign in with Google on [vcpeai.aoneahsan.com](https://vcpeai.aoneahsan.com), check that both screens show the same code, and confirm. The code lasts 10 minutes.",
   "home.account4Title": "Signing out",
-  "home.account4Text": "Sign out disconnects this browser only. Your account stays, and so does every other browser you connected. With two-step sign-in on, a connected extension is trusted for 7 days, then asks you to connect again.",
+  "home.account4Text": "Sign out disconnects this browser only. Your account stays, and so does every other browser you connected. With two-step sign-in on, a connected extension is trusted for 30 days, then asks you to connect again.",
   "home.account5Title": "Plans",
   "home.account5Text": "Every feature works on Free. Pro and Team raise your daily AI runs and your AI level, and you buy them on the website's [Plans page](https://vcpeai.aoneahsan.com/plans), never inside the extension.",
   "home.aiTitle": "Three ways to run the AI features",

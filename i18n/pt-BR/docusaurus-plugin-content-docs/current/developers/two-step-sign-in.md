@@ -1,8 +1,8 @@
 ---
 title: Verificação em duas etapas
-description: Adicione um código de seis dígitos após o Google à sua conta, guarde dez códigos de recuperação, lembre um navegador por 7 dias e conecte a extensão.
+description: Adicione um código de seis dígitos após o Google à sua conta, guarde dez códigos de recuperação, lembre um navegador por 30 dias e conecte a extensão.
 last_update:
-  date: 2026-11-21
+  date: 2026-12-29
 ---
 
 # Verificação em duas etapas
@@ -30,7 +30,7 @@ Entre com Google e informe o código do autenticador. Após várias tentativas i
 
 ### Lembrar um navegador {#remembering-a-browser}
 
-Após informar o código, você pode marcar **Lembrar este navegador por 7 dias**. Começa desmarcado; marque apenas em um navegador seu. A entrada dispensa o código durante sete dias, sem prorrogar o prazo a cada visita.
+Após informar o código, você pode marcar **Lembrar este navegador por 30 dias**. Começa desmarcado; marque apenas em um navegador seu. A entrada dispensa o código durante 30 dias, sem prorrogar o prazo a cada visita.
 
 Um navegador lembrado ainda pede código para revelar chave de acesso ou segredo de webhook. Páginas da equipe pedem sempre. **Segurança** lista os navegadores lembrados e até quando dispensam o código. Use **Esquecer** ou **Esquecer todos os navegadores** para voltar a exigi-lo. Sair da conta também faz o navegador esquecê-lo.
 
@@ -57,7 +57,7 @@ Contas da equipe mantêm as duas etapas ativas.
 
 A extensão não tem senha nem entrada própria. Ela se conecta à conta do site: abre o site, você entra, compara o código curto e pressiona **Conectar este navegador** ([como conectar](/docs/account-and-sync#connect-the-extension-to-your-account)). Com duas etapas ativas, informe o código ou use um navegador lembrado antes de aprovar.
 
-- **Sete dias.** A conexão da extensão permanece confiável por 7 dias desde a aprovação, nunca mais. Depois mostra **Conectar de novo**; repita o processo para continuar sincronizando. Velocidade e demais recursos sem conta continuam funcionando enquanto isso.
+- **30 dias.** A conexão da extensão permanece confiável por 30 dias desde a aprovação, nunca mais. Depois mostra **Conectar de novo**; repita o processo para continuar sincronizando. Velocidade e demais recursos sem conta continuam funcionando enquanto isso.
 - **Ativação posterior.** Se você ligar as duas etapas depois de conectar a extensão, a conexão anterior não é confiável. Conecte-a novamente.
 - **Remover navegador.** Remova-o em **A extensão** na página **Segurança** ou pela [API](./api.md#devices). A extensão nesse navegador sai da conta e mostra **Conectar de novo**.
 

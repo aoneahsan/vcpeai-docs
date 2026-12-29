@@ -79,7 +79,7 @@ Ouvrez l’onglet **Gestion des données** des paramètres.
 
 ## Connexion en deux étapes et autres applications {#two-step-sign-in-and-other-apps}
 
-Sur le site, **Compte → Security** permet d’ajouter un code provenant de votre téléphone après la connexion avec Google. Une fois cette protection activée, l’extension associée reste reconnue pendant 7 jours, puis demande une nouvelle association. Retirer un navigateur depuis cette page déconnecte son extension. Consultez [Connexion en deux étapes](/fr/docs/developers/two-step-sign-in).
+Sur le site, **Compte → Security** permet d’ajouter un code provenant de votre téléphone après la connexion avec Google. Une fois cette protection activée, l’extension associée reste reconnue pendant 30 jours, puis demande une nouvelle association. Retirer un navigateur depuis cette page déconnecte son extension. Consultez [Connexion en deux étapes](/fr/docs/developers/two-step-sign-in).
 
 Sur le site, **Compte → Other apps** permet à vos propres outils d’accéder à votre bibliothèque : des clés d’accès pour vos scripts, Claude ou ChatGPT, et des webhooks pour votre serveur. Consultez [Video Controls Plus pour les développeurs](/fr/docs/developers).
 

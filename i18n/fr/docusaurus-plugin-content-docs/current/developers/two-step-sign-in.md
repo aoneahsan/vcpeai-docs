@@ -1,8 +1,8 @@
 ---
 title: Connexion en deux étapes
-description: Ajoutez un code à six chiffres après Google, conservez dix codes de récupération et mémorisez un navigateur pendant 7 jours.
+description: Ajoutez un code à six chiffres après Google, conservez dix codes de récupération et mémorisez un navigateur pendant 30 jours.
 last_update:
-  date: 2026-11-21
+  date: 2026-12-29
 ---
 
 # Connexion en deux étapes
@@ -30,7 +30,7 @@ Connectez-vous avec Google comme auparavant, puis saisissez le code de votre app
 
 ### Mémoriser un navigateur {#remembering-a-browser}
 
-Après la saisie du code, vous pouvez cocher **Mémoriser ce navigateur pendant 7 jours**. La case est décochée par défaut ; ne la cochez que sur votre propre navigateur. Pendant sept jours, ce navigateur ne redemande pas le code à la connexion. Le simple fait de le visiter ne prolonge pas cette période.
+Après la saisie du code, vous pouvez cocher **Mémoriser ce navigateur pendant 30 jours**. La case est décochée par défaut ; ne la cochez que sur votre propre navigateur. Pendant 30 jours, ce navigateur ne redemande pas le code à la connexion. Le simple fait de le visiter ne prolonge pas cette période.
 
 Même mémorisé, le navigateur demande un code avant de révéler une clé d’accès ou un secret de signature de webhook. Les pages réservées à l’équipe le demandent à chaque fois. **Sécurité** liste les navigateurs mémorisés avec la fin de leur période. Cliquez sur **Oublier** pour l’un d’eux, ou sur **Oublier tous les navigateurs**, et ils redemanderont un code à la prochaine connexion. Se déconnecter d’un navigateur le retire aussi de la liste.
 
@@ -57,7 +57,7 @@ La connexion en deux étapes reste obligatoire pour les comptes de l’équipe.
 
 L’extension n’a ni mot de passe ni connexion interne. Elle s’associe à votre compte du site : elle ouvre le site, où vous vous connectez, comparez le code court affiché sur les deux écrans, puis cliquez sur **Connecter ce navigateur**. Voir [comment associer l’extension](/fr/docs/account-and-sync#connect-the-extension-to-your-account). Si la connexion en deux étapes est activée, saisissez le code ou utilisez un navigateur mémorisé avant de confirmer.
 
-- **Sept jours.** Avec cette protection activée, l’extension associée reste reconnue pendant 7 jours à compter de l’association, jamais plus. Elle affiche ensuite **Reconnecter** ; associez-la de nouveau pour continuer la synchronisation. Entre-temps, la vitesse et les autres fonctions sans compte continuent de fonctionner.
+- **30 jours.** Avec cette protection activée, l’extension associée reste reconnue pendant 30 jours à compter de l’association, jamais plus. Elle affiche ensuite **Reconnecter** ; associez-la de nouveau pour continuer la synchronisation. Entre-temps, la vitesse et les autres fonctions sans compte continuent de fonctionner.
 - **Activation ultérieure.** Si vous activez la connexion en deux étapes après avoir associé l’extension, l’association précédente n’est plus reconnue. Associez-la de nouveau.
 - **Retrait d’un navigateur.** Retirez-le sous **L’extension** dans **Sécurité**, ou via [l’API](/fr/docs/developers/api#devices). L’extension de ce navigateur est alors déconnectée et affiche **Reconnecter**.
 

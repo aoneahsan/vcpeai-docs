@@ -79,7 +79,7 @@ description: 了解如何将 Video Controls Plus 连接到网站账户、连接�
 
 ## 两步登录与其他应用
 
-网站上的“账户”→“安全”可在 Google 登录后增加手机验证码。开启后，已连接扩展可受信任 7 天，之后需要重新连接。若在网站移除某个浏览器，该浏览器中的扩展会退出。详见[两步登录](/docs/developers/two-step-sign-in)。
+网站上的“账户”→“安全”可在 Google 登录后增加手机验证码。开启后，已连接扩展可受信任 30 天，之后需要重新连接。若在网站移除某个浏览器，该浏览器中的扩展会退出。详见[两步登录](/docs/developers/two-step-sign-in)。
 
 “账户”→“其他应用”可让你自己的工具访问资料库，包括脚本访问密钥、Claude 或 ChatGPT，以及发往你服务器的 Webhook。详见[Video Controls Plus 开发者文档](/docs/developers)。
 

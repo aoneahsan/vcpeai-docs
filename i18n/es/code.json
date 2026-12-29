@@ -1650,7 +1650,7 @@
     "message": "Cerrar sesión"
   },
   "home.account4Text": {
-    "message": "Cerrar sesión desconecta solo este navegador. Tu cuenta sigue, igual que cada navegador que conectaste. Con el inicio de sesión en dos pasos, una extensión conectada se considera de confianza 7 días y luego te pide conectar de nuevo."
+    "message": "Cerrar sesión desconecta solo este navegador. Tu cuenta sigue, igual que cada navegador que conectaste. Con el inicio de sesión en dos pasos, una extensión conectada se considera de confianza 30 días y luego te pide conectar de nuevo."
   },
   "home.account5Title": {
     "message": "Planes"
