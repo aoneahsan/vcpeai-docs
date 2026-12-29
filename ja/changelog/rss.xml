@@ -20,7 +20,7 @@
 <li class=""><strong>追加：アクセスキー。</strong> <strong>ほかのアプリ</strong>でスクリプトやスプレッドシート同期用のキーを作り、アクセスできる範囲を選んで API で使えます。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/access-keys/">アクセスキー</a></li>
 <li class=""><strong>追加：アシスタント。</strong> Claude、ChatGPT、Claude Code、Cursor を接続し、メモ、ブックマーク、フラッシュカードについて質問できます。削除の要求があった場合は、ウェブサイトで承認するまで実行されません。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/assistants/">アシスタント</a></li>
 <li class=""><strong>追加：Webhook。</strong> メモやブックマークを保存すると、短い署名付きメッセージがすぐに自分のサーバーへ届きます。<strong>記入した内容を含める</strong>を選ばない限り、本文は送られません。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/webhooks/">Webhook</a></li>
-<li class=""><strong>追加：二段階ログイン。</strong> Google ログイン後にスマートフォンの 6 桁のコードを使えます。復旧コードは 10 件です。選択した場合だけ、<strong>このブラウザーを 7 日間記憶</strong>を使えます。有効にすると、拡張機能は 7 日ごとに再接続を求めます。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in/">二段階ログイン</a></li>
+<li class=""><strong>追加：二段階ログイン。</strong> Google ログイン後にスマートフォンの 6 桁のコードを使えます。復旧コードは 10 件です。選択した場合だけ、<strong>このブラウザーを 30 日間記憶</strong>を使えます。有効にすると、拡張機能は 30 日ごとに再接続を求めます。<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/two-step-sign-in/">二段階ログイン</a></li>
 </ul>
 <p>アクセスキー、アシスタント、Webhook は Free を含むすべてのプランで利用できます。開発者向けの案内は<a class="" href="https://vcpeai-docs.aoneahsan.com/ja/docs/developers/">Video Controls Plus 開発者向けガイド</a>にまとめています。</p>]]></content:encoded>
         </item>

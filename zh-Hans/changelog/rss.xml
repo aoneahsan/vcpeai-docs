@@ -20,7 +20,7 @@
 <li class="">**新增：访问密钥。**在“其他应用”中为脚本或电子表格同步创建密钥，勾选可访问的内容，再通过 API 使用。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/access-keys/">访问密钥</a>。</li>
 <li class="">**新增：AI 助手。**连接 Claude、ChatGPT、Claude Code 或 Cursor，询问你的笔记、书签和闪卡。助手请求删除的内容会留在网站上，等待你确认。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/assistants/">AI 助手</a>。</li>
 <li class="">**新增：Webhook。**保存笔记或书签时，你的服务器会立即收到一条简短的签名消息。除非勾选“包含写入内容”，消息不会包含你写下的文字。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/webhooks/">Webhook</a>。</li>
-<li class="">**新增：两步登录。**在 Google 登录后输入手机上的 6 位验证码，还会获得 10 个恢复码。你可以勾选“记住此浏览器 7 天”。启用后，扩展每次保持连接 7 天，随后要求重新连接。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in/">两步登录</a>。</li>
+<li class="">**新增：两步登录。**在 Google 登录后输入手机上的 6 位验证码，还会获得 10 个恢复码。你可以勾选“记住此浏览器 30 天”。启用后，扩展每次保持连接 30 天，随后要求重新连接。<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/two-step-sign-in/">两步登录</a>。</li>
 </ul>
 <p>访问密钥、AI 助手和 Webhook 适用于包括 Free 在内的所有计划。开发者相关内容都在<a class="" href="https://vcpeai-docs.aoneahsan.com/zh-Hans/docs/developers/">Video Controls Plus 开发者文档</a>。</p>]]></content:encoded>
         </item>

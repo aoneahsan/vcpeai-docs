@@ -154,7 +154,7 @@ You never type a password into the extension. Press the connect button, sign in 
 
 ### Signing out
 
-Sign out disconnects this browser only. Your account stays, and so does every other browser you connected. With two-step sign-in on, a connected extension is trusted for 7 days, then asks you to connect again.
+Sign out disconnects this browser only. Your account stays, and so does every other browser you connected. With two-step sign-in on, a connected extension is trusted for 30 days, then asks you to connect again.
 
 ### Plans
 
@@ -375,7 +375,7 @@ Your account on the website has two new pages: Other apps , for tools you connec
 
 - New: webhooks. Your server gets a short signed message the moment you save a note or a bookmark. What you wrote stays out of it unless you tick Include what was written . Webhooks .
 
-- New: two-step sign-in. A six-digit code from your phone after Google, ten recovery codes, and Remember this browser for 7 days if you tick it. With it on, the extension stays connected for 7 days at a time, then asks you to connect again. Two-step sign-in .
+- New: two-step sign-in. A six-digit code from your phone after Google, ten recovery codes, and Remember this browser for 30 days if you tick it. With it on, the extension stays connected for 30 days at a time, then asks you to connect again. Two-step sign-in .
 
 Keys, assistants and webhooks are on every plan, Free included. Everything for developers is in Video Controls Plus for developers .
 
@@ -711,7 +711,7 @@ Your account on the website has two new pages: Other apps , for tools you connec
 
 - New: webhooks. Your server gets a short signed message the moment you save a note or a bookmark. What you wrote stays out of it unless you tick Include what was written . Webhooks .
 
-- New: two-step sign-in. A six-digit code from your phone after Google, ten recovery codes, and Remember this browser for 7 days if you tick it. With it on, the extension stays connected for 7 days at a time, then asks you to connect again. Two-step sign-in .
+- New: two-step sign-in. A six-digit code from your phone after Google, ten recovery codes, and Remember this browser for 30 days if you tick it. With it on, the extension stays connected for 30 days at a time, then asks you to connect again. Two-step sign-in .
 
 Keys, assistants and webhooks are on every plan, Free included. Everything for developers is in Video Controls Plus for developers .
 
@@ -828,7 +828,7 @@ Open the Data Management tab in Settings.
 
 ## Two-step sign-in and other apps
 
-On the website, Account → Security adds a code from your phone after Google. With it on, a connected extension is trusted for 7 days, then asks you to connect again. Removing a browser there signs the extension out on it. Details: Two-step sign-in .
+On the website, Account → Security adds a code from your phone after Google. With it on, a connected extension is trusted for 30 days, then asks you to connect again. Removing a browser there signs the extension out on it. Details: Two-step sign-in .
 
 Account → Other apps gives your own tools a way into your library: access keys for scripts, Claude or ChatGPT, and webhooks for your server. See Video Controls Plus for developers .
 
@@ -2286,7 +2286,7 @@ Sign in with Google as before, then type the code from your authenticator. After
 
 ### Remembering a browser
 
-After a code you can tick Remember this browser for 7 days . It starts unticked; tick it only on a browser that's yours. That browser then skips the code at sign-in until the seven days are up. Visiting doesn't extend them.
+After a code you can tick Remember this browser for 30 days . It starts unticked; tick it only on a browser that's yours. That browser then skips the code at sign-in until the 30 days are up. Visiting doesn't extend them.
 
 A remembered browser still asks for a code before it shows an access key or a webhook signing secret, and staff pages ask every time. Security lists each remembered browser with the time it stops skipping the code. Forget one, or Forget all browsers , and each asks for a code next time. Signing out on a browser forgets it too.
 
@@ -2316,7 +2316,7 @@ Security lists each time you signed in on the website or connected the extension
 
 The extension has no password and no sign-in of its own. It connects to your website account: it opens the website, you sign in, compare the short code and press Connect this browser ( how connecting works ). With two-step on, you type your code (or use a remembered browser) before you approve.
 
-- Seven days. With two-step on, a connected extension stays trusted for 7 days from when you connected it, never longer. Then it shows Connect again , and you connect it the same way to keep syncing. Speed control and everything that works without an account carry on in between.
+- Thirty days. With two-step on, a connected extension stays trusted for 30 days from when you connected it, never longer. Then it shows Connect again , and you connect it the same way to keep syncing. Speed control and everything that works without an account carry on in between.
 
 - Turned on later. Turn two-step on after connecting, and that connection isn't trusted. Connect the extension again.
 
@@ -2324,7 +2324,7 @@ The extension has no password and no sign-in of its own. It connects to your web
 
 Two-step sign-in never asks for a code inside the extension. Every code is typed on the website.
 Edit this page
-Last updated on Nov 21, 2026
+Last updated on Dec 29, 2026
 
 ---
 
