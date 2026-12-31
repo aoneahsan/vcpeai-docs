@@ -12,6 +12,13 @@ Last checked: 2026-11-28 (added the latest stable self-hosted Noto variable font
 
 TypeScript 7 uses this site's own `tsconfig.json`. The removed `baseUrl` setting from `@docusaurus/tsconfig` is no longer inherited. The build and typecheck both pass. Direct Docusaurus peers are declared for the search plugin.
 
+## 2026-12-31: every package at its latest
+
+- **`package.json`:** 5 updated; majors: `@fontsource-variable/noto-sans-devanagari` 5.3.2 → 6.0.1, `@fontsource-variable/noto-sans-jp` 5.3.2 → 6.0.2, `@fontsource-variable/noto-sans-sc` 5.3.2 → 6.0.2.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- `rtlcss` stays at 4.5: 4.6 silently drops the right-to-left layout in Docusaurus 3.10.
+- This section replaces older notes below that say otherwise.
+
 ## Resolutions (2026-12-22)
 
 Docusaurus 3.10 still asks for releases with published vulnerabilities, so `package.json` lifts them: `tinypool` 2, `serialize-javascript` 7, `css-what` 8, `parse5` 8, and `uuid` 11 and `websocket-driver` 0.8 under `sockjs`. The full build (all ten languages, search index, contract checks) passes on them.
