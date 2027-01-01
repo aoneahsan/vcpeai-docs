@@ -2,7 +2,7 @@
 title: Connexion en deux étapes
 description: Ajoutez un code à six chiffres après Google, conservez dix codes de récupération et mémorisez un navigateur pendant 30 jours.
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
 ---
 
 # Connexion en deux étapes
@@ -32,7 +32,7 @@ Connectez-vous avec Google comme auparavant, puis saisissez le code de votre app
 
 Après la saisie du code, vous pouvez cocher **Mémoriser ce navigateur pendant 30 jours**. La case est décochée par défaut ; ne la cochez que sur votre propre navigateur. Pendant 30 jours, ce navigateur ne redemande pas le code à la connexion. Le simple fait de le visiter ne prolonge pas cette période.
 
-Même mémorisé, le navigateur demande un code avant de révéler une clé d’accès ou un secret de signature de webhook. Les pages réservées à l’équipe le demandent à chaque fois. **Sécurité** liste les navigateurs mémorisés avec la fin de leur période. Cliquez sur **Oublier** pour l’un d’eux, ou sur **Oublier tous les navigateurs**, et ils redemanderont un code à la prochaine connexion. Se déconnecter d’un navigateur le retire aussi de la liste.
+Même mémorisé, le navigateur demande un code avant de révéler une clé d’accès ou un secret de signature de webhook. **Sécurité** liste les navigateurs mémorisés avec la fin de leur période. Cliquez sur **Oublier** pour l’un d’eux, ou sur **Oublier tous les navigateurs**, et ils redemanderont un code à la prochaine connexion. Se déconnecter d’un navigateur le retire aussi de la liste.
 
 ## Si vous perdez votre téléphone {#losing-your-phone}
 

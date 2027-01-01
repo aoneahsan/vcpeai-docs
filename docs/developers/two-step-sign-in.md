@@ -2,7 +2,7 @@
 title: Two-step sign-in
 description: Add a six-digit code after Google to your Video Controls Plus account, keep ten recovery codes, remember a browser for 30 days, and connect the extension.
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
 ---
 
 # Two-step sign-in
@@ -32,7 +32,7 @@ Sign in with Google as before, then type the code from your authenticator. After
 
 After a code you can tick **Remember this browser for 30 days**. It starts unticked; tick it only on a browser that's yours. That browser then skips the code at sign-in until the 30 days are up. Visiting doesn't extend them.
 
-A remembered browser still asks for a code before it shows an access key or a webhook signing secret, and staff pages ask every time. **Security** lists each remembered browser with the time it stops skipping the code. **Forget** one, or **Forget all browsers**, and each asks for a code next time. Signing out on a browser forgets it too.
+A remembered browser still asks for a code before it shows an access key or a webhook signing secret. **Security** lists each remembered browser with the time it stops skipping the code. **Forget** one, or **Forget all browsers**, and each asks for a code next time. Signing out on a browser forgets it too.
 
 ## Losing your phone {#losing-your-phone}
 

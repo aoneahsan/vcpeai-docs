@@ -2,7 +2,7 @@
 title: Verificação em duas etapas
 description: Adicione um código de seis dígitos após o Google à sua conta, guarde dez códigos de recuperação, lembre um navegador por 30 dias e conecte a extensão.
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
 ---
 
 # Verificação em duas etapas
@@ -32,7 +32,7 @@ Entre com Google e informe o código do autenticador. Após várias tentativas i
 
 Após informar o código, você pode marcar **Lembrar este navegador por 30 dias**. Começa desmarcado; marque apenas em um navegador seu. A entrada dispensa o código durante 30 dias, sem prorrogar o prazo a cada visita.
 
-Um navegador lembrado ainda pede código para revelar chave de acesso ou segredo de webhook. Páginas da equipe pedem sempre. **Segurança** lista os navegadores lembrados e até quando dispensam o código. Use **Esquecer** ou **Esquecer todos os navegadores** para voltar a exigi-lo. Sair da conta também faz o navegador esquecê-lo.
+Um navegador lembrado ainda pede código para revelar chave de acesso ou segredo de webhook. **Segurança** lista os navegadores lembrados e até quando dispensam o código. Use **Esquecer** ou **Esquecer todos os navegadores** para voltar a exigi-lo. Sair da conta também faz o navegador esquecê-lo.
 
 ## Se perder o celular {#losing-your-phone}
 

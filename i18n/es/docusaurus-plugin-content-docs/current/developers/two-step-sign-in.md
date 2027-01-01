@@ -2,7 +2,7 @@
 title: Inicio de sesión en dos pasos
 description: Añade un código de seis dígitos después de Google, guarda diez códigos de recuperación, recuerda un navegador durante 30 días y conecta la extensión.
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
 ---
 
 # Inicio de sesión en dos pasos
@@ -32,7 +32,7 @@ Entra con Google como siempre y luego escribe el código de tu autenticador. Tra
 
 Después de introducir el código puedes marcar **Recordar este navegador durante 30 días**. La casilla empieza desmarcada; márcala solo en un navegador tuyo. Así podrás iniciar sesión sin código hasta que transcurran los 30 días. Las visitas posteriores no prolongan ese plazo.
 
-Un navegador recordado sigue pidiendo un código antes de mostrar una clave de acceso o un secreto de firma de webhook; las páginas del personal lo piden siempre. **Seguridad** enumera los navegadores recordados y cuándo volverán a pedir el código. Pulsa **Olvidar** en uno o **Olvidar todos los navegadores**. Cerrar sesión en un navegador también hace que se olvide.
+Un navegador recordado sigue pidiendo un código antes de mostrar una clave de acceso o un secreto de firma de webhook. **Seguridad** enumera los navegadores recordados y cuándo volverán a pedir el código. Pulsa **Olvidar** en uno o **Olvidar todos los navegadores**. Cerrar sesión en un navegador también hace que se olvide.
 
 ## Si pierdes el teléfono {#losing-your-phone}
 
